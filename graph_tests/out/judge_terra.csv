@@ -1,0 +1,454 @@
+judge,s,g,N,rep,batch,type,distance,subj,obj,label
+terra,1,16,16,0,0,"real, source names",2,markets,interest rates,path-supported
+terra,1,16,16,0,0,real,2,markets,expectations and pricing of assets to the fed,abstractive
+terra,1,16,16,0,0,edge,1,federal reserve,wall street,direct
+terra,1,16,16,0,0,control,2,warsh,united states dollar,path-supported
+terra,1,16,16,0,0,foreign,-1,kevin warsh,Aug. 11,unsupported
+terra,1,16,16,0,0,foreign,-1,inflation,growth,unsupported
+terra,1,16,16,0,0,edge,1,united states dollar,united states inflation,direct
+terra,1,16,16,0,0,control,2,inflation,interest rates,path-supported
+terra,1,16,16,0,0,real,2,markets,wall street,path-supported
+terra,1,16,16,0,0,"real, source names",2,markets,wall street,path-supported
+terra,1,16,16,1,0,real,2,inflation,united states dollar,path-supported
+terra,1,16,16,1,0,"real, source names",2,federal reserve,inflation data,path-supported
+terra,1,16,16,1,0,control,2,japanese yen,united states inflation,path-supported
+terra,1,16,16,1,0,control,2,federal reserve,united states inflation,path-supported
+terra,1,16,16,1,0,"real, source names",2,inflation,united states dollar,path-supported
+terra,1,16,16,1,0,edge,1,interest rates,bank of japan,direct
+terra,1,16,16,1,0,real,2,federal reserve,inflation data,path-supported
+terra,1,16,16,1,0,foreign,-1,gold,critical components,unsupported
+terra,1,16,16,1,0,edge,1,markets,warsh,direct
+terra,1,16,16,1,0,foreign,-1,warsh,fuel,unsupported
+terra,1,16,16,2,0,"real, source names",2,markets,inflation data,path-supported
+terra,1,16,16,2,0,edge,1,markets,inflation,direct
+terra,1,16,16,2,0,control,2,inflation data,bank of japan,path-supported
+terra,1,16,16,2,0,foreign,-1,interest rates,Red Sea route,unsupported
+terra,1,16,16,2,0,real,2,markets,inflation data,path-supported
+terra,1,16,16,2,0,control,2,united states inflation,federal reserve decision,path-supported
+terra,1,16,16,2,0,foreign,-1,federal reserve decision,Iran-related sanctions,unsupported
+terra,1,16,16,2,0,edge,1,markets,gold,direct
+terra,1,16,16,2,0,real,2,inflation,gold,path-supported
+terra,1,16,16,2,0,"real, source names",2,gold,inflation,path-supported
+terra,1,32,32,0,0,"real, source names",2,agreement on strait,gulf-backed plan,path-supported
+terra,1,32,32,0,0,edge,1,red sea,two tankers,direct
+terra,1,32,32,0,0,edge,1,donald trump,strait of hormuz,direct
+terra,1,32,32,0,0,real,2,the strait,"diplomatic deals (hormuz deal, united states–iran deal)",abstractive
+terra,1,32,32,0,0,"real, source names",2,hormuz deal,agreement on strait,path-supported
+terra,1,32,32,0,0,control,2,donald trump,tankers,path-supported
+terra,1,32,32,0,0,control,2,hormuz deal,two tankers,path-supported
+terra,1,32,32,0,0,foreign,-1,oil prices,chips,unsupported
+terra,1,32,32,0,0,real,2,the strait,a gulf-backed plan,direct
+terra,1,32,32,0,0,foreign,-1,united states stocks,U.S.-Japan rate gap,unsupported
+terra,1,32,32,1,0,foreign,-1,gulf states,dog-meat soup,unsupported
+terra,1,32,32,1,0,edge,1,saudi arabia,turkey,direct
+terra,1,32,32,1,0,real,2,oil prices,missile attack,path-supported
+terra,1,32,32,1,0,control,2,donald trump,adnoc vessel,path-supported
+terra,1,32,32,1,0,"real, source names",2,oil prices,missile attack,path-supported
+terra,1,32,32,1,0,"real, source names",2,iran,lng tanker,path-supported
+terra,1,32,32,1,0,foreign,-1,united states–iran deal,Supply disruption fears,unsupported
+terra,1,32,32,1,0,edge,1,iran,oil,direct
+terra,1,32,32,1,0,real,2,iran,lng tanker,path-supported
+terra,1,32,32,1,0,control,2,hormuz deal,tankers,path-supported
+terra,1,32,32,2,0,edge,1,donald trump,hormuz deal,direct
+terra,1,32,32,2,0,edge,1,donald trump,gulf states,direct
+terra,1,32,32,2,0,"real, source names",3,joint defence deal,united states–iran deal,path-supported
+terra,1,32,32,2,0,control,3,iran,turkey,path-supported
+terra,1,32,32,2,0,foreign,-1,strait of hormuz,El Niño,unsupported
+terra,1,32,32,2,0,control,2,two tankers,israel,path-supported
+terra,1,32,32,2,0,real,2,energy market responses,"state behavior through feedback to political leaders and negotiating positions (united states–iran deal, hormuz deal, agreement on strait)",abstractive
+terra,1,32,32,2,0,real,3,diplomatic and military arrangements,"the policies of external actors (donald trump, united states–iran deal)",abstractive
+terra,1,32,32,2,0,"real, source names",2,oil prices,united states–iran deal,path-supported
+terra,1,32,32,2,0,foreign,-1,united states–iran deal,military academies,unsupported
+terra,1,64,64,0,0,control,3,lng tanker,hormuz talks,path-supported
+terra,1,64,64,0,0,"real, source names",3,saudi arabia,gulf states,path-supported
+terra,1,64,64,0,0,"real, source names",3,houthis,saudi oil,path-supported
+terra,1,64,64,0,0,control,3,the wall street,iran's hormuz strait,path-supported
+terra,1,64,64,0,0,foreign,-1,oil trade,Crimea,unsupported
+terra,1,64,64,0,0,foreign,-1,iraq,Baby iPhone,unsupported
+terra,1,64,64,0,0,edge,1,gulf-backed plan,voluntary fees,direct
+terra,1,64,64,0,0,real,3,gulf states,saudi arabia,path-supported
+terra,1,64,64,0,0,real,3,houthis,saudi oil,path-supported
+terra,1,64,64,0,0,edge,1,pakistan,turkey,direct
+terra,1,64,64,1,0,real,2,"donald trump, gulf states, and planned strikes",a cluster where political decisions influence probability of strikes on iran,abstractive
+terra,1,64,64,1,0,foreign,-1,hormuz deal,Housing,unsupported
+terra,1,64,64,1,0,edge,1,houthis,yemen,direct
+terra,1,64,64,1,0,"real, source names",3,hormuz talks,negotiators,path-supported
+terra,1,64,64,1,0,foreign,-1,agreement on strait,market turmoil,unsupported
+terra,1,64,64,1,0,edge,1,iran,iran talks,direct
+terra,1,64,64,1,0,"real, source names",2,donald trump,us-iran tension,path-supported
+terra,1,64,64,1,0,real,3,hormuz talks,negotiation and deal-making actors,abstractive
+terra,1,64,64,1,0,control,3,saudi arabia,draft bill to,path-supported
+terra,1,64,64,1,0,control,2,oil prices,oil trade,path-supported
+terra,1,64,64,2,0,edge,1,oman,hormuz deal,direct
+terra,1,64,64,2,0,control,2,planned strike on,temporary hormuz plan,path-supported
+terra,1,64,64,2,0,foreign,-1,turkey,TotalEnergies,unsupported
+terra,1,64,64,2,0,edge,1,saudi arabia,joint defence deal,direct
+terra,1,64,64,2,0,"real, source names",2,iran,us-iran talks,path-supported
+terra,1,64,64,2,0,real,2,no hormuz deal,tensions and price pressures,abstractive
+terra,1,64,64,2,0,control,2,strait of hormuz,draft bill to,path-supported
+terra,1,64,64,2,0,real,2,iran,us-iran talks,path-supported
+terra,1,64,64,2,0,"real, source names",2,hormuz tensions,no hormuz deal,path-supported
+terra,1,64,64,2,0,foreign,-1,strait of hormuz,Samsung results,unsupported
+terra,2,8,16,0,0,edge,1,iran,donald trump,direct
+terra,2,8,16,0,0,foreign,-1,iran,Chinese AI models,unsupported
+terra,2,8,16,0,0,control,2,oil,donald trump,path-supported
+terra,2,8,16,0,0,control,2,european union,volodymyr zelenskyy,path-supported
+terra,2,8,16,0,0,edge,1,ukraine,drone attack,direct
+terra,2,8,16,0,0,"real, source names",2,oil,oil prices,path-supported
+terra,2,8,16,0,0,foreign,-1,kyiv,economic pressure,unsupported
+terra,2,8,16,0,0,"real, source names",2,ukraine,volodymyr zelenskyy,path-supported
+terra,2,8,16,0,0,real,2,oil,oil prices,path-supported
+terra,2,8,16,0,0,real,2,political actors like donald trump and volodymyr zelenskyy,the two theaters (energy and russia–ukraine),abstractive
+terra,2,8,16,1,0,control,2,drone attack,european union,path-supported
+terra,2,8,16,1,0,real,2,oil,donald trump,path-supported
+terra,2,8,16,1,0,"real, source names",2,oil,donald trump,path-supported
+terra,2,8,16,1,0,foreign,-1,donald trump,Bounty,unsupported
+terra,2,8,16,1,0,edge,1,russia,ukraine,direct
+terra,2,8,16,1,0,foreign,-1,russia,weak yen,unsupported
+terra,2,8,16,1,0,edge,1,iran,houthis,direct
+terra,2,8,16,2,0,"real, source names",3,oil prices,saudi arabia,path-supported
+terra,2,8,16,2,0,control,3,strait of hormuz,european union,path-supported
+terra,2,8,16,2,0,foreign,-1,russia,volatile market,unsupported
+terra,2,8,16,2,0,foreign,-1,saudi arabia,chip plants,unsupported
+terra,2,8,16,2,0,real,3,saudi arabia,oil supply or availability,direct
+terra,2,8,16,2,0,edge,1,iran,strait of hormuz,direct
+terra,2,8,16,2,0,edge,1,iran,houthis,direct
+terra,2,16,32,0,0,foreign,-1,united states inflation,Nasdaq selloff,unsupported
+terra,2,16,32,0,0,foreign,-1,kevin warsh,Vessel,unsupported
+terra,2,16,32,0,0,"real, source names",3,united states dollar,oil prices,path-supported
+terra,2,16,32,0,0,edge,1,iran,two tankers,direct
+terra,2,16,32,0,0,"real, source names",2,oman,two tankers,path-supported
+terra,2,16,32,0,0,real,2,two tankers,oman,path-supported
+terra,2,16,32,0,0,control,2,japanese yen,inflation data,path-supported
+terra,2,16,32,0,0,real,3,the united states dollar,oil prices,path-supported
+terra,2,16,32,0,0,edge,1,japanese yen,investors,direct
+terra,2,16,32,0,0,control,3,gulf states,qatarenergy,path-supported
+terra,2,16,32,1,0,edge,1,interest rates,bank of japan,direct
+terra,2,16,32,1,0,foreign,-1,oil spill,lost civilization,unsupported
+terra,2,16,32,1,0,control,3,bank of japan,united states stocks,path-supported
+terra,2,16,32,1,0,"real, source names",2,federal reserve,inflation data,path-supported
+terra,2,16,32,1,0,foreign,-1,red sea,Planned attack,unsupported
+terra,2,16,32,1,0,"real, source names",3,investors,oil prices,path-supported
+terra,2,16,32,1,0,control,2,warsh,united states inflation,path-supported
+terra,2,16,32,1,0,real,2,inflation data,gold and the fed,abstractive
+terra,2,16,32,1,0,real,3,markets and investors,oil-price movements,path-supported
+terra,2,16,32,1,0,edge,1,oman,hormuz deal,direct
+terra,2,16,32,2,0,real,2,inflation,kevin warsh,direct
+terra,2,16,32,2,0,control,2,interest rates,wall street,path-supported
+terra,2,16,32,2,0,foreign,-1,saudi arabia,euro sale,unsupported
+terra,2,16,32,2,0,edge,1,inflation,wall street,direct
+terra,2,16,32,2,0,"real, source names",2,inflation,kevin warsh,direct
+terra,2,16,32,2,0,foreign,-1,japanese yen,Marco Rubio,unsupported
+terra,2,16,32,2,0,control,2,investors,united states dollar,path-supported
+terra,2,16,32,2,0,edge,1,markets,inflation,direct
+terra,2,16,32,2,0,real,2,kevin warsh,wall street,direct
+terra,2,16,32,2,0,"real, source names",2,kevin warsh,wall street,direct
+terra,2,32,64,0,0,edge,1,strait of hormuz,gulf shipping,direct
+terra,2,32,64,0,0,control,2,hormuz deal,poland,path-supported
+terra,2,32,64,0,0,real,2,russia,russian drone attacks,path-supported
+terra,2,32,64,0,0,"real, source names",2,iran,ukraine war,path-supported
+terra,2,32,64,0,0,"real, source names",2,russia,russian drones,path-supported
+terra,2,32,64,0,0,foreign,-1,saudi arabia,shipping chokepoints,abstractive
+terra,2,32,64,0,0,edge,1,european union,russia sanctions,direct
+terra,2,32,64,0,0,foreign,-1,israel,AI bubble,unsupported
+terra,2,32,64,0,0,real,2,iran,actors in the ukraine conflict,abstractive
+terra,2,32,64,0,0,control,2,strait of hormuz,hormuz deal,path-supported
+terra,2,32,64,1,0,"real, source names",2,strait of hormuz,gulf states,path-supported
+terra,2,32,64,1,0,"real, source names",2,ukrainian drone attack,ukrainian drones,path-supported
+terra,2,32,64,1,0,foreign,-1,missile attack,top security official,unsupported
+terra,2,32,64,1,0,control,2,drones,colombian narcos,path-supported
+terra,2,32,64,1,0,real,2,in the gulf,the strait of hormuz drives energy market volatility via oil and oil prices,abstractive
+terra,2,32,64,1,0,real,2,russia–ukraine network key nodes,ukrainian drones/ukrainian drone attack,abstractive
+terra,2,32,64,1,0,edge,1,the wall street,ukraine,direct
+terra,2,32,64,1,0,edge,1,oil,united states–iran deal,direct
+terra,2,32,64,1,0,foreign,-1,poland,$8.7 Billion,unsupported
+terra,2,32,64,1,0,control,2,kyiv,zaporizhzhia,path-supported
+terra,2,32,64,2,0,real,3,lng tanker movements,the strait,direct
+terra,2,32,64,2,0,edge,1,iran,oil prices,direct
+terra,2,32,64,2,0,"real, source names",2,oil,agreement on strait,path-supported
+terra,2,32,64,2,0,real,2,oil,the strait,direct
+terra,2,32,64,2,0,foreign,-1,ukrainian drones,Meridian Mining,unsupported
+terra,2,32,64,2,0,control,3,drone attack,belarus,path-supported
+terra,2,32,64,2,0,foreign,-1,tankers,planned Chinese navy drill,unsupported
+terra,2,32,64,2,0,control,2,strait of hormuz,missile attack,path-supported
+terra,2,32,64,2,0,edge,1,russia,kyiv,direct
+terra,2,32,64,2,0,"real, source names",3,lng tanker,agreement on strait,path-supported
+terra,2,64,128,0,0,foreign,-1,hormuz tensions,offshore insurance returns,unsupported
+terra,2,64,128,0,0,control,3,strait of hormuz,european union,path-supported
+terra,2,64,128,0,0,"real, source names",3,strait of hormuz,yemen,path-supported
+terra,2,64,128,0,0,edge,1,financial times,hybrid threat alarm,direct
+terra,2,64,128,0,0,real,3,the strait of hormuz,houthi activity in the red sea,path-supported
+terra,2,64,128,0,0,edge,1,oil prices,hormuz tensions,direct
+terra,2,64,128,0,0,real,2,european union and united states senate processes on russia sanctions,russia,abstractive
+terra,2,64,128,0,0,foreign,-1,european union,Forward guidance,unsupported
+terra,2,64,128,0,0,control,2,houthis,ukrainian drone,path-supported
+terra,2,64,128,0,0,"real, source names",2,russia,russia sanctions bill,path-supported
+terra,2,64,128,1,0,edge,1,russia,european union,direct
+terra,2,64,128,1,0,real,3,oil and oil prices,"physical disruptions (tankers, spills, strikes, closures)",abstractive
+terra,2,64,128,1,0,control,3,temporary hormuz plan,volodymyr zelenskyy,path-supported
+terra,2,64,128,1,0,control,3,negotiators,putin,path-supported
+terra,2,64,128,1,0,real,3,the strait of hormuz,a chokepoint,unsupported
+terra,2,64,128,1,0,edge,1,financial times,hybrid threat alarm,direct
+terra,2,64,128,1,0,foreign,-1,hormuz talks,Bank of America,unsupported
+terra,2,64,128,1,0,"real, source names",3,strait of hormuz,closure of strait,path-supported
+terra,2,64,128,1,0,"real, source names",3,oil prices,tankers,path-supported
+terra,2,64,128,1,0,foreign,-1,hormuz deal,Gansu Province,unsupported
+terra,2,64,128,2,0,"real, source names",2,iran's hormuz strait,oil trade,path-supported
+terra,2,64,128,2,0,real,2,iran’s control over or influence in the hormuz maritime chokepoint,leverage over oil trade and oil prices,abstractive
+terra,2,64,128,2,0,control,4,zaporizhzhia,recent deposit restrictions,path-supported
+terra,2,64,128,2,0,edge,1,iran talks,ukraine,direct
+terra,2,64,128,2,0,real,4,oil spills,omani responses and local maritime conditions,direct
+terra,2,64,128,2,0,foreign,-1,recent deposit restrictions,military drills,unsupported
+terra,2,64,128,2,0,"real, source names",4,oil spill,saudi-led multinational maritime,path-supported
+terra,2,64,128,2,0,edge,1,iran,ukrainian drone,direct
+terra,2,64,128,2,0,foreign,-1,latvia,Xi,unsupported
+terra,2,64,128,2,0,control,2,oil,red sea,path-supported
+terra,3,8,24,0,0,"real, source names",2,japan,us dollar,path-supported
+terra,3,8,24,0,0,foreign,-1,european union,greater flows,unsupported
+terra,3,8,24,0,0,control,2,iran,yen,path-supported
+terra,3,8,24,0,0,edge,1,oil prices,houthis,direct
+terra,3,8,24,0,0,edge,1,ukraine,ukrainian drone attack,direct
+terra,3,8,24,0,0,foreign,-1,drone attack,Vietnam warehouse experiment,unsupported
+terra,3,8,24,0,0,real,2,the yen,the us dollar,direct
+terra,3,8,24,1,0,real,3,oil prices,saudi arabia,path-supported
+terra,3,8,24,1,0,"real, source names",2,drone attack,ukrainian drone attack,path-supported
+terra,3,8,24,1,0,edge,1,united states,south korea,direct
+terra,3,8,24,1,0,control,3,oman,european union,path-supported
+terra,3,8,24,1,0,"real, source names",3,oil prices,saudi arabia,path-supported
+terra,3,8,24,1,0,control,2,oil prices,ukraine,path-supported
+terra,3,8,24,1,0,foreign,-1,yen,Federal Reserve rate rise,unsupported
+terra,3,8,24,1,0,real,2,ukrainian use of drones,drone attacks,path-supported
+terra,3,8,24,1,0,foreign,-1,volodymyr zelenskyy,Singapore 2Q GDP growth,unsupported
+terra,3,8,24,1,0,edge,1,iran,houthis,direct
+terra,3,8,24,2,0,real,2,the yen,us dollar,direct
+terra,3,8,24,2,0,"real, source names",2,japan,us dollar,path-supported
+terra,3,8,24,2,0,foreign,-1,european union,Bitcoin,unsupported
+terra,3,8,24,2,0,control,2,donald trump,oman,path-supported
+terra,3,8,24,2,0,control,2,strait of hormuz,oman,path-supported
+terra,3,8,24,2,0,edge,1,ukraine,drones,direct
+terra,3,8,24,2,0,edge,1,south korea,kospi,direct
+terra,3,8,24,2,0,real,2,the eu's influence on ukraine,support or policy levers that shape kyiv's resilience and strategy,unsupported
+terra,3,8,24,2,0,"real, source names",2,ukraine,kyiv,path-supported
+terra,3,8,24,2,0,foreign,-1,us dollar,yields,unsupported
+terra,3,16,48,0,0,foreign,-1,zelenskiy,Tide,unsupported
+terra,3,16,48,0,0,real,2,ukraine,ukrainian drones,path-supported
+terra,3,16,48,0,0,edge,1,federal reserve,inflation,direct
+terra,3,16,48,0,0,edge,1,united states dollar,federal reserve decision,direct
+terra,3,16,48,0,0,"real, source names",2,ukrainian drone attack,wildberries,path-supported
+terra,3,16,48,0,0,control,2,strait of hormuz,volodymyr zelenskyy,path-supported
+terra,3,16,48,0,0,"real, source names",2,ukraine,ukrainian drones,path-supported
+terra,3,16,48,0,0,control,2,investors,warsh,path-supported
+terra,3,16,48,0,0,real,2,russia–ukraine conflict and associated drone activity,"regional economic nodes (e.g., wildberries)",abstractive
+terra,3,16,48,0,0,foreign,-1,inflation,short-range ballistic missile,unsupported
+terra,3,16,48,1,0,control,2,united states dollar,bank of japan,path-supported
+terra,3,16,48,1,0,foreign,-1,wall street,Key support levels,unsupported
+terra,3,16,48,1,0,control,2,oman,gulf states,path-supported
+terra,3,16,48,1,0,foreign,-1,inflation data,factories of the world,unsupported
+terra,3,16,48,1,0,real,2,the red sea,iran’s influence,unsupported
+terra,3,16,48,1,0,"real, source names",2,iran,red sea,path-supported
+terra,3,16,48,1,0,real,2,japanese yen,currency movements,unsupported
+terra,3,16,48,1,0,edge,1,gold,united states dollar,direct
+terra,3,16,48,1,0,edge,1,kevin warsh,donald trump,direct
+terra,3,16,48,1,0,"real, source names",2,japanese yen,interest rates,path-supported
+terra,3,16,48,2,0,foreign,-1,interest rates,crash cushion,unsupported
+terra,3,16,48,2,0,"real, source names",2,united states dollar,inflation data,path-supported
+terra,3,16,48,2,0,edge,1,iran,two tankers,direct
+terra,3,16,48,2,0,control,3,interest rates,gulf states,path-supported
+terra,3,16,48,2,0,real,2,gold and the united states dollar,channels through which market reactions propagate into inflation measures and fed choices,abstractive
+terra,3,16,48,2,0,control,2,gold,qatarenergy,path-supported
+terra,3,16,48,2,0,edge,1,russia,volodymyr zelenskyy,direct
+terra,3,16,48,2,0,foreign,-1,federal reserve decision,grain,unsupported
+terra,3,16,48,2,0,real,3,those market and inflation effects,fed decision-making and interest-rate paths,abstractive
+terra,3,16,48,2,0,"real, source names",3,interest rates,inflation data,path-supported
+terra,3,32,96,0,0,"real, source names",3,volodymyr zelenskyy,rubio,path-supported
+terra,3,32,96,0,0,real,3,volodymyr zelenskyy (zelenskiy),serbia,direct
+terra,3,32,96,0,0,edge,1,pakistan,joint defence deal,direct
+terra,3,32,96,0,0,edge,1,south korea,south korean won,direct
+terra,3,32,96,0,0,control,3,poland,south korea,path-supported
+terra,3,32,96,0,0,real,3,volodymyr zelenskyy,rubio,path-supported
+terra,3,32,96,0,0,foreign,-1,ukrainian drone,Santa Helena,unsupported
+terra,3,32,96,0,0,control,3,red sea,gulf-backed plan,path-supported
+terra,3,32,96,0,0,foreign,-1,wildberries,interceptors,unsupported
+terra,3,32,96,0,0,"real, source names",3,volodymyr zelenskyy,serbia,direct
+terra,3,32,96,1,0,foreign,-1,us dollar,China's chip tool push,unsupported
+terra,3,32,96,1,0,edge,1,kospi,asian stocks,direct
+terra,3,32,96,1,0,control,2,hormuz calls,keiko fujimori,path-supported
+terra,3,32,96,1,0,edge,1,china,japan,direct
+terra,3,32,96,1,0,foreign,-1,european union,Key Republican,unsupported
+terra,3,32,96,1,0,"real, source names",2,oil prices,missile attack,path-supported
+terra,3,32,96,1,0,control,3,zelenskiy,trump,direct
+terra,3,32,96,1,0,real,2,missile attacks,oil prices,path-supported
+terra,3,32,96,1,0,"real, source names",3,agreement on strait,bessent,path-supported
+terra,3,32,96,1,0,real,3,the strait,bessent,direct
+terra,3,32,96,2,0,edge,1,oil,united states–iran deal,direct
+terra,3,32,96,2,0,"real, source names",2,oil prices,saudi oil tankers,path-supported
+terra,3,32,96,2,0,foreign,-1,china,central bank,unsupported
+terra,3,32,96,2,0,real,2,the united states,"china (beijing, xi jinping)",abstractive
+terra,3,32,96,2,0,control,2,strait of hormuz,keiko fujimori,path-supported
+terra,3,32,96,2,0,"real, source names",2,united states,xi jinping,path-supported
+terra,3,32,96,2,0,foreign,-1,oil,Uzbek citizens,unsupported
+terra,3,32,96,2,0,real,2,oil and oil prices,iran and saudi oil supply decisions,abstractive
+terra,3,32,96,2,0,control,2,iran,drones,direct
+terra,3,32,96,2,0,edge,1,china,asian stocks,direct
+terra,3,64,192,0,0,"real, source names",4,oil prices,russia sanctions,path-supported
+terra,3,64,192,0,0,control,3,gulf states,yen,path-supported
+terra,3,64,192,0,0,foreign,-1,qatarenergy,Federal Reserve rate hike,unsupported
+terra,3,64,192,0,0,edge,1,ukraine,european union,direct
+terra,3,64,192,0,0,edge,1,oil prices,donald trump,direct
+terra,3,64,192,0,0,real,4,sanctions and wartime disruptions,energy-market volatility,abstractive
+terra,3,64,192,0,0,real,3,united states presence and policy choices,pressure point on iranian responses,abstractive
+terra,3,64,192,0,0,control,4,two tankers,singapore dollar,path-supported
+terra,3,64,192,0,0,foreign,-1,sibur petrochemical plant,Chinese data center devices,unsupported
+terra,3,64,192,0,0,"real, source names",3,iranian demands,united states,path-supported
+terra,3,64,192,1,0,"real, source names",4,oil prices,tankers,path-supported
+terra,3,64,192,1,0,foreign,-1,russia,death toll,unsupported
+terra,3,64,192,1,0,control,4,goldman sachs,millions of burnt,path-supported
+terra,3,64,192,1,0,foreign,-1,hormuz calls,Mali civilians,unsupported
+terra,3,64,192,1,0,edge,1,yen,united states treasury,direct
+terra,3,64,192,1,0,real,3,the houthis,saudi oil,path-supported
+terra,3,64,192,1,0,control,3,strait of hormuz,drone attack,path-supported
+terra,3,64,192,1,0,edge,1,yen,ueda,direct
+terra,3,64,192,1,0,real,4,oil prices,"attacks, tankers, and strait closure risks",abstractive
+terra,3,64,192,1,0,"real, source names",3,houthis,saudi oil,path-supported
+terra,3,64,192,2,0,control,4,lng tanker,saudi oil tanker,path-supported
+terra,3,64,192,2,0,real,5,united states senate actions on sanctions and russia policy,iran and wider region policy decisions,abstractive
+terra,3,64,192,2,0,"real, source names",5,iran's foreign minister,russia sanctions bill,unsupported
+terra,3,64,192,2,0,control,5,wildberries warehouse,amazon,unsupported
+terra,3,64,192,2,0,foreign,-1,joint defence deal,key inflation data,unsupported
+terra,3,64,192,2,0,edge,1,china,zbtlink routers,direct
+terra,3,64,192,2,0,foreign,-1,kospi,Bitcoin,unsupported
+terra,3,64,192,2,0,real,4,sanctions dynamics,energy markets and partnerships,abstractive
+terra,3,64,192,2,0,"real, source names",4,oil prices,russia sanctions,path-supported
+terra,3,64,192,2,0,edge,1,lee,heatwave,direct
+terra,4,4,16,0,0,foreign,-1,russia,planned United States import ban,unsupported
+terra,4,4,16,0,0,foreign,-1,gold,AI models,unsupported
+terra,4,4,16,0,0,edge,1,donald trump,ukraine,direct
+terra,4,4,16,0,0,edge,1,russia,european union,direct
+terra,4,4,16,1,0,foreign,-1,ukraine,AI boom,unsupported
+terra,4,4,16,1,0,foreign,-1,yen,naval drill,unsupported
+terra,4,4,16,1,0,edge,1,oil prices,donald trump,direct
+terra,4,4,16,1,0,edge,1,united states,japan,direct
+terra,4,4,16,2,0,edge,1,ukraine,drone attack,direct
+terra,4,4,16,2,0,edge,1,markets,gold,direct
+terra,4,4,16,2,0,foreign,-1,european union,heat,unsupported
+terra,4,4,16,2,0,foreign,-1,markets,leveraged trades,unsupported
+terra,4,8,32,0,0,"real, source names",2,european union,ukrainian drone attack,path-supported
+terra,4,8,32,0,0,control,2,iran,federal reserve,path-supported
+terra,4,8,32,0,0,control,3,south korea,interest rates,path-supported
+terra,4,8,32,0,0,edge,1,oil prices,strait of hormuz,direct
+terra,4,8,32,0,0,"real, source names",3,strait of hormuz,inflation,path-supported
+terra,4,8,32,0,0,foreign,-1,drone attack,Chinese chip tools,unsupported
+terra,4,8,32,0,0,real,3,energy security shocks in the strait of hormuz and oil-price movements,markets and inflation expectations,abstractive
+terra,4,8,32,0,0,real,2,russia–ukraine war and drone attacks,european union and u.s. actions toward ukraine,abstractive
+terra,4,8,32,0,0,foreign,-1,markets,Miliband,unsupported
+terra,4,8,32,0,0,edge,1,iran,oil prices,direct
+terra,4,8,32,1,0,edge,1,inflation,investors,direct
+terra,4,8,32,1,0,real,2,macroeconomic and market actors,gold,abstractive
+terra,4,8,32,1,0,control,2,ukraine,japanese yen,path-supported
+terra,4,8,32,1,0,"real, source names",2,gold,investors,path-supported
+terra,4,8,32,1,0,foreign,-1,gold,Romania,unsupported
+terra,4,8,32,1,0,real,2,macroeconomic and market actors,the us dollar,abstractive
+terra,4,8,32,1,0,control,2,japan,markets,path-supported
+terra,4,8,32,1,0,"real, source names",2,us dollar,investors,path-supported
+terra,4,8,32,1,0,foreign,-1,saudi arabia,Ice Silk Road,unsupported
+terra,4,8,32,1,0,edge,1,oil,saudi arabia,direct
+terra,4,8,32,2,0,foreign,-1,warsh,shadow fleet tanker,unsupported
+terra,4,8,32,2,0,"real, source names",2,taiwan,japanese yen,path-supported
+terra,4,8,32,2,0,edge,1,south korea,inflation,direct
+terra,4,8,32,2,0,"real, source names",3,oil prices,investors,path-supported
+terra,4,8,32,2,0,control,2,oil prices,united states,path-supported
+terra,4,8,32,2,0,real,2,"us actions toward taiwan and regional partners, and china’s influence over the us and japan",investor positioning in the yen and dollar,abstractive
+terra,4,8,32,2,0,control,3,yen,gold,path-supported
+terra,4,8,32,2,0,real,3,rising oil prices and geopolitical shocks,markets and investors,abstractive
+terra,4,8,32,2,0,foreign,-1,federal reserve,China's chip tool push,unsupported
+terra,4,8,32,2,0,edge,1,us dollar,japanese yen,direct
+terra,4,16,64,0,0,real,2,oil,gulf states,path-supported
+terra,4,16,64,0,0,edge,1,ukraine,european union,direct
+terra,4,16,64,0,0,"real, source names",2,oil,strait of hormuz,direct
+terra,4,16,64,0,0,foreign,-1,ukraine,Fed Guidance,unsupported
+terra,4,16,64,0,0,control,2,warsh,south korea,path-supported
+terra,4,16,64,0,0,control,2,gold,vladimir putin,path-supported
+terra,4,16,64,0,0,real,2,strait of hormuz,oil,direct
+terra,4,16,64,0,0,foreign,-1,two tankers,FCC,unsupported
+terra,4,16,64,0,0,"real, source names",2,oil,gulf states,path-supported
+terra,4,16,64,0,0,edge,1,houthis,red sea,direct
+terra,4,16,64,1,0,foreign,-1,bessent,shadow LNG fleet,unsupported
+terra,4,16,64,1,0,foreign,-1,houthis,first international flight,unsupported
+terra,4,16,64,1,0,edge,1,federal reserve,warsh,direct
+terra,4,16,64,1,0,control,2,oil,oman,path-supported
+terra,4,16,64,1,0,real,2,inflation and markets,the federal reserve’s interest-rate decisions,abstractive
+terra,4,16,64,1,0,control,2,wall street,poland,path-supported
+terra,4,16,64,1,0,edge,1,russia,european union,direct
+terra,4,16,64,1,0,"real, source names",2,inflation,federal reserve decision,path-supported
+terra,4,16,64,1,0,real,2,the federal reserve’s interest-rate decisions,the us dollar and global asset prices,abstractive
+terra,4,16,64,1,0,"real, source names",2,federal reserve decision,us dollar,direct
+terra,4,16,64,2,0,edge,1,ukraine,wildberries,direct
+terra,4,16,64,2,0,foreign,-1,houthis,funds,unsupported
+terra,4,16,64,2,0,"real, source names",3,federal reserve decision,yen,path-supported
+terra,4,16,64,2,0,foreign,-1,wildberries warehouse,people smugglers,unsupported
+terra,4,16,64,2,0,control,3,federal reserve decision,wall street,path-supported
+terra,4,16,64,2,0,real,3,"interactions among china, japan, taiwan, and the united states",yen–dollar relations,abstractive
+terra,4,16,64,2,0,control,3,yen,july,path-supported
+terra,4,16,64,2,0,edge,1,donald trump,hormuz deal,direct
+terra,4,16,64,2,0,"real, source names",3,taiwan,us dollar,path-supported
+terra,4,16,64,2,0,real,3,federal reserve decisions,yen behavior,path-supported
+terra,4,32,128,0,0,"real, source names",3,agreement on strait,us-iran tension,path-supported
+terra,4,32,128,0,0,foreign,-1,japanese yen,parliamentary vote,unsupported
+terra,4,32,128,0,0,control,2,drone,keiko fujimori,path-supported
+terra,4,32,128,0,0,real,2,yen intervention,us dollar dynamics,path-supported
+terra,4,32,128,0,0,foreign,-1,wildberries,UniCredit,unsupported
+terra,4,32,128,0,0,edge,1,markets,federal reserve meeting,direct
+terra,4,32,128,0,0,real,3,us influence—through its posture in the strait and political signals (donald trump),iran’s calculus,abstractive
+terra,4,32,128,0,0,edge,1,federal reserve decision,indian shares,direct
+terra,4,32,128,0,0,"real, source names",2,us dollar,yen intervention,path-supported
+terra,4,32,128,0,0,control,3,united states,indian shares,path-supported
+terra,4,32,128,1,0,control,3,washington,federal reserve,path-supported
+terra,4,32,128,1,0,"real, source names",3,gulf states,trump,direct
+terra,4,32,128,1,0,control,4,saudi oil tankers,serbia,path-supported
+terra,4,32,128,1,0,real,3,gulf states,trump,direct
+terra,4,32,128,1,0,edge,1,iran,gulf states,direct
+terra,4,32,128,1,0,real,4,the federal reserve,sanctions and the war,path-supported
+terra,4,32,128,1,0,foreign,-1,federal reserve meeting,JD Vance,unsupported
+terra,4,32,128,1,0,foreign,-1,wildberries warehouse,DoorDash,unsupported
+terra,4,32,128,1,0,edge,1,federal reserve decision,indian shares,direct
+terra,4,32,128,1,0,"real, source names",4,russia sanctions,federal reserve,path-supported
+terra,4,32,128,2,0,real,3,the strait of hormuz,tankers,direct
+terra,4,32,128,2,0,"real, source names",3,saudi oil tankers,us-iran tension,path-supported
+terra,4,32,128,2,0,real,3,energy security and shipping choke points,iran’s posture,abstractive
+terra,4,32,128,2,0,edge,1,drones,wildberries warehouse,direct
+terra,4,32,128,2,0,foreign,-1,us-iran tension,F-16 aircraft,unsupported
+terra,4,32,128,2,0,control,3,trump,bank of japan,path-supported
+terra,4,32,128,2,0,control,3,oil,qatarenergy,path-supported
+terra,4,32,128,2,0,"real, source names",3,strait of hormuz,tankers,direct
+terra,4,32,128,2,0,edge,1,washington,tokyo,direct
+terra,4,32,128,2,0,foreign,-1,kyiv,Fire Point,unsupported
+terra,4,64,256,0,0,"real, source names",2,no hormuz deal,iranian demands,path-supported
+terra,4,64,256,0,0,edge,1,federal reserve,markets,direct
+terra,4,64,256,0,0,"real, source names",3,iran's hormuz strait,united states,direct
+terra,4,64,256,0,0,edge,1,united states,bond markets,direct
+terra,4,64,256,0,0,real,3,the united states,the principal external actor interacting directly with iran and with the strait,abstractive
+terra,4,64,256,0,0,control,2,north korea,warsh,path-supported
+terra,4,64,256,0,0,control,3,houthis,european central bank,path-supported
+terra,4,64,256,0,0,foreign,-1,italian-led eu force,Beidaihe summer retreat,unsupported
+terra,4,64,256,0,0,real,2,iranian actions and iranian demands,whether a hormuz deal or an agreement on the strait can be struck,abstractive
+terra,4,64,256,0,0,foreign,-1,volodymyr zelenskyy,Chevron,unsupported
+terra,4,64,256,1,0,edge,1,markets,bonds,direct
+terra,4,64,256,1,0,control,3,rubio,russian strikes,path-supported
+terra,4,64,256,1,0,"real, source names",3,hormuz deal,inflation fears,path-supported
+terra,4,64,256,1,0,foreign,-1,earthquake,global tax hunt,unsupported
+terra,4,64,256,1,0,control,3,agreement on strait,taiwan,path-supported
+terra,4,64,256,1,0,foreign,-1,singapore dollar,€1.4 billion,unsupported
+terra,4,64,256,1,0,real,3,investor uncertainty,central-bank responses,abstractive
+terra,4,64,256,1,0,real,3,"negotiated deals (hormuz deal, united states–iran deal, gulf-backed plan)",changes in market expectations,abstractive
+terra,4,64,256,1,0,"real, source names",3,investors,central banks,path-supported
+terra,4,64,256,1,0,edge,1,iran,agreement on strait,direct
+terra,4,64,256,2,0,control,5,drone attack,rate hike,unsupported
+terra,4,64,256,2,0,control,3,united states–iran deal,saudi oil,path-supported
+terra,4,64,256,2,0,edge,1,inflation data,warsh's tough talk,direct
+terra,4,64,256,2,0,"real, source names",3,united states–iran deal,inflation fears,path-supported
+terra,4,64,256,2,0,real,5,saudi and gulf actions,oil supply,abstractive
+terra,4,64,256,2,0,foreign,-1,united states withdrawal,$8.7 Billion,unsupported
+terra,4,64,256,2,0,"real, source names",5,saudi oil,oil trade,unsupported
+terra,4,64,256,2,0,foreign,-1,microsoft,Williams,unsupported
+terra,4,64,256,2,0,real,3,negotiations over a united states–iran deal or hormuz deal,immediate macroeconomic consequences via oil markets and market expectations that shape fed decisions,abstractive
+terra,4,64,256,2,0,edge,1,us-iran talks,tehran,direct

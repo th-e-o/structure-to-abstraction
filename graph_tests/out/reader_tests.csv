@@ -1,0 +1,109 @@
+N,words,prompt,writer,comparison,diff,sd,p,briefs
+64,300,abstract,luna,synthesis - random list,-0.02728,0.07383,0.31445,10
+64,300,abstract,luna,synthesis - grouped list,-0.10266,0.06994,0.00195,10
+64,300,abstract,luna,synthesis - no text,0.15347,0.06833,0.00195,10
+64,300,abstract,luna,"omitted, synthesis - no text",0.05241,0.1499,0.31445,10
+64,300,abstract,luna,"omitted, random list - no text",-0.0389,0.06661,0.09375,10
+64,300,abstract,luna,"omitted, grouped list - no text",-0.08722,0.09483,0.09375,6
+64,300,paper,luna,synthesis - random list,-0.01856,0.07456,0.44727,10
+64,300,paper,luna,synthesis - grouped list,-0.09697,0.05544,0.00195,10
+64,300,paper,luna,synthesis - no text,0.13959,0.06813,0.00195,10
+64,300,paper,luna,"omitted, synthesis - no text",0.06331,0.11802,0.11719,10
+64,300,paper,luna,"omitted, random list - no text",-0.02325,0.06453,0.26953,10
+64,300,paper,luna,"omitted, grouped list - no text",-0.06477,0.07522,0.01953,10
+64,300,paper,terra,synthesis - random list,-0.02166,0.0442,0.15039,10
+64,300,paper,terra,synthesis - grouped list,-0.08862,0.03783,0.00195,10
+64,300,paper,terra,synthesis - no text,0.11222,0.04581,0.00195,10
+64,300,paper,terra,"omitted, synthesis - no text",-0.00471,0.09875,0.85352,10
+64,300,paper,terra,"omitted, random list - no text",-0.05787,0.05645,0.01562,10
+64,300,paper,terra,"omitted, grouped list - no text",-0.06762,0.09006,0.03125,10
+64,1000,abstract,luna,synthesis - random list,-0.02916,0.09313,0.32812,10
+64,1000,abstract,luna,synthesis - grouped list,-0.047,0.06579,0.05469,10
+64,1000,abstract,luna,synthesis - no text,0.219,0.04451,0.00195,10
+64,1000,abstract,luna,"omitted, synthesis - no text",0.10208,0.27828,0.32812,7
+64,1000,abstract,luna,"omitted, random list - no text",,,1.0,0
+64,1000,abstract,luna,"omitted, grouped list - no text",,,1.0,0
+64,1000,paper,luna,synthesis - random list,-0.02112,0.02512,0.01562,10
+64,1000,paper,luna,synthesis - grouped list,-0.02366,0.04839,0.16016,10
+64,1000,paper,luna,synthesis - no text,0.25141,0.06419,0.00195,10
+64,1000,paper,luna,"omitted, synthesis - no text",0.25273,0.24405,0.02734,9
+64,1000,paper,luna,"omitted, random list - no text",,,1.0,0
+64,1000,paper,luna,"omitted, grouped list - no text",,,1.0,0
+64,1000,paper,terra,synthesis - random list,-0.018,0.02411,0.04297,10
+64,1000,paper,terra,synthesis - grouped list,-0.00697,0.03481,0.51367,10
+64,1000,paper,terra,synthesis - no text,0.26269,0.05559,0.00195,10
+64,1000,paper,terra,"omitted, synthesis - no text",0.2134,0.2028,0.01172,10
+64,1000,paper,terra,"omitted, random list - no text",,,1.0,0
+64,1000,paper,terra,"omitted, grouped list - no text",,,1.0,0
+128,300,abstract,luna,synthesis - random list,-0.03453,0.05165,0.06445,10
+128,300,abstract,luna,synthesis - grouped list,-0.05072,0.03751,0.00391,10
+128,300,abstract,luna,synthesis - no text,0.06941,0.05222,0.00586,10
+128,300,abstract,luna,"omitted, synthesis - no text",-0.01507,0.08132,0.60938,10
+128,300,abstract,luna,"omitted, random list - no text",-0.01109,0.08745,0.70898,10
+128,300,abstract,luna,"omitted, grouped list - no text",-0.0174,0.06167,0.44922,10
+128,300,paper,luna,synthesis - random list,-0.05578,0.0578,0.02344,10
+128,300,paper,luna,synthesis - grouped list,-0.08875,0.06058,0.00391,10
+128,300,paper,luna,synthesis - no text,0.04463,0.03986,0.00195,10
+128,300,paper,luna,"omitted, synthesis - no text",-6e-05,0.0422,0.99805,10
+128,300,paper,luna,"omitted, random list - no text",-0.01706,0.0717,0.48242,10
+128,300,paper,luna,"omitted, grouped list - no text",0.00994,0.0672,0.64258,10
+128,300,paper,terra,synthesis - random list,-0.04306,0.03503,0.00195,10
+128,300,paper,terra,synthesis - grouped list,-0.06538,0.04498,0.00391,10
+128,300,paper,terra,synthesis - no text,0.05041,0.0668,0.05078,10
+128,300,paper,terra,"omitted, synthesis - no text",0.01057,0.06093,0.5918,10
+128,300,paper,terra,"omitted, random list - no text",-0.00437,0.06848,0.85156,10
+128,300,paper,terra,"omitted, grouped list - no text",0.00413,0.05673,0.83594,10
+128,1000,abstract,luna,synthesis - random list,-0.06578,0.05782,0.00391,10
+128,1000,abstract,luna,synthesis - grouped list,-0.05462,0.06806,0.02734,10
+128,1000,abstract,luna,synthesis - no text,0.25147,0.08177,0.00195,10
+128,1000,abstract,luna,"omitted, synthesis - no text",0.03522,0.09935,0.32812,9
+128,1000,abstract,luna,"omitted, random list - no text",,,1.0,0
+128,1000,abstract,luna,"omitted, grouped list - no text",,,1.0,0
+128,1000,paper,luna,synthesis - random list,-0.10703,0.02443,0.00195,10
+128,1000,paper,luna,synthesis - grouped list,-0.10428,0.04543,0.00195,10
+128,1000,paper,luna,synthesis - no text,0.20784,0.05653,0.00195,10
+128,1000,paper,luna,"omitted, synthesis - no text",0.04102,0.07469,0.11523,10
+128,1000,paper,luna,"omitted, random list - no text",-0.29375,,1.0,1
+128,1000,paper,luna,"omitted, grouped list - no text",,,1.0,0
+128,1000,paper,terra,synthesis - random list,-0.11053,0.03699,0.00195,10
+128,1000,paper,terra,synthesis - grouped list,-0.12119,0.04335,0.00195,10
+128,1000,paper,terra,synthesis - no text,0.20009,0.05687,0.00195,10
+128,1000,paper,terra,"omitted, synthesis - no text",0.04349,0.11396,0.25977,10
+128,1000,paper,terra,"omitted, random list - no text",-0.07813,0.22182,0.875,4
+128,1000,paper,terra,"omitted, grouped list - no text",,,1.0,0
+256,300,abstract,luna,synthesis - random list,0.00363,0.06838,0.84961,10
+256,300,abstract,luna,synthesis - grouped list,-0.00847,0.08669,0.76758,10
+256,300,abstract,luna,synthesis - no text,0.04306,0.04615,0.01172,10
+256,300,abstract,luna,"omitted, synthesis - no text",0.01437,0.04671,0.36328,10
+256,300,abstract,luna,"omitted, random list - no text",-0.02371,0.04738,0.15039,10
+256,300,abstract,luna,"omitted, grouped list - no text",-0.01771,0.06153,0.41602,10
+256,300,paper,luna,synthesis - random list,-0.038,0.05887,0.06641,10
+256,300,paper,luna,synthesis - grouped list,-0.02122,0.06099,0.29883,10
+256,300,paper,luna,synthesis - no text,0.02572,0.0469,0.12695,10
+256,300,paper,luna,"omitted, synthesis - no text",0.00928,0.05073,0.54688,10
+256,300,paper,luna,"omitted, random list - no text",0.00851,0.03119,0.41016,10
+256,300,paper,luna,"omitted, grouped list - no text",-0.01597,0.05098,0.35742,10
+256,300,paper,terra,synthesis - random list,-0.03941,0.03575,0.00586,10
+256,300,paper,terra,synthesis - grouped list,-0.01469,0.05611,0.42578,10
+256,300,paper,terra,synthesis - no text,0.01412,0.03469,0.23242,10
+256,300,paper,terra,"omitted, synthesis - no text",-0.00859,0.03992,0.50195,10
+256,300,paper,terra,"omitted, random list - no text",-0.00276,0.03803,0.82031,10
+256,300,paper,terra,"omitted, grouped list - no text",-0.0285,0.05484,0.13867,10
+256,1000,abstract,luna,synthesis - random list,-0.06953,0.04332,0.00391,10
+256,1000,abstract,luna,synthesis - grouped list,-0.14619,0.04966,0.00195,10
+256,1000,abstract,luna,synthesis - no text,0.16253,0.05348,0.00195,10
+256,1000,abstract,luna,"omitted, synthesis - no text",0.05871,0.06525,0.02734,10
+256,1000,abstract,luna,"omitted, random list - no text",-0.05648,0.09017,0.09375,10
+256,1000,abstract,luna,"omitted, grouped list - no text",-0.08125,0.08839,0.5,2
+256,1000,paper,luna,synthesis - random list,-0.12681,0.06545,0.00195,10
+256,1000,paper,luna,synthesis - grouped list,-0.23425,0.0699,0.00195,10
+256,1000,paper,luna,synthesis - no text,0.07856,0.05287,0.00391,10
+256,1000,paper,luna,"omitted, synthesis - no text",-0.00098,0.05995,0.95898,10
+256,1000,paper,luna,"omitted, random list - no text",-0.01652,0.07078,0.48242,10
+256,1000,paper,luna,"omitted, grouped list - no text",-0.08183,0.14704,0.21875,7
+256,1000,paper,terra,synthesis - random list,-0.10047,0.06463,0.00391,10
+256,1000,paper,terra,synthesis - grouped list,-0.17909,0.06647,0.00195,10
+256,1000,paper,terra,synthesis - no text,0.08484,0.0567,0.00391,10
+256,1000,paper,terra,"omitted, synthesis - no text",0.00328,0.06378,0.88477,10
+256,1000,paper,terra,"omitted, random list - no text",-0.02988,0.05208,0.11133,10
+256,1000,paper,terra,"omitted, grouped list - no text",-0.018,0.08688,0.52734,10

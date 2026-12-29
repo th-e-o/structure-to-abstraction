@@ -69,6 +69,7 @@ relations link nodes two steps apart in G1, about twice the rate of control pair
 
 **9. Does abstraction grow with size?** Not in the judge labels. The share of relations judged abstractive falls:
 49, 43, 36 % (p = 0.048, permuting whole briefs). The fall comes from the concept graphs; TNL is flat (55, 50, 50 %).
+*Completed later:* the fall also comes from a changing sample mix. At equal mix there is no clear trend: `graph_tests/README.md`, test 3.
 
 ## Null results
 

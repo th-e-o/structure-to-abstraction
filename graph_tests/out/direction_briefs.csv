@@ -1,0 +1,123 @@
+run,N,brief,source,found,same,reversed,both,unstated,unclassified
+"terra, order test",128,0,235,138,120,0,0,18,0
+"terra, order test",256,1,399,74,0,0,0,74,0
+"terra, order test",128,2,235,105,71,0,0,34,0
+"terra, order test",256,3,399,65,0,0,0,65,0
+"terra, order test",128,4,235,166,157,0,1,8,0
+"terra, order test",256,5,399,76,15,0,0,61,0
+"terra, order test",128,6,235,119,101,2,0,16,0
+"terra, order test",256,7,399,123,97,3,0,23,0
+"terra, order test",128,8,235,126,126,0,0,0,0
+"terra, order test",256,9,399,78,46,0,0,32,0
+"terra, order test",128,10,235,160,147,0,1,12,0
+"terra, order test",256,11,399,68,0,0,0,68,0
+"terra, order test",128,12,235,124,108,0,0,14,2
+"terra, order test",256,13,399,98,2,0,0,96,0
+"terra, order test",128,14,235,118,117,0,1,0,0
+"terra, order test",256,15,399,89,51,0,0,38,0
+"terra, order test",128,16,235,131,128,1,2,0,0
+"terra, order test",256,17,399,92,42,0,0,50,0
+"terra, order test",128,18,235,135,135,0,0,0,0
+"terra, order test",256,19,399,95,93,1,1,0,0
+"terra, order test",128,20,235,142,126,0,0,16,0
+"terra, order test",256,21,399,99,0,0,0,99,0
+"terra, order test",128,22,235,105,90,0,1,14,0
+"terra, order test",256,23,399,81,61,1,0,19,0
+"terra, order test",128,24,235,126,126,0,0,0,0
+"terra, order test",256,25,399,85,0,0,0,85,0
+"terra, order test",128,26,235,115,109,0,0,6,0
+"terra, order test",256,27,399,87,78,0,0,9,0
+"terra, order test",128,28,235,106,87,0,1,18,0
+"terra, order test",256,29,399,92,30,0,0,62,0
+"terra, order test",128,30,235,111,0,0,0,111,0
+"terra, order test",256,31,399,81,0,0,1,80,0
+"terra, order test",128,32,235,123,120,0,1,2,0
+"terra, order test",256,33,399,72,0,0,0,72,0
+"terra, order test",128,34,235,115,113,0,0,2,0
+"terra, order test",256,35,399,70,0,0,0,70,0
+"luna, order test",128,0,235,102,61,0,0,41,0
+"luna, order test",256,1,399,82,47,0,0,35,0
+"luna, order test",128,2,235,97,38,0,0,59,0
+"luna, order test",256,3,399,94,11,0,0,82,1
+"luna, order test",128,4,235,137,125,0,1,11,0
+"luna, order test",256,5,399,106,63,1,0,42,0
+"luna, order test",128,6,235,87,65,1,0,21,0
+"luna, order test",256,7,399,62,37,0,0,25,0
+"luna, order test",128,8,235,128,111,0,0,17,0
+"luna, order test",256,9,399,69,35,0,0,34,0
+"luna, order test",128,10,235,126,79,0,0,47,0
+"luna, order test",256,11,399,81,59,0,0,22,0
+"luna, order test",128,12,235,120,98,2,2,18,0
+"luna, order test",256,13,399,104,26,1,0,77,0
+"luna, order test",128,14,235,116,102,1,0,13,0
+"luna, order test",256,15,399,73,33,1,0,39,0
+"luna, order test",128,16,235,110,92,1,0,17,0
+"luna, order test",256,17,399,81,18,0,0,63,0
+"luna, order test",128,18,235,126,91,1,2,32,0
+"luna, order test",256,19,399,96,77,0,0,18,1
+"luna, order test",128,20,235,134,133,1,0,0,0
+"luna, order test",256,21,399,97,63,0,2,31,1
+"luna, order test",128,22,235,130,60,0,1,69,0
+"luna, order test",256,23,399,76,75,1,0,0,0
+"luna, order test",128,24,235,143,88,0,1,54,0
+"luna, order test",256,25,399,80,41,0,0,39,0
+"luna, order test",128,26,235,111,103,0,2,6,0
+"luna, order test",256,27,399,89,52,0,1,36,0
+"luna, order test",128,28,235,120,87,0,2,31,0
+"luna, order test",256,29,399,79,41,2,0,36,0
+"luna, order test",128,30,235,127,75,0,0,52,0
+"luna, order test",256,31,399,81,17,1,0,63,0
+"luna, order test",128,32,235,148,118,2,1,27,0
+"luna, order test",256,33,399,72,59,1,0,11,1
+"luna, order test",128,34,235,128,121,2,5,0,0
+"luna, order test",256,35,399,100,0,0,0,100,0
+"terra, paper",16,80,24,23,23,0,0,0,0
+"terra, paper",16,81,24,23,23,0,0,0,0
+"terra, paper",16,82,24,23,23,0,0,0,0
+"terra, exhaustive_1000",16,83,24,24,24,0,0,0,0
+"terra, exhaustive_1000",16,84,24,24,24,0,0,0,0
+"terra, exhaustive_1000",16,85,24,24,24,0,0,0,0
+"terra, exhaustive_free",16,86,24,24,24,0,0,0,0
+"terra, exhaustive_free",16,87,24,24,24,0,0,0,0
+"terra, exhaustive_free",16,88,24,24,24,0,0,0,0
+"terra, template",16,89,24,24,24,0,0,0,0
+"terra, paper",32,90,59,59,54,0,0,5,0
+"terra, paper",32,91,59,53,53,0,0,0,0
+"terra, paper",32,92,59,56,56,0,0,0,0
+"terra, exhaustive_1000",32,93,59,59,59,0,0,0,0
+"terra, exhaustive_1000",32,94,59,59,59,0,0,0,0
+"terra, exhaustive_1000",32,95,59,59,59,0,0,0,0
+"terra, exhaustive_free",32,96,59,59,59,0,0,0,0
+"terra, exhaustive_free",32,97,59,59,59,0,0,0,0
+"terra, exhaustive_free",32,98,59,59,59,0,0,0,0
+"terra, template",32,99,59,59,59,0,0,0,0
+"terra, paper",64,100,126,83,62,0,0,21,0
+"terra, paper",64,101,126,86,42,0,0,44,0
+"terra, paper",64,102,126,84,61,0,0,23,0
+"terra, exhaustive_1000",64,103,126,126,126,0,0,0,0
+"terra, exhaustive_1000",64,104,126,126,126,0,0,0,0
+"terra, exhaustive_1000",64,105,126,126,126,0,0,0,0
+"terra, exhaustive_free",64,106,126,126,126,0,0,0,0
+"terra, exhaustive_free",64,107,126,126,126,0,0,0,0
+"terra, exhaustive_free",64,108,126,126,126,0,0,0,0
+"terra, template",64,109,126,126,126,0,0,0,0
+"terra, paper",128,110,235,130,0,0,0,130,0
+"terra, paper",128,111,235,115,88,0,0,27,0
+"terra, paper",128,112,235,98,50,0,0,48,0
+"terra, exhaustive_1000",128,113,235,235,235,0,0,0,0
+"terra, exhaustive_1000",128,114,235,235,235,0,0,0,0
+"terra, exhaustive_1000",128,115,235,235,235,0,0,0,0
+"terra, exhaustive_free",128,116,235,235,235,0,0,0,0
+"terra, exhaustive_free",128,117,235,235,235,0,0,0,0
+"terra, exhaustive_free",128,118,235,235,235,0,0,0,0
+"terra, template",128,119,235,235,235,0,0,0,0
+"terra, paper",256,120,399,74,2,0,0,72,0
+"terra, paper",256,121,399,72,70,2,0,0,0
+"terra, paper",256,122,399,91,0,0,0,91,0
+"terra, exhaustive_1000",256,123,399,171,171,0,0,0,0
+"terra, exhaustive_1000",256,124,399,0,0,0,0,0,0
+"terra, exhaustive_1000",256,125,399,121,121,0,0,0,0
+"terra, exhaustive_free",256,126,399,398,398,0,0,0,0
+"terra, exhaustive_free",256,127,399,399,399,0,0,0,0
+"terra, exhaustive_free",256,128,399,399,399,0,0,0,0
+"terra, template",256,129,399,399,399,0,0,0,0

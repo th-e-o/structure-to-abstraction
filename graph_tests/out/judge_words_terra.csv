@@ -1,0 +1,259 @@
+judge,s,g,N,rep,batch,type,distance,subj,obj,label
+terra,1,16,16,0,0,"control, brief wording",2,us inflation,the fed via feedback,path-supported
+terra,1,16,16,0,0,real,2,central bank policy,market behavior,abstractive
+terra,1,16,16,0,0,"control, brief wording",2,us inflation,influential actors like kevin warsh,path-supported
+terra,1,16,16,0,0,real,2,central bank policy,market ecosystem,abstractive
+terra,1,16,16,0,0,"control, brief wording",2,investors,wall street,path-supported
+terra,1,16,16,0,0,real,2,kevin warsh,interest rates,direct
+terra,1,16,16,1,0,"control, brief wording",2,wall street,kevin warsh,direct
+terra,1,16,16,1,0,"control, brief wording",2,wall street,treasury yields,path-supported
+terra,1,16,16,1,0,real,2,markets,wall street,path-supported
+terra,1,16,16,1,0,"control, brief wording",2,inflation,inflation data,path-supported
+terra,1,16,16,1,0,real,2,inflation,united states dollar,path-supported
+terra,1,16,16,1,0,real,2,investors,united states dollar,path-supported
+terra,1,16,16,2,0,real,2,inflation,interest rates,path-supported
+terra,1,16,16,2,0,"control, brief wording",3,treasury yields,market sentiment,unsupported
+terra,1,16,16,2,0,"control, brief wording",2,monetary policy,the dollar,abstractive
+terra,1,16,16,2,0,"control, brief wording",2,jpy,currency movements,unsupported
+terra,1,16,16,2,0,real,3,interest rates,inflation data via treasury yields,unsupported
+terra,1,16,16,2,0,real,2,gold,currency responses,unsupported
+terra,1,32,32,0,0,"control, brief wording",3,the united states–iran deal,the red sea,path-supported
+terra,1,32,32,0,0,"control, brief wording",2,missile attack,price movements,path-supported
+terra,1,32,32,0,0,"control, brief wording",2,the united states–iran deal,iran’s influence on the strait,abstractive
+terra,1,32,32,0,0,real,3,effects on the red sea,broader shipping security,abstractive
+terra,1,32,32,0,0,real,2,prices,strait disruptions,direct
+terra,1,32,32,0,0,real,2,two tankers,the strait,direct
+terra,1,32,32,1,0,real,2,oil prices,missile attack,path-supported
+terra,1,32,32,1,0,real,2,iran,lng tanker,path-supported
+terra,1,32,32,1,0,"control, brief wording",2,donald trump,united states stocks,path-supported
+terra,1,32,32,1,0,"control, brief wording",2,adnoc vessel,agreement on strait,path-supported
+terra,1,32,32,1,0,real,2,strait of hormuz,tankers,path-supported
+terra,1,32,32,1,0,"control, brief wording",2,oil prices,two tankers,path-supported
+terra,1,32,32,2,0,"control, brief wording",4,"regional actors (gulf states, oman)",joint defence deal formation,path-supported
+terra,1,32,32,2,0,real,2,"maritime incidents (two tankers, adnoc vessel, oil spill, missile attacks)",security environment that directly shapes oil flow and price outcomes,abstractive
+terra,1,32,32,2,0,"control, brief wording",2,tankers,adnoc vessel movements,path-supported
+terra,1,32,32,2,0,real,2,oil prices,risk perception in the strait,unsupported
+terra,1,32,32,2,0,"control, brief wording",2,"regional actors (gulf states, oman)",united states stocks,path-supported
+terra,1,32,32,2,0,real,4,diplomatic and military arrangements,"regional states (oman, saudi arabia, turkey, pakistan)",abstractive
+terra,1,64,64,0,0,real,2,successful hormuz deal,strait operations,path-supported
+terra,1,64,64,0,0,real,3,saudi arabia’s leadership in maritime initiatives,oil by attempting to secure shipping routes,abstractive
+terra,1,64,64,0,0,"control, brief wording",3,whether the united states maintains a presence or withdraws,saudi oil tankers,path-supported
+terra,1,64,64,0,0,"control, brief wording",3,pakistan,strait operations,path-supported
+terra,1,64,64,0,0,real,3,iran’s posture,instrumental in oil price movements,direct
+terra,1,64,64,0,0,"control, brief wording",2,gulf states,united states stocks,path-supported
+terra,1,64,64,1,0,real,4,missiles,broader talks,path-supported
+terra,1,64,64,1,0,real,3,iran’s domestic posture and external interactions,negotiations with regional states,abstractive
+terra,1,64,64,1,0,"control, brief wording",4,maritime security,oil demand forecasts,path-supported
+terra,1,64,64,1,0,real,3,saudi arabia,oil directly,direct
+terra,1,64,64,1,0,"control, brief wording",3,the united states,us–iran tension,unsupported
+terra,1,64,64,1,0,"control, brief wording",3,hormuz talks,the houthis’ actions in the red sea,path-supported
+terra,1,64,64,2,0,real,3,goldman sachs,perceptions and signals that affect iran and the viability of deals,unsupported
+terra,1,64,64,2,0,"control, brief wording",3,missile attacks and the presence or targeting of vessels,deal outcomes,abstractive
+terra,1,64,64,2,0,real,2,iran,iranian demands,path-supported
+terra,1,64,64,2,0,"control, brief wording",3,saudi arabia,planned strike on (iran),path-supported
+terra,1,64,64,2,0,real,3,perceptions and signals that affect iran and the viability of deals,united states stocks,unsupported
+terra,1,64,64,2,0,"control, brief wording",2,strategic chokepoint,oil prices,direct
+terra,2,8,16,0,0,real,2,oil,oil prices,path-supported
+terra,2,8,16,0,0,"control, brief wording",2,ukrainian drone attacks,zelenskyy,path-supported
+terra,2,8,16,0,0,real,2,political actors like donald trump and volodymyr zelenskyy,the two theaters (energy and russia–ukraine),abstractive
+terra,2,8,16,0,0,"control, brief wording",2,strait incidents or threats,in the russia–ukraine cluster,unsupported
+terra,2,8,16,1,0,"control, brief wording",2,russia (as an influencer),drones (drone-related activity),path-supported
+terra,2,8,16,1,0,real,2,oil,donald trump,path-supported
+terra,2,8,16,2,0,real,3,saudi arabia,oil-related variables,direct
+terra,2,8,16,2,0,real,3,saudi arabia,oil supply or availability,unsupported
+terra,2,8,16,2,0,"control, brief wording",3,donald trump,kyiv,path-supported
+terra,2,8,16,2,0,"control, brief wording",3,oil prices,russia,path-supported
+terra,2,16,32,0,0,"control, brief wording",2,the red sea,iran’s sphere of influence,path-supported
+terra,2,16,32,0,0,"control, brief wording",3,united states inflation node,interest-rate dynamics,path-supported
+terra,2,16,32,0,0,"control, brief wording",3,donald trump,the oil spill,path-supported
+terra,2,16,32,0,0,real,2,oil prices,the monetary network,abstractive
+terra,2,16,32,0,0,real,3,oil prices,the united states dollar and markets,path-supported
+terra,2,16,32,0,0,real,3,"maritime incidents (two tankers, oil spill)",geopolitical events to chokepoint risk and thus to oil and oil prices,abstractive
+terra,2,16,32,1,0,real,3,markets and investors,oil-price movements,path-supported
+terra,2,16,32,1,0,"control, brief wording",3,the fed via inflation data,fed’s actions,path-supported
+terra,2,16,32,1,0,real,3,two tankers,tanker incidents and oil spill,path-supported
+terra,2,16,32,1,0,"control, brief wording",2,market and investor behavior,kevin warsh,path-supported
+terra,2,16,32,1,0,"control, brief wording",3,"interest rates, the federal reserve, inflation and wall street",oil and oil prices,path-supported
+terra,2,16,32,1,0,real,2,fed’s actions,markets and inflation,abstractive
+terra,2,16,32,2,0,real,3,investors,united states inflation,path-supported
+terra,2,16,32,2,0,"control, brief wording",3,warsh,gulf states through reciprocal influences on oil and politics,unsupported
+terra,2,16,32,2,0,real,3,united states inflation,treasury yields,path-supported
+terra,2,16,32,2,0,"control, brief wording",3,united states inflation,bank of japan,path-supported
+terra,2,16,32,2,0,real,2,markets,inflation data,path-supported
+terra,2,16,32,2,0,"control, brief wording",2,inflation,"political actors (kevin warsh, donald trump)",abstractive
+terra,2,32,64,0,0,"control, brief wording",2,oil prices upward,"diplomacy and ad hoc defence arrangements (hormuz deal, joint defence deal, gulf-backed plan, united states–iran deal)",abstractive
+terra,2,32,64,0,0,real,2,ukraine (and zelenskiy),the broader european union,direct
+terra,2,32,64,0,0,"control, brief wording",2,strait of hormuz,ukraine (per the graph),path-supported
+terra,2,32,64,0,0,real,3,oil prices,missile/drone attacks,path-supported
+terra,2,32,64,0,0,"control, brief wording",3,russian pressure,the russia–ukraine war and its drone-centric escalation,abstractive
+terra,2,32,64,0,0,real,2,ukraine (and zelenskiy),"ukrainian drone attacks, drone development/use",direct
+terra,2,32,64,1,0,"control, brief wording",3,pakistan,reciprocal influence lines to iran and putin influencing iran,path-supported
+terra,2,32,64,1,0,"control, brief wording",2,missile attack,"oil, oil prices, and united states stocks",path-supported
+terra,2,32,64,1,0,real,3,the strait,lng tanker,direct
+terra,2,32,64,1,0,real,2,russia,russia sanctions,path-supported
+terra,2,32,64,1,0,real,3,ukraine and zelenskiy,drone campaigns,abstractive
+terra,2,32,64,1,0,"control, brief wording",3,the european union,energy market volatility,path-supported
+terra,2,32,64,2,0,"control, brief wording",4,rubio,the joint defence deal,path-supported
+terra,2,32,64,2,0,real,4,"an informational, political, or secondary influence node connected to sanctions, iran, and ukraine",israel,unsupported
+terra,2,32,64,2,0,"control, brief wording",2,missile attacks,multilateral responses in the ukraine cluster,path-supported
+terra,2,32,64,2,0,"control, brief wording",5,rubio,the united states senate,path-supported
+terra,2,32,64,2,0,real,2,oil,the strait,direct
+terra,2,32,64,2,0,real,5,belarus,"an informational, political, or secondary influence node connected to sanctions, iran, and ukraine",unsupported
+terra,2,64,128,0,0,real,3,oil prices,vessels and tankers,direct
+terra,2,64,128,0,0,real,5,"russia's actions (sanctions, energy variables, strikes)",an expanded security environment positioning iran,abstractive
+terra,2,64,128,0,0,"control, brief wording",3,planned strike on iran,perceptions of no hormuz deal and specific incidents,path-supported
+terra,2,64,128,0,0,"control, brief wording",3,saudi arabia,oil price movements,path-supported
+terra,2,64,128,0,0,real,3,oil prices,saudi arabia,path-supported
+terra,2,64,128,0,0,"control, brief wording",5,gulf-backed plan,"financial institutions and forecasts (goldman sachs, oil demand forecast)",path-supported
+terra,2,64,128,1,0,real,3,the houthis,general saudi oil,path-supported
+terra,2,64,128,1,0,real,3,russia–ukraine war,external drivers that influence iran’s choices and global energy market structure,unsupported
+terra,2,64,128,1,0,"control, brief wording",2,a chokepoint,"physical disruptions (tankers, spills, strikes, closures)",abstractive
+terra,2,64,128,1,0,"control, brief wording",3,planned strikes on iran,zelenskiy,path-supported
+terra,2,64,128,1,0,"control, brief wording",3,oil flows,russia,path-supported
+terra,2,64,128,1,0,real,2,iran,missiles,path-supported
+terra,2,64,128,2,0,real,4,a concluded united states–iran deal,the strait,direct
+terra,2,64,128,2,0,"control, brief wording",4,"a spectrum of incidents (missile attacks, two tankers, ad hoc vessels)",russia sanctions and russia energy sanctions,unsupported
+terra,2,64,128,2,0,real,4,ukrainian drone attacks,nodes tied to iran,path-supported
+terra,2,64,128,2,0,real,5,"russia’s actions (zaporizhzhia, safari strikes, recent deposit restrictions)",a wider security environment that affects iran’s options and incentives,unsupported
+terra,2,64,128,2,0,"control, brief wording",5,a concluded united states–iran deal,russia sanctions and russia energy sanctions,unsupported
+terra,2,64,128,2,0,"control, brief wording",4,ukrainian drones and ukrainian drone attacks,"political actors (trump, zelenskiy) and institutions (eu, us senate)",abstractive
+terra,3,8,24,0,0,"control, brief wording",2,the yen,taiwan,path-supported
+terra,3,8,24,0,0,real,2,the yen,the us dollar,direct
+terra,3,8,24,1,0,"control, brief wording",2,ukraine conflict,kyiv and the eu’s posture toward ukraine,abstractive
+terra,3,8,24,1,0,real,2,russia,incidence or nature of drone use,path-supported
+terra,3,8,24,1,0,"control, brief wording",3,donald trump,taiwan,path-supported
+terra,3,8,24,1,0,"control, brief wording",2,drone attacks,russia’s behavior,direct
+terra,3,8,24,1,0,real,3,oil prices,saudi arabia,path-supported
+terra,3,8,24,1,0,real,2,donald trump,russia–ukraine and the gulf/energy clusters,abstractive
+terra,3,8,24,2,0,real,2,the eu's influence on ukraine,support or policy levers that shape kyiv's resilience and strategy,unsupported
+terra,3,8,24,2,0,"control, brief wording",2,volodymyr zelenskyy,support or policy levers that shape kyiv's resilience and strategy,unsupported
+terra,3,8,24,2,0,"control, brief wording",2,houthi behavior,u.s. politics and the conflict,abstractive
+terra,3,8,24,2,0,real,2,the yen,us dollar,direct
+terra,3,8,24,2,0,real,2,donald trump,u.s. politics and the conflict,abstractive
+terra,3,8,24,2,0,"control, brief wording",2,houthis,the united states,path-supported
+terra,3,16,48,0,0,real,2,inflation,kevin warsh (warsh),direct
+terra,3,16,48,0,0,"control, brief wording",2,kevin warsh (warsh),oil prices,path-supported
+terra,3,16,48,0,0,"control, brief wording",2,qatarenergy,"a tightly interwoven system in which monetary policy and market expectations are sensitive to inflation signals, asset prices, and geopolitical shocks",abstractive
+terra,3,16,48,0,0,real,2,ukraine,volodymyr zelenskyy (zelenskiy/zelenskyy),direct
+terra,3,16,48,0,0,"control, brief wording",3,"energy and security dynamics focused on the strait of hormuz, the red sea, regional states, and oil price drivers",wall street,path-supported
+terra,3,16,48,0,0,real,3,"oil and oil-price dynamics (iran, strait of hormuz, houthis, two tankers, oil spill)",monetary variables through qatarenergy’s influence on the fed and the united states dollar,unsupported
+terra,3,16,48,1,0,real,2,inflation,gold,path-supported
+terra,3,16,48,1,0,real,3,inflation data,fed decisions,path-supported
+terra,3,16,48,1,0,"control, brief wording",3,"political actors (donald trump, kevin warsh, zelenskiy)",u.s. stocks,abstractive
+terra,3,16,48,1,0,"control, brief wording",3,investors,oil-price shifts,path-supported
+terra,3,16,48,1,0,real,3,inflation data,the fed’s interest-rate policy,path-supported
+terra,3,16,48,1,0,"control, brief wording",2,market movements,wall street,path-supported
+terra,3,16,48,2,0,"control, brief wording",2,wall street,poland,path-supported
+terra,3,16,48,2,0,real,2,kevin warsh,wall street,direct
+terra,3,16,48,2,0,"control, brief wording",2,drone attacks,wildberries,path-supported
+terra,3,16,48,2,0,"control, brief wording",4,the houthis,geopolitical shocks (iran/houthis/tankers/oil spills; russia–ukraine drone attacks and sanctions),abstractive
+terra,3,16,48,2,0,real,4,geopolitical shocks (iran/houthis/tankers/oil spills; russia–ukraine drone attacks and sanctions),"oil prices, investor sentiment, inflation data, and specific asset prices",abstractive
+terra,3,16,48,2,0,real,2,kevin warsh,interest rates,direct
+terra,3,32,96,0,0,real,3,ukrainian drone attacks,russian forces,direct
+terra,3,32,96,0,0,"control, brief wording",3,tankers and maritime incidents,russia sanctions,path-supported
+terra,3,32,96,0,0,real,2,maritime incidents or diplomatic shifts affecting transit through the strait,oil price volatility,abstractive
+terra,3,32,96,0,0,"control, brief wording",2,the gulf-energy and maritime axis,volodymyr zelenskyy (zelenskiy),path-supported
+terra,3,32,96,0,0,real,2,iran,oil spills connected to oman,path-supported
+terra,3,32,96,0,0,"control, brief wording",2,missile attacks,volodymyr zelenskyy (zelenskiy),path-supported
+terra,3,32,96,1,0,real,5,russia–ukraine war,these dynamics through sanctions regimes,path-supported
+terra,3,32,96,1,0,real,2,china,asian equity outflows,path-supported
+terra,3,32,96,1,0,"control, brief wording",5,the united states–iran deal,sanctions and the ukraine war,unsupported
+terra,3,32,96,1,0,"control, brief wording",2,ukraine,trump,direct
+terra,3,32,96,1,0,"control, brief wording",2,the strait of hormuz,u.s.–iran tensions,path-supported
+terra,3,32,96,1,0,real,2,a gulf-backed plan,the strait,direct
+terra,3,32,96,2,0,real,2,united states stocks,a channel with reuters and bessent that ties market sentiment and reporting to geopolitical deal prospects,abstractive
+terra,3,32,96,2,0,"control, brief wording",2,"china and its policy vectors (ai, taiwan)","a common node connecting gulf dynamics, ukraine, and asia",abstractive
+terra,3,32,96,2,0,"control, brief wording",3,sanctions and the us political stance,shocks in one domain (maritime incidents or drone attacks),path-supported
+terra,3,32,96,2,0,real,3,shocks in one domain (maritime incidents or drone attacks),"prices, sanctions, political pressure and financial markets",abstractive
+terra,3,32,96,2,0,"control, brief wording",3,missile attacks,russia,path-supported
+terra,3,32,96,2,0,real,3,drone attacks,"reporting nodes (reuters, millions of burnt)",path-supported
+terra,3,64,192,0,0,"control, brief wording",3,hormuz deal,voluntary fees,path-supported
+terra,3,64,192,0,0,"control, brief wording",3,united states,saudi oil tankers,path-supported
+terra,3,64,192,0,0,"control, brief wording",4,united states–iran deal,china's exposure to strait closure risks and oil-trade disruptions,abstractive
+terra,3,64,192,0,0,real,3,united states presence and policy choices,pressure point on iranian responses,abstractive
+terra,3,64,192,0,0,real,3,russia–ukraine war,iran’s calculations,abstractive
+terra,3,64,192,0,0,real,4,financial-market actor,goldman sachs,unsupported
+terra,3,64,192,1,0,"control, brief wording",4,saudi oil and the red sea,iran’s negotiating posture and regional calculations,abstractive
+terra,3,64,192,1,0,real,4,iran’s foreign minister,the strait itself,direct
+terra,3,64,192,1,0,"control, brief wording",3,the hormuz-energy domain,missiles and drone attacks,abstractive
+terra,3,64,192,1,0,real,5,ukraine and its leadership (volodymyr zelenskiy),"us policy actors (donald trump, the united states)",abstractive
+terra,3,64,192,1,0,real,3,russia’s war in ukraine,iran’s calculations,direct
+terra,3,64,192,1,0,"control, brief wording",5,incentives for both deterrence and negotiation,"european union and united states responses (sanctions, energy policy)",unsupported
+terra,3,64,192,2,0,real,3,"global geopolitical contests (russia–ukraine, us–china)",the outcomes at sea,unsupported
+terra,3,64,192,2,0,"control, brief wording",3,iran and wider region policy decisions,harden or soften negotiating positions,abstractive
+terra,3,64,192,2,0,"control, brief wording",4,china through economic analysis,disruptions in the strait or red sea have outsized economic effects,abstractive
+terra,3,64,192,2,0,real,4,us–china rivalry and global market linkages,disruptions in the strait or red sea have outsized economic effects,unsupported
+terra,3,64,192,2,0,"control, brief wording",3,oil prices,iran's posture,direct
+terra,3,64,192,2,0,real,3,missile and drone attacks,oil markets directly,unsupported
+terra,4,8,32,0,0,"control, brief wording",3,oman,japanese yen,path-supported
+terra,4,8,32,0,0,real,3,energy security shocks in the strait of hormuz and oil-price movements,markets and inflation expectations,abstractive
+terra,4,8,32,0,0,real,2,russia–ukraine war and drone attacks,european union and u.s. actions toward ukraine,abstractive
+terra,4,8,32,0,0,"control, brief wording",2,iran,the yen,path-supported
+terra,4,8,32,0,0,real,3,elevated oil prices,market sentiment and inflation,path-supported
+terra,4,8,32,0,0,"control, brief wording",3,oman,japanese yen,path-supported
+terra,4,8,32,1,0,"control, brief wording",3,"china, japan, south korea, and taiwan",kospi,path-supported
+terra,4,8,32,1,0,"control, brief wording",3,japan,oil price volatility linked to strait of hormuz developments or russia–ukraine escalation,path-supported
+terra,4,8,32,1,0,real,3,saudi arabia,oil supplies,direct
+terra,4,8,32,1,0,real,2,macroeconomic and market actors,gold,abstractive
+terra,4,8,32,1,0,"control, brief wording",2,iran,the eu,path-supported
+terra,4,8,32,1,0,real,3,oil price volatility linked to strait of hormuz developments or russia–ukraine escalation,inflationary pressure,path-supported
+terra,4,8,32,2,0,real,3,the fed’s decisions on interest rates,the value of the us dollar,path-supported
+terra,4,8,32,2,0,"control, brief wording",2,the united states,the kospi,path-supported
+terra,4,8,32,2,0,"control, brief wording",3,oil,the european union,path-supported
+terra,4,8,32,2,0,real,2,"us actions toward taiwan and regional partners, and china’s influence over the us and japan",investor positioning in the yen and dollar,abstractive
+terra,4,8,32,2,0,"control, brief wording",3,regional market indices like the kospi,"us actions toward taiwan and regional partners, and china’s influence over the us and japan",abstractive
+terra,4,8,32,2,0,real,3,rising oil prices and geopolitical shocks,markets and investors,abstractive
+terra,4,16,64,0,0,real,3,donald trump,saudi arabia,path-supported
+terra,4,16,64,0,0,real,2,drone attacks,wildberries,path-supported
+terra,4,16,64,0,0,"control, brief wording",2,the united states,russia,path-supported
+terra,4,16,64,0,0,real,3,japan,regional inflation,path-supported
+terra,4,16,64,0,0,"control, brief wording",3,united states stocks,united states,path-supported
+terra,4,16,64,0,0,"control, brief wording",3,federal reserve,the houthis,path-supported
+terra,4,16,64,1,0,real,2,kevin warsh (warsh) and kevin warsh,"interest rates, inflation, wall street, and the federal reserve",abstractive
+terra,4,16,64,1,0,"control, brief wording",2,"the strait of hormuz, oil, oil prices, two tankers, oman, gulf states, and united states",taiwan,path-supported
+terra,4,16,64,1,0,real,2,the federal reserve,gold and gold-sensitive inflation,abstractive
+terra,4,16,64,1,0,"control, brief wording",2,"china, taiwan, south korea, japan, and hong kong","energy shocks originating in the gulf (iran, houthis, two tankers, strait of hormuz)",path-supported
+terra,4,16,64,1,0,real,2,inflation data,gold and the federal reserve,path-supported
+terra,4,16,64,1,0,"control, brief wording",2,energy security,ukraine and donald trump and russia,abstractive
+terra,4,16,64,2,0,real,3,russia–ukraine kinetic and drone escalations,sanctions and regional risk,abstractive
+terra,4,16,64,2,0,real,2,drones,drone attack,path-supported
+terra,4,16,64,2,0,"control, brief wording",3,gold,oil-price shocks,path-supported
+terra,4,16,64,2,0,real,3,inflation data,the fed’s reactions,path-supported
+terra,4,16,64,2,0,"control, brief wording",2,ukraine,china's influence on japan,unsupported
+terra,4,16,64,2,0,"control, brief wording",3,the federal reserve,drone attack,path-supported
+terra,4,32,128,0,0,"control, brief wording",3,china,the risk premium on oil,path-supported
+terra,4,32,128,0,0,"control, brief wording",6,"us institutions (united states, us senate) and eu actions",asian equity outflows and investors’ reactions,abstractive
+terra,4,32,128,0,0,real,6,clusters,"maritime and energy nodes (oil, lng tankers, strait of hormuz, red sea, tankers, oil spill)",abstractive
+terra,4,32,128,0,0,real,3,inflation and market signals,spikes in oil prices from middle east incidents or by risk premiums driven by war in europe,unsupported
+terra,4,32,128,0,0,"control, brief wording",3,a gulf state influencer,"us influence on taiwan and china, and china’s influence on the region",unsupported
+terra,4,32,128,0,0,real,3,ukrainian drone operations,russian targets,direct
+terra,4,32,128,1,0,"control, brief wording",2,the adnoc vessel,oil and oil prices,path-supported
+terra,4,32,128,1,0,"control, brief wording",2,japan,currencies and capital flows,abstractive
+terra,4,32,128,1,0,"control, brief wording",2,the federal reserve's calculations,oil and oil prices,path-supported
+terra,4,32,128,1,0,real,2,the us dollar,currency intervention (yen intervention),direct
+terra,4,32,128,1,0,real,2,"investors, gold, and us stocks",the fed’s assessment of inflation and market stability,abstractive
+terra,4,32,128,1,0,real,2,missile attacks,the united states,path-supported
+terra,4,32,128,2,0,real,3,the strait of hormuz,tankers,direct
+terra,4,32,128,2,0,real,2,joint defense or hormuz deal dynamics,turkey,direct
+terra,4,32,128,2,0,"control, brief wording",3,investors and markets,a tightly coupled system where iran-driven maritime risk and proxy attacks raise oil-price and shipping security concerns in the strait of hormuz and red sea,abstractive
+terra,4,32,128,2,0,"control, brief wording",2,the broader strait of hormuz narrative,south korea,path-supported
+terra,4,32,128,2,0,"control, brief wording",3,red sea incidents and hormuz dynamics,commentators like bessent and warsh,path-supported
+terra,4,32,128,2,0,real,3,ukrainian drone attacks,russian targeting and escalation,direct
+terra,4,64,256,0,0,real,3,the united states,the strait,direct
+terra,4,64,256,0,0,"control, brief wording",2,oil-price volatility,the u.s. treasury and markets,abstractive
+terra,4,64,256,0,0,real,3,the strait,oil demand forecasts,path-supported
+terra,4,64,256,0,0,"control, brief wording",3,the strait,oil flows and prices,abstractive
+terra,4,64,256,0,0,real,2,the u.s. treasury and markets,intervention decisions,abstractive
+terra,4,64,256,0,0,"control, brief wording",3,the risk environment that central banks and markets monitor,"fed officials to reassess policy (rate hikes, meetings, dissent)",abstractive
+terra,4,64,256,1,0,"control, brief wording",3,treasury yields,united states dollar,path-supported
+terra,4,64,256,1,0,real,2,oil,two tankers,path-supported
+terra,4,64,256,1,0,"control, brief wording",2,no hormuz deal,strait of hormuz dynamics and localized strikes,abstractive
+terra,4,64,256,1,0,"control, brief wording",3,houthis,drones,path-supported
+terra,4,64,256,1,0,real,3,monetary and currency-policy tools,investor behavior,abstractive
+terra,4,64,256,1,0,real,3,oil prices,perceptions of shutdown risk in the strait,abstractive
+terra,4,64,256,2,0,real,3,higher oil,inflation and central bank considerations elsewhere,abstractive
+terra,4,64,256,2,0,"control, brief wording",2,the strait of hormuz and regional maritime security,global market moves,abstractive
+terra,4,64,256,2,0,real,2,non-state actors like the houthis,elevated oil prices,direct
+terra,4,64,256,2,0,"control, brief wording",3,the contours and viability of a hormuz deal,stabilize the yen,unsupported
+terra,4,64,256,2,0,real,6,public framing of no-hormuz-deal scenarios or hormuz talks,oil demand forecasts and therefore markets,abstractive
+terra,4,64,256,2,0,"control, brief wording",6,non-state actors like the houthis,"currency, monetary policy and markets",path-supported

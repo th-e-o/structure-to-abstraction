@@ -1,0 +1,769 @@
+judge,s,g,N,rep,batch,type,distance,subj,obj,label
+luna,1,16,16,0,0,"control, brief wording",2,us inflation,the fed via feedback,path-supported
+luna,1,16,16,0,0,real,2,central bank policy,market behavior,abstractive
+luna,1,16,16,0,0,"control, brief wording",2,us inflation,influential actors like kevin warsh,path-supported
+luna,1,16,16,0,0,real,2,central bank policy,market ecosystem,abstractive
+luna,1,16,16,0,0,"control, brief wording",2,investors,wall street,path-supported
+luna,1,16,16,0,0,real,2,kevin warsh,interest rates,direct
+luna,1,16,16,0,1,"control, brief wording",2,investor behavior,gold movements,path-supported
+luna,1,16,16,0,1,real,2,kevin warsh,expectations about rates and policy,abstractive
+luna,1,16,16,0,1,"control, brief wording",2,bank of japan,united states dollar,path-supported
+luna,1,16,16,0,1,real,2,kevin warsh,interest rates,direct
+luna,1,16,16,0,1,real,2,central bank policy,market ecosystem,abstractive
+luna,1,16,16,0,1,"control, brief wording",2,kevin warsh and warsh,fed decision making,abstractive
+luna,1,16,16,0,2,real,2,central bank policy,market ecosystem,abstractive
+luna,1,16,16,0,2,"control, brief wording",2,markets and interest rates,market conditions,abstractive
+luna,1,16,16,0,2,"control, brief wording",2,the bank of japan,inflation expectations and risk sentiment into central bank decision calculus,abstractive
+luna,1,16,16,0,2,real,2,markets,inflation data,path-supported
+luna,1,16,16,0,2,real,2,central bank policy,market behavior,abstractive
+luna,1,16,16,0,2,"control, brief wording",2,japanese yen,inflation data and markets,path-supported
+luna,1,16,16,1,0,"control, brief wording",2,wall street,kevin warsh,direct
+luna,1,16,16,1,0,"control, brief wording",2,wall street,treasury yields,path-supported
+luna,1,16,16,1,0,real,2,markets,wall street,path-supported
+luna,1,16,16,1,0,"control, brief wording",2,inflation,inflation data,path-supported
+luna,1,16,16,1,0,real,2,inflation,united states dollar,path-supported
+luna,1,16,16,1,0,real,2,investors,united states dollar,path-supported
+luna,1,16,16,1,1,real,2,markets,wall street,path-supported
+luna,1,16,16,1,1,"control, brief wording",2,kevin warsh,warsh,direct
+luna,1,16,16,1,1,"control, brief wording",2,interest rates,gold,path-supported
+luna,1,16,16,1,1,real,2,federal reserve,inflation data,path-supported
+luna,1,16,16,1,1,"control, brief wording",2,inflation,interest rates,path-supported
+luna,1,16,16,1,1,real,2,investors,united states dollar via gold,path-supported
+luna,1,16,16,1,2,"control, brief wording",2,kevin warsh,japanese yen,path-supported
+luna,1,16,16,1,2,"control, brief wording",2,inflation data,bank of japan,path-supported
+luna,1,16,16,1,2,real,2,markets,wall street,path-supported
+luna,1,16,16,1,2,real,2,investors,united states dollar via japanese yen,path-supported
+luna,1,16,16,1,2,real,2,investors,united states dollar via gold,path-supported
+luna,1,16,16,1,2,"control, brief wording",2,warsh / kevin warsh,japanese yen,path-supported
+luna,1,16,16,2,0,real,2,inflation,interest rates,path-supported
+luna,1,16,16,2,0,"control, brief wording",3,treasury yields,market sentiment,path-supported
+luna,1,16,16,2,0,"control, brief wording",2,monetary policy,the dollar,abstractive
+luna,1,16,16,2,0,"control, brief wording",2,jpy,currency movements,abstractive
+luna,1,16,16,2,0,real,3,interest rates,inflation data via treasury yields,path-supported
+luna,1,16,16,2,0,real,2,gold,currency responses,abstractive
+luna,1,16,16,2,1,real,2,market prices,monetary policy,abstractive
+luna,1,16,16,2,1,real,2,federal reserve,inflation metrics,direct
+luna,1,16,16,2,1,"control, brief wording",2,united states inflation,fed decisions,path-supported
+luna,1,16,16,2,1,"control, brief wording",2,gold,jpy,path-supported
+luna,1,16,16,2,1,real,3,interest rates,inflation data via treasury yields,path-supported
+luna,1,16,16,2,1,"control, brief wording",3,federal reserve decision,wall street,path-supported
+luna,1,16,16,2,2,"control, brief wording",2,warsh,inflation readings,direct
+luna,1,16,16,2,2,"control, brief wording",3,inflation data,currency movements,path-supported
+luna,1,16,16,2,2,real,2,federal reserve,inflation data,path-supported
+luna,1,16,16,2,2,"control, brief wording",4,kevin warsh,treasury yields,path-supported
+luna,1,16,16,2,2,real,4,interest rates,treasury yields,path-supported
+luna,1,16,16,2,2,real,3,interest rates,inflation data via treasury yields,path-supported
+luna,1,32,32,0,0,"control, brief wording",3,the united states–iran deal,the red sea,path-supported
+luna,1,32,32,0,0,"control, brief wording",2,missile attack,price movements,path-supported
+luna,1,32,32,0,0,"control, brief wording",2,the united states–iran deal,iran’s influence on the strait,abstractive
+luna,1,32,32,0,0,real,3,effects on the red sea,broader shipping security,abstractive
+luna,1,32,32,0,0,real,2,prices,strait disruptions,direct
+luna,1,32,32,0,0,real,2,two tankers,the strait,direct
+luna,1,32,32,0,1,real,2,missile attacks,prices,path-supported
+luna,1,32,32,0,1,"control, brief wording",2,gulf shipping,higher oil prices,path-supported
+luna,1,32,32,0,1,"control, brief wording",2,the houthis,individual vessels and national energy carriers,abstractive
+luna,1,32,32,0,1,"control, brief wording",2,hormuz calls,the hormuz deal,path-supported
+luna,1,32,32,0,1,real,2,price signals,strategic posture around the strait,abstractive
+luna,1,32,32,0,1,real,2,the strait of hormuz,tankers,path-supported
+luna,1,32,32,0,2,"control, brief wording",2,missile attack,saudi arabia,path-supported
+luna,1,32,32,0,2,real,2,price signals,strategic posture around the strait,abstractive
+luna,1,32,32,0,2,"control, brief wording",2,disruptions in the strait,trump’s influence,abstractive
+luna,1,32,32,0,2,real,2,prices,strait disruptions,direct
+luna,1,32,32,0,2,"control, brief wording",2,"a regional architecture where gulf states, led by saudi arabia and mediated by oman, pursue diplomatic frameworks and defense alignments","diplomatic deals (hormuz deal, united states–iran deal)",abstractive
+luna,1,32,32,0,2,real,2,the strait of hormuz,tankers,path-supported
+luna,1,32,32,1,0,real,2,oil prices,missile attack,path-supported
+luna,1,32,32,1,0,real,2,iran,lng tanker,path-supported
+luna,1,32,32,1,0,"control, brief wording",2,donald trump,united states stocks,path-supported
+luna,1,32,32,1,0,"control, brief wording",2,adnoc vessel,agreement on strait,path-supported
+luna,1,32,32,1,0,real,2,strait of hormuz,tankers,path-supported
+luna,1,32,32,1,0,"control, brief wording",2,oil prices,two tankers,path-supported
+luna,1,32,32,1,1,"control, brief wording",2,oil,joint defence deal,path-supported
+luna,1,32,32,1,1,real,2,iran,lng tanker,path-supported
+luna,1,32,32,1,1,real,2,strait of hormuz,tankers,path-supported
+luna,1,32,32,1,1,"control, brief wording",2,adnoc vessel,the wall street,path-supported
+luna,1,32,32,1,1,"control, brief wording",2,donald trump,saudi arabia,path-supported
+luna,1,32,32,1,1,real,2,oil prices,missile attack,path-supported
+luna,1,32,32,1,2,"control, brief wording",2,hormuz deal,the wall street,path-supported
+luna,1,32,32,1,2,real,2,oil prices,missile attack,path-supported
+luna,1,32,32,1,2,real,2,strait of hormuz,tankers,path-supported
+luna,1,32,32,1,2,"control, brief wording",2,missile attack,hormuz calls,path-supported
+luna,1,32,32,1,2,"control, brief wording",2,strait of hormuz,hormuz deal,path-supported
+luna,1,32,32,1,2,real,2,iran,lng tanker,path-supported
+luna,1,32,32,2,0,"control, brief wording",4,"regional actors (gulf states, oman)",joint defence deal formation,unsupported
+luna,1,32,32,2,0,real,2,"maritime incidents (two tankers, adnoc vessel, oil spill, missile attacks)",security environment that directly shapes oil flow and price outcomes,abstractive
+luna,1,32,32,2,0,"control, brief wording",2,tankers,adnoc vessel movements,path-supported
+luna,1,32,32,2,0,real,2,oil prices,risk perception in the strait,direct
+luna,1,32,32,2,0,"control, brief wording",2,"regional actors (gulf states, oman)",united states stocks,path-supported
+luna,1,32,32,2,0,real,4,diplomatic and military arrangements,"regional states (oman, saudi arabia, turkey, pakistan)",abstractive
+luna,1,32,32,2,1,real,2,oil prices,risk perception in the strait,unsupported
+luna,1,32,32,2,1,"control, brief wording",2,two tankers,the houthis,path-supported
+luna,1,32,32,2,1,real,2,"maritime incidents (two tankers, adnoc vessel, oil spill, missile attacks)",security environment that directly shapes oil flow and price outcomes,abstractive
+luna,1,32,32,2,1,real,2,energy market responses,"state behavior through feedback to political leaders and negotiating positions (united states–iran deal, hormuz deal, agreement on strait)",abstractive
+luna,1,32,32,2,1,"control, brief wording",2,"political and security deals (agreement on strait, hormuz deal)",the united states,unsupported
+luna,1,32,32,2,1,"control, brief wording",2,agreement on strait,"commercial entities (tankers, qatarenergy, gulf shipping)",path-supported
+luna,1,32,32,2,2,"control, brief wording",2,donald trump,iran’s influence over the strait and regional incidents,abstractive
+luna,1,32,32,2,2,"control, brief wording",2,the united states,tankers (commercial vessels),unsupported
+luna,1,32,32,2,2,real,2,energy market responses,"state behavior through feedback to political leaders and negotiating positions (united states–iran deal, hormuz deal, agreement on strait)",abstractive
+luna,1,32,32,2,2,"control, brief wording",3,"regional actors (gulf states, oman)",gulf-backed plan,abstractive
+luna,1,32,32,2,2,real,2,the strait of hormuz,qatarenergy-related lng tankers,path-supported
+luna,1,32,32,2,2,real,3,diplomatic and military arrangements,"the policies of external actors (donald trump, united states–iran deal)",abstractive
+luna,1,64,64,0,0,real,2,successful hormuz deal,strait operations,path-supported
+luna,1,64,64,0,0,real,3,saudi arabia’s leadership in maritime initiatives,oil by attempting to secure shipping routes,abstractive
+luna,1,64,64,0,0,"control, brief wording",3,whether the united states maintains a presence or withdraws,saudi oil tankers,path-supported
+luna,1,64,64,0,0,"control, brief wording",3,pakistan,strait operations,path-supported
+luna,1,64,64,0,0,real,3,iran’s posture,instrumental in oil price movements,direct
+luna,1,64,64,0,0,"control, brief wording",2,gulf states,united states stocks,path-supported
+luna,1,64,64,0,1,real,2,gulf states,oman,path-supported
+luna,1,64,64,0,1,"control, brief wording",3,incidents like oil spill,the operational status of the strait,unsupported
+luna,1,64,64,0,1,"control, brief wording",3,houthis,negotiating dynamics,abstractive
+luna,1,64,64,0,1,"control, brief wording",2,a recurring mediating role in hormuz calls,strait operations,unsupported
+luna,1,64,64,0,1,real,3,iran’s calculus indirectly,goldman sachs,direct
+luna,1,64,64,0,1,real,3,no hormuz deal,elevated oil prices,path-supported
+luna,1,64,64,0,2,"control, brief wording",3,houthi targeting of saudi oil tankers,saudi arabia shaping outcomes through bilateral and multilateral initiatives,abstractive
+luna,1,64,64,0,2,real,3,financial actors such as goldman sachs,iran’s economic calculus,abstractive
+luna,1,64,64,0,2,"control, brief wording",3,reactive to oil price movements,media and financial market signals shape negotiation dynamics,abstractive
+luna,1,64,64,0,2,real,3,no hormuz deal,the likelihood of closure of strait scenarios,path-supported
+luna,1,64,64,0,2,"control, brief wording",2,the strait itself,donald trump,direct
+luna,1,64,64,0,2,real,2,two tankers,the presence and treatment of vessels,abstractive
+luna,1,64,64,1,0,real,4,missiles,broader talks,path-supported
+luna,1,64,64,1,0,real,3,iran’s domestic posture and external interactions,negotiations with regional states,abstractive
+luna,1,64,64,1,0,"control, brief wording",4,maritime security,oil demand forecasts,unsupported
+luna,1,64,64,1,0,real,3,saudi arabia,oil directly,direct
+luna,1,64,64,1,0,"control, brief wording",3,the united states,us–iran tension,path-supported
+luna,1,64,64,1,0,"control, brief wording",3,hormuz talks,the houthis’ actions in the red sea,path-supported
+luna,1,64,64,1,1,real,3,us–iran tension,vessel incidents,path-supported
+luna,1,64,64,1,1,"control, brief wording",3,the united states withdrawal,iran’s posture,direct
+luna,1,64,64,1,1,real,2,iran,the behavior of missiles,unsupported
+luna,1,64,64,1,1,"control, brief wording",2,responses to planned strikes or withdrawal of other powers,whether hormuz deals can be achieved,abstractive
+luna,1,64,64,1,1,real,3,iran’s domestic posture and external interactions,responses to planned strikes or withdrawal of other powers,abstractive
+luna,1,64,64,1,1,"control, brief wording",3,us–iran tension,whether hormuz deals can be achieved,abstractive
+luna,1,64,64,1,2,real,3,houthi operations in yemen,the red sea and gulf of aden,abstractive
+luna,1,64,64,1,2,"control, brief wording",2,a strategic chokepoint,an agreement on the strait,path-supported
+luna,1,64,64,1,2,real,2,"donald trump, gulf states, and planned strikes",a cluster where political decisions influence probability of strikes on iran,abstractive
+luna,1,64,64,1,2,"control, brief wording",2,a strategic chokepoint,the security environment in and around the strait,abstractive
+luna,1,64,64,1,2,real,2,donald trump,united states,unsupported
+luna,1,64,64,1,2,"control, brief wording",3,an input to the hormuz deal process,failure to reach agreements (no hormuz deal),path-supported
+luna,1,64,64,2,0,real,3,goldman sachs,perceptions and signals that affect iran and the viability of deals,unsupported
+luna,1,64,64,2,0,"control, brief wording",3,missile attacks and the presence or targeting of vessels,deal outcomes,abstractive
+luna,1,64,64,2,0,real,2,iran,iranian demands,path-supported
+luna,1,64,64,2,0,"control, brief wording",3,saudi arabia,planned strike on (iran),unsupported
+luna,1,64,64,2,0,real,3,perceptions and signals that affect iran and the viability of deals,united states stocks,unsupported
+luna,1,64,64,2,0,"control, brief wording",2,strategic chokepoint,oil prices,abstractive
+luna,1,64,64,2,1,"control, brief wording",2,houthis' actions in the red sea,united states stocks,path-supported
+luna,1,64,64,2,1,real,3,oman,deal arrangements,abstractive
+luna,1,64,64,2,1,"control, brief wording",2,two tankers,oil production and trade,abstractive
+luna,1,64,64,2,1,"control, brief wording",3,saudi oil tankers,closure of strait,unsupported
+luna,1,64,64,2,1,real,2,strait of hormuz,strategic chokepoint,abstractive
+luna,1,64,64,2,1,real,2,oman,temporary hormuz plan concepts,path-supported
+luna,1,64,64,2,2,"control, brief wording",3,a joint defence deal,negotiators,path-supported
+luna,1,64,64,2,2,real,3,houthis,saudi oil,path-supported
+luna,1,64,64,2,2,real,2,oil prices,the strait,direct
+luna,1,64,64,2,2,"control, brief wording",2,united states stocks,agreement outcomes,unsupported
+luna,1,64,64,2,2,"control, brief wording",3,two tankers,tensions and price pressures,abstractive
+luna,1,64,64,2,2,real,3,goldman sachs,perceptions and signals that affect iran and the viability of deals,unsupported
+luna,2,8,16,0,0,real,2,oil,oil prices,path-supported
+luna,2,8,16,0,0,"control, brief wording",2,ukrainian drone attacks,zelenskyy,path-supported
+luna,2,8,16,0,0,real,2,political actors like donald trump and volodymyr zelenskyy,the two theaters (energy and russia–ukraine),abstractive
+luna,2,8,16,0,0,"control, brief wording",2,strait incidents or threats,in the russia–ukraine cluster,unsupported
+luna,2,8,16,0,1,real,2,oil,oil prices,path-supported
+luna,2,8,16,0,1,"control, brief wording",2,an operational lever through which iran can affect markets,zelenskyy,unsupported
+luna,2,8,16,0,1,"control, brief wording",2,ukrainian drone attacks,political actors like donald trump and volodymyr zelenskyy,abstractive
+luna,2,8,16,0,1,real,2,political actors like donald trump and volodymyr zelenskyy,the two theaters (energy and russia–ukraine),abstractive
+luna,2,8,16,0,2,"control, brief wording",2,in the russia–ukraine cluster,political actors like donald trump and volodymyr zelenskyy,abstractive
+luna,2,8,16,0,2,real,2,oil,oil prices,direct
+luna,2,8,16,0,2,"control, brief wording",2,the strait of hormuz,political actors like donald trump and volodymyr zelenskyy,path-supported
+luna,2,8,16,0,2,real,2,political actors like donald trump and volodymyr zelenskyy,the two theaters (energy and russia–ukraine),abstractive
+luna,2,8,16,1,0,"control, brief wording",2,russia (as an influencer),drones (drone-related activity),path-supported
+luna,2,8,16,1,0,real,2,oil,donald trump,path-supported
+luna,2,8,16,1,1,"control, brief wording",2,the strait of hormuz,oman,path-supported
+luna,2,8,16,1,1,real,2,oil,donald trump,path-supported
+luna,2,8,16,1,2,real,2,oil,donald trump,path-supported
+luna,2,8,16,1,2,"control, brief wording",2,the strait of hormuz,houthis,path-supported
+luna,2,8,16,2,0,real,3,saudi arabia,oil-related variables,abstractive
+luna,2,8,16,2,0,real,3,saudi arabia,oil supply or availability,abstractive
+luna,2,8,16,2,0,"control, brief wording",3,donald trump,kyiv,path-supported
+luna,2,8,16,2,0,"control, brief wording",3,oil prices,russia,path-supported
+luna,2,8,16,2,1,"control, brief wording",3,oil,drones,path-supported
+luna,2,8,16,2,1,real,3,saudi arabia,oil supply or availability,direct
+luna,2,8,16,2,1,real,3,saudi arabia,oil-related variables,abstractive
+luna,2,8,16,2,1,"control, brief wording",3,russia,oil flow,unsupported
+luna,2,8,16,2,2,"control, brief wording",3,european union,oil-related variables,unsupported
+luna,2,8,16,2,2,"control, brief wording",3,oman,ukrainian drone attacks,path-supported
+luna,2,8,16,2,2,real,3,saudi arabia,oil-related variables,direct
+luna,2,8,16,2,2,real,3,saudi arabia,oil supply or availability,unsupported
+luna,2,16,32,0,0,"control, brief wording",2,the red sea,iran’s sphere of influence,path-supported
+luna,2,16,32,0,0,"control, brief wording",3,united states inflation node,interest-rate dynamics,path-supported
+luna,2,16,32,0,0,"control, brief wording",3,donald trump,the oil spill,path-supported
+luna,2,16,32,0,0,real,2,oil prices,the monetary network,abstractive
+luna,2,16,32,0,0,real,3,oil prices,the united states dollar and markets,path-supported
+luna,2,16,32,0,0,real,3,"maritime incidents (two tankers, oil spill)",geopolitical events to chokepoint risk and thus to oil and oil prices,abstractive
+luna,2,16,32,0,1,real,4,oil price moves,inflation and inflation data,unsupported
+luna,2,16,32,0,1,"control, brief wording",4,strait of hormuz,fed decision-making,path-supported
+luna,2,16,32,0,1,"control, brief wording",3,"two tightly interconnected thematic clusters — monetary/financial dynamics centered on the federal reserve and global markets, and energy/security dynamics concentrated on the strait of hormuz and middle east actors",an oil spill,abstractive
+luna,2,16,32,0,1,"control, brief wording",2,inflation data,currencies (usd and jpy),path-supported
+luna,2,16,32,0,1,real,2,two tankers,oman,path-supported
+luna,2,16,32,0,1,real,3,the united states dollar,oil prices,path-supported
+luna,2,16,32,0,2,"control, brief wording",2,federal reserve thinking,inflation data,path-supported
+luna,2,16,32,0,2,real,3,the united states dollar,oil prices,path-supported
+luna,2,16,32,0,2,real,4,oil price moves,inflation and inflation data,path-supported
+luna,2,16,32,0,2,"control, brief wording",4,bank of japan decisions,the hormuz deal,unsupported
+luna,2,16,32,0,2,"control, brief wording",3,gulf states,the united states dollar and markets,path-supported
+luna,2,16,32,0,2,real,2,oil prices,the monetary network,abstractive
+luna,2,16,32,1,0,real,3,markets and investors,oil-price movements,path-supported
+luna,2,16,32,1,0,"control, brief wording",3,the fed via inflation data,fed’s actions,path-supported
+luna,2,16,32,1,0,real,3,two tankers,tanker incidents and oil spill,path-supported
+luna,2,16,32,1,0,"control, brief wording",2,market and investor behavior,kevin warsh,direct
+luna,2,16,32,1,0,"control, brief wording",3,"interest rates, the federal reserve, inflation and wall street",oil and oil prices,path-supported
+luna,2,16,32,1,0,real,2,fed’s actions,markets and inflation,direct
+luna,2,16,32,1,1,real,2,red sea and houthis,oil disruptions,abstractive
+luna,2,16,32,1,1,"control, brief wording",2,"iran, the strait of hormuz, regional actors (houthis, gulf states, oman, saudi arabia, qatarenergy) and oil and oil prices",gold and the fed,abstractive
+luna,2,16,32,1,1,"control, brief wording",2,the houthis,oil prices and strait of hormuz developments,path-supported
+luna,2,16,32,1,1,real,2,inflation data,gold and the fed,path-supported
+luna,2,16,32,1,1,real,3,energy disruptions that move oil prices,"inflation expectations and market volatility, pressuring the fed",abstractive
+luna,2,16,32,1,1,"control, brief wording",3,fed’s actions,barometers and transmission mechanisms between inflation expectations and policy,abstractive
+luna,2,16,32,1,2,"control, brief wording",3,interest-rate decisions,inflation data,path-supported
+luna,2,16,32,1,2,"control, brief wording",2,markets → inflation/inflation data → federal reserve,gold and the dollar,abstractive
+luna,2,16,32,1,2,real,3,the fed’s decisions,domestic inflation dynamics and global currency and market movements,abstractive
+luna,2,16,32,1,2,real,2,gold and the dollar,barometers and transmission mechanisms between inflation expectations and policy,abstractive
+luna,2,16,32,1,2,real,3,markets and investors,oil-price movements,path-supported
+luna,2,16,32,1,2,"control, brief wording",3,kevin warsh,inflation data,path-supported
+luna,2,16,32,2,0,real,3,investors,united states inflation,path-supported
+luna,2,16,32,2,0,"control, brief wording",3,warsh,gulf states through reciprocal influences on oil and politics,path-supported
+luna,2,16,32,2,0,real,3,united states inflation,treasury yields,path-supported
+luna,2,16,32,2,0,"control, brief wording",3,united states inflation,bank of japan,path-supported
+luna,2,16,32,2,0,real,2,markets,inflation data,path-supported
+luna,2,16,32,2,0,"control, brief wording",2,inflation,"political actors (kevin warsh, donald trump)",abstractive
+luna,2,16,32,2,1,"control, brief wording",3,united states stocks,oil prices,unsupported
+luna,2,16,32,2,1,real,3,united states stocks,united states inflation,path-supported
+luna,2,16,32,2,1,real,2,geopolitical shocks in the gulf and red sea region,oil and oil-price risk,abstractive
+luna,2,16,32,2,1,"control, brief wording",2,"regional actors (iran, houthis, gulf states, saudi arabia, oman)",the fed,path-supported
+luna,2,16,32,2,1,"control, brief wording",3,the houthis,"political actors (kevin warsh, donald trump)",path-supported
+luna,2,16,32,2,1,real,3,gulf states,saudi arabia through reciprocal influences on oil and politics,abstractive
+luna,2,16,32,2,2,real,2,kevin warsh,wall street,direct
+luna,2,16,32,2,2,real,2,markets,inflation data,path-supported
+luna,2,16,32,2,2,"control, brief wording",2,policy variables (interest rates and inflation),united states stocks,abstractive
+luna,2,16,32,2,2,"control, brief wording",3,the united states dollar,iran,path-supported
+luna,2,16,32,2,2,"control, brief wording",2,kevin warsh,global market conditions that shape fed decisions,abstractive
+luna,2,16,32,2,2,real,3,gulf states,saudi arabia through reciprocal influences on oil and politics,abstractive
+luna,2,32,64,0,0,"control, brief wording",2,oil prices upward,"diplomacy and ad hoc defence arrangements (hormuz deal, joint defence deal, gulf-backed plan, united states–iran deal)",abstractive
+luna,2,32,64,0,0,real,2,ukraine (and zelenskiy),the broader european union,direct
+luna,2,32,64,0,0,"control, brief wording",2,strait of hormuz,ukraine (per the graph),path-supported
+luna,2,32,64,0,0,real,3,oil prices,missile/drone attacks,path-supported
+luna,2,32,64,0,0,"control, brief wording",3,russian pressure,the russia–ukraine war and its drone-centric escalation,abstractive
+luna,2,32,64,0,0,real,2,ukraine (and zelenskiy),"ukrainian drone attacks, drone development/use",direct
+luna,2,32,64,0,1,real,2,russia,russian drone attacks,path-supported
+luna,2,32,64,0,1,real,2,the strait,adnoc vessel movements,direct
+luna,2,32,64,0,1,"control, brief wording",3,calls/agreements related to hormuz,saudi oil tankers,abstractive
+luna,2,32,64,0,1,"control, brief wording",2,"the russia–ukraine conflict complex centered on russia, ukraine, drones and european/western responses",indirectly to the russia–ukraine cluster,abstractive
+luna,2,32,64,0,1,real,3,ukraine (and zelenskiy),serbia,path-supported
+luna,2,32,64,0,1,"control, brief wording",2,ukraine,missile attacks,path-supported
+luna,2,32,64,0,2,real,2,iran,actors in the ukraine conflict,abstractive
+luna,2,32,64,0,2,real,4,the russia–ukraine war and its drone-centric escalation,spillovers into the middle east through influence lines to iran and through shared political actors,abstractive
+luna,2,32,64,0,2,real,3,oil prices,missile/drone attacks,path-supported
+luna,2,32,64,0,2,"control, brief wording",3,saudi arabia,oil spill consequences,path-supported
+luna,2,32,64,0,2,"control, brief wording",2,political interventions (donald trump),iran’s behavior,direct
+luna,2,32,64,0,2,"control, brief wording",4,italian-led eu force,oil and energy variables,unsupported
+luna,2,32,64,1,0,"control, brief wording",3,pakistan,reciprocal influence lines to iran and putin influencing iran,path-supported
+luna,2,32,64,1,0,"control, brief wording",2,missile attack,"oil, oil prices, and united states stocks",abstractive
+luna,2,32,64,1,0,real,3,the strait,lng tanker,direct
+luna,2,32,64,1,0,real,2,russia,russia sanctions,path-supported
+luna,2,32,64,1,0,real,3,ukraine and zelenskiy,drone campaigns,abstractive
+luna,2,32,64,1,0,"control, brief wording",3,the european union,energy market volatility,unsupported
+luna,2,32,64,1,1,real,2,"houthi operations in the red sea, tanker incidents and oil spills, and political actors like saudi arabia and donald trump",energy market volatility,abstractive
+luna,2,32,64,1,1,"control, brief wording",2,iran,wildberries,path-supported
+luna,2,32,64,1,1,real,2,russia,russian drones,path-supported
+luna,2,32,64,1,1,real,3,ukrainian drones and drone attacks,russian targets and domestic infrastructure (wildberries warehouse),abstractive
+luna,2,32,64,1,1,"control, brief wording",2,russia,trump and european policy,abstractive
+luna,2,32,64,1,1,"control, brief wording",3,red sea dynamics,"policy responses (hormuz deal, united states–iran deal, joint defence deal, gulf-backed plan) and state alignments (saudi-turkey-pakistan linkages)",abstractive
+luna,2,32,64,1,2,real,2,russia–ukraine network key nodes,the european union,abstractive
+luna,2,32,64,1,2,real,2,russia–ukraine network key nodes,zaporizhzhia,abstractive
+luna,2,32,64,1,2,"control, brief wording",2,ukrainian drones,"reciprocal actions between russia and ukraine, political leadership, and international responses",abstractive
+luna,2,32,64,1,2,real,3,"concurrently, the russia–ukraine conflict","reciprocal actions between russia and ukraine, political leadership, and international responses",abstractive
+luna,2,32,64,1,2,"control, brief wording",3,a gulf-backed plan,ukrainian drone,path-supported
+luna,2,32,64,1,2,"control, brief wording",2,ukraine and zelenskiy,in the gulf,unsupported
+luna,2,32,64,2,0,"control, brief wording",4,rubio,the joint defence deal,unsupported
+luna,2,32,64,2,0,real,4,"an informational, political, or secondary influence node connected to sanctions, iran, and ukraine",israel,path-supported
+luna,2,32,64,2,0,"control, brief wording",2,missile attacks,multilateral responses in the ukraine cluster,unsupported
+luna,2,32,64,2,0,"control, brief wording",5,rubio,the united states senate,unsupported
+luna,2,32,64,2,0,real,2,oil,the strait,direct
+luna,2,32,64,2,0,real,5,belarus,"an informational, political, or secondary influence node connected to sanctions, iran, and ukraine",path-supported
+luna,2,32,64,2,1,real,3,poland,"an informational, political, or secondary influence node connected to sanctions, iran, and ukraine",unsupported
+luna,2,32,64,2,1,"control, brief wording",2,the hormuz deal,multilateral responses in the ukraine cluster,path-supported
+luna,2,32,64,2,1,"control, brief wording",4,lng tanker movements,the wall street and united states stocks,unsupported
+luna,2,32,64,2,1,real,4,"an informational, political, or secondary influence node connected to sanctions, iran, and ukraine",the wall street,unsupported
+luna,2,32,64,2,1,real,2,"shared influence lines (e.g., donald trump)",iran and the russia–ukraine axis,abstractive
+luna,2,32,64,2,1,"control, brief wording",3,two tankers,serbia,path-supported
+luna,2,32,64,2,2,"control, brief wording",2,the strait of hormuz,"multiple deals and initiatives (hormuz deal, united states–iran deal, joint defence deal, gulf-backed plan, hormuz calls)",abstractive
+luna,2,32,64,2,2,real,4,"an informational, political, or secondary influence node connected to sanctions, iran, and ukraine",united states stocks,unsupported
+luna,2,32,64,2,2,"control, brief wording",4,the gulf-backed plan,drones,path-supported
+luna,2,32,64,2,2,real,2,"shared influence lines (e.g., donald trump)",iran and the russia–ukraine axis,abstractive
+luna,2,32,64,2,2,"control, brief wording",2,"multiple deals and initiatives (hormuz deal, united states–iran deal, joint defence deal, gulf-backed plan, hormuz calls)","shared economic-signaling variables (oil prices, markets, media)",abstractive
+luna,2,32,64,2,2,real,2,the strait,adnoc vessel,direct
+luna,2,64,128,0,0,real,3,oil prices,vessels and tankers,path-supported
+luna,2,64,128,0,0,real,5,"russia's actions (sanctions, energy variables, strikes)",an expanded security environment positioning iran,abstractive
+luna,2,64,128,0,0,"control, brief wording",3,planned strike on iran,perceptions of no hormuz deal and specific incidents,abstractive
+luna,2,64,128,0,0,"control, brief wording",3,saudi arabia,oil price movements,path-supported
+luna,2,64,128,0,0,real,3,oil prices,saudi arabia,path-supported
+luna,2,64,128,0,0,"control, brief wording",5,gulf-backed plan,"financial institutions and forecasts (goldman sachs, oil demand forecast)",unsupported
+luna,2,64,128,0,1,real,2,negotiations aimed at reopening passage,the operational calculus of gulf shipping,path-supported
+luna,2,64,128,0,1,real,3,adnoc vessel events,strait pressures,direct
+luna,2,64,128,0,1,"control, brief wording",2,gulf states collectively,the russia–ukraine war,path-supported
+luna,2,64,128,0,1,"control, brief wording",3,saudi oil tankers,missile incidents,path-supported
+luna,2,64,128,0,1,"control, brief wording",3,oil prices,closure of the strait,path-supported
+luna,2,64,128,0,1,real,3,oil prices,vessels and tankers,direct
+luna,2,64,128,0,2,"control, brief wording",3,higher oil prices,the deal dynamics,path-supported
+luna,2,64,128,0,2,"control, brief wording",4,deal formation,actor behavior including non-state actors like the houthis,abstractive
+luna,2,64,128,0,2,real,3,the strait of hormuz,tankers,path-supported
+luna,2,64,128,0,2,real,4,tensions in the strait of hormuz,altered oil demand forecasts,abstractive
+luna,2,64,128,0,2,real,4,the strait of hormuz,oil trade and oil demand forecast,abstractive
+luna,2,64,128,0,2,"control, brief wording",4,two tankers incidents,"russia's actions (sanctions, energy variables, strikes)",unsupported
+luna,2,64,128,1,0,real,3,the houthis,general saudi oil,path-supported
+luna,2,64,128,1,0,real,3,russia–ukraine war,external drivers that influence iran’s choices and global energy market structure,abstractive
+luna,2,64,128,1,0,"control, brief wording",2,a chokepoint,"physical disruptions (tankers, spills, strikes, closures)",abstractive
+luna,2,64,128,1,0,"control, brief wording",3,planned strikes on iran,zelenskiy,path-supported
+luna,2,64,128,1,0,"control, brief wording",3,oil flows,russia,unsupported
+luna,2,64,128,1,0,real,2,iran,missiles,direct
+luna,2,64,128,1,1,"control, brief wording",2,relations with oman,saudi arabia,path-supported
+luna,2,64,128,1,1,real,3,the strait of hormuz,a chokepoint,unsupported
+luna,2,64,128,1,1,real,2,gulf-backed plans,stabilizing the strait and protecting shipping,abstractive
+luna,2,64,128,1,1,real,2,iran,u.s.–iran talks,path-supported
+luna,2,64,128,1,1,"control, brief wording",2,the strait of hormuz's status,a host of attacks that feed into iran’s security calculus,unsupported
+luna,2,64,128,1,1,"control, brief wording",3,the strait,"russian attacks, strikes, and soldiers",path-supported
+luna,2,64,128,1,2,"control, brief wording",3,missile attacks and drone attacks,russian behavior,unsupported
+luna,2,64,128,1,2,"control, brief wording",4,"geopolitical threats (hormuz tensions, missile attacks, u.s.–iran tension)","a tightly coupled system where maritime security, proxy violence, high-level diplomacy, and great-power conflict interact to shape oil flows and prices",abstractive
+luna,2,64,128,1,2,real,3,oil prices,"talk mechanisms (hormuz talks, talks to reopen, a hormuz deal, a temporary hormuz plan)",abstractive
+luna,2,64,128,1,2,real,2,russia,drone attacks,direct
+luna,2,64,128,1,2,"control, brief wording",2,gulf-backed plans,specific proposals such as voluntary fees and agreements on the strait,abstractive
+luna,2,64,128,1,2,real,4,russia,a host of attacks that feed into iran’s security calculus,unsupported
+luna,2,64,128,2,0,real,4,a concluded united states–iran deal,the strait,direct
+luna,2,64,128,2,0,"control, brief wording",4,"a spectrum of incidents (missile attacks, two tankers, ad hoc vessels)",russia sanctions and russia energy sanctions,unsupported
+luna,2,64,128,2,0,real,4,ukrainian drone attacks,nodes tied to iran,path-supported
+luna,2,64,128,2,0,real,5,"russia’s actions (zaporizhzhia, safari strikes, recent deposit restrictions)",a wider security environment that affects iran’s options and incentives,unsupported
+luna,2,64,128,2,0,"control, brief wording",5,a concluded united states–iran deal,russia sanctions and russia energy sanctions,unsupported
+luna,2,64,128,2,0,"control, brief wording",4,ukrainian drones and ukrainian drone attacks,"political actors (trump, zelenskiy) and institutions (eu, us senate)",abstractive
+luna,2,64,128,2,1,real,3,the houthis,saudi oil,path-supported
+luna,2,64,128,2,1,real,2,european union institutions and the united states senate,russia sanctions and russia energy sanctions,direct
+luna,2,64,128,2,1,"control, brief wording",2,hormuz deal prospects,oil markets and geopolitical risk,abstractive
+luna,2,64,128,2,1,"control, brief wording",4,iran (including via ukrainian drone operations and other military-diplomatic moves),a wider security environment that affects iran’s options and incentives,abstractive
+luna,2,64,128,2,1,"control, brief wording",3,u.a.e.,oil spills,path-supported
+luna,2,64,128,2,1,real,4,ukrainian drone attacks,nodes tied to iran,path-supported
+luna,2,64,128,2,2,"control, brief wording",3,strait dynamics and oil prices directly,european union institutions and the united states senate,path-supported
+luna,2,64,128,2,2,"control, brief wording",3,many regional alignments and even actors influencing iran,"wildberries warehouses, gas storage tankers, suspected attacks, and hybrid threat alarms",path-supported
+luna,2,64,128,2,2,real,3,drone attacks,"logistics, petrochemical targets (sibur), and cross-border tensions (tatarstan, blast incidents)",abstractive
+luna,2,64,128,2,2,real,3,asymmetric capabilities (drones etc.),"a mechanism by which ukraine, russian forces, or regional actors could affect energy infrastructure or signal intentions to iran and gulf states",unsupported
+luna,2,64,128,2,2,real,4,"these incidents (two tankers, oil spills, missile and drone attacks)",perceptions of risk to gulf shipping and the wider oil trade,abstractive
+luna,2,64,128,2,2,"control, brief wording",4,the strait,oil spills,path-supported
+luna,3,8,24,0,0,"control, brief wording",2,the yen,taiwan,path-supported
+luna,3,8,24,0,0,real,2,the yen,the us dollar,direct
+luna,3,8,24,0,1,"control, brief wording",2,ukrainian drone attacks,the european union,path-supported
+luna,3,8,24,0,1,real,2,the yen,the us dollar,direct
+luna,3,8,24,0,2,real,2,the yen,the us dollar,direct
+luna,3,8,24,0,2,"control, brief wording",2,the united states,the kospi,path-supported
+luna,3,8,24,1,0,"control, brief wording",2,ukraine conflict,kyiv and the eu’s posture toward ukraine,abstractive
+luna,3,8,24,1,0,real,2,russia,incidence or nature of drone use,abstractive
+luna,3,8,24,1,0,"control, brief wording",3,donald trump,taiwan,path-supported
+luna,3,8,24,1,0,"control, brief wording",2,drone attacks,russia’s behavior,direct
+luna,3,8,24,1,0,real,3,oil prices,saudi arabia,path-supported
+luna,3,8,24,1,0,real,2,donald trump,russia–ukraine and the gulf/energy clusters,abstractive
+luna,3,8,24,1,1,real,3,oil prices,saudi arabia,path-supported
+luna,3,8,24,1,1,"control, brief wording",2,zelenskyy,kyiv’s drone activities,path-supported
+luna,3,8,24,1,1,real,2,donald trump,russia–ukraine and the gulf/energy clusters,abstractive
+luna,3,8,24,1,1,real,2,ukrainian use of drones,drone attacks,path-supported
+luna,3,8,24,1,1,"control, brief wording",2,russia,political signaling from donald trump,path-supported
+luna,3,8,24,1,1,"control, brief wording",3,oil,taiwan,path-supported
+luna,3,8,24,1,2,real,2,russia,incidence or nature of drone use,abstractive
+luna,3,8,24,1,2,real,2,donald trump,russia–ukraine and the gulf/energy clusters,abstractive
+luna,3,8,24,1,2,"control, brief wording",2,iranian influence,drone attacks,path-supported
+luna,3,8,24,1,2,real,2,ukrainian use of drones,drone attacks,abstractive
+luna,3,8,24,1,2,"control, brief wording",2,iranian influence,incidence or nature of drone use,path-supported
+luna,3,8,24,1,2,"control, brief wording",2,russia,drones,path-supported
+luna,3,8,24,2,1,"control, brief wording",2,oman,donald trump,path-supported
+luna,3,8,24,2,1,real,2,donald trump,u.s. politics and the conflict,abstractive
+luna,3,8,24,2,1,"control, brief wording",2,kospi,china's influence on the united states and japan,abstractive
+luna,3,8,24,2,1,real,2,the yen,us dollar,direct
+luna,3,8,24,2,1,real,2,the eu's influence on ukraine,support or policy levers that shape kyiv's resilience and strategy,abstractive
+luna,3,8,24,2,1,"control, brief wording",2,volodymyr zelenskyy,strait of hormuz dynamics and houthis,unsupported
+luna,3,8,24,2,2,"control, brief wording",2,security in kyiv,u.s. influence over ukraine,path-supported
+luna,3,8,24,2,2,"control, brief wording",2,ukraine,china's influence on the united states and japan,path-supported
+luna,3,8,24,2,2,real,2,the yen,us dollar,direct
+luna,3,8,24,2,2,real,2,the eu's influence on ukraine,support or policy levers that shape kyiv's resilience and strategy,abstractive
+luna,3,8,24,2,2,"control, brief wording",2,the eu's influence on ukraine,the yen,path-supported
+luna,3,8,24,2,2,real,2,donald trump,u.s. politics and the conflict,abstractive
+luna,3,16,48,0,0,real,2,inflation,kevin warsh (warsh),direct
+luna,3,16,48,0,0,"control, brief wording",2,kevin warsh (warsh),oil prices,path-supported
+luna,3,16,48,0,0,"control, brief wording",2,qatarenergy,"a tightly interwoven system in which monetary policy and market expectations are sensitive to inflation signals, asset prices, and geopolitical shocks",abstractive
+luna,3,16,48,0,0,real,2,ukraine,volodymyr zelenskyy (zelenskiy/zelenskyy),direct
+luna,3,16,48,0,0,"control, brief wording",3,"energy and security dynamics focused on the strait of hormuz, the red sea, regional states, and oil price drivers",wall street,path-supported
+luna,3,16,48,0,0,real,3,"oil and oil-price dynamics (iran, strait of hormuz, houthis, two tankers, oil spill)",monetary variables through qatarenergy’s influence on the fed and the united states dollar,abstractive
+luna,3,16,48,0,1,"control, brief wording",3,kevin warsh (warsh),houthis,path-supported
+luna,3,16,48,0,1,"control, brief wording",3,gulf states,"regional economic nodes (e.g., wildberries)",path-supported
+luna,3,16,48,0,1,real,3,inflation and inflation data,changes in policy that alter interest rates,abstractive
+luna,3,16,48,0,1,real,3,gulf states,loci affected by oil spills,path-supported
+luna,3,16,48,0,1,"control, brief wording",2,changes in policy that alter interest rates,drone,abstractive
+luna,3,16,48,0,1,real,2,russia–ukraine conflict and associated drone activity,"regional economic nodes (e.g., wildberries)",abstractive
+luna,3,16,48,0,2,real,3,inflation data,fed decision making,path-supported
+luna,3,16,48,0,2,real,2,ukraine,ukrainian drones,direct
+luna,3,16,48,0,2,"control, brief wording",3,"market participants (investors, wall street)",volodymyr zelenskyy (zelenskiy/zelenskyy),path-supported
+luna,3,16,48,0,2,real,3,gulf states,loci affected by oil spills,path-supported
+luna,3,16,48,0,2,"control, brief wording",3,loci affected by oil spills,"oil and oil-price dynamics (iran, strait of hormuz, houthis, two tankers, oil spill)",abstractive
+luna,3,16,48,0,2,"control, brief wording",2,inflation and inflation data,united states inflation,path-supported
+luna,3,16,48,1,0,real,2,inflation,gold,path-supported
+luna,3,16,48,1,0,real,3,inflation data,fed decisions,path-supported
+luna,3,16,48,1,0,"control, brief wording",3,"political actors (donald trump, kevin warsh, zelenskiy)",u.s. stocks,abstractive
+luna,3,16,48,1,0,"control, brief wording",3,investors,oil-price shifts,unsupported
+luna,3,16,48,1,0,real,3,inflation data,the fed’s interest-rate policy,path-supported
+luna,3,16,48,1,0,"control, brief wording",2,market movements,wall street,path-supported
+luna,3,16,48,1,1,real,3,the strait of hormuz,an oil spill,path-supported
+luna,3,16,48,1,1,"control, brief wording",2,warsh,foreign actors like qatarenergy and poland,path-supported
+luna,3,16,48,1,1,"control, brief wording",4,currency and asset markets,oil,path-supported
+luna,3,16,48,1,1,real,2,inflation,kevin warsh,direct
+luna,3,16,48,1,1,real,4,the red sea,an oil spill,unsupported
+luna,3,16,48,1,1,"control, brief wording",3,investor behavior,the strait of hormuz and red sea subgraph actors and variables,unsupported
+luna,3,16,48,1,2,"control, brief wording",4,markets,the houthis,unsupported
+luna,3,16,48,1,2,"control, brief wording",3,the fed’s policy calculus,broader markets,direct
+luna,3,16,48,1,2,"control, brief wording",4,two tankers,interest-rate outcomes via nontraditional channels,unsupported
+luna,3,16,48,1,2,real,3,markets,oil-price shifts,unsupported
+luna,3,16,48,1,2,real,4,oil-price shifts,inflation dynamics,unsupported
+luna,3,16,48,1,2,real,4,the red sea,an oil spill,path-supported
+luna,3,16,48,2,0,"control, brief wording",2,wall street,poland,path-supported
+luna,3,16,48,2,0,real,2,kevin warsh,wall street,direct
+luna,3,16,48,2,0,"control, brief wording",2,drone attacks,wildberries,path-supported
+luna,3,16,48,2,0,"control, brief wording",4,the houthis,geopolitical shocks (iran/houthis/tankers/oil spills; russia–ukraine drone attacks and sanctions),abstractive
+luna,3,16,48,2,0,real,4,geopolitical shocks (iran/houthis/tankers/oil spills; russia–ukraine drone attacks and sanctions),"oil prices, investor sentiment, inflation data, and specific asset prices",abstractive
+luna,3,16,48,2,0,real,2,kevin warsh,interest rates,direct
+luna,3,16,48,2,1,real,2,markets,inflation data,path-supported
+luna,3,16,48,2,1,"control, brief wording",2,iran,ukraine’s use of drones and attacks on commercial targets,path-supported
+luna,3,16,48,2,1,real,2,ukraine,volodymyr zelenskyy (zelenskiy),direct
+luna,3,16,48,2,1,"control, brief wording",2,investors,united states dollar movements,path-supported
+luna,3,16,48,2,1,real,3,those market and inflation effects,fed decision-making and interest-rate paths,abstractive
+luna,3,16,48,2,1,"control, brief wording",3,japanese yen,"currencies, yields, and asset prices",abstractive
+luna,3,16,48,2,2,"control, brief wording",3,markets through oil prices,gold and the united states dollar,path-supported
+luna,3,16,48,2,2,real,2,kevin warsh,inflation,direct
+luna,3,16,48,2,2,"control, brief wording",2,united states stocks,the united states dollar,path-supported
+luna,3,16,48,2,2,"control, brief wording",2,russia,wildberries,path-supported
+luna,3,16,48,2,2,real,2,ukraine,volodymyr zelenskyy (zelenskiy),direct
+luna,3,16,48,2,2,real,3,investors,the fed’s decision-making,path-supported
+luna,3,32,96,0,0,real,3,ukrainian drone attacks,russian forces,direct
+luna,3,32,96,0,0,"control, brief wording",3,tankers and maritime incidents,russia sanctions,unsupported
+luna,3,32,96,0,0,real,2,maritime incidents or diplomatic shifts affecting transit through the strait,oil price volatility,abstractive
+luna,3,32,96,0,0,"control, brief wording",2,the gulf-energy and maritime axis,volodymyr zelenskyy (zelenskiy),path-supported
+luna,3,32,96,0,0,real,2,iran,oil spills connected to oman,path-supported
+luna,3,32,96,0,0,"control, brief wording",2,missile attacks,volodymyr zelenskyy (zelenskiy),path-supported
+luna,3,32,96,0,1,real,3,saudi arabia,oil production,unsupported
+luna,3,32,96,0,1,"control, brief wording",3,the united states–iran deal,the us dollar,path-supported
+luna,3,32,96,0,1,"control, brief wording",2,multiple maritime incidents,a united states–iran deal,unsupported
+luna,3,32,96,0,1,"control, brief wording",3,volodymyr zelenskyy,beijing,path-supported
+luna,3,32,96,0,1,real,3,volodymyr zelenskyy,rubio,path-supported
+luna,3,32,96,0,1,real,2,the united states treasury and yen intervention,market intervention dynamics,abstractive
+luna,3,32,96,0,2,real,4,tankers,the red sea,path-supported
+luna,3,32,96,0,2,real,3,saudi arabia,oil production,unsupported
+luna,3,32,96,0,2,"control, brief wording",3,"three interconnected thematic clusters: the strait of hormuz and global energy flows, the russia–ukraine war and its military-diplomatic reverberations, and great-power competition involving the united states and china",asia stocks,abstractive
+luna,3,32,96,0,2,"control, brief wording",4,turkey,"proxy and asymmetric tools (houthis, missile and drone attacks, tanker incidents and oil spills)",unsupported
+luna,3,32,96,0,2,"control, brief wording",3,hormuz calls,saudi oil tankers,path-supported
+luna,3,32,96,0,2,real,3,volodymyr zelenskyy (zelenskiy),serbia,direct
+luna,3,32,96,1,0,real,5,russia–ukraine war,these dynamics through sanctions regimes,abstractive
+luna,3,32,96,1,0,real,2,china,asian equity outflows,unsupported
+luna,3,32,96,1,0,"control, brief wording",5,the united states–iran deal,sanctions and the ukraine war,unsupported
+luna,3,32,96,1,0,"control, brief wording",2,ukraine,trump,direct
+luna,3,32,96,1,0,"control, brief wording",2,the strait of hormuz,u.s.–iran tensions,path-supported
+luna,3,32,96,1,0,real,2,a gulf-backed plan,the strait,direct
+luna,3,32,96,1,1,real,2,iran,russia,direct
+luna,3,32,96,1,1,real,3,saudi arabia,saudi oil tankers,unsupported
+luna,3,32,96,1,1,"control, brief wording",3,ai,war-related drone and missile dynamics,unsupported
+luna,3,32,96,1,1,"control, brief wording",2,hormuz deal,agreement on strait,path-supported
+luna,3,32,96,1,1,"control, brief wording",2,hormuz calls,oil prices via the strait of hormuz and red sea channels,abstractive
+luna,3,32,96,1,1,real,2,asian stocks,july flows,path-supported
+luna,3,32,96,1,2,"control, brief wording",4,qatarenergy,the russia–ukraine domain,path-supported
+luna,3,32,96,1,2,real,2,a gulf-backed plan,the strait,direct
+luna,3,32,96,1,2,"control, brief wording",2,the u.s.–iran deal,u.s.–iran tensions,path-supported
+luna,3,32,96,1,2,real,2,china,asian equity outflows,path-supported
+luna,3,32,96,1,2,"control, brief wording",2,a hormuz calls process,the strait,path-supported
+luna,3,32,96,1,2,real,4,broader tensions,drone attack,unsupported
+luna,3,32,96,2,0,real,2,united states stocks,a channel with reuters and bessent that ties market sentiment and reporting to geopolitical deal prospects,abstractive
+luna,3,32,96,2,0,"control, brief wording",2,"china and its policy vectors (ai, taiwan)","a common node connecting gulf dynamics, ukraine, and asia",path-supported
+luna,3,32,96,2,0,"control, brief wording",3,sanctions and the us political stance,shocks in one domain (maritime incidents or drone attacks),unsupported
+luna,3,32,96,2,0,real,3,shocks in one domain (maritime incidents or drone attacks),"prices, sanctions, political pressure and financial markets",unsupported
+luna,3,32,96,2,0,"control, brief wording",3,missile attacks,russia,path-supported
+luna,3,32,96,2,0,real,3,drone attacks,"reporting nodes (reuters, millions of burnt)",path-supported
+luna,3,32,96,2,1,real,3,zelenskyy,sanctions and the us political stance,unsupported
+luna,3,32,96,2,1,real,2,united states stocks,a channel with reuters and bessent that ties market sentiment and reporting to geopolitical deal prospects,abstractive
+luna,3,32,96,2,1,real,2,ukraine,"related arenas (wildberries, wildberries warehouse)",abstractive
+luna,3,32,96,2,1,"control, brief wording",2,volodymyr zelenskyy / ukraine,belarus,path-supported
+luna,3,32,96,2,1,"control, brief wording",2,the red sea and strait of hormuz dynamics,trump,path-supported
+luna,3,32,96,2,1,"control, brief wording",3,adnoc vessel actions,iran and saudi oil supply decisions,abstractive
+luna,3,32,96,2,2,"control, brief wording",2,hormuz deal,oil spills,path-supported
+luna,3,32,96,2,2,"control, brief wording",2,"non-state and incident nodes (two tankers, oil spill, tanker attacks, missile attack)",ukraine,path-supported
+luna,3,32,96,2,2,real,2,united states stocks,a channel with reuters and bessent that ties market sentiment and reporting to geopolitical deal prospects,abstractive
+luna,3,32,96,2,2,real,3,trump,"gulf tensions, missile attacks, oil prices and ukraine",abstractive
+luna,3,32,96,2,2,real,2,us–iran tension,donald trump,path-supported
+luna,3,32,96,2,2,"control, brief wording",3,missile attacks,ukrainian drone attacks,path-supported
+luna,3,64,192,0,0,"control, brief wording",3,hormuz deal,voluntary fees,path-supported
+luna,3,64,192,0,0,"control, brief wording",3,united states,saudi oil tankers,path-supported
+luna,3,64,192,0,0,"control, brief wording",4,united states–iran deal,china's exposure to strait closure risks and oil-trade disruptions,unsupported
+luna,3,64,192,0,0,real,3,united states presence and policy choices,pressure point on iranian responses,unsupported
+luna,3,64,192,0,0,real,3,russia–ukraine war,iran’s calculations,unsupported
+luna,3,64,192,0,0,real,4,financial-market actor,goldman sachs,abstractive
+luna,3,64,192,0,1,"control, brief wording",4,saudi-led multinational maritime,yen,unsupported
+luna,3,64,192,0,1,real,3,russia–ukraine war,iran’s calculations,unsupported
+luna,3,64,192,0,1,"control, brief wording",2,china,yen,path-supported
+luna,3,64,192,0,1,real,2,strait of hormuz,bessent,direct
+luna,3,64,192,0,1,real,4,china's exposure to strait closure risks and oil-trade disruptions,great-power rivalry to gulf stability,abstractive
+luna,3,64,192,0,1,"control, brief wording",3,yen,china's exposure to strait closure risks and oil-trade disruptions,path-supported
+luna,3,64,192,0,2,"control, brief wording",2,lng tanker,great-power rivalry to gulf stability,unsupported
+luna,3,64,192,0,2,real,3,russia–ukraine war,iran’s calculations,abstractive
+luna,3,64,192,0,2,real,2,yen,financial-market actor,unsupported
+luna,3,64,192,0,2,real,2,strait of hormuz,bessent,direct
+luna,3,64,192,0,2,"control, brief wording",2,iran's foreign minister,talks,path-supported
+luna,3,64,192,0,2,"control, brief wording",3,two tankers,iran’s calculations,abstractive
+luna,3,64,192,1,0,"control, brief wording",4,saudi oil and the red sea,iran’s negotiating posture and regional calculations,unsupported
+luna,3,64,192,1,0,real,4,iran’s foreign minister,the strait itself,direct
+luna,3,64,192,1,0,"control, brief wording",3,the hormuz-energy domain,missiles and drone attacks,path-supported
+luna,3,64,192,1,0,real,5,ukraine and its leadership (volodymyr zelenskiy),"us policy actors (donald trump, the united states)",abstractive
+luna,3,64,192,1,0,real,3,russia’s war in ukraine,iran’s calculations,abstractive
+luna,3,64,192,1,0,"control, brief wording",5,incentives for both deterrence and negotiation,"european union and united states responses (sanctions, energy policy)",abstractive
+luna,3,64,192,1,1,real,2,iran’s leverage over shipping and oil flows,its ability to threaten closure of the strait,abstractive
+luna,3,64,192,1,1,real,4,the united states–iran deal and us-iran talks,intermediaries such as bessent and vessels incidents,abstractive
+luna,3,64,192,1,1,"control, brief wording",2,oil,iran’s foreign minister,path-supported
+luna,3,64,192,1,1,"control, brief wording",4,energy-sector sanctions and restrictions,oil trade and the state of the iranian hormuz strait,unsupported
+luna,3,64,192,1,1,"control, brief wording",4,the strait,higher oil prices,direct
+luna,3,64,192,1,1,real,4,successful talks or deals,hormuz tensions and reduce oil price volatility,abstractive
+luna,3,64,192,1,2,real,5,houthi attacks in the red sea and on tankers,naval responses,abstractive
+luna,3,64,192,1,2,"control, brief wording",3,saudi oil and the red sea,the agreement on the strait,path-supported
+luna,3,64,192,1,2,"control, brief wording",2,iran,russia,path-supported
+luna,3,64,192,1,2,real,2,iranian demands,the united states–iran deal and us-iran talks,path-supported
+luna,3,64,192,1,2,"control, brief wording",5,the cost of shipping,energy-sector sanctions and restrictions,unsupported
+luna,3,64,192,1,2,real,3,russia’s war in ukraine,iran’s calculations,abstractive
+luna,3,64,192,2,0,real,3,"global geopolitical contests (russia–ukraine, us–china)",the outcomes at sea,unsupported
+luna,3,64,192,2,0,"control, brief wording",3,iran and wider region policy decisions,harden or soften negotiating positions,unsupported
+luna,3,64,192,2,0,"control, brief wording",4,china through economic analysis,disruptions in the strait or red sea have outsized economic effects,abstractive
+luna,3,64,192,2,0,real,4,us–china rivalry and global market linkages,disruptions in the strait or red sea have outsized economic effects,abstractive
+luna,3,64,192,2,0,"control, brief wording",3,oil prices,iran's posture,path-supported
+luna,3,64,192,2,0,real,3,missile and drone attacks,oil markets directly,abstractive
+luna,3,64,192,2,1,real,4,bessent and financial-market signals (united states stocks),policy tracks by influencing expectations about us–iran deals and strait risks,abstractive
+luna,3,64,192,2,1,real,3,the strait,oil demand forecasts,path-supported
+luna,3,64,192,2,1,real,5,goldman sachs and other market actors,china through economic analysis,direct
+luna,3,64,192,2,1,"control, brief wording",4,hormuz calls,shadow lng fleet behavior and broader energy flows,unsupported
+luna,3,64,192,2,1,"control, brief wording",3,oil spill responses,iran’s calculations,path-supported
+luna,3,64,192,2,1,"control, brief wording",5,interruptions or threats in the strait,oman and pakistan,path-supported
+luna,3,64,192,2,2,real,3,deal outcomes,strait dynamics and oil-price expectations,abstractive
+luna,3,64,192,2,2,"control, brief wording",2,"attacks or incidents in the red sea (two tankers, saudi oil tanker, saudi oil tankers)",lower tensions and reduce upward pressure on prices,unsupported
+luna,3,64,192,2,2,"control, brief wording",3,the russia–ukraine war,iran’s calculations,direct
+luna,3,64,192,2,2,real,3,iran,"multiple negotiation tracks (hormuz calls, hormuz deal, talks to reopen, agreement on strait)",abstractive
+luna,3,64,192,2,2,real,2,the united states,the strait,direct
+luna,3,64,192,2,2,"control, brief wording",3,oil,deal outcomes,abstractive
+luna,4,8,32,0,0,"control, brief wording",3,oman,japanese yen,path-supported
+luna,4,8,32,0,0,real,3,energy security shocks in the strait of hormuz and oil-price movements,markets and inflation expectations,abstractive
+luna,4,8,32,0,0,real,2,russia–ukraine war and drone attacks,european union and u.s. actions toward ukraine,abstractive
+luna,4,8,32,0,0,"control, brief wording",2,iran,the yen,path-supported
+luna,4,8,32,0,0,real,3,elevated oil prices,market sentiment and inflation,abstractive
+luna,4,8,32,0,0,"control, brief wording",3,oman,japanese yen,path-supported
+luna,4,8,32,0,1,"control, brief wording",3,the houthis,the dollar and the yen,path-supported
+luna,4,8,32,0,1,real,2,russia–ukraine war and drone attacks,european union and u.s. actions toward ukraine,abstractive
+luna,4,8,32,0,1,real,3,elevated oil prices,market sentiment and inflation,path-supported
+luna,4,8,32,0,1,real,3,energy security shocks in the strait of hormuz and oil-price movements,markets and inflation expectations,abstractive
+luna,4,8,32,0,1,"control, brief wording",3,china,investors,path-supported
+luna,4,8,32,0,1,"control, brief wording",2,the strait of hormuz,saudi arabia,path-supported
+luna,4,8,32,0,2,"control, brief wording",3,japan,elevated oil prices,path-supported
+luna,4,8,32,0,2,"control, brief wording",3,the european union,the federal reserve via the inflation→fed edge,unsupported
+luna,4,8,32,0,2,real,3,energy security shocks in the strait of hormuz and oil-price movements,markets and inflation expectations,abstractive
+luna,4,8,32,0,2,"control, brief wording",2,the u.s.,inflation expectations and central bank reactions,abstractive
+luna,4,8,32,0,2,real,3,elevated oil prices,market sentiment and inflation,abstractive
+luna,4,8,32,0,2,real,2,russia–ukraine war and drone attacks,european union and u.s. actions toward ukraine,abstractive
+luna,4,8,32,1,0,"control, brief wording",3,"china, japan, south korea, and taiwan",kospi,path-supported
+luna,4,8,32,1,0,"control, brief wording",3,japan,oil price volatility linked to strait of hormuz developments or russia–ukraine escalation,abstractive
+luna,4,8,32,1,0,real,3,saudi arabia,oil supplies,direct
+luna,4,8,32,1,0,real,2,macroeconomic and market actors,gold,abstractive
+luna,4,8,32,1,0,"control, brief wording",2,iran,the eu,path-supported
+luna,4,8,32,1,0,real,3,oil price volatility linked to strait of hormuz developments or russia–ukraine escalation,inflationary pressure,path-supported
+luna,4,8,32,1,1,"control, brief wording",2,the japanese yen,warsh,path-supported
+luna,4,8,32,1,1,real,2,macroeconomic and market actors,interest rates,abstractive
+luna,4,8,32,1,1,"control, brief wording",3,russia,oil supplies,path-supported
+luna,4,8,32,1,1,real,3,oil price volatility linked to strait of hormuz developments or russia–ukraine escalation,inflationary pressure,abstractive
+luna,4,8,32,1,1,"control, brief wording",2,south korea,japanese yen,path-supported
+luna,4,8,32,1,1,real,2,macroeconomic and market actors,markets,abstractive
+luna,4,8,32,1,2,real,2,macroeconomic and market actors,markets,abstractive
+luna,4,8,32,1,2,"control, brief wording",2,russia–ukraine war,energy markets,unsupported
+luna,4,8,32,1,2,real,2,macroeconomic and market actors,the us dollar,abstractive
+luna,4,8,32,1,2,"control, brief wording",3,zelenskyy,inflationary pressure,path-supported
+luna,4,8,32,1,2,"control, brief wording",2,kospi,inflationary pressures,path-supported
+luna,4,8,32,1,2,real,3,oil price changes,inflationary pressures,path-supported
+luna,4,8,32,2,0,real,3,the fed’s decisions on interest rates,the value of the us dollar,path-supported
+luna,4,8,32,2,0,"control, brief wording",2,the united states,the kospi,path-supported
+luna,4,8,32,2,0,"control, brief wording",3,oil,the european union,path-supported
+luna,4,8,32,2,0,real,2,"us actions toward taiwan and regional partners, and china’s influence over the us and japan",investor positioning in the yen and dollar,abstractive
+luna,4,8,32,2,0,"control, brief wording",3,regional market indices like the kospi,"us actions toward taiwan and regional partners, and china’s influence over the us and japan",abstractive
+luna,4,8,32,2,0,real,3,rising oil prices and geopolitical shocks,markets and investors,abstractive
+luna,4,8,32,2,1,"control, brief wording",2,ukraine,investor positioning in the yen and dollar,path-supported
+luna,4,8,32,2,1,real,2,markets,the fed’s decisions on interest rates,abstractive
+luna,4,8,32,2,1,real,2,"us actions toward taiwan and regional partners, and china’s influence over the us and japan",investor positioning in the yen and dollar,abstractive
+luna,4,8,32,2,1,"control, brief wording",3,taiwan,gold and inflation,unsupported
+luna,4,8,32,2,1,"control, brief wording",2,iran,japan,path-supported
+luna,4,8,32,2,1,real,3,the fed’s decisions on interest rates,the value of the us dollar,path-supported
+luna,4,8,32,2,2,real,2,markets,the fed’s decisions on interest rates,abstractive
+luna,4,8,32,2,2,"control, brief wording",3,the european union,japanese yen behavior,unsupported
+luna,4,8,32,2,2,real,3,the fed’s decisions on interest rates,the value of the us dollar,path-supported
+luna,4,8,32,2,2,"control, brief wording",2,"geopolitical actions or rhetoric by iran, the united states and regional actors (saudi arabia, houthis, oman)","us actions toward taiwan and regional partners, and china’s influence over the us and japan",abstractive
+luna,4,8,32,2,2,"control, brief wording",3,taiwan,us dollar,path-supported
+luna,4,8,32,2,2,real,3,rising oil prices and geopolitical shocks,markets and investors,abstractive
+luna,4,16,64,0,0,real,3,donald trump,saudi arabia,path-supported
+luna,4,16,64,0,0,real,2,drone attacks,wildberries,path-supported
+luna,4,16,64,0,0,"control, brief wording",2,the united states,russia,path-supported
+luna,4,16,64,0,0,real,3,japan,regional inflation,path-supported
+luna,4,16,64,0,0,"control, brief wording",3,united states stocks,united states,path-supported
+luna,4,16,64,0,0,"control, brief wording",3,federal reserve,the houthis,unsupported
+luna,4,16,64,0,1,"control, brief wording",2,yen levels,oil prices,path-supported
+luna,4,16,64,0,1,real,2,united states treasury,bank of japan,path-supported
+luna,4,16,64,0,1,real,3,south korea,regional inflation,direct
+luna,4,16,64,0,1,"control, brief wording",2,beijing,investor sentiment,path-supported
+luna,4,16,64,0,1,real,2,federal reserve,monetary policy,abstractive
+luna,4,16,64,0,1,"control, brief wording",3,the hormuz deal,russia,path-supported
+luna,4,16,64,0,2,"control, brief wording",2,united states stocks,drone,path-supported
+luna,4,16,64,0,2,real,2,united states treasury,bank of japan,path-supported
+luna,4,16,64,0,2,real,2,warsh,donald trump,path-supported
+luna,4,16,64,0,2,"control, brief wording",2,inflation,united states dollar,path-supported
+luna,4,16,64,0,2,"control, brief wording",2,yen,oil prices,path-supported
+luna,4,16,64,0,2,real,2,yen,china,path-supported
+luna,4,16,64,1,0,real,2,kevin warsh (warsh) and kevin warsh,"interest rates, inflation, wall street, and the federal reserve",abstractive
+luna,4,16,64,1,0,"control, brief wording",2,"the strait of hormuz, oil, oil prices, two tankers, oman, gulf states, and united states",taiwan,path-supported
+luna,4,16,64,1,0,real,2,the federal reserve,gold and gold-sensitive inflation,abstractive
+luna,4,16,64,1,0,"control, brief wording",2,"china, taiwan, south korea, japan, and hong kong","energy shocks originating in the gulf (iran, houthis, two tankers, strait of hormuz)",unsupported
+luna,4,16,64,1,0,real,2,inflation data,gold and the federal reserve,path-supported
+luna,4,16,64,1,0,"control, brief wording",2,energy security,ukraine and donald trump and russia,unsupported
+luna,4,16,64,1,1,"control, brief wording",2,gold,"vladimir putin, beijing, and north korea",path-supported
+luna,4,16,64,1,1,"control, brief wording",2,"vladimir putin, beijing, and north korea",inflation and markets,path-supported
+luna,4,16,64,1,1,real,2,the federal reserve,gold and gold-sensitive inflation,abstractive
+luna,4,16,64,1,1,real,3,oil prices,inflation through markets,unsupported
+luna,4,16,64,1,1,real,2,"disruptions or political decisions in the gulf (actions by iran, houthis, gulf states, and policy choices by the united states or donald trump)",oil and oil prices through strait-of-hormuz dynamics,abstractive
+luna,4,16,64,1,1,"control, brief wording",3,south korea,russia,path-supported
+luna,4,16,64,1,2,"control, brief wording",3,investors and wall street,the russia–ukraine war,unsupported
+luna,4,16,64,1,2,"control, brief wording",2,"feedback loops that influence inflation, interest rates, exchange rates, and security dynamics","inflation and into actors (for example, houthis)",abstractive
+luna,4,16,64,1,2,real,2,inflation data,gold and the federal reserve,path-supported
+luna,4,16,64,1,2,real,3,oil prices,"inflation and into actors (for example, houthis)",abstractive
+luna,4,16,64,1,2,"control, brief wording",3,beijing,the federal reserve’s interest-rate decisions,path-supported
+luna,4,16,64,1,2,real,3,drone attacks,the federal reserve directly (drone influences federal reserve),direct
+luna,4,16,64,2,0,real,3,russia–ukraine kinetic and drone escalations,sanctions and regional risk,abstractive
+luna,4,16,64,2,0,real,2,drones,drone attack,path-supported
+luna,4,16,64,2,0,"control, brief wording",3,gold,oil-price shocks,path-supported
+luna,4,16,64,2,0,real,3,inflation data,the fed’s reactions,path-supported
+luna,4,16,64,2,0,"control, brief wording",2,ukraine,china's influence on japan,unsupported
+luna,4,16,64,2,0,"control, brief wording",3,the federal reserve,drone attack,unsupported
+luna,4,16,64,2,1,real,2,"interactions among china, japan, taiwan, and the united states",yen intervention considerations,abstractive
+luna,4,16,64,2,1,"control, brief wording",3,the yen,drone attack,path-supported
+luna,4,16,64,2,1,real,2,inflation,kevin warsh,path-supported
+luna,4,16,64,2,1,"control, brief wording",2,the federal reserve,the us dollar,direct
+luna,4,16,64,2,1,"control, brief wording",2,japan,yen–dollar relations,path-supported
+luna,4,16,64,2,1,real,3,"interactions among china, japan, taiwan, and the united states",yen–dollar relations,abstractive
+luna,4,16,64,2,2,"control, brief wording",3,federal reserve influence,yen intervention considerations,path-supported
+luna,4,16,64,2,2,real,2,the fed,oil-price shocks,path-supported
+luna,4,16,64,2,2,"control, brief wording",4,south korea (kospi),market pressures to fed policy,abstractive
+luna,4,16,64,2,2,"control, brief wording",2,kevin warsh,the strait of hormuz dynamic,path-supported
+luna,4,16,64,2,2,real,3,an oil spill,the strait of hormuz dynamic,path-supported
+luna,4,16,64,2,2,real,4,the federal reserve,xi jinping,unsupported
+luna,4,32,128,0,0,"control, brief wording",3,china,the risk premium on oil,unsupported
+luna,4,32,128,0,0,"control, brief wording",6,"us institutions (united states, us senate) and eu actions",asian equity outflows and investors’ reactions,abstractive
+luna,4,32,128,0,0,real,6,clusters,"maritime and energy nodes (oil, lng tankers, strait of hormuz, red sea, tankers, oil spill)",abstractive
+luna,4,32,128,0,0,real,3,inflation and market signals,spikes in oil prices from middle east incidents or by risk premiums driven by war in europe,unsupported
+luna,4,32,128,0,0,"control, brief wording",3,a gulf state influencer,"us influence on taiwan and china, and china’s influence on the region",path-supported
+luna,4,32,128,0,0,real,3,ukrainian drone operations,russian targets,direct
+luna,4,32,128,0,1,"control, brief wording",2,oman and saudi-led hormuz calls and gulf-backed plans,energy security and the russia-ukraine conflict,unsupported
+luna,4,32,128,0,1,"control, brief wording",3,the strait of hormuz directly,japan and coordinated or affected by the us treasury and washington,path-supported
+luna,4,32,128,0,1,real,3,us actions and political figures (notably donald trump),tensions and deal dynamics,abstractive
+luna,4,32,128,0,1,real,6,ukrainian drone activities,russian assets,direct
+luna,4,32,128,0,1,real,2,oman and saudi-led hormuz calls and gulf-backed plans,iran’s positions and hormuz deals,abstractive
+luna,4,32,128,0,1,"control, brief wording",6,"maritime and energy nodes (oil, lng tankers, strait of hormuz, red sea, tankers, oil spill)",russian targets,unsupported
+luna,4,32,128,0,2,real,2,"houthis’ attacks on saudi oil tankers and red sea incidents (two tankers, oil spill, saudi oil tankers)",oil prices and maritime security,abstractive
+luna,4,32,128,0,2,real,2,"european union and united states institutions (us senate, italy-led eu force)",sanctions and support,abstractive
+luna,4,32,128,0,2,"control, brief wording",4,oil prices,diplomatic tensions and risk premia across east asia,unsupported
+luna,4,32,128,0,2,"control, brief wording",2,warsh and other influencers,fed policy and us treasury yields,abstractive
+luna,4,32,128,0,2,"control, brief wording",2,saudi arabia,"iran’s capacity to influence the strait of hormuz and its involvement in missile attacks, tanker incidents, and relations with the houthis",abstractive
+luna,4,32,128,0,2,real,4,beijing’s influence on ai and broader economic behavior,investor expectations and regional equity flows,unsupported
+luna,4,32,128,1,0,"control, brief wording",2,the adnoc vessel,oil and oil prices,path-supported
+luna,4,32,128,1,0,"control, brief wording",2,japan,currencies and capital flows,abstractive
+luna,4,32,128,1,0,"control, brief wording",2,the federal reserve's calculations,oil and oil prices,unsupported
+luna,4,32,128,1,0,real,2,the us dollar,currency intervention (yen intervention),direct
+luna,4,32,128,1,0,real,2,"investors, gold, and us stocks",the fed’s assessment of inflation and market stability,abstractive
+luna,4,32,128,1,0,real,2,missile attacks,the united states,path-supported
+luna,4,32,128,1,1,"control, brief wording",4,the united states treasury,treasury yields,path-supported
+luna,4,32,128,1,1,"control, brief wording",4,gulf states,sanctions and military escalation risks,unsupported
+luna,4,32,128,1,1,real,4,russia–ukraine war,ukraine,direct
+luna,4,32,128,1,1,real,4,oil price movements emanating from strait of hormuz disruptions,"inflation data, investor sentiment, treasury yields, and fed considerations",abstractive
+luna,4,32,128,1,1,real,5,middle east / energy,saudi arabia,unsupported
+luna,4,32,128,1,1,"control, brief wording",5,ukrainian actions,houthi actions in the red sea and attacks on saudi oil tankers or other tankers,unsupported
+luna,4,32,128,1,2,real,3,oil prices,"inflation, bond markets, and central bank policy",abstractive
+luna,4,32,128,1,2,"control, brief wording",5,sanctions and the war,bond market dynamics and treasury yields,unsupported
+luna,4,32,128,1,2,real,2,the united states,"""hormuz deals""",path-supported
+luna,4,32,128,1,2,"control, brief wording",3,the us dollar,inflation and bond yields,path-supported
+luna,4,32,128,1,2,"control, brief wording",2,japan,taiwan’s centrality,unsupported
+luna,4,32,128,1,2,real,5,middle east / energy,shipping/tanker incidents,abstractive
+luna,4,32,128,2,0,real,3,the strait of hormuz,tankers,path-supported
+luna,4,32,128,2,0,real,2,joint defense or hormuz deal dynamics,turkey,direct
+luna,4,32,128,2,0,"control, brief wording",3,investors and markets,a tightly coupled system where iran-driven maritime risk and proxy attacks raise oil-price and shipping security concerns in the strait of hormuz and red sea,abstractive
+luna,4,32,128,2,0,"control, brief wording",2,the broader strait of hormuz narrative,south korea,path-supported
+luna,4,32,128,2,0,"control, brief wording",3,red sea incidents and hormuz dynamics,commentators like bessent and warsh,abstractive
+luna,4,32,128,2,0,real,3,ukrainian drone attacks,russian targeting and escalation,abstractive
+luna,4,32,128,2,1,real,2,belarus,a regional influencer in support or alignment with russia/ukraine dynamics,path-supported
+luna,4,32,128,2,1,real,2,"currency nodes (us dollar, japanese yen, south korean won, singapore dollar)",currency interventions,unsupported
+luna,4,32,128,2,1,real,5,market moves and political actors,geopolitical posture and deal-making,abstractive
+luna,4,32,128,2,1,"control, brief wording",5,the red sea,markets and reserve meetings,path-supported
+luna,4,32,128,2,1,"control, brief wording",2,tankers,bond markets,path-supported
+luna,4,32,128,2,1,"control, brief wording",2,market movements,"global investors and central banks translate geopolitical shocks into inflation, bond yields, and policy decisions",abstractive
+luna,4,32,128,2,2,real,2,china’s posture,regional equity flows,abstractive
+luna,4,32,128,2,2,"control, brief wording",3,iran,poland,unsupported
+luna,4,32,128,2,2,"control, brief wording",3,red sea incidents and hormuz dynamics,investors and markets,path-supported
+luna,4,32,128,2,2,"control, brief wording",2,the united states–iran deal,japanese-yen dynamics,path-supported
+luna,4,32,128,2,2,real,3,the united states,sanctions on russia,path-supported
+luna,4,32,128,2,2,real,3,regional equity flows,asian stocks and timing (july),abstractive
+luna,4,64,256,0,0,real,3,the united states,the strait,direct
+luna,4,64,256,0,0,"control, brief wording",2,oil-price volatility,the u.s. treasury and markets,path-supported
+luna,4,64,256,0,0,real,3,the strait,oil demand forecasts,unsupported
+luna,4,64,256,0,0,"control, brief wording",3,the strait,oil flows and prices,abstractive
+luna,4,64,256,0,0,real,2,the u.s. treasury and markets,intervention decisions,path-supported
+luna,4,64,256,0,0,"control, brief wording",3,the risk environment that central banks and markets monitor,"fed officials to reassess policy (rate hikes, meetings, dissent)",abstractive
+luna,4,64,256,0,1,real,3,yen moves and intervention,wider u.s. monetary interactions,abstractive
+luna,4,64,256,0,1,"control, brief wording",3,the status of the strait,oil flows and prices,path-supported
+luna,4,64,256,0,1,"control, brief wording",2,the u.s. dollar and yen,"fed officials to reassess policy (rate hikes, meetings, dissent)",path-supported
+luna,4,64,256,0,1,real,2,the houthis in yemen,saudi oil tankers,direct
+luna,4,64,256,0,1,"control, brief wording",3,"references to ""hormuz"" deals, talks and tensions","investor behaviour, inflation expectations and central-bank decision-making—particularly the u.s. federal reserve",abstractive
+luna,4,64,256,0,1,real,3,two-tanker incidents and adnoc vessel incidents,missiles and the strait,path-supported
+luna,4,64,256,0,2,real,4,oil-price moves driven by hormuz tensions,the fed’s inflation calculus,path-supported
+luna,4,64,256,0,2,"control, brief wording",4,the red sea and gulf of aden dynamics back into the hormuz problem,donald trump,path-supported
+luna,4,64,256,0,2,real,3,tehran to oil markets and to a range of state and non-state actors,"references to ""hormuz"" deals, talks and tensions",abstractive
+luna,4,64,256,0,2,"control, brief wording",3,houthi operations,oman,path-supported
+luna,4,64,256,0,2,real,2,currency dynamics—most prominently the japanese yen,"intervention talk, the u.s.–japan yen team-up, investors’ pressure on currency intervention and u.s. treasury influence",abstractive
+luna,4,64,256,0,2,"control, brief wording",2,"the federal reserve and its internal actors (kevin warsh, lisa cook, fed dissenters, fed rate hike dynamics)",reduce strait-related risk and ease oil-price pressure,unsupported
+luna,4,64,256,1,0,"control, brief wording",3,treasury yields,united states dollar,unsupported
+luna,4,64,256,1,0,real,2,oil,two tankers,path-supported
+luna,4,64,256,1,0,"control, brief wording",2,no hormuz deal,strait of hormuz dynamics and localized strikes,abstractive
+luna,4,64,256,1,0,"control, brief wording",3,houthis,drones,unsupported
+luna,4,64,256,1,0,real,3,monetary and currency-policy tools,investor behavior,abstractive
+luna,4,64,256,1,0,real,3,oil prices,perceptions of shutdown risk in the strait,abstractive
+luna,4,64,256,1,1,"control, brief wording",2,investor risk appetite,bond markets,path-supported
+luna,4,64,256,1,1,real,2,iran's foreign minister,terms of any agreement,unsupported
+luna,4,64,256,1,1,real,3,saudi oil tanker,gulf of aden,direct
+luna,4,64,256,1,1,"control, brief wording",3,investors,deal-making,unsupported
+luna,4,64,256,1,1,"control, brief wording",2,donald trump,changes in market expectations,unsupported
+luna,4,64,256,1,1,real,2,oman,mediator,abstractive
+luna,4,64,256,1,2,real,3,saudi oil tanker,gulf of aden,direct
+luna,4,64,256,1,2,"control, brief wording",3,closure of strait,security sanctions and central-bank politics,unsupported
+luna,4,64,256,1,2,real,7,adnoc vessel,military/drone risks intersect with energy flows,abstractive
+luna,4,64,256,1,2,"control, brief wording",3,terms of any agreement,political leaders,unsupported
+luna,4,64,256,1,2,real,3,strait of hormuz,oil spill,path-supported
+luna,4,64,256,1,2,"control, brief wording",7,hormuz deal,military/drone risks intersect with energy flows,abstractive
+luna,4,64,256,2,0,real,3,higher oil,inflation and central bank considerations elsewhere,path-supported
+luna,4,64,256,2,0,"control, brief wording",2,the strait of hormuz and regional maritime security,global market moves,path-supported
+luna,4,64,256,2,0,real,2,non-state actors like the houthis,elevated oil prices,direct
+luna,4,64,256,2,0,"control, brief wording",3,the contours and viability of a hormuz deal,stabilize the yen,unsupported
+luna,4,64,256,2,0,real,6,public framing of no-hormuz-deal scenarios or hormuz talks,oil demand forecasts and therefore markets,abstractive
+luna,4,64,256,2,0,"control, brief wording",6,non-state actors like the houthis,"currency, monetary policy and markets",path-supported
+luna,4,64,256,2,1,real,2,"instruments such as voluntary fees proposed by gulf-backed plans, or temporary plans for hormuz",alter shipping economics,unsupported
+luna,4,64,256,2,1,real,3,bond markets and treasury yields,central bank decisions,abstractive
+luna,4,64,256,2,1,"control, brief wording",2,"russia and ukraine and their supporters (european union, united states, kyiv leadership)",higher oil,unsupported
+luna,4,64,256,2,1,real,2,"the federal reserve, bank of japan and other central banks","inflation data, treasury yields and market signals",abstractive
+luna,4,64,256,2,1,"control, brief wording",2,the strait of hormuz,us and chinese responses,path-supported
+luna,4,64,256,2,1,"control, brief wording",3,elevated oil prices,"inflation data, us jobs data, and geopolitical shocks",unsupported
+luna,4,64,256,2,2,"control, brief wording",3,a central node influencing oil production and broader gulf initiatives,interventions by japan and coordinated us-japan actions,unsupported
+luna,4,64,256,2,2,real,3,the russia-ukraine war,persistent upward pressure on energy market uncertainty and on global geopolitics,unsupported
+luna,4,64,256,2,2,real,2,taiwan,us and chinese responses,abstractive
+luna,4,64,256,2,2,"control, brief wording",2,global trade flows and investor behavior,political actors such as trump,unsupported
+luna,4,64,256,2,2,real,5,"war-driven uncertainty, oil price shocks and hormuz tensions","inflation and safe-haven flows into the us dollar, gold and treasury yields",abstractive
+luna,4,64,256,2,2,"control, brief wording",5,iran's actions,oil demand forecasts and therefore markets,unsupported
