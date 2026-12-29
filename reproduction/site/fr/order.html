@@ -1,4 +1,4 @@
-<p>Un thème survit-il mieux parce qu'il vient en premier ? Nous avons fait tourner les quatre thèmes pour que chacun occupe chaque place aussi souvent, et fixé le <a href="https://github.com/th-e-o/structure-to-abstraction/blob/main/exploration/PROTOCOL_order.md">protocole</a> (en anglais) avant tout appel au modèle. Le test utilise la consigne de l'article, le modèle actuel et 36 notes.</p>
+<p>Un thème survit-il mieux parce qu'il vient en premier ? Nous avons fait tourner les quatre thèmes pour que chacun occupe chaque place aussi souvent, et fixé le <a href="https://github.com/th-e-o/structure-to-abstraction/blob/main/exploration/PROTOCOL_order.md">protocole</a> (en anglais) avant tout appel au modèle. Le test utilise la consigne de l'article et 36 notes par modèle, d'abord avec <code>gpt-6.1-terra</code>.</p>
 <div class="scroll"><table><thead><tr><th>Part des relations d'un thème gardées</th><th>Cité en 1er</th><th>2e</th><th>3e</th><th>4e</th></tr></thead><tbody>
 <tr><td>128 nœuds</td><td>77 %</td><td>72 %</td><td>70 %</td><td>57 %</td></tr>
 <tr><td>256 nœuds</td><td>47 %</td><td>39 %</td><td>34 %</td><td>25 %</td></tr>
@@ -8,4 +8,13 @@
 <li><strong>Le sujet compte à peu près autant.</strong> En moyenne sur toutes les places, les thèmes vont de 29 % à 44 % à 256 nœuds.</li>
 <li><strong>Tout mélanger n'aide pas au total.</strong> À 256 nœuds, on retrouve 31 % des relations quand tout est mélangé et 32 % quand elles sont groupées par thème.</li>
 </ul>
-<p>Ce test porte sur un modèle, un corpus et quatre des ordres possibles.</p>
+
+<h2>Un modèle plus petit le montre sur les plus grands graphes</h2>
+<p>Nous avons envoyé les 36 mêmes consignes à <code>gpt-6-luna</code>, un modèle plus petit, en gardant le même extracteur.</p>
+<div class="scroll"><table><thead><tr><th>Part des relations d'un thème gardées</th><th>Cité en 1er</th><th>2e</th><th>3e</th><th>4e</th></tr></thead><tbody>
+<tr><td>128 nœuds</td><td>69 %</td><td>68 %</td><td>66 %</td><td>64 %</td></tr>
+<tr><td>256 nœuds</td><td>49 %</td><td>36 %</td><td>28 %</td><td>21 %</td></tr>
+</tbody></table></div>
+<p>À 256 nœuds, le premier thème garde 20 points de plus que les autres (intervalle à 95 % : 16 à 24, p &lt; 0,001). À 128 nœuds, l'effet n'est pas démontré (3 points, &minus;5 à 13, p = 0,39). Au total, le petit modèle garde à peu près autant de relations que le grand, avec des notes environ 15 % plus longues.</p>
+
+<p>Ces deux tests portent sur un corpus, un fournisseur et quatre des ordres possibles.</p>

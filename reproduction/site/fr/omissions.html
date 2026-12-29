@@ -1,0 +1,30 @@
+<p>Ces résultats viennent des 72 notes du <a href="order.html">test d'ordre</a>, écrites par deux modèles. Comme l'ordre des thèmes changeait d'une note à l'autre, on peut comparer les relations à place égale dans la consigne. Les tests ont été fixés avant l'analyse. La <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/omissions">méthode et les tableaux complets</a> sont dans le dépôt, en anglais.</p>
+
+<h2>Ce sont toujours les mêmes relations qui manquent</h2>
+<p>Chaque modèle a écrit 18 notes sur le même graphe de 256 nœuds, dans des ordres différents. Si les pertes ne dépendaient que de la note, de la place et du thème, presque aucune relation ne manquerait dans les 18.</p>
+<div class="scroll"><table><thead><tr><th>Relations absentes des 18 notes, 256 nœuds</th><th>Observé</th><th>Attendu</th></tr></thead><tbody>
+<tr><td>Grand modèle (gpt-6.1-terra)</td><td>21 %</td><td>0,1 %</td></tr>
+<tr><td>Petit modèle (gpt-6-luna)</td><td>10 %</td><td>0,1 %</td></tr>
+</tbody></table></div>
+<p>Redemander une note ne fait donc pas revenir ces relations. Les deux modèles ont aussi tendance à perdre les mêmes.</p>
+
+<h2>Les relations mieux étayées ont tendance à survivre</h2>
+<p>Certaines relations du graphe source figurent aussi dans la carte de référence, qui garde les liens sur lesquels plusieurs titres ou extractions s'accordent. Elles sont gardées plus souvent. L'effet est net sur un modèle et plus faible sur l'autre, où il n'atteint pas le seuil fixé à l'avance.</p>
+<div class="scroll"><table><thead><tr><th>Relations gardées, 256 nœuds</th><th>Dans la carte de référence</th><th>Hors de la carte</th><th>Écart à place égale</th></tr></thead><tbody>
+<tr><td>Grand modèle</td><td>40 %</td><td>29 %</td><td>+10 points, p = 0,002</td></tr>
+<tr><td>Petit modèle</td><td>37 %</td><td>28 %</td><td>+6,5 points, p = 0,027</td></tr>
+</tbody></table></div>
+<p>Figurer dans la carte de référence n'est qu'une approximation du consensus : cela mesure des extractions répétées sur les mêmes titres. Nous n'avons pas trouvé d'avantage fiable pour les relations entre nœuds centraux, très connectés.</p>
+
+<h2>Certaines pertes sont raisonnables</h2>
+<p>Quand un graphe source se retrouve en plusieurs morceaux, le code d'origine les relie par des liens qu'aucun titre n'appuie. Les données publiées ne les signalent pas, donc nous les avons déduits du code : 17 relations sur 235 à 128 nœuds, et 42 sur 399 à 256. Les notes les ignorent le plus souvent. À 256 nœuds, le grand modèle en garde 7 %, contre 34 % des autres.</p>
+<p>Cela touche toutes les parts de relations retrouvées sur ce site : une note est comptée comme perdant des relations qui n'auraient sans doute pas dû être là.</p>
+
+<h2>Une partie de la perte vient des libellés</h2>
+<p>Les graphes contiennent des quasi-synonymes, comme « yen » et « japanese yen ». Une relation énoncée avec l'un peut être comptée comme perdue pour l'autre. Pour le grand modèle à 256 nœuds, la part gardée passe de 34 % à 37 % quand on fusionne les synonymes. Compter toutes les paires nommées dans une même phrase donne un maximum de 50 %.</p>
+
+<h2>La note ne dit pas ce qu'elle laisse de côté</h2>
+<p>Une recherche par mots dans les notes du grand modèle n'en a trouvé aucune qui dise omettre des relations. Dans 39 % des pertes à 256 nœuds, les deux nœuds sont nommés dans le texte, mais pas le lien entre eux.</p>
+
+<h2>Limites</h2>
+<p>Un seul corpus, un graphe par taille, un seul extracteur et deux modèles du même fournisseur. Rien ici ne montre qu'un lecteur déciderait autrement à cause des relations manquantes.</p>

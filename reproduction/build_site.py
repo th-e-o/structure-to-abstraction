@@ -28,6 +28,8 @@ PAGES = {
          "The same experiment on a current model, with the paper's prompt and with one that asks for every relation."),
         ("order", "Order in the prompt", "What comes first survives better",
          "Does a theme keep more of its relations because it is listed first in the prompt?"),
+        ("omissions", "What gets left out", "Summaries leave out the same things",
+         "Which relations disappear, whether it is by chance, and whether the brief says so."),
         ("reproduction", "Reproducing the paper", "What we could reproduce",
          "The paper's own numbers, checked from its published tables and graphs."),
         ("studies", "Exploratory studies", "Simpler explanations we tested",
@@ -44,6 +46,8 @@ PAGES = {
          "La même expérience sur un modèle actuel, avec la consigne de l'article et avec une autre qui demande chaque relation."),
         ("order", "Ordre dans la consigne", "Ce qui vient en premier survit mieux",
          "Un thème garde-t-il plus de relations parce qu'il est cité en premier dans la consigne ?"),
+        ("omissions", "Ce qui est omis", "Les résumés laissent de côté les mêmes choses",
+         "Quelles relations disparaissent, si c'est par hasard, et si la note le dit."),
         ("reproduction", "Reproduire l'article", "Ce que nous avons pu reproduire",
          "Les chiffres de l'article, vérifiés à partir de ses tableaux et de ses graphes publiés."),
         ("studies", "Études exploratoires", "Les explications plus simples que nous avons testées",
@@ -126,7 +130,7 @@ def small_graph(edges, label, hide=()):
     s = ""
     for (a, b), k in edges.items():
         if (a, b) == NEW:
-            d = "M 303 28 C 410 40, 410 255, 239 270"
+            d = f"M 303 28 C 410 40, 410 255, {POS[b][0] + half(b)[0] + 4:.0f} 270"
         else:
             x, y = tip(a, b)
             d = f"M {POS[a][0]} {POS[a][1]} L {x:.1f} {y:.1f}"
@@ -172,7 +176,7 @@ def column(xs, ys, title, top, label):
 
 def bars(rows, top):
     return '<div class="bars">' + "".join(
-        f'<div><span>{tr(n)}</span><i style="width:calc((100% - 13rem)*{v/top:.3f})"></i><b>{pc(v)}</b></div>' for n, v in rows) + "</div>"
+        f'<div><span>{tr(n)}</span><i style="width:calc((100% - 14.5rem)*{v/top:.3f})"></i><b>{pc(v)}</b></div>' for n, v in rows) + "</div>"
 
 
 def drawings(scores):
