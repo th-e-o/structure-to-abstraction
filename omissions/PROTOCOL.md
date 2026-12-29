@@ -48,3 +48,9 @@ extractor: both labels named in one sentence of the brief.
   of the link), and whether the brief says that it leaves relations out.
 - **Repeatability:** spread of keep rates across relations against a simulation where only brief, position and theme
   matter. Share of relations lost in all 18 briefs. A systematic loss cannot be repaired by asking again.
+
+## Prediction for the smaller model
+
+Added after the results on `gpt-6.1-terra` and before any brief of the smaller model was available here. On those briefs,
+at 256 nodes: corroborated relations are kept more, artificial connectors are kept less, and the spread of keep rates
+exceeds the simulation. Same model, same thresholds, `python omissions/omissions.py order_luna_`.

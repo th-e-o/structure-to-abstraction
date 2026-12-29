@@ -1,0 +1,747 @@
+data,entity,degree,named,kept
+order_128,iran,15,1.0,0.75556
+order_128,oil,7,1.0,0.71429
+order_128,oil prices,6,1.0,0.65741
+order_128,donald trump,11,0.94444,0.24747
+order_128,strait of hormuz,12,1.0,0.35648
+order_128,houthis,5,1.0,0.86667
+order_128,oman,6,1.0,0.93519
+order_128,saudi arabia,5,1.0,0.65556
+order_128,hormuz deal,4,1.0,0.59722
+order_128,oil spill,1,0.83333,0.83333
+order_128,gulf states,2,1.0,0.58333
+order_128,red sea,3,1.0,0.96296
+order_128,two tankers,3,1.0,0.61111
+order_128,qatarenergy,1,0.94444,0.94444
+order_128,united states stocks,3,0.11111,0.12963
+order_128,pakistan,4,0.88889,0.65278
+order_128,tankers,0,1.0,
+order_128,missile attack,4,1.0,0.66667
+order_128,hormuz calls,4,1.0,0.61111
+order_128,joint defence deal,3,0.88889,0.85185
+order_128,united states–iran deal,3,0.88889,0.46296
+order_128,turkey,3,0.88889,0.7037
+order_128,gulf shipping,1,1.0,0.38889
+order_128,saudi oil tankers,2,1.0,0.97222
+order_128,the wall street,0,0.05556,
+order_128,israel,0,0.22222,
+order_128,lng tanker,2,1.0,0.66667
+order_128,adnoc vessel,2,1.0,0.44444
+order_128,agreement on strait,2,0.0,0.94444
+order_128,us-iran tension,2,0.94444,0.88889
+order_128,gulf-backed plan,2,1.0,0.66667
+order_128,russia,8,1.0,0.97222
+order_128,ukraine,14,1.0,0.76984
+order_128,drone attack,2,1.0,1.0
+order_128,european union,4,1.0,0.94444
+order_128,ukrainian drone attack,2,1.0,0.88889
+order_128,drones,2,1.0,1.0
+order_128,kyiv,3,1.0,0.83333
+order_128,volodymyr zelenskyy,2,1.0,0.69444
+order_128,poland,0,0.5,
+order_128,zelenskiy,2,0.83333,0.63889
+order_128,drone,0,1.0,
+order_128,russia sanctions,2,1.0,0.97222
+order_128,wildberries,2,1.0,0.75
+order_128,wildberries warehouse,4,0.88889,0.93056
+order_128,ukrainian drones,2,1.0,0.88889
+order_128,vladimir putin,0,0.55556,
+order_128,reuters,2,0.27778,0.13889
+order_128,germany,0,0.5,
+order_128,colombian narcos,1,0.16667,0.16667
+order_128,latvia,1,0.55556,0.55556
+order_128,united states senate,1,0.88889,1.0
+order_128,ukrainian drone,0,1.0,
+order_128,russian drones,1,1.0,1.0
+order_128,lithuanian embassy in,1,0.27778,0.5
+order_128,italian-led eu force,1,0.94444,0.88889
+order_128,putin,0,0.66667,
+order_128,ukraine war,1,1.0,0.88889
+order_128,belarus,2,1.0,0.77778
+order_128,zaporizhzhia,2,1.0,0.97222
+order_128,millions of burnt,2,0.38889,0.30556
+order_128,serbia,2,0.66667,0.58333
+order_128,rubio,1,0.94444,0.88889
+order_128,china,8,1.0,0.88194
+order_128,united states,13,1.0,0.65812
+order_128,japan,10,1.0,0.62778
+order_128,yen,11,1.0,0.17677
+order_128,south korea,8,1.0,0.71528
+order_128,taiwan,4,1.0,0.95833
+order_128,kospi,3,1.0,0.7963
+order_128,us dollar,4,1.0,0.56944
+order_128,yen intervention,4,1.0,0.61111
+order_128,bessent,10,1.0,0.43333
+order_128,united states treasury,5,0.72222,0.55556
+order_128,north korea,0,0.05556,
+order_128,july,3,0.55556,0.55556
+order_128,hong kong,1,1.0,1.0
+order_128,beijing,0,0.27778,
+order_128,xi jinping,1,0.94444,0.94444
+order_128,earthquake,1,0.27778,0.16667
+order_128,japan earthquake,0,0.22222,
+order_128,asia stocks,3,0.5,0.25926
+order_128,asian stocks,2,1.0,0.94444
+order_128,intervention,3,1.0,0.44444
+order_128,lee,1,0.61111,0.61111
+order_128,ai,2,0.83333,0.69444
+order_128,keiko fujimori,0,0.05556,
+order_128,honda,1,0.44444,0.16667
+order_128,shopping bots,0,0.05556,
+order_128,asian equity outflows,3,1.0,0.85185
+order_128,south korean won,2,0.44444,0.66667
+order_128,vietnam,0,0.05556,
+order_128,singapore dollar,2,0.61111,0.08333
+order_128,trump,2,1.0,0.52778
+order_128,washington,2,0.83333,0.61111
+order_128,federal reserve,17,1.0,0.70261
+order_128,markets,15,1.0,0.58889
+order_128,japanese yen,13,1.0,0.70085
+order_128,gold,6,1.0,0.47222
+order_128,inflation,7,1.0,0.84921
+order_128,investors,7,1.0,0.53175
+order_128,warsh,6,1.0,0.81481
+order_128,interest rates,6,1.0,0.75
+order_128,united states dollar,7,0.61111,0.20635
+order_128,inflation data,5,1.0,0.55556
+order_128,united states inflation,6,0.22222,0.38889
+order_128,kevin warsh,3,0.94444,0.48148
+order_128,bank of japan,4,1.0,0.61111
+order_128,treasury yields,2,1.0,0.97222
+order_128,federal reserve decision,4,0.66667,0.73611
+order_128,wall street,4,1.0,0.91667
+order_128,reserve bank of,2,0.33333,0.19444
+order_128,european central bank,2,0.77778,0.47222
+order_128,inflation fears,2,1.0,0.86111
+order_128,traders,2,0.66667,0.47222
+order_128,indian shares,3,0.88889,0.75926
+order_128,stocks,1,1.0,0.83333
+order_128,bonds,3,1.0,0.81481
+order_128,currency intervention,4,0.94444,0.34722
+order_128,bond market,2,0.94444,0.88889
+order_128,federal reserve meeting,2,0.33333,0.52778
+order_128,risk assets,0,0.61111,
+order_128,rate hike,1,0.88889,0.88889
+order_128,us treasury yields,2,0.94444,0.80556
+order_128,tokyo,2,0.55556,0.33333
+order_128,middle east,2,0.44444,0.16667
+published_128,iran,15,1.0,0.64444
+published_128,oil,7,1.0,0.28571
+published_128,oil prices,6,1.0,0.77778
+published_128,donald trump,11,1.0,0.33333
+published_128,strait of hormuz,12,1.0,0.5
+published_128,houthis,5,1.0,0.73333
+published_128,oman,6,1.0,0.5
+published_128,saudi arabia,5,1.0,0.46667
+published_128,hormuz deal,4,0.66667,0.58333
+published_128,oil spill,1,1.0,0.33333
+published_128,gulf states,2,1.0,0.33333
+published_128,red sea,3,1.0,0.44444
+published_128,two tankers,3,1.0,0.44444
+published_128,qatarenergy,1,0.66667,0.0
+published_128,united states stocks,3,0.0,0.0
+published_128,pakistan,4,0.66667,0.33333
+published_128,tankers,0,1.0,
+published_128,missile attack,4,0.33333,0.5
+published_128,hormuz calls,4,1.0,0.58333
+published_128,joint defence deal,3,0.33333,0.11111
+published_128,united states–iran deal,3,0.66667,0.33333
+published_128,turkey,3,0.66667,0.22222
+published_128,gulf shipping,1,0.66667,0.33333
+published_128,saudi oil tankers,2,1.0,0.66667
+published_128,the wall street,0,0.0,
+published_128,israel,0,0.0,
+published_128,lng tanker,2,0.33333,0.16667
+published_128,adnoc vessel,2,0.66667,0.5
+published_128,agreement on strait,2,0.33333,0.16667
+published_128,us-iran tension,2,0.33333,0.33333
+published_128,gulf-backed plan,2,0.33333,0.33333
+published_128,russia,8,1.0,0.54167
+published_128,ukraine,14,1.0,0.09524
+published_128,drone attack,2,0.66667,0.0
+published_128,european union,4,1.0,0.33333
+published_128,ukrainian drone attack,2,0.0,0.16667
+published_128,drones,2,1.0,0.16667
+published_128,kyiv,3,1.0,0.44444
+published_128,volodymyr zelenskyy,2,1.0,0.33333
+published_128,poland,0,0.66667,
+published_128,zelenskiy,2,1.0,0.0
+published_128,drone,0,1.0,
+published_128,russia sanctions,2,0.33333,0.83333
+published_128,wildberries,2,1.0,0.0
+published_128,wildberries warehouse,4,1.0,0.08333
+published_128,ukrainian drones,2,1.0,0.66667
+published_128,vladimir putin,0,0.33333,
+published_128,reuters,2,0.66667,0.0
+published_128,germany,0,0.33333,
+published_128,colombian narcos,1,0.0,0.0
+published_128,latvia,1,0.33333,0.0
+published_128,united states senate,1,0.66667,1.0
+published_128,ukrainian drone,0,1.0,
+published_128,russian drones,1,0.66667,0.66667
+published_128,lithuanian embassy in,1,0.0,0.0
+published_128,italian-led eu force,1,0.33333,0.0
+published_128,putin,0,0.33333,
+published_128,ukraine war,1,1.0,0.0
+published_128,belarus,2,0.66667,0.0
+published_128,zaporizhzhia,2,1.0,0.33333
+published_128,millions of burnt,2,0.0,0.0
+published_128,serbia,2,0.66667,0.16667
+published_128,rubio,1,0.66667,0.0
+published_128,china,8,1.0,0.5
+published_128,united states,13,1.0,0.38462
+published_128,japan,10,1.0,0.16667
+published_128,yen,11,1.0,0.0
+published_128,south korea,8,1.0,0.08333
+published_128,taiwan,4,1.0,0.66667
+published_128,kospi,3,0.66667,0.0
+published_128,us dollar,4,1.0,0.08333
+published_128,yen intervention,4,1.0,0.33333
+published_128,bessent,10,1.0,0.3
+published_128,united states treasury,5,1.0,0.26667
+published_128,north korea,0,0.0,
+published_128,july,3,0.33333,0.0
+published_128,hong kong,1,0.66667,0.66667
+published_128,beijing,0,1.0,
+published_128,xi jinping,1,1.0,0.66667
+published_128,earthquake,1,0.0,0.0
+published_128,japan earthquake,0,0.0,
+published_128,asia stocks,3,0.33333,0.0
+published_128,asian stocks,2,0.66667,0.33333
+published_128,intervention,3,1.0,0.0
+published_128,lee,1,0.0,0.0
+published_128,ai,2,1.0,0.16667
+published_128,keiko fujimori,0,0.0,
+published_128,honda,1,0.0,0.0
+published_128,shopping bots,0,0.0,
+published_128,asian equity outflows,3,1.0,0.11111
+published_128,south korean won,2,0.66667,0.0
+published_128,vietnam,0,0.0,
+published_128,singapore dollar,2,0.33333,0.0
+published_128,trump,2,1.0,0.33333
+published_128,washington,2,0.66667,0.0
+published_128,federal reserve,17,1.0,0.17647
+published_128,markets,15,1.0,0.06667
+published_128,japanese yen,13,1.0,0.23077
+published_128,gold,6,0.33333,0.0
+published_128,inflation,7,1.0,0.04762
+published_128,investors,7,1.0,0.09524
+published_128,warsh,6,1.0,0.05556
+published_128,interest rates,6,0.66667,0.16667
+published_128,united states dollar,7,0.0,0.0
+published_128,inflation data,5,1.0,0.06667
+published_128,united states inflation,6,0.0,0.0
+published_128,kevin warsh,3,1.0,0.11111
+published_128,bank of japan,4,0.66667,0.08333
+published_128,treasury yields,2,1.0,0.33333
+published_128,federal reserve decision,4,0.0,0.08333
+published_128,wall street,4,0.0,0.0
+published_128,reserve bank of,2,0.66667,0.0
+published_128,european central bank,2,0.66667,0.0
+published_128,inflation fears,2,0.66667,0.5
+published_128,traders,2,0.0,0.0
+published_128,indian shares,3,0.0,0.0
+published_128,stocks,1,1.0,0.0
+published_128,bonds,3,1.0,0.11111
+published_128,currency intervention,4,1.0,0.08333
+published_128,bond market,2,0.66667,0.0
+published_128,federal reserve meeting,2,0.33333,0.33333
+published_128,risk assets,0,1.0,
+published_128,rate hike,1,0.0,0.0
+published_128,us treasury yields,2,0.66667,0.16667
+published_128,tokyo,2,0.66667,0.0
+published_128,middle east,2,1.0,0.16667
+order_256,iran,19,1.0,0.45906
+order_256,oil,11,1.0,0.27273
+order_256,oil prices,10,1.0,0.55556
+order_256,donald trump,14,0.94444,0.09921
+order_256,strait of hormuz,17,1.0,0.21569
+order_256,houthis,7,0.94444,0.43651
+order_256,oman,8,1.0,0.41667
+order_256,saudi arabia,7,0.94444,0.37302
+order_256,hormuz deal,6,1.0,0.25
+order_256,oil spill,1,0.05556,0.05556
+order_256,gulf states,3,1.0,0.2963
+order_256,red sea,4,0.94444,0.48611
+order_256,two tankers,4,0.72222,0.23611
+order_256,qatarenergy,1,0.27778,0.27778
+order_256,united states stocks,3,0.0,0.03704
+order_256,pakistan,4,0.44444,0.16667
+order_256,tankers,0,1.0,
+order_256,missile attack,4,0.44444,0.19444
+order_256,hormuz calls,4,0.88889,0.30556
+order_256,joint defence deal,3,0.44444,0.33333
+order_256,united states–iran deal,3,0.27778,0.22222
+order_256,turkey,3,0.44444,0.2037
+order_256,gulf shipping,1,1.0,0.44444
+order_256,saudi oil tankers,3,0.94444,0.64815
+order_256,the wall street,1,0.05556,0.0
+order_256,israel,1,0.0,0.0
+order_256,lng tanker,2,0.94444,0.36111
+order_256,adnoc vessel,3,0.77778,0.33333
+order_256,agreement on strait,2,0.0,0.66667
+order_256,us-iran tension,3,0.44444,0.22222
+order_256,gulf-backed plan,3,1.0,0.64815
+order_256,us-iran talks,3,0.77778,0.14815
+order_256,draft bill to,1,0.0,0.0
+order_256,hormuz talks,2,0.88889,0.22222
+order_256,iran's foreign minister,3,0.66667,0.27778
+order_256,vessel,3,0.77778,0.33333
+order_256,planned strike on,3,0.0,0.01852
+order_256,goldman sachs,0,0.0,
+order_256,wall street journal,1,0.05556,0.05556
+order_256,iran talks,1,0.94444,0.5
+order_256,yemen,1,0.88889,0.83333
+order_256,iraq,1,0.05556,0.05556
+order_256,voluntary fees,1,1.0,1.0
+order_256,talks to reopen,2,1.0,0.47222
+order_256,saudi oil,1,0.94444,0.0
+order_256,negotiators,1,0.55556,0.27778
+order_256,gulf of aden,1,0.5,0.44444
+order_256,united arab emirates,1,0.16667,0.16667
+order_256,hormuz tensions,2,0.94444,0.61111
+order_256,missile,1,1.0,0.38889
+order_256,closure of strait,0,0.0,
+order_256,oil demand forecast,1,0.44444,0.44444
+order_256,deal between iran,2,0.05556,0.05556
+order_256,iran's hormuz strait,0,0.05556,
+order_256,tehran,2,0.66667,0.36111
+order_256,temporary hormuz plan,1,0.11111,0.72222
+order_256,saudi oil tanker,2,0.0,0.0
+order_256,no hormuz deal,2,0.55556,0.11111
+order_256,oil trade,0,0.5,
+order_256,united states withdrawal,2,0.0,0.08333
+order_256,iranian demands,2,0.66667,0.25
+order_256,saudi-led multinational maritime,2,0.88889,0.58333
+order_256,russia,15,1.0,0.62963
+order_256,ukraine,15,1.0,0.42593
+order_256,drone attack,4,0.55556,0.88889
+order_256,european union,5,1.0,0.8
+order_256,ukrainian drone attack,2,0.16667,0.36111
+order_256,drones,5,1.0,0.51111
+order_256,kyiv,3,1.0,0.42593
+order_256,volodymyr zelenskyy,2,0.55556,0.05556
+order_256,poland,1,0.05556,0.05556
+order_256,zelenskiy,2,0.83333,0.16667
+order_256,drone,1,1.0,0.0
+order_256,russia sanctions,2,1.0,0.61111
+order_256,wildberries,2,1.0,0.05556
+order_256,wildberries warehouse,4,1.0,0.38889
+order_256,ukrainian drones,2,0.77778,0.41667
+order_256,vladimir putin,1,0.11111,0.05556
+order_256,reuters,4,0.05556,0.0
+order_256,germany,1,0.22222,0.16667
+order_256,colombian narcos,1,0.0,0.0
+order_256,latvia,1,0.11111,0.11111
+order_256,united states senate,3,0.38889,0.61111
+order_256,ukrainian drone,0,0.83333,
+order_256,russian drones,2,0.72222,0.41667
+order_256,lithuanian embassy in,1,0.0,0.0
+order_256,italian-led eu force,1,0.33333,0.33333
+order_256,putin,1,0.38889,0.0
+order_256,ukraine war,2,1.0,0.22222
+order_256,belarus,2,0.83333,0.44444
+order_256,zaporizhzhia,3,1.0,0.55556
+order_256,millions of burnt,2,0.0,0.0
+order_256,serbia,2,0.05556,0.02778
+order_256,rubio,1,0.27778,0.27778
+order_256,suspected drone attack,2,0.22222,0.25
+order_256,donald tusk,1,0.05556,0.05556
+order_256,tatarstan,2,1.0,0.52778
+order_256,volodymyr zelenskiy,1,0.55556,0.55556
+order_256,russian attack,0,0.16667,
+order_256,putin's war machine,1,0.11111,0.05556
+order_256,safari strikes,2,0.16667,0.11111
+order_256,afghan boxer,0,0.0,
+order_256,ukrainian drone strike,1,0.16667,0.27778
+order_256,shadow lng fleet,1,1.0,1.0
+order_256,miliband,1,0.16667,0.16667
+order_256,blast,0,0.0,
+order_256,explosive drone,1,0.33333,0.38889
+order_256,gas storage tanker,1,0.61111,0.61111
+order_256,sibur petrochemical plant,2,1.0,0.44444
+order_256,finland,2,0.83333,0.63889
+order_256,russia energy sanctions,2,0.77778,1.0
+order_256,russia sanctions bill,2,0.66667,0.69444
+order_256,recent deposit restrictions,1,0.0,0.0
+order_256,ukrainian foreign minister,0,0.0,
+order_256,russian attacks,0,0.55556,
+order_256,component in naval,2,0.0,0.0
+order_256,russian strikes,0,0.16667,
+order_256,russian soldier,0,0.0,
+order_256,plane,1,0.0,0.0
+order_256,boeing aircraft,1,0.0,0.0
+order_256,financial times,2,0.11111,0.02778
+order_256,united kingdom,1,0.0,0.0
+order_256,india,2,0.55556,0.30556
+order_256,hybrid threat alarm,2,0.38889,0.22222
+order_256,china,17,1.0,0.56209
+order_256,united states,18,1.0,0.44753
+order_256,japan,12,1.0,0.36111
+order_256,yen,14,1.0,0.02381
+order_256,south korea,9,1.0,0.4321
+order_256,taiwan,4,1.0,0.83333
+order_256,kospi,3,1.0,0.61111
+order_256,us dollar,6,0.55556,0.37963
+order_256,yen intervention,4,0.83333,0.40278
+order_256,bessent,10,1.0,0.21111
+order_256,united states treasury,7,0.11111,0.22222
+order_256,north korea,1,0.33333,0.27778
+order_256,july,3,0.0,0.0
+order_256,hong kong,1,0.38889,0.38889
+order_256,beijing,1,0.5,0.44444
+order_256,xi jinping,1,0.33333,0.33333
+order_256,earthquake,1,0.05556,0.0
+order_256,japan earthquake,0,0.05556,
+order_256,asia stocks,4,0.5,0.22222
+order_256,asian stocks,3,1.0,0.7037
+order_256,intervention,3,1.0,0.35185
+order_256,lee,2,0.0,0.0
+order_256,ai,2,0.77778,0.52778
+order_256,keiko fujimori,0,0.0,
+order_256,honda,1,0.0,0.0
+order_256,shopping bots,3,0.0,0.0
+order_256,asian equity outflows,3,0.94444,0.64815
+order_256,south korean won,2,0.0,0.41667
+order_256,vietnam,0,0.0,
+order_256,singapore dollar,2,0.11111,0.0
+order_256,trump,2,1.0,0.25
+order_256,washington,2,0.5,0.36111
+order_256,u.s.-japan intervention,1,0.05556,0.0
+order_256,backdoor,1,0.61111,0.55556
+order_256,watchdog,1,0.0,0.0
+order_256,samsung,1,0.5,0.5
+order_256,heatwave,2,0.0,0.0
+order_256,ueda,1,0.33333,0.0
+order_256,sk hynix,0,0.05556,
+order_256,china's economy,1,0.5,0.44444
+order_256,fbi,2,0.33333,0.16667
+order_256,walmart,1,0.0,0.0
+order_256,waters east of,0,0.0,
+order_256,amazon,1,0.0,0.0
+order_256,report,1,0.05556,0.0
+order_256,allies,1,0.94444,0.94444
+order_256,zijin,0,0.0,
+order_256,trump administration,0,0.05556,
+order_256,us jobs data,2,0.38889,0.22222
+order_256,watchdog's reservations,1,0.0,0.0
+order_256,united states-japan intervention,3,0.05556,0.09259
+order_256,airbus,0,0.0,
+order_256,zbtlink routers,2,0.55556,0.61111
+order_256,china missile test,1,0.38889,0.61111
+order_256,pyongyang missile test,1,0.27778,0.27778
+order_256,tech rout,1,0.44444,0.44444
+order_256,forced labor,2,0.88889,0.80556
+order_256,china exports surge,0,0.11111,
+order_256,us-japan yen team-up,2,0.44444,0.52778
+order_256,magnitude 4.7 earthquake,0,0.0,
+order_256,mac users,1,0.16667,0.16667
+order_256,korean leveraged etf,0,0.0,
+order_256,china factory activity,1,0.0,0.88889
+order_256,takaichi,0,0.0,
+order_256,federal reserve,24,1.0,0.32639
+order_256,markets,17,1.0,0.29739
+order_256,japanese yen,13,0.72222,0.52564
+order_256,gold,9,0.94444,0.24074
+order_256,inflation,8,1.0,0.44444
+order_256,investors,8,1.0,0.375
+order_256,warsh,10,1.0,0.39444
+order_256,interest rates,7,1.0,0.5
+order_256,united states dollar,7,0.05556,0.00794
+order_256,inflation data,7,1.0,0.57143
+order_256,united states inflation,8,0.0,0.0625
+order_256,kevin warsh,5,0.88889,0.36667
+order_256,bank of japan,4,1.0,0.45833
+order_256,treasury yields,4,1.0,0.34722
+order_256,federal reserve decision,5,0.22222,0.51111
+order_256,wall street,4,1.0,0.63889
+order_256,reserve bank of,4,0.11111,0.15278
+order_256,european central bank,2,0.38889,0.19444
+order_256,inflation fears,2,0.44444,0.25
+order_256,traders,2,0.38889,0.22222
+order_256,indian shares,3,0.66667,0.35185
+order_256,stocks,2,1.0,0.27778
+order_256,bonds,3,0.83333,0.48148
+order_256,currency intervention,4,0.77778,0.15278
+order_256,bond market,2,0.05556,0.0
+order_256,federal reserve meeting,2,0.05556,0.25
+order_256,risk assets,2,0.38889,0.19444
+order_256,rate hike,2,1.0,0.25
+order_256,us treasury yields,2,0.88889,0.52778
+order_256,tokyo,2,0.55556,0.27778
+order_256,middle east,3,0.22222,0.01852
+order_256,bond markets,3,1.0,0.5
+order_256,us stocks,2,0.94444,0.80556
+order_256,fed rate hike,5,0.88889,0.41111
+order_256,market,1,1.0,0.0
+order_256,microsoft,1,0.0,0.0
+order_256,central banks,1,0.5,0.33333
+order_256,new york fed,0,0.0,
+order_256,key inflation data,2,0.27778,0.13889
+order_256,p&g,0,0.0,
+order_256,inflation worries,1,0.11111,0.11111
+order_256,markets p.m. for,0,0.0,
+order_256,banks,1,0.5,0.05556
+order_256,iran deal,2,0.77778,0.05556
+order_256,asia,1,0.88889,0.22222
+order_256,lisa cook,2,0.83333,0.08333
+order_256,u.s. treasury yields,2,0.0,0.0
+order_256,uncertainty,2,0.94444,0.69444
+order_256,indian rupee,1,0.33333,0.27778
+order_256,higher interest rates,1,0.44444,0.61111
+order_256,market backlash,1,0.88889,0.83333
+order_256,cook,2,0.83333,0.11111
+order_256,soft inflation data,2,0.05556,0.02778
+order_256,jpmorgan,0,0.0,
+order_256,cryptocurrency,0,0.11111,
+order_256,warsh's tough talk,1,0.44444,0.44444
+order_256,bitcoin,2,0.55556,0.44444
+order_256,economists,0,0.0,
+order_256,fed dissenters,2,0.72222,0.47222
+published_256,iran,19,1.0,0.21053
+published_256,oil,11,1.0,0.18182
+published_256,oil prices,10,1.0,0.3
+published_256,donald trump,14,1.0,0.0
+published_256,strait of hormuz,17,1.0,0.2549
+published_256,houthis,7,1.0,0.19048
+published_256,oman,8,1.0,0.125
+published_256,saudi arabia,7,1.0,0.2381
+published_256,hormuz deal,6,1.0,0.22222
+published_256,oil spill,1,1.0,0.33333
+published_256,gulf states,3,1.0,0.11111
+published_256,red sea,4,1.0,0.08333
+published_256,two tankers,4,1.0,0.25
+published_256,qatarenergy,1,1.0,0.0
+published_256,united states stocks,3,0.0,0.0
+published_256,pakistan,4,0.66667,0.08333
+published_256,tankers,0,1.0,
+published_256,missile attack,4,0.66667,0.16667
+published_256,hormuz calls,4,1.0,0.25
+published_256,joint defence deal,3,0.66667,0.11111
+published_256,united states–iran deal,3,1.0,0.22222
+published_256,turkey,3,0.33333,0.0
+published_256,gulf shipping,1,0.0,0.0
+published_256,saudi oil tankers,3,1.0,0.0
+published_256,the wall street,1,0.66667,0.0
+published_256,israel,1,0.0,0.0
+published_256,lng tanker,2,0.66667,0.0
+published_256,adnoc vessel,3,1.0,0.33333
+published_256,agreement on strait,2,0.0,0.0
+published_256,us-iran tension,3,0.33333,0.0
+published_256,gulf-backed plan,3,0.66667,0.33333
+published_256,us-iran talks,3,0.0,0.0
+published_256,draft bill to,1,0.0,0.0
+published_256,hormuz talks,2,1.0,0.0
+published_256,iran's foreign minister,3,0.66667,0.11111
+published_256,vessel,3,1.0,0.11111
+published_256,planned strike on,3,0.0,0.11111
+published_256,goldman sachs,0,0.66667,
+published_256,wall street journal,1,1.0,0.66667
+published_256,iran talks,1,0.33333,0.0
+published_256,yemen,1,1.0,0.33333
+published_256,iraq,1,0.0,0.0
+published_256,voluntary fees,1,1.0,0.33333
+published_256,talks to reopen,2,0.66667,0.0
+published_256,saudi oil,1,1.0,0.0
+published_256,negotiators,1,1.0,0.33333
+published_256,gulf of aden,1,0.66667,0.0
+published_256,united arab emirates,1,1.0,0.0
+published_256,hormuz tensions,2,1.0,0.5
+published_256,missile,1,1.0,0.33333
+published_256,closure of strait,0,0.33333,
+published_256,oil demand forecast,1,0.0,0.0
+published_256,deal between iran,2,0.33333,0.0
+published_256,iran's hormuz strait,0,0.0,
+published_256,tehran,2,1.0,0.0
+published_256,temporary hormuz plan,1,0.66667,0.0
+published_256,saudi oil tanker,2,0.33333,0.33333
+published_256,no hormuz deal,2,1.0,0.33333
+published_256,oil trade,0,0.33333,
+published_256,united states withdrawal,2,0.0,0.0
+published_256,iranian demands,2,1.0,0.33333
+published_256,saudi-led multinational maritime,2,1.0,0.33333
+published_256,russia,15,1.0,0.04444
+published_256,ukraine,15,1.0,0.02222
+published_256,drone attack,4,0.33333,0.0
+published_256,european union,5,0.66667,0.06667
+published_256,ukrainian drone attack,2,0.33333,0.0
+published_256,drones,5,0.66667,0.06667
+published_256,kyiv,3,0.33333,0.0
+published_256,volodymyr zelenskyy,2,0.33333,0.0
+published_256,poland,1,0.33333,0.0
+published_256,zelenskiy,2,0.33333,0.0
+published_256,drone,1,1.0,0.0
+published_256,russia sanctions,2,0.66667,0.33333
+published_256,wildberries,2,0.0,0.0
+published_256,wildberries warehouse,4,0.0,0.0
+published_256,ukrainian drones,2,0.33333,0.0
+published_256,vladimir putin,1,0.0,0.0
+published_256,reuters,4,0.66667,0.0
+published_256,germany,1,0.33333,0.0
+published_256,colombian narcos,1,0.0,0.0
+published_256,latvia,1,0.0,0.0
+published_256,united states senate,3,0.33333,0.11111
+published_256,ukrainian drone,0,0.66667,
+published_256,russian drones,2,0.33333,0.0
+published_256,lithuanian embassy in,1,0.0,0.0
+published_256,italian-led eu force,1,0.0,0.0
+published_256,putin,1,0.0,0.0
+published_256,ukraine war,2,1.0,0.0
+published_256,belarus,2,0.33333,0.0
+published_256,zaporizhzhia,3,0.66667,0.0
+published_256,millions of burnt,2,0.0,0.0
+published_256,serbia,2,0.0,0.0
+published_256,rubio,1,0.0,0.0
+published_256,suspected drone attack,2,0.0,0.0
+published_256,donald tusk,1,0.33333,0.0
+published_256,tatarstan,2,0.0,0.0
+published_256,volodymyr zelenskiy,1,0.0,0.0
+published_256,russian attack,0,0.0,
+published_256,putin's war machine,1,0.0,0.0
+published_256,safari strikes,2,0.0,0.0
+published_256,afghan boxer,0,0.0,
+published_256,ukrainian drone strike,1,0.0,0.0
+published_256,shadow lng fleet,1,0.66667,0.33333
+published_256,miliband,1,0.0,0.0
+published_256,blast,0,0.0,
+published_256,explosive drone,1,0.33333,0.0
+published_256,gas storage tanker,1,0.33333,0.33333
+published_256,sibur petrochemical plant,2,0.0,0.0
+published_256,finland,2,0.33333,0.0
+published_256,russia energy sanctions,2,0.66667,0.0
+published_256,russia sanctions bill,2,0.0,0.0
+published_256,recent deposit restrictions,1,0.0,0.0
+published_256,ukrainian foreign minister,0,0.0,
+published_256,russian attacks,0,0.0,
+published_256,component in naval,2,0.0,0.0
+published_256,russian strikes,0,0.0,
+published_256,russian soldier,0,0.0,
+published_256,plane,1,0.0,0.0
+published_256,boeing aircraft,1,0.0,0.0
+published_256,financial times,2,0.33333,0.0
+published_256,united kingdom,1,0.0,0.0
+published_256,india,2,0.33333,0.0
+published_256,hybrid threat alarm,2,0.0,0.0
+published_256,china,17,0.33333,0.0
+published_256,united states,18,1.0,0.0
+published_256,japan,12,1.0,0.0
+published_256,yen,14,1.0,0.02381
+published_256,south korea,9,0.0,0.0
+published_256,taiwan,4,0.33333,0.08333
+published_256,kospi,3,0.0,0.0
+published_256,us dollar,6,0.66667,0.11111
+published_256,yen intervention,4,0.66667,0.0
+published_256,bessent,10,1.0,0.06667
+published_256,united states treasury,7,0.33333,0.04762
+published_256,north korea,1,0.0,0.0
+published_256,july,3,0.0,0.0
+published_256,hong kong,1,0.0,0.0
+published_256,beijing,1,0.33333,0.0
+published_256,xi jinping,1,0.33333,0.0
+published_256,earthquake,1,0.0,0.0
+published_256,japan earthquake,0,0.0,
+published_256,asia stocks,4,0.0,0.0
+published_256,asian stocks,3,0.0,0.0
+published_256,intervention,3,1.0,0.0
+published_256,lee,2,0.0,0.0
+published_256,ai,2,0.33333,0.0
+published_256,keiko fujimori,0,0.0,
+published_256,honda,1,0.0,0.0
+published_256,shopping bots,3,0.0,0.0
+published_256,asian equity outflows,3,0.0,0.0
+published_256,south korean won,2,0.0,0.0
+published_256,vietnam,0,0.0,
+published_256,singapore dollar,2,0.0,0.0
+published_256,trump,2,1.0,0.16667
+published_256,washington,2,0.66667,0.0
+published_256,u.s.-japan intervention,1,0.0,0.0
+published_256,backdoor,1,0.33333,0.0
+published_256,watchdog,1,0.0,0.0
+published_256,samsung,1,0.0,0.0
+published_256,heatwave,2,0.0,0.0
+published_256,ueda,1,0.0,0.0
+published_256,sk hynix,0,0.0,
+published_256,china's economy,1,0.33333,0.0
+published_256,fbi,2,0.33333,0.0
+published_256,walmart,1,0.0,0.0
+published_256,waters east of,0,0.0,
+published_256,amazon,1,0.0,0.0
+published_256,report,1,0.0,0.0
+published_256,allies,1,0.33333,0.0
+published_256,zijin,0,0.0,
+published_256,trump administration,0,0.0,
+published_256,us jobs data,2,0.33333,0.0
+published_256,watchdog's reservations,1,0.0,0.0
+published_256,united states-japan intervention,3,0.33333,0.0
+published_256,airbus,0,0.0,
+published_256,zbtlink routers,2,0.33333,0.0
+published_256,china missile test,1,0.0,0.0
+published_256,pyongyang missile test,1,0.0,0.0
+published_256,tech rout,1,0.0,0.0
+published_256,forced labor,2,0.33333,0.0
+published_256,china exports surge,0,0.0,
+published_256,us-japan yen team-up,2,0.33333,0.0
+published_256,magnitude 4.7 earthquake,0,0.0,
+published_256,mac users,1,0.0,0.0
+published_256,korean leveraged etf,0,0.0,
+published_256,china factory activity,1,0.33333,0.0
+published_256,takaichi,0,0.0,
+published_256,federal reserve,24,1.0,0.05556
+published_256,markets,17,1.0,0.09804
+published_256,japanese yen,13,0.66667,0.07692
+published_256,gold,9,0.33333,0.0
+published_256,inflation,8,1.0,0.04167
+published_256,investors,8,1.0,0.08333
+published_256,warsh,10,1.0,0.06667
+published_256,interest rates,7,0.66667,0.04762
+published_256,united states dollar,7,0.33333,0.04762
+published_256,inflation data,7,1.0,0.0
+published_256,united states inflation,8,0.0,0.04167
+published_256,kevin warsh,5,1.0,0.0
+published_256,bank of japan,4,0.33333,0.0
+published_256,treasury yields,4,1.0,0.08333
+published_256,federal reserve decision,5,0.33333,0.06667
+published_256,wall street,4,1.0,0.0
+published_256,reserve bank of,4,0.33333,0.0
+published_256,european central bank,2,0.0,0.0
+published_256,inflation fears,2,0.0,0.0
+published_256,traders,2,0.0,0.0
+published_256,indian shares,3,0.0,0.0
+published_256,stocks,2,0.33333,0.0
+published_256,bonds,3,0.0,0.0
+published_256,currency intervention,4,0.66667,0.08333
+published_256,bond market,2,0.33333,0.0
+published_256,federal reserve meeting,2,0.0,0.0
+published_256,risk assets,2,0.33333,0.0
+published_256,rate hike,2,0.66667,0.0
+published_256,us treasury yields,2,0.33333,0.0
+published_256,tokyo,2,0.66667,0.0
+published_256,middle east,3,0.66667,0.11111
+published_256,bond markets,3,1.0,0.22222
+published_256,us stocks,2,0.0,0.0
+published_256,fed rate hike,5,0.66667,0.13333
+published_256,market,1,1.0,0.0
+published_256,microsoft,1,0.0,0.0
+published_256,central banks,1,0.66667,0.0
+published_256,new york fed,0,0.0,
+published_256,key inflation data,2,0.33333,0.16667
+published_256,p&g,0,0.0,
+published_256,inflation worries,1,0.33333,0.0
+published_256,markets p.m. for,0,0.0,
+published_256,banks,1,0.66667,0.0
+published_256,iran deal,2,1.0,0.0
+published_256,asia,1,0.0,0.0
+published_256,lisa cook,2,1.0,0.0
+published_256,u.s. treasury yields,2,0.0,0.0
+published_256,uncertainty,2,0.66667,0.0
+published_256,indian rupee,1,0.0,0.0
+published_256,higher interest rates,1,0.0,0.0
+published_256,market backlash,1,0.0,0.0
+published_256,cook,2,1.0,0.0
+published_256,soft inflation data,2,0.0,0.0
+published_256,jpmorgan,0,0.0,
+published_256,cryptocurrency,0,0.0,
+published_256,warsh's tough talk,1,0.33333,0.0
+published_256,bitcoin,2,0.0,0.0
+published_256,economists,0,0.0,
+published_256,fed dissenters,2,0.33333,0.0
