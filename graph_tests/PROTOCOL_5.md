@@ -11,3 +11,13 @@ Written after tests D, G and the results of test E with `gemma4-26b-moe` (seen),
   **Prediction:** the news graph gains something here (its four themes), less than 10 % of its description.
 - **J2, texts.** New planted graphs (10 to 19), 10, 20, 40 and 60 % moved, 200 words, invented names. Texts: exact program, tolerant program, hub list, paper's prompt, tolerant first (guided prompt plus the tolerant list). Same reader questions. Free models as before.
 - **Main tests, 20 to 60 % pooled, threshold 0.01:** (1) tolerant minus exact program; (2) tolerant first minus paper's prompt; (3) tolerant program minus hub list.
+
+## Test K: another graph made from news (`events.py`, no model)
+
+Written before opening the data. ICEWS 2014 records dated events between political actors, coded from news reports. If the paper's graph is thin only because of how it was built (headlines of a short period, about 1,000 relations), another
+news graph should show more regularity.
+
+- Actors linked by at least one event, untyped and undirected, training part. Whole year, and one month (the first and the seventh). 5 samples of 256 actors by random walk each, as in test D.
+- Same two measures: names saved by the exact program (test D) and bits saved by the block model (test J1), each minus the mean of 10 rewired graphs.
+- To compare at equal density: relations of the yearly samples drawn at random down to 357, the number in the 256-node news graph.
+- **Prediction:** more than 5 points of excess in bits for the year; close to zero once thinned to 357 relations. If so, what is missing is density, not something about news.

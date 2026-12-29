@@ -1,346 +1,350 @@
 moved,graph,text,words,auc
 0.0,0,no text,0,0.5275
 0.0,0,random list,200,0.55
-0.0,0,hub list,200,0.65
+0.0,0,hub list,200,0.6125
 0.0,0,program,108,0.7625
 0.0,0,paper,164,0.5684375
 0.0,0,guided,171,0.5825
 0.0,0,condensed first,170,0.60625
 0.1,0,no text,0,0.415625
 0.1,0,random list,200,0.55
-0.1,0,hub list,200,0.525
-0.1,0,program,196,0.69
+0.1,0,hub list,200,0.5875
+0.1,0,program,196,0.649375
 0.1,0,paper,159,0.4325
 0.1,0,guided,165,0.5259375
-0.1,0,condensed first,179,0.6253125
+0.1,0,condensed first,168,0.59375
 0.2,0,no text,0,0.5659375
 0.2,0,random list,200,0.55
 0.2,0,hub list,200,0.5875
-0.2,0,program,200,0.7125
+0.2,0,program,199,0.55
 0.2,0,paper,163,0.4625
 0.2,0,guided,164,0.52125
-0.2,0,condensed first,174,0.499375
+0.2,0,condensed first,166,0.5378125
 0.4,0,no text,0,0.519375
 0.4,0,random list,200,0.5375
-0.4,0,hub list,200,0.5259375
-0.4,0,program,200,0.5525
+0.4,0,hub list,200,0.6646875
+0.4,0,program,200,0.6
 0.4,0,paper,166,0.4425
 0.4,0,guided,170,0.4728125
-0.4,0,condensed first,169,0.55
+0.4,0,condensed first,172,0.5634375
 1.0,0,no text,0,0.5271875
 1.0,0,random list,200,0.5625
-1.0,0,hub list,200,0.6134375
-1.0,0,program,200,0.5375
+1.0,0,hub list,200,0.660625
+1.0,0,program,198,0.525
 1.0,0,paper,168,0.54625
 1.0,0,guided,167,0.48625
+1.0,0,condensed first,187,0.5696875
 0.0,1,no text,0,0.4815625
 0.0,1,random list,200,0.575
-0.0,1,hub list,200,0.6625
-0.0,1,program,102,0.95
+0.0,1,hub list,200,0.6375
+0.0,1,program,102,0.9125
 0.0,1,paper,174,0.6275
 0.0,1,guided,173,0.515
-0.0,1,condensed first,161,0.4875
+0.0,1,condensed first,167,0.85
 0.1,1,no text,0,0.3953125
 0.1,1,random list,200,0.575
-0.1,1,hub list,200,0.4875
-0.1,1,program,200,0.65
+0.1,1,hub list,200,0.533125
+0.1,1,program,200,0.6484375
 0.1,1,paper,164,0.4609375
 0.1,1,guided,163,0.545625
-0.1,1,condensed first,166,0.57125
+0.1,1,condensed first,159,0.55375
 0.2,1,no text,0,0.5846875
 0.2,1,random list,200,0.575
-0.2,1,hub list,200,0.625
+0.2,1,hub list,200,0.5875
 0.2,1,program,199,0.65
 0.2,1,guided,171,0.57875
-0.2,1,condensed first,172,0.6721875
+0.2,1,condensed first,167,0.5203125
 0.4,1,no text,0,0.4778125
 0.4,1,random list,200,0.575
-0.4,1,hub list,200,0.62625
-0.4,1,program,200,0.5625
+0.4,1,hub list,200,0.6453125
+0.4,1,program,200,0.5375
 0.4,1,paper,170,0.4715625
 0.4,1,guided,165,0.5059375
-0.4,1,condensed first,185,0.564375
+0.4,1,condensed first,176,0.5640625
 1.0,1,no text,0,0.5925
 1.0,1,random list,200,0.575
-1.0,1,hub list,198,0.5653125
+1.0,1,hub list,198,0.5171875
 1.0,1,program,200,0.575
 1.0,1,paper,162,0.491875
 1.0,1,guided,151,0.4753125
-1.0,1,condensed first,172,0.571875
+1.0,1,condensed first,176,0.5990625
 0.0,2,no text,0,0.416875
 0.0,2,random list,200,0.5375
-0.0,2,hub list,196,0.4940625
-0.0,2,program,114,0.6
+0.0,2,hub list,196,0.45
+0.0,2,program,114,0.7375
 0.0,2,paper,171,0.4703125
 0.0,2,guided,160,0.4175
-0.0,2,condensed first,167,0.5125
+0.0,2,condensed first,172,0.856875
 0.1,2,no text,0,0.5359375
 0.1,2,random list,200,0.55
-0.1,2,hub list,200,0.5875
-0.1,2,program,196,0.6125
+0.1,2,hub list,200,0.6
+0.1,2,program,196,0.575
 0.1,2,paper,167,0.4434375
 0.1,2,guided,165,0.411875
-0.1,2,condensed first,177,0.4834375
+0.1,2,condensed first,178,0.6709375
 0.2,2,no text,0,0.5046875
 0.2,2,random list,200,0.5375
-0.2,2,hub list,200,0.5625
-0.2,2,program,194,0.65
+0.2,2,hub list,200,0.625
+0.2,2,program,197,0.5625
 0.2,2,paper,172,0.478125
 0.2,2,guided,173,0.4409375
-0.2,2,condensed first,169,0.51125
+0.2,2,condensed first,160,0.6028125
 0.4,2,no text,0,0.5190625
 0.4,2,random list,200,0.55
-0.4,2,hub list,200,0.650625
-0.4,2,program,197,0.5
+0.4,2,hub list,200,0.6428125
+0.4,2,program,200,0.55
 0.4,2,paper,165,0.49375
 0.4,2,guided,170,0.424375
-0.4,2,condensed first,172,0.5253125
+0.4,2,condensed first,171,0.57375
 1.0,2,no text,0,0.4375
 1.0,2,random list,200,0.5375
-1.0,2,hub list,200,0.6125
-1.0,2,program,200,0.5
+1.0,2,hub list,200,0.5215625
+1.0,2,program,196,0.4875
 1.0,2,paper,164,0.5246875
 1.0,2,guided,167,0.5290625
-1.0,2,condensed first,199,0.5003125
+1.0,2,condensed first,184,0.4821875
 0.0,3,no text,0,0.4796875
 0.0,3,random list,200,0.5625
-0.0,3,hub list,200,0.5875
+0.0,3,hub list,200,0.5125
 0.0,3,program,102,0.8
 0.0,3,paper,170,0.5615625
 0.0,3,guided,160,0.6278125
 0.0,3,condensed first,165,0.83875
 0.1,3,no text,0,0.50125
 0.1,3,random list,200,0.5625
-0.1,3,hub list,200,0.6375
-0.1,3,program,200,0.725
+0.1,3,hub list,200,0.5875
+0.1,3,program,200,0.6
 0.1,3,paper,166,0.498125
 0.1,3,guided,163,0.4971875
-0.1,3,condensed first,175,0.643125
+0.1,3,condensed first,174,0.7234375
 0.2,3,no text,0,0.511875
 0.2,3,random list,200,0.5625
-0.2,3,hub list,200,0.64625
-0.2,3,program,200,0.7125
+0.2,3,hub list,200,0.6475
+0.2,3,program,200,0.6875
 0.2,3,paper,166,0.414375
 0.2,3,guided,168,0.4971875
-0.2,3,condensed first,166,0.4875
+0.2,3,condensed first,186,0.5884375
 0.4,3,no text,0,0.4634375
 0.4,3,random list,200,0.5375
-0.4,3,hub list,200,0.68375
-0.4,3,program,196,0.5875
+0.4,3,hub list,200,0.5875
+0.4,3,program,199,0.625
 0.4,3,paper,161,0.553125
 0.4,3,guided,153,0.5071875
-0.4,3,condensed first,160,0.6396875
+0.4,3,condensed first,164,0.5146875
 1.0,3,no text,0,0.4665625
 1.0,3,random list,200,0.5625
-1.0,3,hub list,196,0.6125
-1.0,3,program,200,0.5375
+1.0,3,hub list,196,0.53375
+1.0,3,program,197,0.5
 1.0,3,paper,158,0.481875
 1.0,3,guided,168,0.5865625
-1.0,3,condensed first,171,0.553125
+1.0,3,condensed first,193,0.47875
 0.0,4,no text,0,0.3984375
 0.0,4,random list,200,0.575
-0.0,4,hub list,200,0.4875
-0.0,4,program,96,0.775
+0.0,4,hub list,200,0.5125
+0.0,4,program,96,0.7
 0.0,4,paper,162,0.5125
 0.0,4,guided,168,0.5234375
-0.0,4,condensed first,171,0.9390625
+0.0,4,condensed first,164,0.80125
 0.1,4,no text,0,0.50875
 0.1,4,random list,200,0.5625
-0.1,4,hub list,200,0.65
+0.1,4,hub list,200,0.575
 0.1,4,program,199,0.675
 0.1,4,paper,170,0.5021875
 0.1,4,guided,168,0.43125
-0.1,4,condensed first,180,0.6328125
+0.1,4,condensed first,175,0.568125
 0.2,4,no text,0,0.515
 0.2,4,random list,200,0.5625
-0.2,4,hub list,200,0.5990625
-0.2,4,program,200,0.525
+0.2,4,hub list,200,0.575
+0.2,4,program,198,0.5125
 0.2,4,paper,170,0.49625
 0.2,4,guided,161,0.4984375
-0.2,4,condensed first,176,0.6753125
+0.2,4,condensed first,171,0.5109375
 0.4,4,no text,0,0.466875
 0.4,4,random list,200,0.5625
-0.4,4,hub list,200,0.6125
-0.4,4,program,200,0.4875
+0.4,4,hub list,200,0.5875
+0.4,4,program,200,0.5271875
 0.4,4,paper,167,0.4621875
 0.4,4,guided,163,0.52375
-0.4,4,condensed first,172,0.5484375
+0.4,4,condensed first,169,0.5003125
 1.0,4,no text,0,0.400625
 1.0,4,random list,200,0.5625
-1.0,4,hub list,200,0.630625
-1.0,4,program,200,0.6
+1.0,4,hub list,200,0.598125
+1.0,4,program,200,0.55
 1.0,4,paper,170,0.5821875
 1.0,4,guided,164,0.5665625
-1.0,4,condensed first,201,0.628125
+1.0,4,condensed first,179,0.506875
 0.0,5,no text,0,0.5
 0.0,5,random list,200,0.575
-0.0,5,hub list,196,0.55
-0.0,5,program,106,0.7
+0.0,5,hub list,196,0.650625
+0.0,5,program,106,0.6625
 0.0,5,paper,167,0.53875
 0.0,5,guided,174,0.453125
-0.0,5,condensed first,182,0.675
+0.0,5,condensed first,164,0.825
 0.1,5,no text,0,0.393125
 0.1,5,random list,200,0.5875
-0.1,5,hub list,200,0.513125
-0.1,5,program,200,0.7125
+0.1,5,hub list,200,0.5125
+0.1,5,program,200,0.7375
 0.1,5,paper,165,0.5765625
 0.1,5,guided,166,0.59375
-0.1,5,condensed first,175,0.670625
+0.1,5,condensed first,178,0.7590625
 0.2,5,no text,0,0.503125
 0.2,5,random list,200,0.5625
 0.2,5,hub list,200,0.6
+0.2,5,program,193,0.5875
 0.2,5,paper,157,0.48
 0.2,5,guided,162,0.5621875
-0.2,5,condensed first,180,0.573125
+0.2,5,condensed first,176,0.5565625
 0.4,5,no text,0,0.605625
 0.4,5,random list,200,0.575
-0.4,5,hub list,200,0.7375
-0.4,5,program,198,0.5
+0.4,5,hub list,200,0.725
+0.4,5,program,196,0.5625
 0.4,5,paper,168,0.5940625
 0.4,5,guided,173,0.554375
-0.4,5,condensed first,176,0.4975
+0.4,5,condensed first,180,0.4934375
 1.0,5,no text,0,0.506875
 1.0,5,random list,200,0.55
-1.0,5,hub list,200,0.6721875
-1.0,5,program,195,0.5125
+1.0,5,hub list,200,0.6409375
+1.0,5,program,200,0.525
 1.0,5,paper,179,0.5346875
 1.0,5,guided,171,0.525
-1.0,5,condensed first,179,0.581875
+1.0,5,condensed first,186,0.5140625
 0.0,6,no text,0,0.5196875
 0.0,6,random list,200,0.55
-0.0,6,hub list,200,0.6375
+0.0,6,hub list,200,0.6
 0.0,6,program,108,0.7625
 0.0,6,paper,166,0.5284375
 0.0,6,guided,182,0.5996875
 0.0,6,condensed first,175,0.7909375
 0.1,6,no text,0,0.45875
 0.1,6,random list,200,0.55
-0.1,6,hub list,200,0.575
-0.1,6,program,198,0.7125
+0.1,6,hub list,200,0.5875
+0.1,6,program,199,0.7
 0.1,6,paper,157,0.53
 0.1,6,guided,155,0.46625
-0.1,6,condensed first,167,0.6446875
+0.1,6,condensed first,164,0.5825
 0.2,6,no text,0,0.5028125
 0.2,6,random list,200,0.55
-0.2,6,hub list,200,0.5975
-0.2,6,program,197,0.6125
+0.2,6,hub list,200,0.65
+0.2,6,program,196,0.6
 0.2,6,paper,173,0.5253125
 0.2,6,guided,170,0.524375
-0.2,6,condensed first,179,0.5490625
+0.2,6,condensed first,185,0.6296875
 0.4,6,no text,0,0.42375
 0.4,6,random list,200,0.55
-0.4,6,hub list,200,0.6496875
-0.4,6,program,200,0.575
+0.4,6,hub list,200,0.625
+0.4,6,program,198,0.575
 0.4,6,paper,170,0.478125
 0.4,6,guided,168,0.550625
-0.4,6,condensed first,176,0.5703125
+0.4,6,condensed first,178,0.5484375
 1.0,6,no text,0,0.40375
 1.0,6,random list,200,0.55
-1.0,6,hub list,200,0.7125
+1.0,6,hub list,200,0.6875
 1.0,6,program,200,0.5
 1.0,6,paper,171,0.53875
 1.0,6,guided,154,0.510625
-1.0,6,condensed first,187,0.51375
+1.0,6,condensed first,172,0.5075
 0.0,7,no text,0,0.488125
 0.0,7,random list,200,0.525
-0.0,7,hub list,196,0.6
-0.0,7,program,125,0.8625
+0.0,7,hub list,196,0.625
+0.0,7,program,124,0.85
 0.0,7,paper,171,0.4709375
 0.0,7,guided,163,0.57
-0.0,7,condensed first,176,0.746875
+0.0,7,condensed first,178,0.56125
 0.1,7,no text,0,0.5425
 0.1,7,random list,200,0.525
-0.1,7,hub list,200,0.554375
-0.1,7,program,197,0.7625
+0.1,7,hub list,200,0.58625
+0.1,7,program,200,0.7375
 0.1,7,paper,170,0.505625
 0.1,7,guided,157,0.5315625
-0.1,7,condensed first,164,0.5625
+0.1,7,condensed first,174,0.5928125
 0.2,7,no text,0,0.48875
 0.2,7,random list,200,0.525
-0.2,7,hub list,200,0.4878125
-0.2,7,program,200,0.525
+0.2,7,hub list,200,0.59625
+0.2,7,program,200,0.5375
 0.2,7,paper,172,0.54625
 0.2,7,guided,173,0.3525
-0.2,7,condensed first,174,0.525
+0.2,7,condensed first,165,0.4909375
 0.4,7,no text,0,0.6103125
 0.4,7,random list,200,0.525
-0.4,7,hub list,200,0.633125
-0.4,7,program,200,0.5625
+0.4,7,hub list,200,0.62375
+0.4,7,program,196,0.5375
 0.4,7,paper,170,0.536875
 0.4,7,guided,160,0.5625
-0.4,7,condensed first,189,0.6375
+0.4,7,condensed first,171,0.58375
 1.0,7,no text,0,0.4875
 1.0,7,random list,200,0.525
-1.0,7,hub list,200,0.60875
-1.0,7,program,200,0.55
+1.0,7,hub list,200,0.5021875
+1.0,7,program,200,0.575
 1.0,7,paper,165,0.4759375
 1.0,7,guided,165,0.4740625
-1.0,7,condensed first,204,0.5665625
+1.0,7,condensed first,160,0.4821875
 0.0,8,no text,0,0.5859375
 0.0,8,random list,200,0.5625
-0.0,8,hub list,196,0.6625
-0.0,8,program,120,0.7
+0.0,8,hub list,196,0.4875
+0.0,8,program,120,0.6425
 0.0,8,paper,170,0.54625
 0.0,8,guided,172,0.6646875
-0.0,8,condensed first,180,0.5
+0.0,8,condensed first,169,0.549375
 0.1,8,no text,0,0.5125
 0.1,8,random list,200,0.55
-0.1,8,program,196,0.5875
+0.1,8,hub list,200,0.475
+0.1,8,program,196,0.6625
 0.1,8,paper,169,0.42875
 0.1,8,guided,167,0.395
-0.1,8,condensed first,173,0.54
+0.1,8,condensed first,169,0.578125
 0.2,8,no text,0,0.5609375
 0.2,8,random list,200,0.5625
 0.2,8,hub list,200,0.6
-0.2,8,program,200,0.5875
+0.2,8,program,200,0.6
 0.2,8,paper,173,0.4825
 0.2,8,guided,168,0.5059375
-0.2,8,condensed first,178,0.5625
+0.2,8,condensed first,171,0.5471875
 0.4,8,no text,0,0.541875
 0.4,8,random list,200,0.5625
-0.4,8,hub list,200,0.6571875
-0.4,8,program,199,0.5625
+0.4,8,hub list,200,0.6146875
+0.4,8,program,197,0.575
 0.4,8,paper,172,0.4721875
 0.4,8,guided,166,0.488125
-0.4,8,condensed first,179,0.5175
+0.4,8,condensed first,166,0.5571875
 1.0,8,no text,0,0.4496875
 1.0,8,random list,200,0.55
-1.0,8,hub list,200,0.6740625
-1.0,8,program,199,0.575
+1.0,8,hub list,200,0.6596875
+1.0,8,program,197,0.5875
 1.0,8,paper,171,0.5103125
 1.0,8,guided,172,0.5084375
-1.0,8,condensed first,211,0.6159375
+1.0,8,condensed first,179,0.4909375
 0.0,9,no text,0,0.4140625
 0.0,9,random list,200,0.5375
 0.0,9,hub list,196,0.475
 0.0,9,program,116,0.75
 0.0,9,paper,167,0.496875
 0.0,9,guided,166,0.445
-0.0,9,condensed first,174,0.5
+0.0,9,condensed first,169,0.4
 0.1,9,no text,0,0.560625
 0.1,9,random list,200,0.5375
 0.1,9,hub list,200,0.575
+0.1,9,program,193,0.6625
 0.1,9,paper,172,0.510625
 0.1,9,guided,180,0.558125
-0.1,9,condensed first,167,0.556875
+0.1,9,condensed first,172,0.5821875
 0.2,9,no text,0,0.530625
 0.2,9,random list,200,0.525
-0.2,9,hub list,200,0.5978125
-0.2,9,program,199,0.5375
+0.2,9,hub list,200,0.594375
+0.2,9,program,200,0.6375
 0.2,9,paper,169,0.540625
 0.2,9,guided,159,0.4584375
-0.2,9,condensed first,176,0.5834375
+0.2,9,condensed first,167,0.5021875
 0.4,9,no text,0,0.4959375
 0.4,9,random list,200,0.5375
-0.4,9,hub list,200,0.6521875
+0.4,9,hub list,200,0.639375
 0.4,9,program,200,0.575
 0.4,9,paper,167,0.524375
 0.4,9,guided,170,0.50625
-0.4,9,condensed first,192,0.575
+0.4,9,condensed first,165,0.4390625
 1.0,9,no text,0,0.475
 1.0,9,random list,200,0.5375
-1.0,9,hub list,200,0.7125
-1.0,9,program,200,0.525
+1.0,9,hub list,200,0.74
+1.0,9,program,199,0.5625
 1.0,9,paper,167,0.4721875
 1.0,9,guided,168,0.5546875
-1.0,9,condensed first,203,0.600625
+1.0,9,condensed first,173,0.551875
