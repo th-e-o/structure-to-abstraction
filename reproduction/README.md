@@ -42,5 +42,21 @@ Known sources of difference:
 | Chunked, 3 passes | 1000 words | 141 | 9 % | 26 % |
 | Chunked, 3 passes | 2000 words | 258 | 18 % | 29 % |
 
+**4. Round trip repeated with a current model.** `rerun_tnl.py` sends the published TNL source graphs
+to `gpt-6.1-terra` (`gpt-5-mini` is retired): 130 briefs, 3 repetitions, $1.97. Share of G1 edges found
+in G2, four themes:
+
+| Condition | 16 nodes | 32 | 64 | 128 | 256 |
+|---|---|---|---|---|---|
+| Published (`gpt-5-mini`) | 92 % | 85 % | 54 % | 22 % | 6 % |
+| Paper's prompt, new model | 100 % | 97 % | 82 % | 57 % | 29 % |
+| "Restate every relation", 1000 words | 100 % | 100 % | 98 % | 98 % | 24 % |
+| "Restate every relation", no limit | 100 % | 100 % | 98 % | 98 % | 96 % |
+
+With the paper's prompt, end-to-end recovery still peaks at 32 nodes. The exhaustive briefs are close
+to verbatim edge lists, not syntheses. The explorer has no edge directions, so each undirected edge
+is one line of the prompt. Results are in `out_rerun/`; `scores.csv` also holds the published G2
+graphs embedded and scored again (`published`).
+
 **Not checked:** the ACG and DCG graphs, the cross-model runs and the Table 1 judge labels, whose
-raw data is not in the repository. Nothing here re-runs a language model or the label embeddings.
+raw data is not in the repository.

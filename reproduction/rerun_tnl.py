@@ -89,6 +89,7 @@ class Api:
         self.ledger = cache / "spent.json"
         self.spent = json.loads(self.ledger.read_text())["usd"] if self.ledger.exists() else 0.0
         self.held, self.lock = 0.0, threading.Lock()
+        self.vec = {}                                   # embeddings already read from disk
         # a key saved as a network secret is added by the proxy; the SDK still wants a value
         self.client = OpenAI(api_key=os.getenv("OPENAI_API_KEY") or "sk-placeholder", max_retries=5)
 
@@ -137,7 +138,10 @@ class Api:
                     path(t).write_text(json.dumps(d.embedding))
                 return None, r.usage.total_tokens * PRICE_EMB / 1e6
             self._call(0.01, go)
-        M = np.array([json.loads(path(t).read_text()) for t in texts])
+        for t in texts:
+            if t not in self.vec:
+                self.vec[t] = np.array(json.loads(path(t).read_text()))
+        M = np.stack([self.vec[t] for t in texts])
         return M / np.linalg.norm(M, axis=1, keepdims=True)
 
 
@@ -278,7 +282,7 @@ def main():
                                 words=len(rep["brief"].split()), **q))
 
     rows, graphs, stopped = [], [], False
-    with ThreadPoolExecutor(max_workers=6) as ex:
+    with ThreadPoolExecutor(max_workers=16) as ex:
         futs = [ex.submit(one, api, P, j) for j in js]
         for f, j in zip(futs, js):
             try:
