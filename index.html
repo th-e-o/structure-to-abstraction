@@ -85,6 +85,48 @@ blockquote{margin:12px 0;padding:10px 16px;background:var(--soft);border-radius:
 <tr><td>Three passes, 2,000 words</td><td>258</td><td>18%</td><td>29%</td></tr>
 </tbody></table></div>
 
+<h2 id="exploratory">Exploratory studies</h2>
+<p>We then looked for simpler explanations of the curve, without new model calls. These tests were chosen after looking at the data. Read them as leads, not confirmations. The <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/exploration">full list, scripts and tables</a> are in the repository.</p>
+
+<h3>A random draw of relations peaks at the same sizes</h3>
+<p>For each brief, we drew as many source relations at random as the brief had preserved, then scored that draw. It peaks at the same graph size as the published score for all four theme counts, and for three out of four with the current model. So the peak does not require a switch to abstraction. The control takes the number of preserved relations as given: it does not explain why that number falls.</p>
+<figure><img loading="lazy" src="exploration/out/null_bump.png" alt="Observed recovery and random control by graph size, for one to four themes. Both peak at 32, 16, 24 and 32 nodes."><figcaption>Published briefs. The two curves peak at the same graph sizes.</figcaption></figure>
+
+<h3>Large briefs still beat that random draw</h3>
+<p>What large briefs keep is not arbitrary. This is the best lead for the paper's abstraction claim, although part of the gap comes from new or reworded labels.</p>
+<div class="scroll"><table><thead><tr><th>Reference graph recovered, 4 themes</th><th>Brief</th><th>Random draw</th></tr></thead><tbody>
+<tr><td>Published, 128 nodes</td><td>8.3%</td><td>4.5%</td></tr>
+<tr><td>Published, 256 nodes</td><td>4.9%</td><td>1.3%</td></tr>
+<tr><td>Current model, 128 nodes</td><td>13.9%</td><td>11.7%</td></tr>
+<tr><td>Current model, 256 nodes</td><td>11.3%</td><td>6.5%</td></tr>
+</tbody></table></div>
+
+<h3>The peak size depends on the matching threshold</h3>
+<p>Labels count as matching above a cosine similarity, set at 0.45 in the paper. In the published briefs, recovery falls at the largest sizes for every threshold we tried, from 0.35 to 0.80. The size at which it peaks changes.</p>
+<div class="scroll"><table><thead><tr><th>Peak size, in nodes</th><th>1 theme</th><th>2 themes</th><th>3 themes</th><th>4 themes</th></tr></thead><tbody>
+<tr><td>Threshold 0.35</td><td>8</td><td>16</td><td>12</td><td>16</td></tr>
+<tr><td>Threshold 0.45 (paper)</td><td>32</td><td>16</td><td>24</td><td>32</td></tr>
+<tr><td>Threshold 0.55</td><td>32</td><td>64</td><td>48</td><td>32</td></tr>
+<tr><td>Threshold 0.70</td><td>32</td><td>64</td><td>48</td><td>64</td></tr>
+</tbody></table></div>
+
+<h3>Concept graphs score close to chance</h3>
+<p>The authors publish a chance level, obtained by shuffling the label matches. Entity graphs clear it easily. The two kinds of concept graphs do not.</p>
+<div class="scroll"><table><thead><tr><th>Published recovery, mean over 20 graphs</th><th>Score</th><th>Chance</th></tr></thead><tbody>
+<tr><td>Entity graphs (TNL)</td><td>7.1%</td><td>2.2%</td></tr>
+<tr><td>Concept graphs, by union (ACG)</td><td>4.7%</td><td>3.2%</td></tr>
+<tr><td>Concept graphs, generated directly (DCG)</td><td>1.9%</td><td>1.3%</td></tr>
+</tbody></table></div>
+
+<h3>Repeating the prompt recovers less than expected</h3>
+<p>Three briefs of the same graph tend to keep the same relations. With four themes and 256 nodes, combining three published briefs raises the share of relations found from 6% to 14%. With the current model it goes from 26% to 38%, where independent briefs would reach 60%. The current model's labels were matched by string here, which misses some abbreviations.</p>
+
+<h3>What made little or no difference</h3>
+<ul>
+<li><strong>Duplicate labels</strong> in the source graphs make at most 4% of relations unrecoverable.</li>
+<li><strong>One brief per theme</strong> brings no consistent gain at a similar number of words per theme. Tested on one theme only.</li>
+<li><strong>Well-connected nodes</strong> do not keep their relations more often than others.</li>
+</ul>
 
 
 <h2>Limits</h2>
