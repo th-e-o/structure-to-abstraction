@@ -79,9 +79,9 @@ def one(R, api, x, s, texts=TEXTS, A=None):
     rng = np.random.default_rng([s, 31]); L = [names[i] for i in rng.permutation(n)]; q = ask(A, s); E = [tuple(map(int, e)) for e in rng.permutation(np.argwhere(np.triu(A)))]; V = rng.permutation(n)
     prog = program(A, L); rows, B = [], []
     for t in texts:
-        if t in ("paper", "guided", "condensed first", "told"):
+        if t in ("paper", "guided", "condensed first", "told", "tolerant first"):
             p = (f"This knowledge graph links {n} objects. NODES are the objects; EDGES are the links (they have no direction). Using ONLY this graph, {R.TASK['paper'] if t == 'paper' else ABSTRACT + (TOLD if t == 'told' else '')}\n\nNODES:\n{', '.join(L[v] for v in V)}\n\nEDGES:\n"
-                 + "\n".join(f"{L[a]} -- {L[b]}" for a, b in E) + (CONDENSED + "\n".join(prog) if t == "condensed first" else "") + '\n\nReturn JSON: {"brief": "<180-200 word brief>"}')
+                 + "\n".join(f"{L[a]} -- {L[b]}" for a, b in E) + (CONDENSED + "\n".join(prog) if t == "condensed first" else CONDENSED.replace("complete and exact", "approximate, exceptions not listed") + "\n".join(program2(A, L)) if t == "tolerant first" else "") + '\n\nReturn JSON: {"brief": "<180-200 word brief>"}')
             for k in range(5):                             # up to five tries when the format is wrong
                 brief = str(R.parse(api.chat(R.BRIEF_SYS["paper"].replace("950-1050", "180-200"), p + AGAIN.replace("with all the numbers", "with a brief of 180 to 200 words") * k, f"rules_{x}_{s}_{t}" + (f"_try{k}" if k else ""))).get("brief", ""))
                 if len(brief.split()) >= 80:
@@ -89,7 +89,7 @@ def one(R, api, x, s, texts=TEXTS, A=None):
             assert len(brief.split()) >= 80, f"brief of {len(brief.split())} words"
             full = len(brief.split()); text = " ".join(brief.split()[:WORDS])
         else:
-            text = {"no text": lambda: "", "random list": lambda: cut([f"{L[a]} is linked to {L[b]}." for a, b in E]), "hub list": lambda: cut(hub(A, L)), "program": lambda: cut(prog)}[t](); full = len(text.split())
+            text = {"no text": lambda: "", "random list": lambda: cut([f"{L[a]} is linked to {L[b]}." for a, b in E]), "hub list": lambda: cut(hub(A, L)), "program": lambda: cut(prog), "tolerant": lambda: cut(program2(A, L))}[t](); full = len(text.split())
         p = []
         for h in (0, 40):
             for k in range(6):
@@ -123,7 +123,7 @@ def analyse():
     res, tab = [], []
     for f in sorted(OUT.glob("rules_*.csv")):
         who = f.stem[6:]
-        if "trial" in who or "told" in who or who in ("tests", "means"):
+        if "trial" in who or "told" in who or "tolerant" in who or who in ("tests", "means"):
             continue
         d = pd.read_csv(f); more = f.with_name(f.stem + "_told.csv"); d = pd.concat([d, pd.read_csv(more)]) if more.exists() else d; tab.append(d.groupby(["text", "moved"]).agg(n=("auc", "size"), auc=("auc", "mean"), words=("words", "mean")).reset_index().assign(model=who))
         for name, lv in (("10 to 40 % moved", (.1, .2, .4)), ("0 %", (0,)), ("100 %", (1,))):
