@@ -1,5 +1,18 @@
+<h2 id="order">Order in the prompt matters</h2>
+<p>Does a theme survive better because it comes first? We rotated the four themes so that each took every position equally often, and fixed the <a href="https://github.com/th-e-o/structure-to-abstraction/blob/main/exploration/PROTOCOL_order.md">protocol</a> before any model call. The test used the paper's prompt, the current model and 36 briefs.</p>
+<div class="scroll"><table><thead><tr><th>Share of a theme's relations kept</th><th>Listed 1st</th><th>2nd</th><th>3rd</th><th>4th</th></tr></thead><tbody>
+<tr><td>128 nodes</td><td>77%</td><td>72%</td><td>70%</td><td>57%</td></tr>
+<tr><td>256 nodes</td><td>47%</td><td>39%</td><td>34%</td><td>25%</td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>The first theme has a clear advantage.</strong> It keeps 14 points more than the others at 256 nodes (95% interval 10 to 18, p &lt; 0.001) and 11 points more at 128 (5 to 17, p = 0.011).</li>
+<li><strong>The topic matters about as much.</strong> Averaged over positions, themes range from 29% to 44% at 256 nodes.</li>
+<li><strong>Shuffling everything does not help overall.</strong> Total recall at 256 nodes is 31% when shuffled and 32% when grouped by theme.</li>
+</ul>
+<p>This covers one model, one corpus and four of the possible theme orders.</p>
+
 <h2 id="exploratory">Exploratory studies</h2>
-<p>We then looked for simpler explanations of the curve, without new model calls. These tests were chosen after looking at the data. Read them as leads, not confirmations. The <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/exploration">full list, scripts and tables</a> are in the repository.</p>
+<p>We also looked for simpler explanations of the curve, without new model calls. These tests were chosen after looking at the data. Read them as leads, not confirmations. The <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/exploration">full list, scripts and tables</a> are in the repository.</p>
 
 <h3>A random draw of relations peaks at the same sizes</h3>
 <p>For each brief, we drew as many source relations at random as the brief had preserved, then scored that draw. It peaks at the same graph size as the published score for all four theme counts, and for three out of four with the current model. So the peak does not require a switch to abstraction. The control takes the number of preserved relations as given: it does not explain why that number falls.</p>
