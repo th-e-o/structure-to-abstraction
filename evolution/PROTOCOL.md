@@ -74,3 +74,19 @@ cannot hold 40 changes, so the total share kept is not a finding by itself; the 
 ## Budget
 
 Spending stops before $3 for the whole study (limits per model in `run.py`: they add up to $2.90).
+
+# Added after the first results, before any call of this part
+
+What the first results showed: with `snapshots`, a relation that vanished was almost never reported as ended (2 % by the main writer), and
+hardly more when asked for every change (`all`, 2 %). Reading these `all` texts shows why the figure is ambiguous: the writer
+often took "changed" to mean "changed direction". The prompt never said that an absence from a monthly list is a change.
+
+New conditions, same graphs, writers, reader and measures: `defined` (48 graphs, 280-320 words) and `defined_all` (12 graphs, every change, no
+length limit). Same prompts as `snapshots` and `all`, plus these lines: "A relation that is not listed in a month was not in the news that month. Changes
+include relations that enter the news, relations that leave the news, and directions that flip, for good or for a while."
+
+Main writer, same test, threshold 0.05 / 3 = 0.0167:
+
+- A1. Endings kept, `defined` minus `snapshots`. Prediction: positive.
+- A2. Within `defined`, vanishes minus appears. Prediction: still negative.
+- A3. All changes kept, `log` minus `defined`. Prediction: still positive.

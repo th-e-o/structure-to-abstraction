@@ -36,6 +36,8 @@ INTRO = {"snapshots": "Below is a knowledge graph of macro-financial narratives 
                       "relation stated in the news that month, with the number of articles that state it.",
          "log": "Below are the changes, over 8 months, in a knowledge graph of macro-financial narratives in the press. Each line is a relation "
                 "stated in the news and what changed, with the number of articles that state it."}
+DEFINED = (" A relation that is not listed in a month was not in the news that month. Changes include relations that enter the news, relations "
+           "that leave the news, and directions that flip, for good or for a while.")                 # added after the first results
 TASK = {"short": "Using ONLY this data, write a brief of 280-320 words on how the narratives evolved over the period, for a reader who will "
                  "not see the data.",
         "all": "Using ONLY this data, state EVERY relation whose narrative changed over the period, and how it changed. Do not omit, merge or "
@@ -46,7 +48,8 @@ CODES = {"none": "none", "same": "same", "new": "appears", "ended": "vanishes", 
 
 def write_prompt(G, cond):
     data = log(G) if cond == "log" else snapshots(G)
-    return f"{INTRO['log' if cond == 'log' else 'snapshots']}\n\n{TASK['all' if cond == 'all' else 'short']}\n\n{data}\n\n" \
+    intro = INTRO["log" if cond == "log" else "snapshots"] + (DEFINED if cond.startswith("defined") else "")
+    return f"{intro}\n\n{TASK['all' if cond.endswith('all') else 'short']}\n\n{data}\n\n" \
            'Return JSON: {"brief": "<the brief>"}'
 
 
@@ -66,6 +69,7 @@ def api(name, cache):
     spec = importlib.util.spec_from_file_location("rerun_" + name, R.__file__)
     m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
     m.MODEL, m.PRICE_IN, m.PRICE_OUT, limit = MODELS[name]
+    m.MAX_OUT = 10000 if name == "terra" else m.MAX_OUT                     # keeps parallel calls within the limit
     d = cache / name; d.mkdir(parents=True, exist_ok=True)
     return m.Api(d, limit)
 
@@ -77,9 +81,9 @@ class Mock:
 
     def chat(self, system, user, tag):
         if system == WRITE_SYS:
-            g, cond = int(re.search(r"_g(\d+)", tag)[1]), tag.split("_")[1]
+            g, cond = int(re.search(r"_g(\d+)", tag)[1]), re.match(r"[a-z]+_(.+)_g\d+$", tag)[1]
             rng = np.random.default_rng([g, len(cond), len(tag)])
-            keep = lambda r: 1 if cond == "all" else self.KEEP.get(r["type"], .1) * (1 if r["strong"] else .5) * (1.3 if cond == "log" else 1)
+            keep = lambda r: 1 if cond.endswith("all") else self.KEEP.get(r["type"], .1) * (1 if r["strong"] else .5) * (1.3 if cond == "log" else 1)
             text = json.dumps({"brief": " ".join(sentence(r) for r in graph(g) if rng.random() < keep(r))})
         else:
             brief = " " + user.split("\n\nBRIEF\n")[1].split("\n\nReturn JSON")[0]
@@ -111,7 +115,7 @@ def outcome(r, ans):
 def jobs(n):
     for g in range(n):
         for w in ("luna", "nano"):
-            for c in ("snapshots", "log") + (("all",) if g in SUBSET else ()):
+            for c in ("snapshots", "log", "defined") + (("all", "defined_all") if g in SUBSET else ()):
                 yield w, c, g
         if g in SUBSET:
             yield "none", "template", g
@@ -137,7 +141,7 @@ def run(n, mock):
     else:
         apis, out = {m: api(m, HERE / "cache") for m in MODELS}, OUT
     res = []
-    with ThreadPoolExecutor(4) as ex:
+    with ThreadPoolExecutor(16) as ex:
         js = list(jobs(n))
         for j, f in [(j, ex.submit(one, apis, j)) for j in js]:
             try:
@@ -193,6 +197,16 @@ def analyse(out):
     t = pd.DataFrame(rows)
     t["primary"] = (t.writer == "luna") & (t.reader == "luna") & (t.graphs == "all") & (t.cond != "log")
     save(t, "tests")
+    added = []
+    for w in ("luna", "nano"):
+        k = lambda c, typ=None: d[(d.writer == w) & (d.reader == "luna") & (d.cond == c) & ((d.type == typ) if typ else (d.type != "stable"))].groupby("g").kept.mean()
+        for name, x in (("A1 endings, defined - snapshots", k("defined", "vanishes") - k("snapshots", "vanishes")),
+                        ("A2 defined, vanishes - appears", k("defined", "vanishes") - k("defined", "appears")),
+                        ("A3 all changes, log - defined", k("log") - k("defined")),
+                        ("defined, weak - strong", contrasts(d, w, "defined")[0]["weak - strong"]),
+                        ("defined, episode - reverses", contrasts(d, w, "defined")[0]["episode - reverses"])):
+            added.append(dict(writer=w, contrast=name, **test(x.dropna(), rng)))
+    save(pd.DataFrame(added), "tests_added")
     P = t[t.primary].set_index("contrast"); N = t[(t.writer == "nano") & (t.cond != "log")].set_index("contrast")
     save(pd.DataFrame(dict(diff=P["diff"], p=P.p, second_writer=N["diff"], holds=(P.p < ALPHA) & (np.sign(P["diff"]) == np.sign(N["diff"])))), "verdicts")
     L = ch[ch.reader == "luna"]
@@ -228,7 +242,7 @@ def estimate(n):
         tot = dict.fromkeys(MODELS, 0.0)
         add = lambda m, i, o: tot.__setitem__(m, tot[m] + (i * MODELS[m][1] + (o + guess) * MODELS[m][2]) / 1e6)
         for w, c, g in jobs(n):
-            words = {"all": 1200, "template": 1100}.get(c, 320) * 1.5
+            words = {"all": 1200, "defined_all": 1200, "template": 1100}.get(c, 320) * 1.5
             if w != "none":
                 add(w, len(write_prompt(graph(g), c)) / 3, words)
             add("luna", len(read_prompt("")) / 3 + words, 900)
