@@ -92,7 +92,7 @@ Same 36 prompts, briefs written by `gpt-6-luna`, same extractor. Predictions wer
 - Its briefs are about 15 % longer, so levels are not directly comparable.
 
 To rerun: `omissions.py`, `aliases.py` and `controls.py` with the argument `order_luna_`. They need `order_luna_edges.csv` and
-`order_luna_briefs.json` in `exploration/out/`, which come with the second run of the order test.
+`order_luna_briefs.json` in `exploration/out/`, copied unchanged from the second run of the order test.
 
 ## Limits
 
