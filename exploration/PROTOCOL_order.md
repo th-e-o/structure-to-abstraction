@@ -14,3 +14,15 @@ Written and committed before any call.
 - Secondary: last position minus the others; range of theme means (topic effect); recall by third of the edge list in
   the mixed condition; total recall, blocks against mixed.
 - Spending stops before $2.
+
+## Second model
+
+Added on 2026-12-29, after the first result and before any call to this model.
+
+- Same 36 prompts (same orders and shuffles), measures and tests. Only the model that writes the brief changes:
+  `gpt-6-luna`, effort low, OpenAI's small model of the same family. The extractor stays `gpt-6.1-terra`.
+- Prediction: the first position keeps more, the last position less, at both sizes.
+- Comparison of models: difference between the two first-position contrasts, and between the two last-position
+  contrasts, with 95 % intervals from resampling briefs. Not significant means not shown, not equal.
+- The text check (pairs named in one sentence) and the merge check are repeated.
+- Spending in this run, writer and extractor together, stops before $2.
