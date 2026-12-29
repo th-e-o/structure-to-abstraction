@@ -38,10 +38,26 @@
 <h2>How solid is it?</h2>
 <ul>
 <li><strong>A second small model gives partial support.</strong> From the monthly graphs, <code>gpt-5.4-nano</code> reports only 2% of changes, too few to compare types. The four gaps go the same way, which was our rule for a result to hold, but only the gain from the computed list is really confirmed (26% against 2%). With that list it also drops weak signals (15% against 36%), but we do not show a disadvantage for endings.</li>
-<li><strong>The reading is reliable.</strong> Another call to the small model reads each brief without knowing the truth. On fixed sentences it finds 98 to 100% of each type of change. A larger model agrees with it on 95% of the relations it read again.</li>
-<li><strong>The graphs are invented.</strong> Relations are explicit and no article is read. Real, dated articles are the next step.</li>
+<li><strong>The reading was checked.</strong> Another call to the small model reads each brief without knowing the truth. On fixed sentences it finds 98 to 100% of each type of change. A larger model agrees with it on 95% of the relations it read again, and finds the same gap between beginnings and endings (28 points on 12 graphs).</li>
+<li><strong>The graphs are invented.</strong> Relations are explicit and no article is read. The next section uses real articles.</li>
 <li><strong>Dropping a weak signal can be a sensible choice.</strong> The test shows that it is dropped, not that it should have been kept.</li>
 </ul>
+<h2 id="articles">On real articles, the gap depends on who reads</h2>
+<p>We then built 77 press reviews from dated articles by Wikinews and Global Voices, 2006 to 2026. Counting alone, without a model, finds the topics that enter the news and those that leave it: 117 topics from 95 events, such as the World Cup or the Pussy Riot case. Each review is shown in order, then with its periods reversed. The same topic is thus once a beginning and once an ending.</p>
+<div class="scroll"><table><thead><tr><th>Changes stated in the 300-word brief</th><th>Beginnings</th><th>Endings</th></tr></thead><tbody>
+<tr><td>Press review alone, read by the small model</td><td>72%</td><td>38%</td></tr>
+<tr><td>Press review alone, read by a larger model</td><td>35%</td><td>32%</td></tr>
+<tr><td>With a counted list of topics, small reader</td><td>89%</td><td>87%</td></tr>
+<tr><td>With a counted list of topics, larger reader</td><td>85%</td><td>86%</td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>We cannot say that endings are lost more than beginnings here.</strong> With the planned reader the gap is large (33 points, p &lt; 0.001). With a larger one it disappears (4 points, p = 0.59). They differ on sentences such as &ldquo;in period 6, this becomes the central story&rdquo;: is that a beginning? We ran the second reading in full because a first check had shown the disagreement.</li>
+<li><strong>With the stricter reader, two changes out of three are not stated,</strong> whether they are beginnings or endings.</li>
+<li><strong>A counted list helps, whoever reads.</strong> It adds 47 to 54 points for endings (p &lt; 0.001 with both readers). The list names the topics to follow, which makes the task easier.</li>
+<li><strong>Asking for every change is not a substitute.</strong> The small model then states 83% of endings, but it also says that 54% of the topics that never left the news enter or leave it.</li>
+</ul>
+<p>Here, &ldquo;leaving the news&rdquo; means that these two publishers almost stop writing about a topic, not that it is settled. Few of the articles are about the economy. Method, limits and credits: <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/evolution/articles"><code>evolution/articles/</code></a>.</p>
+
 <p>In a short search, we found no earlier measure of which types of change disappear in such summaries. The closest work we found <a href="https://arxiv.org/abs/2602.17838">plants known changes in code</a> and checks whether a summary shows them. Scripts, briefs and tables are in <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/evolution"><code>evolution/</code></a>.</p>
 
 <p class="pager"><a href="reproduction.html">Next: Reproducing the paper</a></p>

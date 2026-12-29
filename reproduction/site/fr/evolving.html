@@ -25,8 +25,24 @@
 <h2>Est-ce solide ?</h2>
 <ul>
 <li><strong>Un second petit modèle le confirme en partie.</strong> À partir des graphes mensuels, <code>gpt-5.4-nano</code> ne rapporte que 2 % des changements, trop peu pour comparer les types. Les quatre écarts vont dans le même sens, ce qui était notre règle pour retenir un résultat, mais seul le gain apporté par la liste calculée est vraiment confirmé (26 % contre 2 %). Avec cette liste, il abandonne aussi les signaux faibles (15 % contre 36 %), mais le désavantage des fins n'est pas démontré.</li>
-<li><strong>La lecture est fiable.</strong> Un autre appel au petit modèle lit chaque note sans connaître la vérité. Sur des phrases fixes, il retrouve 98 à 100 % de chaque type de changement. Un modèle plus grand est d'accord avec lui sur 95 % des relations relues.</li>
-<li><strong>Les graphes sont inventés.</strong> Les relations sont explicites et aucun article n'est lu. De vrais articles datés sont l'étape suivante.</li>
+<li><strong>La lecture a été vérifiée.</strong> Un autre appel au petit modèle lit chaque note sans connaître la vérité. Sur des phrases fixes, il retrouve 98 à 100 % de chaque type de changement. Un modèle plus grand est d'accord avec lui sur 95 % des relations relues, et trouve lui aussi l'écart entre débuts et fins (28 points sur 12 graphes).</li>
+<li><strong>Les graphes sont inventés.</strong> Les relations sont explicites et aucun article n'est lu. La partie suivante utilise de vrais articles.</li>
 <li><strong>Laisser de côté un signal faible peut être un choix raisonnable.</strong> Le test montre qu'il est abandonné, pas qu'il aurait fallu le garder.</li>
 </ul>
+<h2 id="articles">Sur de vrais articles, l'écart dépend de qui lit</h2>
+<p>Nous avons ensuite construit 77 revues de presse à partir d'articles datés de Wikinews et de Global Voices, de 2006 à 2026. Un simple comptage, sans modèle, repère les sujets qui entrent dans l'actualité et ceux qui en sortent : 117 sujets issus de 95 événements, comme la Coupe du monde ou l'affaire Pussy Riot. Chaque revue est montrée dans l'ordre, puis avec les périodes inversées. Le même sujet est donc une fois un début et une fois une fin.</p>
+<div class="scroll"><table><thead><tr><th>Changements énoncés dans la note de 300 mots</th><th>Débuts</th><th>Fins</th></tr></thead><tbody>
+<tr><td>Revue de presse seule, lue par le petit modèle</td><td>72 %</td><td>38 %</td></tr>
+<tr><td>Revue de presse seule, lue par un plus grand modèle</td><td>35 %</td><td>32 %</td></tr>
+<tr><td>Avec une liste de sujets comptés, petit lecteur</td><td>89 %</td><td>87 %</td></tr>
+<tr><td>Avec une liste de sujets comptés, grand lecteur</td><td>85 %</td><td>86 %</td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>On ne peut pas dire ici que les fins se perdent plus que les débuts.</strong> Avec le lecteur prévu, l'écart est grand (33 points, p &lt; 0,001). Avec un plus grand modèle, il disparaît (4 points, p = 0,59). Ils divergent sur des phrases comme « en période 6, cela devient le sujet central » : est-ce un début ? Nous avons fait la seconde lecture en entier parce qu'une première vérification avait montré ce désaccord.</li>
+<li><strong>Avec le lecteur le plus strict, deux changements sur trois ne sont pas énoncés,</strong> qu'il s'agisse de débuts ou de fins.</li>
+<li><strong>Une liste comptée aide, quel que soit le lecteur.</strong> Elle ajoute 47 à 54 points pour les fins (p &lt; 0,001 avec les deux lecteurs). Cette liste nomme les sujets à suivre, ce qui facilite la tâche.</li>
+<li><strong>Demander tous les changements ne remplace pas cette liste.</strong> Le petit modèle énonce alors 83 % des fins, mais il dit aussi que 54 % des sujets restés dans l'actualité y entrent ou en sortent.</li>
+</ul>
+<p>Ici, « sortir de l'actualité » veut dire que ces deux médias n'en parlent presque plus, pas que l'affaire est réglée. Peu d'articles portent sur l'économie. Méthode, limites et crédits : <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/evolution/articles"><code>evolution/articles/</code></a> (en anglais).</p>
+
 <p>Dans une recherche courte, nous n'avons trouvé aucune mesure antérieure des types de changement qui disparaissent dans ces résumés. Le travail le plus proche que nous ayons trouvé <a href="https://arxiv.org/abs/2602.17838">place des modifications connues dans du code</a> et vérifie si un résumé les montre. Les scripts, les notes et les tableaux sont dans <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/evolution"><code>evolution/</code></a> (en anglais).</p>

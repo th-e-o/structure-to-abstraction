@@ -129,8 +129,9 @@ def run(folder, n, mock):
         apis, out = dict.fromkeys(E.MODELS, Mock(wins)), Path(tempfile.mkdtemp(prefix="articles_mock_"))
     else:
         apis, out = {m: E.api(m, HERE / "cache") for m in E.MODELS}, OUT
+        apis["terra"].chat.__func__.__globals__["MAX_OUT"] = 3000        # 16 calls at once must fit in what is left of the limit
     res = []
-    with ThreadPoolExecutor(16) as ex:
+    with ThreadPoolExecutor(6) as ex:
         js = list(jobs(wins))
         for j, f in [(j, ex.submit(one, apis, texts, j)) for j in js]:
             try:
