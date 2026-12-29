@@ -1,0 +1,5 @@
+data,lost,both_ends_named,one_end,no_end,same_sentence,corroborated
+order_luna_128_kept,1177,0.83432,0.15973,0.00595,0.55225,0.48513
+order_luna_128_either,527,0.62998,0.35674,0.01328,0.0,0.45161
+order_luna_256_kept,3767,0.56783,0.35572,0.07645,0.25936,0.4189
+order_luna_256_either,2790,0.41649,0.48029,0.10323,0.0,0.38817

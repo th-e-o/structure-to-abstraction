@@ -1,0 +1,21 @@
+<p>Does a theme survive better because it comes first? We rotated the four themes so that each took every position equally often, and fixed the <a href="https://github.com/th-e-o/structure-to-abstraction/blob/main/exploration/PROTOCOL_order.md">protocol</a> before any model call. The test used the paper's prompt and 36 briefs per model, first with <code>gpt-6.1-terra</code>.</p>
+<div class="scroll"><table><thead><tr><th>Share of a theme's relations kept</th><th>Listed 1st</th><th>2nd</th><th>3rd</th><th>4th</th></tr></thead><tbody>
+<tr><td>128 nodes</td><td>77%</td><td>72%</td><td>70%</td><td>57%</td></tr>
+<tr><td>256 nodes</td><td>47%</td><td>39%</td><td>34%</td><td>25%</td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>The first theme has a clear advantage.</strong> It keeps 14 points more than the others at 256 nodes (95% interval 10 to 18, p &lt; 0.001) and 11 points more at 128 (5 to 17, p = 0.011).</li>
+<li><strong>The topic matters about as much.</strong> Averaged over positions, themes range from 29% to 44% at 256 nodes.</li>
+<li><strong>Shuffling everything does not help overall.</strong> Total recall at 256 nodes is 31% when shuffled and 32% when grouped by theme.</li>
+</ul>
+
+<h2>A smaller model shows it on the largest graphs</h2>
+<p>We sent the same 36 prompts to <code>gpt-6-luna</code>, a smaller model, and kept the same extractor.</p>
+<div class="scroll"><table><thead><tr><th>Share of a theme's relations kept</th><th>Listed 1st</th><th>2nd</th><th>3rd</th><th>4th</th></tr></thead><tbody>
+<tr><td>128 nodes</td><td>69%</td><td>68%</td><td>66%</td><td>64%</td></tr>
+<tr><td>256 nodes</td><td>49%</td><td>36%</td><td>28%</td><td>21%</td></tr>
+</tbody></table></div>
+<p>At 256 nodes, the first theme keeps 20 points more than the others (95% interval 16 to 24, p &lt; 0.001). At 128 nodes the effect is not shown (3 points, &minus;5 to 13, p = 0.39). Overall, the small model keeps about as many relations as the large one, with briefs about 15% longer.</p>
+
+<p>Both tests cover one corpus, one provider and four of the possible theme orders.</p>
+

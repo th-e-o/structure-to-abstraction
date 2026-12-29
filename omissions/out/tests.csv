@@ -1,0 +1,121 @@
+data,model,measure,prop,effect,se,p
+order_128,joint,kept,central,-0.03149,0.04265,0.46183
+order_128,joint,kept,corroborated,0.07755,0.03991,0.05454
+order_128,joint,kept,cross,-0.12951,0.1121,0.25047
+order_128,joint,kept,redundant,0.05887,0.05687,0.30287
+order_128,connector,kept,connector,-0.37472,0.0541,0.0
+order_128,alone,kept,central,-0.0196,0.03762,0.6035
+order_128,alone,kept,corroborated,0.07181,0.04028,0.07743
+order_128,alone,kept,cross,-0.13998,0.10991,0.20552
+order_128,alone,kept,redundant,0.03604,0.05193,0.48907
+order_128,ends,kept,log_dmin,0.00609,0.02774,0.82655
+order_128,ends,kept,log_dmax,-0.02544,0.03225,0.43188
+order_128,"joint, no top hub",kept,central,-0.06108,0.04364,0.16449
+order_128,"joint, no top hub",kept,corroborated,0.07947,0.04148,0.05802
+order_128,"joint, no top hub",kept,cross,-0.07202,0.10125,0.47847
+order_128,"joint, no top hub",kept,redundant,0.07261,0.05626,0.19957
+order_128,joint,text,central,0.00612,0.04531,0.89285
+order_128,joint,text,corroborated,0.10931,0.04419,0.01491
+order_128,joint,text,cross,-0.13481,0.08568,0.11853
+order_128,joint,text,redundant,0.12603,0.06028,0.03888
+order_128,connector,text,connector,-0.387,0.04974,0.0
+order_128,alone,text,central,0.04124,0.04071,0.31336
+order_128,alone,text,corroborated,0.11456,0.05061,0.02558
+order_128,alone,text,cross,-0.1248,0.09141,0.17498
+order_128,alone,text,redundant,0.13864,0.04758,0.00433
+order_128,ends,text,log_dmin,0.0918,0.02474,0.00033
+order_128,ends,text,log_dmax,-0.04945,0.03292,0.13597
+order_128,"joint, no top hub",text,central,0.01362,0.05074,0.78884
+order_128,"joint, no top hub",text,corroborated,0.12958,0.04377,0.00378
+order_128,"joint, no top hub",text,cross,-0.10718,0.07793,0.17188
+order_128,"joint, no top hub",text,redundant,0.12225,0.06287,0.05445
+published_128,joint,kept,central,0.02307,0.04568,0.61451
+published_128,joint,kept,corroborated,0.07798,0.04098,0.0597
+published_128,joint,kept,cross,-0.08138,0.09872,0.41152
+published_128,joint,kept,redundant,-0.00118,0.0447,0.97906
+published_128,connector,kept,connector,-0.19061,0.05164,0.00033
+published_128,alone,kept,central,0.02774,0.04196,0.50995
+published_128,alone,kept,corroborated,0.08167,0.04403,0.0663
+published_128,alone,kept,cross,-0.09989,0.10058,0.32285
+published_128,alone,kept,redundant,0.02255,0.03904,0.56477
+published_128,ends,kept,log_dmin,0.027,0.02408,0.26466
+published_128,ends,kept,log_dmax,-0.00431,0.03548,0.90358
+published_128,"joint, no top hub",kept,central,0.01591,0.05063,0.75398
+published_128,"joint, no top hub",kept,corroborated,0.08401,0.04467,0.0627
+published_128,"joint, no top hub",kept,cross,-0.06339,0.09602,0.51055
+published_128,"joint, no top hub",kept,redundant,0.00272,0.04623,0.95316
+published_128,joint,text,central,0.14769,0.04759,0.00244
+published_128,joint,text,corroborated,0.14977,0.05762,0.01064
+published_128,joint,text,cross,-0.12096,0.07203,0.09596
+published_128,joint,text,redundant,0.05379,0.07613,0.48139
+published_128,connector,text,connector,-0.46804,0.06469,0.0
+published_128,alone,text,central,0.17583,0.04362,0.0001
+published_128,alone,text,corroborated,0.15245,0.05766,0.0094
+published_128,alone,text,cross,-0.19888,0.09726,0.04327
+published_128,alone,text,redundant,0.16763,0.06968,0.01782
+published_128,ends,text,log_dmin,0.13917,0.02711,0.0
+published_128,ends,text,log_dmax,0.01693,0.03383,0.61771
+published_128,"joint, no top hub",text,central,0.14115,0.04784,0.00389
+published_128,"joint, no top hub",text,corroborated,0.15691,0.05977,0.00991
+published_128,"joint, no top hub",text,cross,-0.09997,0.07557,0.18865
+published_128,"joint, no top hub",text,redundant,0.0489,0.07866,0.53546
+order_256,joint,kept,central,0.06674,0.02631,0.01189
+order_256,joint,kept,corroborated,0.1031,0.0335,0.00235
+order_256,joint,kept,cross,-0.14298,0.08562,0.0964
+order_256,joint,kept,redundant,-0.05336,0.04167,0.20172
+order_256,connector,kept,connector,-0.29136,0.03295,0.0
+order_256,alone,kept,central,0.05213,0.02397,0.03076
+order_256,alone,kept,corroborated,0.11859,0.03637,0.00129
+order_256,alone,kept,cross,-0.10646,0.08097,0.18998
+order_256,alone,kept,redundant,0.02882,0.04226,0.49609
+order_256,ends,kept,log_dmin,0.03489,0.01853,0.0611
+order_256,ends,kept,log_dmax,0.0185,0.01733,0.2868
+order_256,"joint, no top hub",kept,central,0.07804,0.02911,0.00792
+order_256,"joint, no top hub",kept,corroborated,0.10495,0.0345,0.00265
+order_256,"joint, no top hub",kept,cross,-0.1357,0.08826,0.12565
+order_256,"joint, no top hub",kept,redundant,-0.0628,0.04247,0.14068
+order_256,joint,text,central,0.07975,0.04106,0.05341
+order_256,joint,text,corroborated,0.11097,0.03409,0.00132
+order_256,joint,text,cross,-0.17023,0.05714,0.00323
+order_256,joint,text,redundant,0.00163,0.05033,0.97423
+order_256,connector,text,connector,-0.30084,0.03862,0.0
+order_256,alone,text,central,0.07997,0.03735,0.03338
+order_256,alone,text,corroborated,0.13553,0.04343,0.00205
+order_256,alone,text,cross,-0.12637,0.05648,0.02628
+order_256,alone,text,redundant,0.09857,0.05215,0.0601
+order_256,ends,text,log_dmin,0.09191,0.0257,0.00043
+order_256,ends,text,log_dmax,-0.00452,0.02624,0.86325
+order_256,"joint, no top hub",text,central,0.12388,0.03359,0.00029
+order_256,"joint, no top hub",text,corroborated,0.12605,0.03514,0.00041
+order_256,"joint, no top hub",text,cross,-0.19285,0.05938,0.00135
+order_256,"joint, no top hub",text,redundant,-0.0331,0.04597,0.47233
+published_256,joint,kept,central,0.04252,0.01866,0.02363
+published_256,joint,kept,corroborated,0.02132,0.01766,0.22845
+published_256,joint,kept,cross,0.00135,0.0254,0.9578
+published_256,joint,kept,redundant,-0.00586,0.01933,0.76199
+published_256,connector,kept,connector,-0.01824,0.01994,0.36134
+published_256,alone,kept,central,0.0409,0.01624,0.01254
+published_256,alone,kept,corroborated,0.02346,0.0175,0.18146
+published_256,alone,kept,cross,-0.03209,0.02824,0.25709
+published_256,alone,kept,redundant,0.02674,0.01666,0.11004
+published_256,ends,kept,log_dmin,0.0258,0.01355,0.05823
+published_256,ends,kept,log_dmax,0.01313,0.00689,0.05804
+published_256,"joint, no top hub",kept,central,0.04093,0.0199,0.04091
+published_256,"joint, no top hub",kept,corroborated,0.02231,0.01836,0.22563
+published_256,"joint, no top hub",kept,cross,0.00671,0.02675,0.80224
+published_256,"joint, no top hub",kept,redundant,-0.00671,0.01993,0.73658
+published_256,joint,text,central,0.09711,0.03244,0.00308
+published_256,joint,text,corroborated,0.07089,0.03501,0.04413
+published_256,joint,text,cross,-0.05488,0.05603,0.32839
+published_256,joint,text,redundant,0.04283,0.04024,0.28844
+published_256,connector,text,connector,-0.28485,0.06554,2e-05
+published_256,alone,text,central,0.12176,0.03131,0.00013
+published_256,alone,text,corroborated,0.08093,0.03779,0.03336
+published_256,alone,text,cross,-0.15149,0.06939,0.03011
+published_256,alone,text,redundant,0.12396,0.03798,0.00128
+published_256,ends,text,log_dmin,0.0782,0.01782,2e-05
+published_256,ends,text,log_dmax,0.03719,0.02209,0.09365
+published_256,"joint, no top hub",text,central,0.08023,0.03104,0.01042
+published_256,"joint, no top hub",text,corroborated,0.07343,0.03637,0.04473
+published_256,"joint, no top hub",text,cross,-0.05427,0.05744,0.3458
+published_256,"joint, no top hub",text,redundant,0.04378,0.04226,0.30146

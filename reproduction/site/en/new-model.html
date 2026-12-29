@@ -1,0 +1,20 @@
+<p>We sent the published entity graphs to <code>gpt-6.1-terra</code>, since the original <code>gpt-5-mini</code> is retired. The paper's prompt asks to summarize the overall situation in about 1,000 words. A second prompt asks to restate every relation.</p>
+<div class="legend" id="legend"></div>
+<figure><div class="chart" id="c1"></div>
+<figcaption>Share of source relations found again, graphs covering four themes. Mean of three briefs. The two "every relation" lines overlap up to 128 nodes.</figcaption></figure>
+<ul>
+<li><strong>At 128 nodes, length is not the limit.</strong> With about 1,000 words in both cases, the exhaustive prompt keeps 98% of relations and the paper's prompt 57%.</li>
+<li><strong>At 256 nodes, length becomes the limit.</strong> Listing all 407 relations takes about 1,900 words. Held to 1,000, the model stopped early in two briefs and declined in the third.</li>
+<li><strong>The extractor loses little.</strong> On sentences generated without any writing model, it misses 0 to 4% of relations.</li>
+<li><strong>The newer model keeps more.</strong> With the same prompt, it retains 29% of relations at 256 nodes, against 6% in the published run.</li>
+</ul>
+<p>The exhaustive briefs are close to verbatim lists of relations, not syntheses. So this does not show that a model can summarize without loss. It shows that the drop reflects what the model was asked to do, more than a ceiling on what text can carry.</p>
+<details><summary>Values for this chart</summary><div class="scroll" id="t1"></div></details>
+
+<h2 id="best-size">The best graph size mostly holds</h2>
+<p>With the paper's prompt, recovery of the reference graph still rises and then falls when two or more themes are covered. The peak stays at 24 nodes for three themes and 32 for four. It moves from 16 to 32 for two themes. With one theme, no fall is visible up to 64 nodes.</p>
+<figure><div class="grid" id="c2"></div>
+<figcaption>Share of the reference graph recovered end to end, by number of themes. Vertical bars show the range over three briefs.</figcaption></figure>
+<p>Without a length limit, the exhaustive prompt shows no peak for four themes: recovery reaches 23.7% at 256 nodes, against 11.3% with the paper's prompt.</p>
+<details><summary>Values for these charts</summary><div class="scroll" id="t2"></div></details>
+

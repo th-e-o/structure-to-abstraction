@@ -1,0 +1,30 @@
+<p>These results come from the 72 briefs of the <a href="order.html">order test</a>, written by two models. Because the order of themes was rotated, relations can be compared at equal position in the prompt. The tests were fixed before the analysis. The <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/omissions">method and full tables</a> are in the repository.</p>
+
+<h2>The same relations go missing every time</h2>
+<p>Each model wrote 18 briefs of the same 256-node graph, in different orders. If losses depended only on the brief, the position and the theme, almost no relation would be missing from all 18.</p>
+<div class="scroll"><table><thead><tr><th>Relations absent from all 18 briefs, 256 nodes</th><th>Observed</th><th>Expected</th></tr></thead><tbody>
+<tr><td>Larger model (gpt-6.1-terra)</td><td>21%</td><td>0.1%</td></tr>
+<tr><td>Smaller model (gpt-6-luna)</td><td>10%</td><td>0.1%</td></tr>
+</tbody></table></div>
+<p>So asking again does not bring these relations back. The two models also tend to lose the same ones.</p>
+
+<h2>Better supported relations tend to survive</h2>
+<p>Some relations of the source graph also appear in the reference graph, which keeps links that several headlines or extractions agree on. They are kept more often. The effect is clear on one model and weaker on the other, where it misses the threshold set in advance.</p>
+<div class="scroll"><table><thead><tr><th>Relations kept, 256 nodes</th><th>In the reference graph</th><th>Not in it</th><th>Gap at equal position</th></tr></thead><tbody>
+<tr><td>Larger model</td><td>40%</td><td>29%</td><td>+10 points, p = 0.002</td></tr>
+<tr><td>Smaller model</td><td>37%</td><td>28%</td><td>+6.5 points, p = 0.027</td></tr>
+</tbody></table></div>
+<p>Being in the reference graph is only a stand-in for being widely agreed on: it measures repeated extractions from the same headlines. We found no reliable advantage for relations between central, well-connected nodes.</p>
+
+<h2>Some losses are sensible</h2>
+<p>When a source graph falls into separate pieces, the original code ties them together with links that no headline supports. The published data does not mark them, so we inferred them from the code: 17 of 235 relations at 128 nodes and 42 of 399 at 256. Briefs mostly skip them. At 256 nodes the larger model keeps 7% of them, against 34% of the others.</p>
+<p>This affects every recall figure on this site: a brief is counted as losing relations that arguably should not be there.</p>
+
+<h2>Part of the loss is a labelling effect</h2>
+<p>The graphs contain near-synonyms, such as "yen" and "japanese yen". A relation stated with one label can be counted as lost under the other. For the larger model at 256 nodes, the share kept goes from 34% to 37% when synonyms are merged. Counting every pair named in the same sentence gives an upper bound of 50%.</p>
+
+<h2>The brief does not say what it leaves out</h2>
+<p>A word search in the larger model's briefs found none that says it omits relations. In 39% of losses at 256 nodes, both nodes are named in the text but the link between them is not stated.</p>
+
+<h2>Limits</h2>
+<p>One corpus, one graph per size, one extractor and two models from the same provider. Nothing here shows whether a reader would decide differently because of the missing relations.</p>

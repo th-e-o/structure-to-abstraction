@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What we could reproduce | Graphs and LLM summaries</title>
+<meta name="description" content="The paper's own numbers, checked from its published tables and graphs.">
+<link rel="alternate" hreflang="en" href="reproduction.html"><link rel="alternate" hreflang="fr" href="fr/reproduction.html">
+<link rel="stylesheet" href="assets/site.css"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="side" aria-label="Pages"><a class="brand" href="index.html">Graphs and LLM summaries</a><ul><li><a href="index.html">Overview</a></li><li><a href="guide.html">Explained simply</a></li></ul><p>Results</p><ul><li><a href="new-model.html">Summarize or list?</a></li><li><a href="order.html">Order in the prompt</a></li><li><a href="omissions.html">What gets left out</a></li><li><a href="reproduction.html" aria-current="page">Reproducing the paper</a></li><li><a href="studies.html">Exploratory studies</a></li></ul><p>Reference</p><ul><li><a href="method.html">Limits and method</a></li><li><a href="dashboard/graph_linkage_explorer.html">Graph explorer</a></li></ul></nav>
+<div class="bar"><details class="top"><summary>Menu: Reproducing the paper</summary><nav aria-label="Pages"><ul><li><a href="index.html">Overview</a></li><li><a href="guide.html">Explained simply</a></li></ul><p>Results</p><ul><li><a href="new-model.html">Summarize or list?</a></li><li><a href="order.html">Order in the prompt</a></li><li><a href="omissions.html">What gets left out</a></li><li><a href="reproduction.html" aria-current="page">Reproducing the paper</a></li><li><a href="studies.html">Exploratory studies</a></li></ul><p>Reference</p><ul><li><a href="method.html">Limits and method</a></li><li><a href="dashboard/graph_linkage_explorer.html">Graph explorer</a></li></ul></nav></details>
+<div class="lang" role="group" aria-label="Language"><a href="fr/reproduction.html" lang="fr" hreflang="fr" title="Français">FR</a><a href="reproduction.html" lang="en" hreflang="en" title="English" aria-current="true">EN</a></div></div>
+<main id="main"><h1>What we could reproduce</h1>
+<p class="lead">The paper's own numbers, checked from its published tables and graphs.</p>
+<p>The published scripts run without an API key and regenerate their tables byte for byte. That only checks the last step, so we also rescored the entity graphs with independent code, from the raw graphs stored in the authors' <a href="dashboard/graph_linkage_explorer.html">interactive explorer</a>.</p>
+<div class="scroll"><table><thead><tr><th>Quantity, over 20 graphs</th><th>Published mean</th><th>Mean gap</th></tr></thead><tbody>
+<tr><td>Reference graph recovered from G2</td><td>7.1%</td><td>0.04 pt</td></tr>
+<tr><td>Reference graph covered by G1</td><td>11.7%</td><td>0.06 pt</td></tr>
+<tr><td>G1 relations found in G2</td><td>67.8%</td><td>0.06 pt</td></tr>
+<tr><td>G2 relations that exist in G1</td><td>78.3%</td><td>0.17 pt</td></tr>
+</tbody></table></div>
+<details><summary>Figures 3 to 6, redrawn from the published tables</summary>
+<figure><img loading="lazy" src="reproduction/plots/fig3.png" alt="Figure 3: relations extracted against graph size and brief length"><figcaption>Figure 3. Relations extracted, by graph size and brief length.</figcaption></figure>
+<figure><img loading="lazy" src="reproduction/plots/fig4.png" alt="Figure 4: end-to-end recovery for three graph construction methods"><figcaption>Figure 4. End-to-end recovery for the three ways of building graphs.</figcaption></figure>
+<figure><img loading="lazy" src="reproduction/plots/fig5.png" alt="Figure 5: recovery across pairs of models"><figcaption>Figure 5. Recovery across pairs of models.</figcaption></figure>
+<figure><img loading="lazy" src="reproduction/plots/fig6.png" alt="Figure 6: single-pass against multi-pass extraction"><figcaption>Figure 6. Single-pass against multi-pass extraction.</figcaption></figure>
+</details>
+
+<h2>The ceiling of about 100 relations depends on the extractor</h2>
+<p>The paper reports that G2 levels off near 100 relations. Its own appendix data shows a higher level when each brief is extracted in chunks, over three passes.</p>
+<div class="scroll"><table><thead><tr><th>Published briefs, 4 themes, 256 nodes</th><th>Relations</th><th>G1 relations found</th><th>Precision</th></tr></thead><tbody>
+<tr><td>One pass, 1,000 words</td><td>62</td><td>6%</td><td>36%</td></tr>
+<tr><td>One pass, 2,000 words</td><td>113</td><td>12%</td><td>42%</td></tr>
+<tr><td>Three passes, 1,000 words</td><td>141</td><td>9%</td><td>26%</td></tr>
+<tr><td>Three passes, 2,000 words</td><td>258</td><td>18%</td><td>29%</td></tr>
+</tbody></table></div>
+
+
+<p class="pager"><a href="studies.html">Next: Exploratory studies</a></p>
+<footer>An independent check of <a href="https://neurips.cc/virtual/2026/164818"><em>From Structure Explicitation to Abstraction in LLM Processing of Knowledge Graphs</em></a> by Max Marian and Subati Abulikemu (<a href="https://github.com/dr-macro/structure-to-abstraction">original code</a>). This site is not by the authors.</footer></main></div></body></html>

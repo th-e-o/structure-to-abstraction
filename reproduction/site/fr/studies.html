@@ -1,0 +1,41 @@
+<p>Nous avons aussi cherché des explications plus simples de la courbe, sans nouvel appel à un modèle. Ces tests ont été choisis après avoir vu les données. Ce sont des pistes, pas des confirmations. La <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/exploration">liste complète, les scripts et les tableaux</a> sont dans le dépôt, en anglais.</p>
+
+<h2>Un tirage au hasard culmine aux mêmes tailles</h2>
+<p>Pour chaque note, nous avons tiré au hasard autant de relations du graphe source que la note en avait gardé, puis calculé le score de ce tirage. Il culmine à la même taille que le score publié pour les quatre nombres de thèmes, et pour trois sur quatre avec le modèle actuel. Le maximum n'exige donc pas un passage à l'abstraction. Ce témoin part du nombre de relations gardées : il n'explique pas pourquoi ce nombre baisse.</p>
+{{NULL_BUMP}}
+
+<h2>Les notes des grands graphes font mieux que ce tirage</h2>
+<p>Ce que gardent les notes des grands graphes n'est pas arbitraire. C'est la meilleure piste en faveur de l'abstraction défendue par l'article, même si une partie de l'écart vient de libellés nouveaux ou reformulés.</p>
+<div class="scroll"><table><thead><tr><th>Carte de référence retrouvée, 4 thèmes</th><th>Note</th><th>Tirage au hasard</th></tr></thead><tbody>
+<tr><td>Publié, 128 nœuds</td><td>8,3 %</td><td>4,5 %</td></tr>
+<tr><td>Publié, 256 nœuds</td><td>4,9 %</td><td>1,3 %</td></tr>
+<tr><td>Modèle actuel, 128 nœuds</td><td>13,9 %</td><td>11,7 %</td></tr>
+<tr><td>Modèle actuel, 256 nœuds</td><td>11,3 %</td><td>6,5 %</td></tr>
+</tbody></table></div>
+
+<h2>La taille idéale dépend du seuil de correspondance</h2>
+<p>Deux libellés sont jugés équivalents au-dessus d'une certaine similarité cosinus, fixée à 0,45 dans l'article. Pour les notes publiées, la part retrouvée baisse aux plus grandes tailles à tous les seuils essayés, de 0,35 à 0,80. Mais la taille où elle culmine change.</p>
+<div class="scroll"><table><thead><tr><th>Taille au maximum, en nœuds</th><th>1 thème</th><th>2 thèmes</th><th>3 thèmes</th><th>4 thèmes</th></tr></thead><tbody>
+<tr><td>Seuil 0,35</td><td>8</td><td>16</td><td>12</td><td>16</td></tr>
+<tr><td>Seuil 0,45 (article)</td><td>32</td><td>16</td><td>24</td><td>32</td></tr>
+<tr><td>Seuil 0,55</td><td>32</td><td>64</td><td>48</td><td>32</td></tr>
+<tr><td>Seuil 0,70</td><td>32</td><td>64</td><td>48</td><td>64</td></tr>
+</tbody></table></div>
+
+<h2>Les graphes de concepts sont proches du hasard</h2>
+<p>Les auteurs publient un niveau du hasard, obtenu en mélangeant les correspondances entre libellés. Les graphes d'entités le dépassent nettement. Ce n'est pas le cas des deux types de graphes de concepts.</p>
+<div class="scroll"><table><thead><tr><th>Part retrouvée publiée, moyenne sur 20 graphes</th><th>Score</th><th>Hasard</th></tr></thead><tbody>
+<tr><td>Graphes d'entités (TNL)</td><td>7,1 %</td><td>2,2 %</td></tr>
+<tr><td>Graphes de concepts, par union (ACG)</td><td>4,7 %</td><td>3,2 %</td></tr>
+<tr><td>Graphes de concepts, générés directement (DCG)</td><td>1,9 %</td><td>1,3 %</td></tr>
+</tbody></table></div>
+
+<h2>Répéter la consigne apporte moins que prévu</h2>
+<p>Trois notes tirées du même graphe ont tendance à garder les mêmes relations. Avec quatre thèmes et 256 nœuds, réunir trois notes publiées fait passer la part de relations retrouvées de 6 % à 14 %. Avec le modèle actuel, elle passe de 26 % à 38 %, alors que des notes indépendantes atteindraient 60 %. Les libellés du modèle actuel ont été comparés ici mot à mot, ce qui manque certaines abréviations.</p>
+
+<h2>Ce qui change peu ou rien</h2>
+<ul>
+<li><strong>Les libellés en double</strong> dans les graphes sources rendent au plus 4 % des relations impossibles à retrouver.</li>
+<li><strong>Une note par thème</strong> n'apporte pas de gain régulier, à nombre de mots par thème comparable. Testé sur un seul thème.</li>
+<li><strong>Les nœuds très connectés</strong> ne gardent pas plus souvent leurs relations que les autres.</li>
+</ul>

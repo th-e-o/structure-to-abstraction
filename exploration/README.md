@@ -86,7 +86,7 @@ abstraction claim: what large briefs keep is not arbitrary.
 
 ## Next
 
-1. Shuffle order in the prompt (done, see below); next, check it on other models.
+1. Shuffle order in the prompt (done on two models, see below); next, a model from another provider.
 2. Report the random control next to every score, for each model and prompt.
 3. Ask, for each source edge, whether the brief states it, instead of extracting and matching labels.
 4. Have two people label abstraction blind, with two-step control pairs mixed in.
@@ -114,4 +114,25 @@ Theme order was rotated so that each theme takes each position equally often.
   and 48 % with the same order at 256 nodes (86 against 81 % at 128). Also outside the protocol, no significance test:
   `order_merge_check.py`.
 
-*Caveats:* one model, one corpus, four theme orders. This revises test 6 above, where the published order gave no clear answer.
+*Caveats:* one model at this stage, one corpus, four theme orders. This revises test 6 above, where the published order gave no clear answer.
+
+### Same test on a smaller model
+
+Same 36 prompts and same extractor (`gpt-6.1-terra`); the briefs are written by `gpt-6-luna`, whose tokens cost ten times less.
+Protocol extended before the calls. $0.62. Run: `order_test.py run luna`, then `order_compare.py`.
+
+| Within-theme edges kept, by theme position | 1st | 2nd | 3rd | 4th | First minus others (95 % interval) |
+|---|---|---|---|---|---|
+| 128 nodes | 69 % | 68 % | 66 % | 64 % | +3 points (-5 to 13), p = 0.39 |
+| 256 nodes | 49 % | 36 % | 28 % | 21 % | +20 points (16 to 24), p < 0.001 |
+
+- **The effect repeats at 256 nodes,** where the brief cannot hold the graph, and is not shown at 128.
+- **Between models:** at 128 nodes, the last position costs less with the small model (difference 13 points, 6 to 19).
+  At 256 nodes, the first position gains slightly more (6 points, 0.3 to 12). Four comparisons, no correction: the second is weak.
+- **The small model keeps about as many edges:** 62 against 63 % at 128 nodes, 30 against 32 % at 256, in blocks.
+  Its briefs are longer (about 1,180 words against 1,020, for 950 to 1,050 requested), which may help it.
+- Outside any extractor, pairs named in one sentence fall from 50 % (first) to 28 % (last) at 256 nodes, and 73 to 71 % at 128.
+- Merging three briefs at 256 nodes: 55 % of edges with different orders, 51 % with the same order.
+
+*Caveats:* two models of one provider, one corpus. Total recall counts some cross-theme edges that appear to be artificial
+connectors between components; the position measure uses within-theme edges only.

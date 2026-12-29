@@ -1,0 +1,5 @@
+data,briefs,relations,never,never_control,always,always_control,sd,sd_control
+order_luna_128_kept,18,200,0.0,0.0,0.105,0.00164,0.27098,0.12038
+order_luna_128_either,18,200,0.0,0.0,0.355,0.06748,0.1911,0.08735
+order_luna_256_kept,18,319,0.10031,0.00052,0.0094,0.0,0.28021,0.11248
+order_luna_256_either,18,319,0.04702,1e-05,0.07524,1e-05,0.30887,0.1264

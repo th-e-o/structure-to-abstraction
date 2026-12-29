@@ -1,0 +1,19 @@
+<p>Nous avons soumis les graphes d'entités publiés à <code>gpt-6.1-terra</code>, car le modèle d'origine, <code>gpt-5-mini</code>, n'est plus disponible. La consigne de l'article demande de résumer la situation d'ensemble en 1 000 mots environ. Une seconde consigne demande de restituer chaque relation.</p>
+<div class="legend" id="legend"></div>
+<figure><div class="chart" id="c1"></div>
+<figcaption>Part des relations du graphe source retrouvées, graphes à quatre thèmes. Moyenne de trois notes. Les deux courbes « chaque relation » se superposent jusqu'à 128 nœuds.</figcaption></figure>
+<ul>
+<li><strong>À 128 nœuds, la longueur n'est pas en cause.</strong> Avec environ 1 000 mots dans les deux cas, la consigne exhaustive garde 98 % des relations et celle de l'article 57 %.</li>
+<li><strong>À 256 nœuds, la longueur devient la limite.</strong> Énumérer les 407 relations demande environ 1 900 mots. Limité à 1 000, le modèle s'est arrêté en route dans deux notes et a refusé dans la troisième.</li>
+<li><strong>L'extracteur perd peu.</strong> Sur des phrases produites sans modèle de rédaction, il manque 0 à 4 % des relations.</li>
+<li><strong>Le nouveau modèle garde davantage.</strong> Avec la même consigne, il conserve 29 % des relations à 256 nœuds, contre 6 % dans les résultats publiés.</li>
+</ul>
+<p>Les notes exhaustives sont presque des listes recopiées, pas des synthèses. Ce test ne montre donc pas qu'un modèle peut résumer sans perte. Il montre que la chute reflète ce qu'on a demandé au modèle, plus qu'un plafond de ce qu'un texte peut porter.</p>
+<details><summary>Valeurs de ce graphique</summary><div class="scroll" id="t1"></div></details>
+
+<h2 id="best-size">La taille idéale se confirme en grande partie</h2>
+<p>Avec la consigne de l'article, la part de la carte de référence retrouvée monte puis redescend dès que le graphe couvre deux thèmes ou plus. Le maximum reste à 24 nœuds pour trois thèmes et à 32 pour quatre. Il passe de 16 à 32 pour deux thèmes. Avec un seul thème, on ne voit pas de baisse jusqu'à 64 nœuds.</p>
+<figure><div class="grid" id="c2"></div>
+<figcaption>Part de la carte de référence retrouvée de bout en bout, selon le nombre de thèmes. Les traits verticaux montrent l'étendue sur trois notes.</figcaption></figure>
+<p>Sans limite de longueur, la consigne exhaustive ne présente pas de maximum pour quatre thèmes : on retrouve 23,7 % de la carte à 256 nœuds, contre 11,3 % avec la consigne de l'article.</p>
+<details><summary>Valeurs de ces graphiques</summary><div class="scroll" id="t2"></div></details>
