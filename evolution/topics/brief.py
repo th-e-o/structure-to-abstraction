@@ -5,6 +5,7 @@ Usage: python evolution/topics/brief.py mock /folder
 """
 import argparse
 import json
+import os
 import re
 import sys
 import tempfile
@@ -19,7 +20,8 @@ from find_topics import GUARD, W
 import run as E
 from free_api import Free
 
-CONDS = ("articles", "random", "auto", "editors")
+CONDS = ("articles", "random", "auto", "editors", "names20", "coded20")          # the last two: part 5
+PAIRS = [("auto", o) for o in ("articles", "random", "editors")] + [("coded20", "articles"), ("coded20", "names20"), ("names20", "articles")]
 INTRO = ("Below is a press review over 8 periods of {d} days, in order. Each line is the headline and the first words of one article. "
          "Changes over time include topics that enter the news and topics that leave it.")
 TASK = "Using ONLY this press review, write a brief of 280-320 words on how the news evolved over the 8 periods, for a reader who will not see the articles."
@@ -38,7 +40,7 @@ def line(name, kind, s, span=None):
 
 
 def cases(folder, n):
-    out = []
+    out = []; tags = json.loads((C.OUT / "tags.json").read_text(encoding="utf-8")) if (C.OUT / "tags.json").exists() else {}
     for part in ("dev", "test"):
         for st, y, q, vol, R, after in C.windows(folder, 14, part):
             ch = [r for r in R if r["kind"]]
@@ -50,9 +52,11 @@ def cases(folder, n):
             still = [r for r in R if not r["kind"] and len(r["set"]) >= 5]; still = [still[i] for i in rng.permutation(len(still))[:8]]
             ed = [ch[i] for i in rng.permutation(len(ch))[:C.N]]
             topics = [dict(name=r["name"], kind=r["kind"] or "no change") for r in ch + still]
+            c2 = C.candidates(y.assign(names=[set(n) | set(tags.get(i, [])) for i, n in zip(y.id, y.names)]), q, vol); C.N = 20
+            long = dict(names20=fmt(C.pick(c, "mixed"), "mixed"), coded20=fmt(C.pick(c2, "mixed"), "mixed")); C.N = 10
             out.append(dict(start=st, part=part, topics=[topics[i] for i in rng.permutation(len(topics))],
                             articles=[[int(q[i] - GUARD), f"{y.title[i]} | {y.lead[i]}"] for i in rng.permutation(len(y)) if w[i]],
-                            lists=dict(random=fmt(C.pick(c, "random", rng), "burst"), auto=fmt(C.pick(c, "mixed"), "mixed"), editors=[line(r["name"], r["kind"], cnt(r)) for r in ed])))
+                            lists=dict(random=fmt(C.pick(c, "random", rng), "burst"), auto=fmt(C.pick(c, "mixed"), "mixed"), editors=[line(r["name"], r["kind"], cnt(r)) for r in ed], **long)))
     return out[:n]
 
 
@@ -73,7 +77,7 @@ def read_prompt(w, brief):
 
 
 class Mock:
-    KEEP = dict(articles=.2, random=.2, auto=.5, editors=.8)
+    KEEP = dict(articles=.2, random=.2, auto=.5, editors=.8, names20=.5, coded20=.7)
 
     def __init__(self, ws):
         self.w = {w["start"]: w for w in ws}
@@ -100,7 +104,7 @@ def one(writer, readers, name, w, cond):
 
 def run(ws, writer, name, readers, out):
     res = []
-    with ThreadPoolExecutor(4) as ex:
+    with ThreadPoolExecutor(int(os.environ.get("WORKERS", 4))) as ex:
         for k, f in [((w["start"], c), ex.submit(one, writer, readers, name, w, c)) for w in ws for c in CONDS]:
             try:
                 res += f.result()
@@ -126,7 +130,7 @@ def analyse(out):
     print(d[d.change].groupby(["writer", "reader", "cond", "kind"]).stated.mean().unstack().round(3))
     for (w, r), x in d[d.change].groupby(["writer", "reader"]):
         k = x.groupby(["start", "cond"]).stated.mean().unstack()
-        rows += [dict(writer=w, reader=r, contrast=f"auto - {o}", **E.test((k.auto - k[o]).dropna(), rng)) for o in ("articles", "random", "editors")]
+        rows += [dict(writer=w, reader=r, contrast=f"{a} - {o}", **E.test((k[a] - k[o]).dropna(), rng)) for a, o in PAIRS if a in k]
     t = pd.DataFrame(rows); t.round(4).to_csv(out / "brief_tests.csv", index=False); print(t.round(3).to_string())
 
 

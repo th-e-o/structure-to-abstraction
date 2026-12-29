@@ -1,0 +1,5 @@
+writer,reader,contrast,n,diff,lo,hi,p
+gemma4-26b-moe,mistral-5-nano,first - others,21,0.0747,0.0403,0.1131,0.0002
+gemma4-26b-moe,mistral-5-nano,last - others,21,0.0139,-0.0172,0.045,0.4253
+gemma4-26b-moe,qwen4-35b-moe,first - others,24,0.0584,0.022,0.0978,0.0078
+gemma4-26b-moe,qwen4-35b-moe,last - others,24,0.0214,-0.011,0.055,0.2448

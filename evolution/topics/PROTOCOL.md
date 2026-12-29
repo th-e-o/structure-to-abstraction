@@ -92,3 +92,7 @@ that when a change is in the automatic list the brief states it much more often.
   than a list of 10 at almost the same precision (together: .46 and .64). Kept: together, 20 lines.
 - Primary test on the windows from 2008, two-weekly, threshold 0.05: together minus names, both with 20 lines. Also reported: the same with 10 lines, and the weekly repeat.
 - For the brief: together with 20 lines, names with 20 lines, and no list. This runs whatever the result of the test above, because the longer list alone may matter.
+
+### Result on the windows from 2008
+
+The primary test does not hold: together minus names, 20 lines, two-weekly, is -5.5 points (p = 0.69); weekly +23.9 (p = 0.13). The brief is written as planned.
