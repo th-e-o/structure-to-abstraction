@@ -1,0 +1,121 @@
+data,model,measure,prop,effect,se,p
+order_128,joint,kept,central,-0.04061,0.04178,0.33344
+order_128,joint,kept,corroborated,0.10797,0.03932,0.00718
+order_128,joint,kept,cross,-0.249,0.0986,0.01316
+order_128,joint,kept,redundant,0.12939,0.06148,0.0379
+order_128,connector,kept,connector,-0.39661,0.05278,0.0
+order_128,ends,kept,corroborated,0.11593,0.04184,0.00669
+order_128,ends,kept,log_dmin,0.01261,0.03323,0.70516
+order_128,ends,kept,log_dmax,-0.03287,0.03465,0.34511
+order_128,connector vs real cross-theme,kept,connector,-0.1425,0.11125,0.20823
+order_128,"connector vs real, one end of degree 1-2",kept,connector,-0.32531,0.07183,2e-05
+order_128,joint,text,central,0.00421,0.03744,0.9108
+order_128,joint,text,corroborated,0.05191,0.03524,0.14393
+order_128,joint,text,cross,-0.18143,0.10154,0.07707
+order_128,joint,text,redundant,0.19208,0.06493,0.00388
+order_128,connector,text,connector,-0.40723,0.05204,0.0
+order_128,ends,text,corroborated,0.06034,0.03527,0.09027
+order_128,ends,text,log_dmin,0.10806,0.02198,0.0
+order_128,ends,text,log_dmax,-0.06214,0.03425,0.07271
+order_128,connector vs real cross-theme,text,connector,-0.21368,0.10796,0.05526
+order_128,"connector vs real, one end of degree 1-2",text,connector,-0.273,0.05858,1e-05
+order_128,joint,either,central,0.0278,0.02344,0.23844
+order_128,joint,either,corroborated,0.05082,0.03048,0.09868
+order_128,joint,either,cross,-0.25585,0.10607,0.01772
+order_128,joint,either,redundant,0.16161,0.05666,0.0053
+order_128,connector,either,connector,-0.46265,0.05517,0.0
+order_128,ends,either,corroborated,0.05932,0.0343,0.08687
+order_128,ends,either,log_dmin,0.06194,0.02058,0.00333
+order_128,ends,either,log_dmax,-0.00463,0.02371,0.84565
+order_128,connector vs real cross-theme,either,connector,-0.21395,0.10585,0.05054
+order_128,"connector vs real, one end of degree 1-2",either,connector,-0.331,0.06669,0.0
+published_128,joint,kept,central,0.05427,0.04711,0.25216
+published_128,joint,kept,corroborated,0.08874,0.04419,0.04738
+published_128,joint,kept,cross,-0.15261,0.0811,0.06284
+published_128,joint,kept,redundant,-0.03731,0.04997,0.45707
+published_128,connector,kept,connector,-0.17492,0.05192,0.00104
+published_128,ends,kept,corroborated,0.10291,0.04942,0.03993
+published_128,ends,kept,log_dmin,0.03596,0.02435,0.14297
+published_128,ends,kept,log_dmax,0.01536,0.03644,0.67431
+published_128,connector vs real cross-theme,kept,connector,0.09604,0.07333,0.19837
+published_128,"connector vs real, one end of degree 1-2",kept,connector,-0.0996,0.06991,0.15774
+published_128,joint,text,central,0.17629,0.05299,0.00124
+published_128,joint,text,corroborated,0.07877,0.06735,0.24504
+published_128,joint,text,cross,-0.15628,0.09673,0.10941
+published_128,joint,text,redundant,0.09987,0.0785,0.20627
+published_128,connector,text,connector,-0.49216,0.07666,0.0
+published_128,ends,text,corroborated,0.09584,0.06647,0.15252
+published_128,ends,text,log_dmin,0.17294,0.03061,0.0
+published_128,ends,text,log_dmax,0.03697,0.03306,0.26619
+published_128,connector vs real cross-theme,text,connector,-0.15605,0.11932,0.19898
+published_128,"connector vs real, one end of degree 1-2",text,connector,-0.31724,0.12043,0.00995
+published_128,joint,either,central,0.158,0.05221,0.00316
+published_128,joint,either,corroborated,0.1008,0.06878,0.14601
+published_128,joint,either,cross,-0.19151,0.10131,0.06165
+published_128,joint,either,redundant,0.0775,0.07357,0.29474
+published_128,connector,either,connector,-0.5127,0.07666,0.0
+published_128,ends,either,corroborated,0.12097,0.06796,0.07817
+published_128,ends,either,log_dmin,0.152,0.02992,0.0
+published_128,ends,either,log_dmax,0.03782,0.036,0.29611
+published_128,connector vs real cross-theme,either,connector,-0.15605,0.11932,0.19898
+published_128,"connector vs real, one end of degree 1-2",either,connector,-0.35392,0.10966,0.00175
+order_256,joint,kept,central,0.06886,0.02771,0.01387
+order_256,joint,kept,corroborated,0.14535,0.0351,5e-05
+order_256,joint,kept,cross,-0.23035,0.05736,9e-05
+order_256,joint,kept,redundant,-0.03532,0.0482,0.4646
+order_256,connector,kept,connector,-0.32513,0.03053,0.0
+order_256,ends,kept,corroborated,0.15557,0.03584,2e-05
+order_256,ends,kept,log_dmin,0.00811,0.01851,0.66196
+order_256,ends,kept,log_dmax,0.03737,0.01779,0.03705
+order_256,connector vs real cross-theme,kept,connector,-0.16094,0.07778,0.04203
+order_256,"connector vs real, one end of degree 1-2",kept,connector,-0.28274,0.04285,0.0
+order_256,joint,text,central,0.12581,0.03444,0.00034
+order_256,joint,text,corroborated,0.10324,0.03541,0.00401
+order_256,joint,text,cross,-0.1462,0.07953,0.06768
+order_256,joint,text,redundant,0.05408,0.06417,0.40051
+order_256,connector,text,connector,-0.35459,0.04184,0.0
+order_256,ends,text,corroborated,0.12018,0.03573,0.00094
+order_256,ends,text,log_dmin,0.11269,0.01939,0.0
+order_256,ends,text,log_dmax,0.01974,0.0239,0.41
+order_256,connector vs real cross-theme,text,connector,-0.3133,0.07825,0.00015
+order_256,"connector vs real, one end of degree 1-2",text,connector,-0.22792,0.05085,1e-05
+order_256,joint,either,central,0.14016,0.02554,0.0
+order_256,joint,either,corroborated,0.11513,0.03556,0.00144
+order_256,joint,either,cross,-0.21005,0.08564,0.01514
+order_256,joint,either,redundant,0.02464,0.05574,0.65895
+order_256,connector,either,connector,-0.38617,0.04505,0.0
+order_256,ends,either,corroborated,0.12966,0.03629,0.00045
+order_256,ends,either,log_dmin,0.0824,0.01772,1e-05
+order_256,ends,either,log_dmax,0.05295,0.01824,0.00416
+order_256,connector vs real cross-theme,either,connector,-0.29524,0.08071,0.00047
+order_256,"connector vs real, one end of degree 1-2",either,connector,-0.26117,0.05445,0.0
+published_256,joint,kept,central,0.04369,0.01998,0.03007
+published_256,joint,kept,corroborated,0.03212,0.02014,0.11239
+published_256,joint,kept,cross,-0.03813,0.02455,0.12218
+published_256,joint,kept,redundant,-0.0136,0.02203,0.53769
+published_256,connector,kept,connector,-0.02095,0.02201,0.34222
+published_256,ends,kept,corroborated,0.03586,0.01938,0.06594
+published_256,ends,kept,log_dmin,0.02355,0.01345,0.08172
+published_256,ends,kept,log_dmax,0.01706,0.00871,0.05176
+published_256,connector vs real cross-theme,kept,connector,0.02646,0.01318,0.04837
+published_256,"connector vs real, one end of degree 1-2",kept,connector,-0.00391,0.01225,0.74958
+published_256,joint,text,central,0.10284,0.03708,0.00614
+published_256,joint,text,corroborated,0.10411,0.03693,0.00537
+published_256,joint,text,cross,-0.06964,0.06966,0.31882
+published_256,joint,text,redundant,0.05201,0.04915,0.2914
+published_256,connector,text,connector,-0.29227,0.07212,7e-05
+published_256,ends,text,corroborated,0.11484,0.03722,0.00236
+published_256,ends,text,log_dmin,0.09231,0.0196,0.0
+published_256,ends,text,log_dmax,0.02265,0.02208,0.30643
+published_256,connector vs real cross-theme,text,connector,-0.20253,0.08244,0.01637
+published_256,"connector vs real, one end of degree 1-2",text,connector,-0.09519,0.04608,0.04031
+published_256,joint,either,central,0.10039,0.03722,0.00767
+published_256,joint,either,corroborated,0.10122,0.03834,0.00903
+published_256,joint,either,cross,-0.07932,0.07148,0.26868
+published_256,joint,either,redundant,0.0506,0.04905,0.3037
+published_256,connector,either,connector,-0.28824,0.07503,0.00016
+published_256,ends,either,corroborated,0.11278,0.03812,0.00352
+published_256,ends,either,log_dmin,0.09057,0.02017,1e-05
+published_256,ends,either,log_dmax,0.0227,0.02216,0.30691
+published_256,connector vs real cross-theme,either,connector,-0.19824,0.083,0.01948
+published_256,"connector vs real, one end of degree 1-2",either,connector,-0.09131,0.04582,0.04784

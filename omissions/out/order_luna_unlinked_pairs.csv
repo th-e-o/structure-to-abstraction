@@ -1,0 +1,9 @@
+data,degree_low_end,linked,unlinked,difference
+order_luna_128,1,0.6815,0.1041,0.5774
+order_luna_128,2,0.7235,0.2313,0.4922
+order_luna_128,3-4,0.8441,0.3234,0.5206
+order_luna_128,5+,0.8924,0.4727,0.4197
+order_luna_256,1,0.2937,0.032,0.2616
+order_luna_256,2,0.3521,0.091,0.2611
+order_luna_256,3-4,0.4919,0.137,0.3548
+order_luna_256,5+,0.6852,0.2702,0.415
