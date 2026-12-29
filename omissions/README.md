@@ -13,8 +13,8 @@ python omissions/aliases.py && python omissions/checks.py && python omissions/co
 
 ## Answer
 
-Briefs do not drop relations at random. They favour relations that the corpus repeats, and they leave the same ones out
-each time. Being central in the graph, by itself, is not shown to protect a relation.
+Briefs do not drop relations at random. They leave the same ones out each time, and they tend to favour relations that the
+corpus repeats (clear on the first model, weaker on the second). Being central in the graph, by itself, is not shown to protect a relation.
 
 | Tests fixed in advance (256 nodes) | Kept if yes | Kept if no | Effect, equal position | Verdict |
 |---|---|---|---|---|
@@ -72,8 +72,29 @@ The last column is an upper bound: two entities can share a sentence without bei
 in all three columns. With merging, cross-theme relations are kept less (22 against 39 %, p < 0.001), but the text measure
 does not confirm it (p = 0.07). This is a lead.
 
+## Second model: two of three predictions confirmed
+
+Same 36 prompts, briefs written by `gpt-6-luna`, same extractor. Predictions were committed before the briefs were available
+(`PROTOCOL.md`). At 256 nodes:
+
+| Prediction | `gpt-6.1-terra` | `gpt-6-luna` | Verdict |
+|---|---|---|---|
+| Corroborated relations are kept more | +10 points, p = 0.002 | +6.5 points, p = 0.027 (37 against 28 %) | **Not confirmed** at the 0.01 threshold; same direction |
+| Artificial connectors are kept less | -29 points | -21 points, p < 0.001 (13 against 32 %) | **Confirmed** |
+| Keep rates vary more than position and theme explain | 21 % never kept | 10 % never kept (0.1 % expected) | **Confirmed** |
+
+- For corroborated relations, the text measure (+11 points, p < 0.001) and merged synonyms (+11, p < 0.001) agree with the first
+  model. The effect is likely but smaller than the first run suggested.
+- Both models lose largely the same relations: keep rates correlate at 0.79 at both sizes, and 7 % of relations are absent
+  from all 36 briefs. Shared prompts, extractor and label matching account for part of this.
+- Not predicted: real cross-theme relations pass the decision rule on this model (-15 points, p = 0.002; same sign at 128 nodes and in
+  the text). The first model points the same way without passing. Central relations gain at 256 (+9 per doubling, p < 0.001) but not at 128.
+- Its briefs are about 15 % longer, so levels are not directly comparable.
+
+To rerun: `omissions.py`, `aliases.py` and `controls.py` with the argument `order_luna_`. They need `order_luna_edges.csv` and
+`order_luna_briefs.json` in `exploration/out/`, which come with the second run of the order test.
+
 ## Limits
 
-One corpus, one graph type, one main model, one source graph per size (nested). Kept means asserted, not asserted correctly.
-Nothing here says whether a reader would decide differently: that needs questions with known answers. The same analysis will be run on
-the smaller model of the order test; the prediction is in `PROTOCOL.md`.
+One corpus, one graph type, two models of one family, one extractor, one source graph per size (nested). Kept means asserted, not asserted correctly.
+Nothing here says whether a reader would decide differently: that needs questions with known answers.
