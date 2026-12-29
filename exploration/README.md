@@ -53,7 +53,7 @@ Current model: 38 % against 26 %, where independent draws would give 60 %.
 *Caveat:* rerun labels are matched by string, which misses some abbreviations. `out/repetition_union.csv`,
 `out/rerun_repetition_union.csv`
 
-**6. Does position in the prompt matter?** Not established. In the published briefs, the first theme keeps 17 % of its
+**6. Does position in the prompt matter?** Not settled by the published data; see the follow-up below. In the published briefs, the first theme keeps 17 % of its
 edges at 256 nodes against 1 to 4 % for the others. The current model does not repeat this (36, 37, 32, 18 %).
 Order and topic are confounded in both. `out/position_theme.csv`, `out/rerun_position_theme.csv`
 
@@ -86,9 +86,29 @@ abstraction claim: what large briefs keep is not arbitrary.
 
 ## Next
 
-1. Shuffle themes and edges in the prompt, with the same content.
+1. Rotate theme order across several briefs of the same graph and merge them. (Shuffling order: done, see below.)
 2. Report the random control next to every score, for each model and prompt.
 3. Ask, for each source edge, whether the brief states it, instead of extracting and matching labels.
 4. Have two people label abstraction blind, with two-step control pairs mixed in.
 5. Tell each new brief what the previous ones left out, instead of repeating the prompt.
 6. Repeat on a second corpus with the analysis fixed in advance.
+
+## Follow-up: order in the prompt (protocol fixed in advance)
+
+Question: does the order of the source graph in the prompt decide what the brief keeps? Protocol committed before the
+calls: `PROTOCOL_order.md`. Script: `order_test.py`. 36 briefs, `gpt-6.1-terra`, paper's prompt, 4 themes, $0.94.
+Theme order was rotated so that each theme takes each position equally often.
+
+| Within-theme edges kept, by theme position | 1st | 2nd | 3rd | 4th | First minus others (95 % interval) |
+|---|---|---|---|---|---|
+| 128 nodes | 77 % | 72 % | 70 % | 57 % | +11 points (5 to 17), p = 0.011 |
+| 256 nodes | 47 % | 39 % | 34 % | 25 % | +14 points (10 to 18), p < 0.001 |
+
+- **Order matters.** At 256 nodes a theme keeps almost twice as many edges in first position as in last.
+- **Topic matters about as much.** Averaged over positions, themes range from 63 to 85 % (128 nodes) and 29 to 44 % (256).
+- **Shuffling everything** does not raise the total: 59 % against 63 % in blocks at 128 nodes, 31 % against 32 % at 256.
+- **The effect is already in the text.** Pairs named together in one sentence, a measure that uses no extractor, fall from
+  45 % in first position to 24 % in last at 256 nodes (73 to 63 % at 128). Checked afterwards, outside the protocol:
+  `order_text_check.py`, `out/order_text_check.csv`.
+
+*Caveats:* one model, one corpus, four theme orders. This revises test 6 above, where the published order gave no clear answer.
