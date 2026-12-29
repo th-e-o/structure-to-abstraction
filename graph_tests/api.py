@@ -1,11 +1,11 @@
-"""Two models, one cache and one hard limit each ($3.00 small, $1.50 large: $4.50 in total)."""
+"""Two models, one cache and one hard limit each (first round $3.00 small, $1.50 large; lowered to $1.75 and $1.45 for the second)."""
 import importlib.util
 import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "reproduction"))
-PRICES = {"gpt-6-luna": (0.10, 0.50, 3.0), "gpt-6.1-terra": (1.00, 5.00, 1.5)}
+PRICES = {"gpt-6-luna": (0.10, 0.50, 1.75), "gpt-6.1-terra": (1.00, 5.00, 1.45)}
 SHORT = {"luna": "gpt-6-luna", "terra": "gpt-6.1-terra"}
 
 
