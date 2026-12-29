@@ -1,0 +1,5 @@
+kind,same,none,enters,ends
+absent,0.0,1.0,0.0,0.0
+ends,0.0,0.0,0.0,1.0
+enters,0.0,0.0,1.0,0.0
+stays,1.0,0.0,0.0,0.0
