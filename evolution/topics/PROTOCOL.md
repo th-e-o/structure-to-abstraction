@@ -70,3 +70,6 @@ is said to hold there if it passes the original threshold with both readers.
 
 A check with a meaningless text (64,000 tokens accepted) showed which free models answer. Writer: `gemma4-26b-moe`. Readers: `qwen4-35b-moe` and `mistral-5-nano`, so that no model reads its
 own family. If time allows, everything is repeated with the writer `deepseek-4-1-flash` and the same readers; that repeat has its own tests and does not replace the first.
+
+After a trial of 2 windows and 2 reviews, one change: the readers think before answering and some ran out of room, so the maximum answer length goes from 6,000 to 20,000 tokens.
+Prompts, measures and tests are unchanged.

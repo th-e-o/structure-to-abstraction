@@ -13,7 +13,7 @@ URL = os.environ.get("FREE_LLM_URL", "https://llm.lab.sspcloud.fr/api/chat/compl
 class Free:
     spent = 0.0
 
-    def __init__(self, model, cache, max_out=6000):
+    def __init__(self, model, cache, max_out=20000):
         self.model, self.cache, self.max_out = model, cache, max_out; cache.mkdir(parents=True, exist_ok=True)
 
     def chat(self, system, user, tag):
@@ -22,7 +22,7 @@ class Free:
             return json.loads(p.read_text(encoding="utf-8"))
         body = dict(model=self.model, max_tokens=self.max_out, temperature=0.1, messages=[{"role": "system", "content": system}, {"role": "user", "content": user}])
         for wait in (5, 20, 60, None):
-            r = requests.post(URL, json=body, timeout=280)
+            r = requests.post(URL, json=body, timeout=580)
             if r.status_code not in (408, 429, 500, 502, 503, 504) or wait is None:
                 break
             time.sleep(wait)
