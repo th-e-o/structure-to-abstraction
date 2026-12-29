@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Les résumés d'un graphe qui évolue oublient les fins | Graphes et résumés par LLM</title>
+<meta name="description" content="Quand des narratifs de presse changent au fil des mois, quels changements une note de LLM rapporte-t-elle, et lesquels perd-elle ?">
+<link rel="alternate" hreflang="en" href="../evolving.html"><link rel="alternate" hreflang="fr" href="evolving.html">
+<link rel="stylesheet" href="../assets/site.css"></head><body>
+<a class="skip" href="#main">Aller au contenu</a>
+<div class="shell">
+<nav class="side" aria-label="Pages"><a class="brand" href="index.html">Graphes et résumés par LLM</a><ul><li><a href="index.html">Vue d'ensemble</a></li><li><a href="guide.html">Expliqué simplement</a></li></ul><p>Résultats</p><ul><li><a href="new-model.html">Résumer ou lister ?</a></li><li><a href="order.html">Ordre dans la consigne</a></li><li><a href="omissions.html">Ce qui est omis</a></li><li><a href="evolving.html" aria-current="page">Quand le graphe évolue</a></li><li><a href="reproduction.html">Reproduire l'article</a></li><li><a href="studies.html">Études exploratoires</a></li></ul><p>Référence</p><ul><li><a href="method.html">Limites et méthode</a></li><li><a href="../dashboard/graph_linkage_explorer.html">Explorateur de graphes (en anglais)</a></li></ul></nav>
+<div class="bar"><details class="top"><summary>Menu : Quand le graphe évolue</summary><nav aria-label="Pages"><ul><li><a href="index.html">Vue d'ensemble</a></li><li><a href="guide.html">Expliqué simplement</a></li></ul><p>Résultats</p><ul><li><a href="new-model.html">Résumer ou lister ?</a></li><li><a href="order.html">Ordre dans la consigne</a></li><li><a href="omissions.html">Ce qui est omis</a></li><li><a href="evolving.html" aria-current="page">Quand le graphe évolue</a></li><li><a href="reproduction.html">Reproduire l'article</a></li><li><a href="studies.html">Études exploratoires</a></li></ul><p>Référence</p><ul><li><a href="method.html">Limites et méthode</a></li><li><a href="../dashboard/graph_linkage_explorer.html">Explorateur de graphes (en anglais)</a></li></ul></nav></details>
+<div class="lang" role="group" aria-label="Langue"><a href="evolving.html" lang="fr" hreflang="fr" title="Français" aria-current="true">FR</a><a href="../evolving.html" lang="en" hreflang="en" title="English">EN</a></div></div>
+<main id="main"><h1>Les résumés d'un graphe qui évolue oublient les fins</h1>
+<p class="lead">Quand des narratifs de presse changent au fil des mois, quels changements une note de LLM rapporte-t-elle, et lesquels perd-elle ?</p>
+<p>Les autres tests portent sur un graphe qui ne bouge pas. Ici, il évolue : 64 narratifs de presse, comme « les droits de douane font monter l'inflation américaine », suivis sur 8 mois. Nous avons inventé 48 graphes de ce type et placé 40 changements connus dans chacun. Un modèle lit les graphes mensuels et raconte en 300 mots environ comment les narratifs ont évolué. On compte ensuite les changements qui survivent. Le <a href="https://github.com/th-e-o/structure-to-abstraction/blob/main/evolution/PROTOCOL.md">protocole</a> (en anglais) a été fixé avant tout appel au modèle.</p>
+
+<h2>Part des changements correctement rapportés par la note</h2>
+<h3>À partir des graphes mensuels</h3><div class="bars"><div><span>Apparaît</span><i style="width:calc((100% - 14.5rem)*0.500)"></i><b>35 %</b></div><div><span>S'inverse</span><i style="width:calc((100% - 14.5rem)*0.557)"></i><b>39 %</b></div><div><span>S'inverse deux mois</span><i style="width:calc((100% - 14.5rem)*0.371)"></i><b>26 %</b></div><div><span>Quitte l'actualité</span><i style="width:calc((100% - 14.5rem)*0.029)"></i><b>2 %</b></div></div><h3>À partir de la liste calculée des changements</h3><div class="bars"><div><span>Apparaît</span><i style="width:calc((100% - 14.5rem)*0.829)"></i><b>58 %</b></div><div><span>S'inverse</span><i style="width:calc((100% - 14.5rem)*0.729)"></i><b>51 %</b></div><div><span>S'inverse deux mois</span><i style="width:calc((100% - 14.5rem)*0.471)"></i><b>33 %</b></div><div><span>Quitte l'actualité</span><i style="width:calc((100% - 14.5rem)*0.571)"></i><b>40 %</b></div></div>
+<p class="note">Notes de <code>gpt-6-luna</code>, un petit modèle. 480 changements de chaque type.</p>
+<ul>
+<li><strong>Les fins disparaissent.</strong> Quand un narratif quitte l'actualité, la note ne le dit presque jamais : 2 %, contre 35 % pour un narratif qui apparaît. Dans 78 % des cas, elle ne parle pas du tout de ce narratif. Dans 17 %, elle le cite sans dire qu'il s'est arrêté.</li>
+<li><strong>Les signaux faibles sont abandonnés.</strong> Les changements portés par 1 à 3 articles par mois sont rapportés dans 9 % des cas, contre 42 % pour ceux qui en ont 10 à 18.</li>
+<li><strong>Les retournements courts sont lissés.</strong> Un narratif qui s'inverse deux mois puis revient est correctement rapporté dans 26 % des cas, contre 39 % pour un retournement durable.</li>
+</ul>
+
+<h2>Le modèle sait voir les fins, mais ne les raconte pas</h2>
+<p>Nous n'avions pas dit au modèle qu'un narratif absent d'une liste mensuelle avait quitté l'actualité. Nous avons donc ajouté, après avoir vu les premiers résultats, un contrôle qui le précise.</p>
+<div class="scroll"><table><thead><tr><th>Changements correctement rapportés</th><th>Apparaît</th><th>S'inverse</th><th>S'inverse deux mois</th><th>Quitte l'actualité</th><th>Tous</th></tr></thead><tbody>
+<tr><td>Graphes mensuels, 300 mots</td><td>35 %</td><td>39 %</td><td>26 %</td><td>2 %</td><td>25 %</td></tr>
+<tr><td>Idem, en précisant qu'une fin est un changement</td><td>41 %</td><td>47 %</td><td>37 %</td><td>1 %</td><td>32 %</td></tr>
+<tr><td>Liste des changements calculée par un programme, 300 mots</td><td>58 %</td><td>51 %</td><td>33 %</td><td>40 %</td><td>46 %</td></tr>
+<tr><td>Fins précisées, tous les changements demandés, longueur libre</td><td>94 %</td><td>94 %</td><td>98 %</td><td>79 %</td><td>92 %</td></tr>
+</tbody></table></div>
+<p>Si on lui demande chaque changement, le modèle retrouve 79 % des fins. Dans une note courte, la même précision ne change rien : 1 %. Nous avions prédit qu'elle aiderait. (La dernière ligne porte sur 12 graphes, les autres sur 48.)</p>
+
+<h2>Calculer d'abord les changements aide</h2>
+<p>Un programme peut comparer exactement deux mois d'un graphe. Quand le modèle reçoit cette liste de changements au lieu des graphes mensuels, il en rapporte 46 % avec à peu près le même nombre de mots, contre 25 % (20 points de plus, intervalle à 95 % : 18 à 23, p &lt; 0,001). Les fins passent de 2 % à 40 %. Les signaux faibles restent perdants : 32 % contre 59 %. Une partie du gain peut venir d'un texte plus court, car la liste laisse de côté les narratifs qui n'ont pas changé.</p>
+
+<h2>Est-ce solide ?</h2>
+<ul>
+<li><strong>Un second petit modèle le confirme en partie.</strong> À partir des graphes mensuels, <code>gpt-5.4-nano</code> ne rapporte que 2 % des changements, trop peu pour comparer les types. Les quatre écarts vont dans le même sens, ce qui était notre règle pour retenir un résultat, mais seul le gain apporté par la liste calculée est vraiment confirmé (26 % contre 2 %). Avec cette liste, il abandonne aussi les signaux faibles (15 % contre 36 %), mais le désavantage des fins n'est pas démontré.</li>
+<li><strong>La lecture est fiable.</strong> Un autre appel au petit modèle lit chaque note sans connaître la vérité. Sur des phrases fixes, il retrouve 98 à 100 % de chaque type de changement. Un modèle plus grand est d'accord avec lui sur 95 % des relations relues.</li>
+<li><strong>Les graphes sont inventés.</strong> Les relations sont explicites et aucun article n'est lu. De vrais articles datés sont l'étape suivante.</li>
+<li><strong>Laisser de côté un signal faible peut être un choix raisonnable.</strong> Le test montre qu'il est abandonné, pas qu'il aurait fallu le garder.</li>
+</ul>
+<p>Dans une recherche courte, nous n'avons trouvé aucune mesure antérieure des types de changement qui disparaissent dans ces résumés. Le travail le plus proche que nous ayons trouvé <a href="https://arxiv.org/abs/2602.17838">place des modifications connues dans du code</a> et vérifie si un résumé les montre. Les scripts, les notes et les tableaux sont dans <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/evolution"><code>evolution/</code></a> (en anglais).</p>
+
+<p class="pager"><a href="reproduction.html">Suite : Reproduire l'article</a></p>
+<footer>Une vérification indépendante de <a href="https://neurips.cc/virtual/2026/164818"><em>From Structure Explicitation to Abstraction in LLM Processing of Knowledge Graphs</em></a>, de Max Marian et Subati Abulikemu (<a href="https://github.com/dr-macro/structure-to-abstraction">code d'origine</a>). Ce site n'est pas réalisé par les auteurs.</footer></main></div></body></html>

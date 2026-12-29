@@ -1,8 +1,12 @@
 writer,cond,1,2,3
 luna,all,0.5465,0.4845,0.4762
+luna,defined,0.3856,0.3125,0.2448
+luna,defined_all,0.9244,0.9068,0.9116
 luna,log,0.6313,0.4359,0.2941
 luna,snapshots,0.2903,0.2594,0.213
 nano,all,0.4302,0.354,0.2517
+nano,defined,0.0553,0.0219,0.0238
+nano,defined_all,0.5523,0.4658,0.3878
 nano,log,0.4224,0.1891,0.1574
 nano,snapshots,0.0369,0.0125,0.0079
 none,template,0.9826,1.0,0.9932

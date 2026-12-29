@@ -1,0 +1,32 @@
+<p>The other tests use a graph that does not move. Here it evolves: 64 press narratives, such as &ldquo;tariffs push up US inflation&rdquo;, followed over 8 months. We invented 48 such graphs and planted 40 known changes in each. A model reads the monthly graphs and writes about 300 words on how the narratives evolved. We then count the changes that survive. The <a href="https://github.com/th-e-o/structure-to-abstraction/blob/main/evolution/PROTOCOL.md">protocol</a> was fixed before any model call.</p>
+
+<h2>Share of changes the brief reports correctly</h2>
+{{EVOLVING_BARS}}
+<p class="note">Briefs by <code>gpt-6-luna</code>, a small model. 480 changes of each type.</p>
+<ul>
+<li><strong>Endings disappear.</strong> When a narrative leaves the news, the brief almost never says so: 2%, against 35% for a narrative that appears. In 78% of cases it does not mention the narrative at all. In 17% it mentions it without saying that it stopped.</li>
+<li><strong>Weak signals are dropped.</strong> Changes carried by 1 to 3 articles a month are reported 9% of the time, against 42% for those with 10 to 18.</li>
+<li><strong>Short reversals are smoothed.</strong> A narrative that flips for two months and returns is reported correctly 26% of the time, against 39% for a lasting reversal.</li>
+</ul>
+
+<h2>The model can see endings, but does not tell them</h2>
+<p>We had not told the model that a narrative missing from a monthly list had left the news. So we added a control, after seeing the first results, that says it explicitly.</p>
+<div class="scroll"><table><thead><tr><th>Changes reported correctly</th><th>Appears</th><th>Reverses</th><th>Two-month reversal</th><th>Leaves the news</th><th>All</th></tr></thead><tbody>
+<tr><td>Monthly graphs, 300 words</td><td>35%</td><td>39%</td><td>26%</td><td>2%</td><td>25%</td></tr>
+<tr><td>Same, endings defined as changes</td><td>41%</td><td>47%</td><td>37%</td><td>1%</td><td>32%</td></tr>
+<tr><td>List of changes computed by a program, 300 words</td><td>58%</td><td>51%</td><td>33%</td><td>40%</td><td>46%</td></tr>
+<tr><td>Endings defined, every change requested, no length limit</td><td>94%</td><td>94%</td><td>98%</td><td>79%</td><td>92%</td></tr>
+</tbody></table></div>
+<p>Asked for every change, the model finds 79% of endings. In a short brief, the same definition changes nothing: 1%. We had predicted that it would help. (The last row covers 12 graphs, the others 48.)</p>
+
+<h2>Computing the changes first helps</h2>
+<p>A program can compare two months of a graph exactly. When the model receives that list of changes instead of the monthly graphs, it reports 46% of them in about the same number of words, against 25% (20 points more, 95% interval 18 to 23, p &lt; 0.001). Endings go from 2% to 40%. Weak signals still lose: 32% against 59%. Part of the gain may come from a shorter text, since the list leaves out the narratives that did not change.</p>
+
+<h2>How solid is it?</h2>
+<ul>
+<li><strong>A second small model gives partial support.</strong> From the monthly graphs, <code>gpt-5.4-nano</code> reports only 2% of changes, too few to compare types. The four gaps go the same way, which was our rule for a result to hold, but only the gain from the computed list is really confirmed (26% against 2%). With that list it also drops weak signals (15% against 36%), but we do not show a disadvantage for endings.</li>
+<li><strong>The reading is reliable.</strong> Another call to the small model reads each brief without knowing the truth. On fixed sentences it finds 98 to 100% of each type of change. A larger model agrees with it on 95% of the relations it read again.</li>
+<li><strong>The graphs are invented.</strong> Relations are explicit and no article is read. Real, dated articles are the next step.</li>
+<li><strong>Dropping a weak signal can be a sensible choice.</strong> The test shows that it is dropped, not that it should have been kept.</li>
+</ul>
+<p>In a short search, we found no earlier measure of which types of change disappear in such summaries. The closest work we found <a href="https://arxiv.org/abs/2602.17838">plants known changes in code</a> and checks whether a summary shows them. Scripts, briefs and tables are in <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/evolution"><code>evolution/</code></a>.</p>

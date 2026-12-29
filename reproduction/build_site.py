@@ -30,6 +30,8 @@ PAGES = {
          "Does a theme keep more of its relations because it is listed first in the prompt?"),
         ("omissions", "What gets left out", "Summaries leave out the same things",
          "Which relations disappear, whether it is by chance, and whether the brief says so."),
+        ("evolving", "When the graph evolves", "Endings vanish from summaries of an evolving graph",
+         "When press narratives change over the months, which changes does an LLM brief report, and which does it lose?"),
         ("reproduction", "Reproducing the paper", "What we could reproduce",
          "The paper's own numbers, checked from its published tables and graphs."),
         ("studies", "Exploratory studies", "Simpler explanations we tested",
@@ -48,6 +50,8 @@ PAGES = {
          "Un thème garde-t-il plus de relations parce qu'il est cité en premier dans la consigne ?"),
         ("omissions", "Ce qui est omis", "Les résumés laissent de côté les mêmes choses",
          "Quelles relations disparaissent, si c'est par hasard, et si la note le dit."),
+        ("evolving", "Quand le graphe évolue", "Les résumés d'un graphe qui évolue oublient les fins",
+         "Quand des narratifs de presse changent au fil des mois, quels changements une note de LLM rapporte-t-elle, et lesquels perd-elle ?"),
         ("reproduction", "Reproduire l'article", "Ce que nous avons pu reproduire",
          "Les chiffres de l'article, vérifiés à partir de ses tableaux et de ses graphes publiés."),
         ("studies", "Études exploratoires", "Les explications plus simples que nous avons testées",
@@ -81,6 +85,8 @@ FR = {"Drought": "Sécheresse", "Harvest": "Récolte", "Fuel prices": "Prix du c
       "Share of the map recovered peaks at 32 nodes": "La part de la carte retrouvée culmine à 32 nœuds",
       "Nodes in the source graph": "Nœuds du graphe source",
       "Listed first": "Cité en premier", "Second": "Deuxième", "Third": "Troisième", "Last": "Dernier",
+      "Appears": "Apparaît", "Reverses": "S'inverse", "Two-month reversal": "S'inverse deux mois", "Leaves the news": "Quitte l'actualité",
+      "From the monthly graphs": "À partir des graphes mensuels", "From the computed list of changes": "À partir de la liste calculée des changements",
       "theme": "thème", "themes": "thèmes", "Published briefs": "Notes publiées", "Random draw of the same size": "Tirage au hasard de même taille",
       "Observed recovery and random draw by graph size": "Part retrouvée et tirage au hasard selon la taille du graphe",
       "Share of the reference graph recovered, published briefs. The two curves peak at the same graph sizes.":
@@ -221,7 +227,17 @@ def drawings(scores):
                               "Share of the map recovered peaks at 32 nodes") + "</div>")
     D["ORDER_BARS"] = bars([("Listed first", 47), ("Second", 39), ("Third", 34), ("Last", 25)], 55)
     D["NULL_BUMP"] = null_bump()
+    D["EVOLVING_BARS"] = evolving_bars()
     return D
+
+
+def evolving_bars():
+    """Share of planted changes reported correctly, main writer, by type of change."""
+    d = pd.read_csv(ROOT / "evolution/out/rates.csv")
+    d = d[d.writer == "luna"].groupby(["cond", "type"]).kept.mean() * 100
+    names = (("Appears", "appears"), ("Reverses", "reverses"), ("Two-month reversal", "episode"), ("Leaves the news", "vanishes"))
+    return "".join(f"<h3>{tr(t)}</h3>" + bars([(n, round(d[c, k])) for n, k in names], 70)
+                   for t, c in (("From the monthly graphs", "snapshots"), ("From the computed list of changes", "log")))
 
 
 def null_bump():

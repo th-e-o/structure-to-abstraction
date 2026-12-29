@@ -1,0 +1,11 @@
+,writer,contrast,n,diff,lo,hi,p
+0,luna,"A1 endings, defined - snapshots",48,-0.0063,-0.0208,0.0083,0.5894
+1,luna,"A2 defined, vanishes - appears",48,-0.3958,-0.45,-0.3438,0.0
+2,luna,"A3 all changes, log - defined",48,0.1406,0.1188,0.163,0.0
+3,luna,"defined, weak - strong",48,-0.2969,-0.3354,-0.2573,0.0
+4,luna,"defined, episode - reverses",48,-0.1021,-0.1646,-0.0396,0.0031
+5,nano,"A1 endings, defined - snapshots",48,0.0,0.0,0.0,1.0
+6,nano,"A2 defined, vanishes - appears",48,-0.0396,-0.0625,-0.0208,0.0002
+7,nano,"A3 all changes, log - defined",48,0.224,0.2052,0.2432,0.0
+8,nano,"defined, weak - strong",48,-0.0219,-0.0417,-0.0021,0.043
+9,nano,"defined, episode - reverses",48,-0.0833,-0.1083,-0.0583,0.0
