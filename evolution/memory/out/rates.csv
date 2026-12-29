@@ -1,0 +1,7 @@
+writer,reader,cond,ends,enters,both,false change
+gemma4-26b-moe,mistral-5-nano,notes,0.5,0.5,0.5,0.0312
+gemma4-26b-moe,mistral-5-nano,running,0.5,0.0,0.25,0.125
+gemma4-26b-moe,mistral-5-nano,running_log,1.0,0.5,0.75,0.0
+gemma4-26b-moe,qwen4-35b-moe,notes,0.0,0.0,0.0,0.0312
+gemma4-26b-moe,qwen4-35b-moe,running,0.0,0.0,0.0,0.0625
+gemma4-26b-moe,qwen4-35b-moe,running_log,1.0,0.5,0.75,0.0

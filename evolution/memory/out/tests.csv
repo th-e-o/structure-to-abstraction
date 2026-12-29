@@ -1,0 +1,13 @@
+writer,reader,part,contrast,n,diff,lo,hi,p
+gemma4-26b-moe,mistral-5-nano,all,running_log - running,2,0.5,0.5,0.5,0.4924
+gemma4-26b-moe,mistral-5-nano,all,notes - running,2,0.25,0.0,0.5,1.0
+gemma4-26b-moe,mistral-5-nano,enters,running_log - running,2,0.5,0.0,1.0,1.0
+gemma4-26b-moe,mistral-5-nano,enters,notes - running,2,0.5,0.0,1.0,1.0
+gemma4-26b-moe,mistral-5-nano,leaves,running_log - running,2,0.5,0.0,1.0,1.0
+gemma4-26b-moe,mistral-5-nano,leaves,notes - running,2,0.0,0.0,0.0,1.0
+gemma4-26b-moe,qwen4-35b-moe,all,running_log - running,2,0.75,0.5,1.0,0.5008
+gemma4-26b-moe,qwen4-35b-moe,all,notes - running,2,0.0,0.0,0.0,1.0
+gemma4-26b-moe,qwen4-35b-moe,enters,running_log - running,2,0.5,0.0,1.0,1.0
+gemma4-26b-moe,qwen4-35b-moe,enters,notes - running,2,0.0,0.0,0.0,1.0
+gemma4-26b-moe,qwen4-35b-moe,leaves,running_log - running,2,1.0,1.0,1.0,0.4999
+gemma4-26b-moe,qwen4-35b-moe,leaves,notes - running,2,0.0,0.0,0.0,1.0

@@ -96,3 +96,14 @@ that when a change is in the automatic list the brief states it much more often.
 ### Result on the windows from 2008
 
 The primary test does not hold: together minus names, 20 lines, two-weekly, is -5.5 points (p = 0.69); weekly +23.9 (p = 0.13). The brief is written as planned.
+
+### Part 5, result of the brief
+
+Coded list of 20 minus no list holds with both readers; coded list minus list of names does not. The same briefs of part 2 were read a second time in this run with the topics in another order (the order
+of the categories depended on the Python process; now fixed). Both readings give the same verdict on part 2: not established.
+
+### Part 4b: the disputed gap, read by two more models
+
+Written after the rerun of part 4 found the endings gap with both free readers, and before this reading. In `../articles/`, the brief by `gpt-6-luna` showed this gap with one reader and not with the
+other. The same 154 stored briefs (`articles` condition) are now read by `qwen4-35b-moe` and `mistral-5-nano`. If both find leaves minus enters below zero at 0.025, the gap will be described as found by
+three readers of four, with the fourth named; if one or none does, it stays "not established" for that writer.

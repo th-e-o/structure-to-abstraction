@@ -110,7 +110,7 @@ def windows(folder, days, part):
                 if size[c] <= 150 and not INTERNAL.search(c):
                     ref[c].add(r)
         R = []
-        for c, a in ref.items():
+        for c, a in sorted(ref.items()):                              # fixed order, whatever the run
             a = np.array(sorted(a)); w = a[q[a] >= GUARD]
             if len(w) >= 3:
                 R.append(dict(name=c, set=frozenset(w.tolist()), kind=rule(np.bincount(q[a], minlength=GUARD + W))))
