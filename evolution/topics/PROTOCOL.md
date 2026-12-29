@@ -85,3 +85,10 @@ that when a change is in the automatic list the brief states it much more often.
 - **Primary test:** recall of `mixed` with coded topics minus `mixed` with names, 14-day windows from 2008, threshold 0.05, two-sided. The 7-day windows are a repeat.
 - If it holds, the brief of part 2 is written again with this list, with the same readers. Test there: coded list minus no list, and coded list minus the list of names, threshold 0.025 each, both readers.
 - Limit known beforehand: the model may have seen Wikinews and its categories in its training.
+
+### Settled on the windows before 2008, before coding the later ones
+
+- Coded topics alone do not beat the names (recall .29 against .30 two-weekly, .45 against .46 weekly). Topics and names **together** do a little better (.35 and .55). A list of 20 finds more
+  than a list of 10 at almost the same precision (together: .46 and .64). Kept: together, 20 lines.
+- Primary test on the windows from 2008, two-weekly, threshold 0.05: together minus names, both with 20 lines. Also reported: the same with 10 lines, and the weekly repeat.
+- For the brief: together with 20 lines, names with 20 lines, and no list. This runs whatever the result of the test above, because the longer list alone may matter.

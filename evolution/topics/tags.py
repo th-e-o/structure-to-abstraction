@@ -59,14 +59,14 @@ def score(folder, part):
         for st, y, q, vol, R, _ in C.windows(folder, days, part):
             for v, yy in (("names", y), ("coded", coded(y, tags)), ("both", coded(y, tags, True))):
                 c = C.candidates(yy, q, vol)
-                for m in ("mixed", "ceiling"):
-                    r, g, n, k = C.score(C.pick(c, m), R, m); rows.append(dict(days=days, start=st, source=v, method=m, recall=r, precision=g, changes=n, chosen=k))
-                if v == "coded":
-                    show.append((days, st, [f"{x['name']} ({C.direction(x, 'mixed')})" for x in C.pick(c, "mixed")], [r["name"] + " " + r["kind"] for r in R if r["kind"]]))
+                for m, C.N in (("mixed", 10), ("mixed", 20), ("ceiling", 0)):
+                    r, g, n, k = C.score(C.pick(c, m), R, m); rows.append(dict(days=days, start=st, source=v, method=f"{m}{C.N or ''}", recall=r, precision=g, changes=n, chosen=k))
+                if v == "both":
+                    C.N = 20; show.append((days, st, [f"{x['name']} ({C.direction(x, 'mixed')})" for x in C.pick(c, "mixed")], [r["name"] + " " + r["kind"] for r in R if r["kind"]]))
     d = pd.DataFrame(rows); d.round(4).to_csv(C.OUT / f"{part}_coded_windows.csv", index=False); print(d.groupby(["days", "method", "source"])[["recall", "precision", "changes", "chosen"]].mean().round(3)); T = []
-    for days in (14, 7):
-        t = d[(d.days == days) & (d.method == "mixed")].pivot(index="start", columns="source", values="recall").dropna()
-        T += [dict(days=days, contrast=f"{o} - names", **E.test(t[o] - t.names, rng)) for o in ("coded", "both")]
+    for days, m in ((14, "mixed20"), (7, "mixed20"), (14, "mixed10"), (7, "mixed10")):
+        t = d[(d.days == days) & (d.method == m)].pivot(index="start", columns="source", values="recall").dropna()
+        T += [dict(days=days, method=m, contrast=f"{o} - names", **E.test(t[o] - t.names, rng)) for o in ("coded", "both")]
     T = pd.DataFrame(T); T.round(4).to_csv(C.OUT / f"{part}_coded_tests.csv", index=False); print(T.round(3).to_string())
     for x in show[:4]:
         print(x)
