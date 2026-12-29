@@ -1,0 +1,5 @@
+contrast,diff,p,second_writer,holds
+weak - strong,-0.326,0.0,-0.0094,True
+episode - reverses,-0.1375,0.0001,-0.0313,True
+vanishes - appears,-0.3313,0.0,-0.0292,True
+log - snapshots,0.201,0.0,0.2385,True
