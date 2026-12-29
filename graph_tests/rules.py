@@ -11,6 +11,9 @@ sys.argv = _c
 LEVELS, WORDS = (0, .1, .2, .4, 1), 200
 NAMES = list(invented(list(range(64))).values())
 CONDENSED = "\n\nREGULARITIES found in the graph by a program (complete and exact; use them to organise the synthesis):\n"
+TOLD = (" The objects fall into hidden groups: the members of a group are linked to the members of the same other groups, with some exceptions. First find the groups, by comparing which objects each object is linked to; "
+        "then state who belongs to each group and which groups are linked to each other.")
+AGAIN = "\n\nReminder: exactly the requested JSON, with all the numbers and nothing else."                          # some models answer the same prompt identically: each new try adds one reminder
 TEXTS = ["no text", "random list", "hub list", "program", "paper", "guided", "condensed first"]
 
 
@@ -62,21 +65,25 @@ def ask(A, seed):
 
 
 def reading(text, q, L):
-    head = ("A graph links 64 objects with invented names. The text below describes it and may leave many of its links out. Links have no direction.\n\nTEXT:\n" + text
-            if text else "A graph links 64 objects with invented names. No description of it is available.")
+    n = len(L)
+    head = (f"A graph links {n} objects with invented names. The text below describes it and may leave many of its links out. Links have no direction.\n\nTEXT:\n" + text
+            if text else f"A graph links {n} objects with invented names. No description of it is available.")
     return (head + "\n\nFor each pair, give the probability (0 to 100) that the graph contains a direct link between the two objects. Use what is stated and what can be inferred from it. Use the whole range.\n\nPAIRS:\n"
             + "\n".join(f"{i+1}. {L[a]} / {L[b]}" for i, (a, b, _) in enumerate(q)) + f'\n\nReturn JSON: {{"p": [{len(q)} numbers, in order]}}')
 
 
-def one(R, api, x, s, texts=TEXTS):
-    A, lab, _ = planted(x, s); rng = np.random.default_rng([s, 31]); L = [NAMES[i] for i in rng.permutation(64)]; q = ask(A, s); E = [tuple(map(int, e)) for e in rng.permutation(np.argwhere(np.triu(A)))]; V = rng.permutation(64)
+def one(R, api, x, s, texts=TEXTS, A=None):
+    if A is None:
+        A = planted(x, s)[0]
+    n = len(A); names = NAMES if n == 64 else list(invented(list(range(n))).values())
+    rng = np.random.default_rng([s, 31]); L = [names[i] for i in rng.permutation(n)]; q = ask(A, s); E = [tuple(map(int, e)) for e in rng.permutation(np.argwhere(np.triu(A)))]; V = rng.permutation(n)
     prog = program(A, L); rows, B = [], []
     for t in texts:
-        if t in ("paper", "guided", "condensed first"):
-            p = (f"This knowledge graph links 64 objects. NODES are the objects; EDGES are the links (they have no direction). Using ONLY this graph, {R.TASK['paper'] if t == 'paper' else ABSTRACT}\n\nNODES:\n{', '.join(L[v] for v in V)}\n\nEDGES:\n"
+        if t in ("paper", "guided", "condensed first", "told"):
+            p = (f"This knowledge graph links {n} objects. NODES are the objects; EDGES are the links (they have no direction). Using ONLY this graph, {R.TASK['paper'] if t == 'paper' else ABSTRACT + (TOLD if t == 'told' else '')}\n\nNODES:\n{', '.join(L[v] for v in V)}\n\nEDGES:\n"
                  + "\n".join(f"{L[a]} -- {L[b]}" for a, b in E) + (CONDENSED + "\n".join(prog) if t == "condensed first" else "") + '\n\nReturn JSON: {"brief": "<180-200 word brief>"}')
             for k in range(5):                             # up to five tries when the format is wrong
-                brief = str(R.parse(api.chat(R.BRIEF_SYS["paper"].replace("950-1050", "180-200"), p, f"rules_{x}_{s}_{t}" + (f"_try{k}" if k else ""))).get("brief", ""))
+                brief = str(R.parse(api.chat(R.BRIEF_SYS["paper"].replace("950-1050", "180-200"), p + AGAIN.replace("with all the numbers", "with a brief of 180 to 200 words") * k, f"rules_{x}_{s}_{t}" + (f"_try{k}" if k else ""))).get("brief", ""))
                 if len(brief.split()) >= 80:
                     break
             assert len(brief.split()) >= 80, f"brief of {len(brief.split())} words"
@@ -86,7 +93,7 @@ def one(R, api, x, s, texts=TEXTS):
         p = []
         for h in (0, 40):
             for k in range(6):
-                z = R.parse(api.chat(READER, reading(text, q[h:h + 40], L), f"rules_{x}_{s}_{t}_{h}_{k}")).get("p", [])
+                z = R.parse(api.chat(READER, reading(text, q[h:h + 40], L) + AGAIN * k, f"rules_{x}_{s}_{t}_{h}_{k}")).get("p", [])
                 if len(z) == 40:
                     break
             else:
@@ -116,12 +123,14 @@ def analyse():
     res, tab = [], []
     for f in sorted(OUT.glob("rules_*.csv")):
         who = f.stem[6:]
-        if "trial" in who or who in ("tests", "means"):
+        if "trial" in who or "told" in who or who in ("tests", "means"):
             continue
-        d = pd.read_csv(f); tab.append(d.groupby(["text", "moved"]).agg(n=("auc", "size"), auc=("auc", "mean"), words=("words", "mean")).reset_index().assign(model=who))
+        d = pd.read_csv(f); more = f.with_name(f.stem + "_told.csv"); d = pd.concat([d, pd.read_csv(more)]) if more.exists() else d; tab.append(d.groupby(["text", "moved"]).agg(n=("auc", "size"), auc=("auc", "mean"), words=("words", "mean")).reset_index().assign(model=who))
         for name, lv in (("10 to 40 % moved", (.1, .2, .4)), ("0 %", (0,)), ("100 %", (1,))):
             w = d[d.moved.isin(lv)].pivot_table(index=["graph", "moved"], columns="text", values="auc")
-            for a, b in (("condensed first", "paper"), ("condensed first", "program"), ("paper", "hub list"), ("guided", "paper"), ("condensed first", "guided"), ("program", "hub list"), ("paper", "no text")):
+            for a, b in (("condensed first", "paper"), ("condensed first", "program"), ("paper", "hub list"), ("guided", "paper"), ("condensed first", "guided"), ("program", "hub list"), ("paper", "no text"), ("told", "guided"), ("told", "condensed first"), ("told", "paper")):
+                if a not in w or b not in w:
+                    continue
                 v = (w[a] - w[b]).dropna().groupby("graph").mean(); res.append(dict(model=who, level=name, comparison=f"{a} - {b}", diff=v.mean(), sd=v.std(), n=len(v), p=flip(v)))
     m = pd.concat(tab); m.round(5).to_csv(OUT / "rules_means.csv", index=False); r = pd.DataFrame(res); r.round(5).to_csv(OUT / "rules_tests.csv", index=False)
     print(m.pivot_table(index=["model", "text"], columns="moved", values="auc").round(3).to_string()); print(r[r.level == "10 to 40 % moved"].round(4).to_string())
@@ -135,5 +144,7 @@ if __name__ == "__main__":
         run(sys.argv[2], [1000], [.1], "_trial")
     elif sys.argv[1] == "run":
         run(sys.argv[2], range(10), LEVELS)
+    elif sys.argv[1] == "told":                             # test H of PROTOCOL_4.md
+        TEXTS = ["told"]; run(sys.argv[2], range(10), LEVELS[:4], "_told")
     else:
         analyse()

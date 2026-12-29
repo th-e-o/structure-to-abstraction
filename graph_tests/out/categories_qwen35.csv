@@ -1,0 +1,257 @@
+i,label,category
+0,iran,country or bloc
+1,oil,energy or commodity
+2,oil prices,market or asset
+3,donald trump,leader or official
+4,strait of hormuz,place or infrastructure
+5,houthis,institution
+6,oman,country or bloc
+7,saudi arabia,country or bloc
+8,hormuz deal,talks or agreement
+9,strait of hormuz,place or infrastructure
+10,oil spill,other event
+11,gulf states,country or bloc
+12,red sea,place or infrastructure
+13,two tankers,energy or commodity
+14,qatarenergy,company
+15,united states stocks,market or asset
+16,pakistan,country or bloc
+17,tankers,energy or commodity
+18,missile attack,military action or weapon
+19,hormuz calls,other event
+20,joint defence deal,talks or agreement
+21,united states–iran deal,talks or agreement
+22,turkey,country or bloc
+23,gulf shipping,other event
+24,saudi oil tankers,energy or commodity
+25,the wall street,company
+26,israel,country or bloc
+27,lng tanker,energy or commodity
+28,adnoc vessel,company
+29,agreement on strait,talks or agreement
+30,us-iran tension,other event
+31,gulf-backed plan,"policy, law or sanction"
+32,us-iran talks,talks or agreement
+33,draft bill to,"policy, law or sanction"
+34,hormuz talks,talks or agreement
+35,iran's foreign minister,leader or official
+36,vessel,place or infrastructure
+37,planned strike on,military action or weapon
+38,goldman sachs,company
+39,wall street journal,company
+40,iran talks,talks or agreement
+41,yemen,country or bloc
+42,iraq,country or bloc
+43,voluntary fees,"policy, law or sanction"
+44,talks to reopen,talks or agreement
+45,saudi oil,energy or commodity
+46,negotiators,leader or official
+47,gulf of aden,place or infrastructure
+48,united arab emirates,country or bloc
+49,hormuz tensions,other event
+50,missile,military action or weapon
+51,closure of strait,other event
+52,strait of hormuz,place or infrastructure
+53,oil demand forecast,economic variable
+54,deal between iran,talks or agreement
+55,iran's hormuz strait,place or infrastructure
+56,tehran,country or bloc
+57,temporary hormuz plan,"policy, law or sanction"
+58,saudi oil tanker,place or infrastructure
+59,no hormuz deal,talks or agreement
+60,oil trade,energy or commodity
+61,united states withdrawal,other event
+62,iranian demands,talks or agreement
+63,saudi-led multinational maritime,institution
+64,russia,country or bloc
+65,ukraine,country or bloc
+66,drone attack,military action or weapon
+67,european union,country or bloc
+68,ukrainian drone attack,military action or weapon
+69,drones,military action or weapon
+70,kyiv,place or infrastructure
+71,volodymyr zelenskyy,leader or official
+72,poland,country or bloc
+73,zelenskiy,leader or official
+74,drone,military action or weapon
+75,russia sanctions,"policy, law or sanction"
+76,wildberries,company
+77,wildberries warehouse,place or infrastructure
+78,ukrainian drones,military action or weapon
+79,vladimir putin,leader or official
+80,reuters,company
+81,germany,country or bloc
+82,colombian narcos,other event
+83,latvia,country or bloc
+84,united states senate,institution
+85,ukrainian drone,military action or weapon
+86,russian drones,military action or weapon
+87,lithuanian embassy in,place or infrastructure
+88,italian-led eu force,military action or weapon
+89,putin,leader or official
+90,ukraine war,other event
+91,belarus,country or bloc
+92,zaporizhzhia,place or infrastructure
+93,millions of burnt,other event
+94,serbia,country or bloc
+95,rubio,leader or official
+96,suspected drone attack,military action or weapon
+97,donald tusk,leader or official
+98,tatarstan,place or infrastructure
+99,volodymyr zelenskiy,leader or official
+100,russian attack,military action or weapon
+101,putin's war machine,leader or official
+102,safari strikes,military action or weapon
+103,afghan boxer,leader or official
+104,ukrainian drone strike,military action or weapon
+105,shadow lng fleet,energy or commodity
+106,miliband,leader or official
+107,blast,other event
+108,explosive drone,military action or weapon
+109,gas storage tanker,energy or commodity
+110,sibur petrochemical plant,place or infrastructure
+111,finland,country or bloc
+112,russia energy sanctions,"policy, law or sanction"
+113,russia sanctions bill,"policy, law or sanction"
+114,recent deposit restrictions,"policy, law or sanction"
+115,ukrainian foreign minister,leader or official
+116,russian attacks,military action or weapon
+117,component in naval,military action or weapon
+118,russian strikes,military action or weapon
+119,russian soldier,military action or weapon
+120,sibur petrochemical plant,place or infrastructure
+121,plane,military action or weapon
+122,boeing aircraft,company
+123,russia sanctions bill,"policy, law or sanction"
+124,financial times,institution
+125,united kingdom,country or bloc
+126,india,country or bloc
+127,hybrid threat alarm,other event
+128,china,country or bloc
+129,united states,country or bloc
+130,japan,country or bloc
+131,yen,market or asset
+132,south korea,country or bloc
+133,taiwan,country or bloc
+134,kospi,market or asset
+135,us dollar,market or asset
+136,yen intervention,"policy, law or sanction"
+137,bessent,leader or official
+138,united states treasury,institution
+139,north korea,country or bloc
+140,july,other event
+141,hong kong,country or bloc
+142,beijing,country or bloc
+143,xi jinping,leader or official
+144,earthquake,other event
+145,japan earthquake,other event
+146,asia stocks,market or asset
+147,asian stocks,market or asset
+148,intervention,"policy, law or sanction"
+149,lee,leader or official
+150,ai,other event
+151,keiko fujimori,leader or official
+152,honda,company
+153,shopping bots,other event
+154,asian equity outflows,economic variable
+155,south korean won,market or asset
+156,vietnam,country or bloc
+157,singapore dollar,market or asset
+158,trump,leader or official
+159,washington,country or bloc
+160,u.s.-japan intervention,"policy, law or sanction"
+161,backdoor,other event
+162,watchdog,institution
+163,samsung,company
+164,heatwave,other event
+165,ueda,leader or official
+166,sk hynix,company
+167,china's economy,economic variable
+168,fbi,institution
+169,walmart,company
+170,waters east of,place or infrastructure
+171,amazon,company
+172,report,other event
+173,allies,country or bloc
+174,zijin,company
+175,trump administration,leader or official
+176,us jobs data,economic variable
+177,watchdog's reservations,other event
+178,united states-japan intervention,"policy, law or sanction"
+179,airbus,company
+180,zbtlink routers,company
+181,china missile test,military action or weapon
+182,pyongyang missile test,military action or weapon
+183,tech rout,market or asset
+184,forced labor,other event
+185,china exports surge,economic variable
+186,us-japan yen team-up,"policy, law or sanction"
+187,magnitude 4.7 earthquake,other event
+188,mac users,other event
+189,korean leveraged etf,market or asset
+190,china factory activity,economic variable
+191,takaichi,leader or official
+192,federal reserve,institution
+193,markets,market or asset
+194,japanese yen,energy or commodity
+195,gold,energy or commodity
+196,inflation,economic variable
+197,investors,other event
+198,warsh,leader or official
+199,interest rates,economic variable
+200,united states dollar,energy or commodity
+201,inflation data,economic variable
+202,united states inflation,economic variable
+203,kevin warsh,leader or official
+204,bank of japan,institution
+205,treasury yields,market or asset
+206,federal reserve decision,other event
+207,wall street,market or asset
+208,reserve bank of,institution
+209,european central bank,institution
+210,inflation fears,economic variable
+211,traders,other event
+212,indian shares,market or asset
+213,reserve bank of,institution
+214,stocks,market or asset
+215,bonds,market or asset
+216,currency intervention,"policy, law or sanction"
+217,bond market,market or asset
+218,federal reserve meeting,other event
+219,risk assets,market or asset
+220,rate hike,"policy, law or sanction"
+221,us treasury yields,market or asset
+222,tokyo,place or infrastructure
+223,middle east,country or bloc
+224,bond markets,market or asset
+225,us stocks,market or asset
+226,fed rate hike,"policy, law or sanction"
+227,market,market or asset
+228,microsoft,company
+229,united states inflation,economic variable
+230,central banks,institution
+231,fed rate hike,"policy, law or sanction"
+232,reserve bank of,institution
+233,new york fed,institution
+234,key inflation data,economic variable
+235,p&g,company
+236,inflation worries,economic variable
+237,markets p.m. for,market or asset
+238,banks,institution
+239,iran deal,talks or agreement
+240,asia,country or bloc
+241,lisa cook,leader or official
+242,u.s. treasury yields,market or asset
+243,uncertainty,other event
+244,indian rupee,market or asset
+245,higher interest rates,economic variable
+246,market backlash,market or asset
+247,cook,leader or official
+248,soft inflation data,economic variable
+249,jpmorgan,company
+250,fed rate hike,"policy, law or sanction"
+251,cryptocurrency,market or asset
+252,warsh's tough talk,leader or official
+253,bitcoin,market or asset
+254,economists,other event
+255,fed dissenters,leader or official

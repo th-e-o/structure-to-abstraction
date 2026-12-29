@@ -12,7 +12,7 @@ sys.argv = _f
 
 def tries(R, api, system, prompt, tag, ok, n=6):
     for k in range(n):
-        x = R.parse(api.chat(system, prompt, f"{tag}_{k}"))
+        x = R.parse(api.chat(system, prompt + "\n\nReminder: exactly the requested JSON, complete, and nothing else." * k, f"{tag}_{k}"))
         if ok(x):
             return x
     raise ValueError("wrong format " + tag)
