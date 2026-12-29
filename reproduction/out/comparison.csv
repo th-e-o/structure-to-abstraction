@@ -1,0 +1,15 @@
+quantity,cells,mean_abs_diff,max_abs_diff,published_mean,corr
+coverage G1->G0,20,0.00064,0.00274,0.11662,0.99984
+recovery G2->G0,20,0.00041,0.00122,0.07113,0.99988
+chance level G2->G0,20,0.00093,0.00298,0.02182,0.99443
+G1 edges,20,0.0,0.0,101.15,1.0
+relations k,20,0.16667,1.0,53.98333,0.99996
+recall G2->G1,20,0.00061,0.00952,0.67759,0.99998
+precision G2->G1,20,0.00169,0.00897,0.78267,0.99987
+"recovery, chunked",20,0.00731,0.01796,0.09781,0.99468
+"lengths, recovery, single",90,0.00061,0.00548,0.05636,0.99963
+"lengths, relations, single",90,0.0,0.0,66.98889,1.0
+"lengths, recovery, chunked",90,0.00521,0.02922,0.07847,0.99203
+"lengths, relations, chunked",90,0.0,0.0,116.48889,1.0
+"lengths, recovery, chunked_all",90,0.00107,0.00548,0.07755,0.99965
+"lengths, relations, chunked_all",90,0.0,0.0,150.34444,1.0

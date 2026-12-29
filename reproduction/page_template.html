@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Structure to abstraction: reproduction and new tests</title>
+<meta name="description" content="Independent reproduction of a paper on what LLM summaries keep of a knowledge graph, with a rerun on a current model.">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#191919;--ink2:#5c5c5c;--line:#e4e4e4;--soft:#f6f6f5;
+--published:#257de0;--paper:#f47230;--exhaustive_1000:#00b894;--exhaustive_free:#f2a600;--link:#1b64be}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#191919;--ink:#efefef;--ink2:#a6a6a6;--line:#363636;--soft:#222;
+--published:#338ced;--paper:#e76624;--exhaustive_1000:#00a888;--exhaustive_free:#d28e05;--link:#84b9f3}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:56px 20px 80px}
+h1{font-size:clamp(1.8rem,5vw,2.5rem);line-height:1.15;margin:0 0 16px;text-wrap:balance}
+h2{font-size:1.45rem;line-height:1.25;margin:60px 0 12px;text-wrap:balance}
+h3{font-size:1.05rem;margin:32px 0 6px}
+p,ul{margin:0 0 16px}li{margin-bottom:6px}
+a{color:var(--link)}.lead{font-size:1.15rem}.note{color:var(--ink2);font-size:.92rem}
+.scroll{overflow-x:auto;margin:16px 0}
+table{border-collapse:collapse;width:100%;font-size:.93rem;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:8px 10px;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}th{font-weight:600}
+figure{margin:24px 0}figcaption{color:var(--ink2);font-size:.9rem;margin-top:8px}
+figure img{width:100%;height:auto;background:#fff;border-radius:6px;display:block}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.9rem;margin:0 0 8px}
+.legend span::before{content:"";display:inline-block;width:16px;height:3px;border-radius:2px;background:var(--c);vertical-align:middle;margin-right:7px}
+.chart{position:relative}.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.chart text{fill:var(--ink2);font-size:13px}.chart .t{fill:var(--ink);font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:20px}
+@media(max-width:400px){.grid{grid-template-columns:1fr}}
+.tip{position:absolute;pointer-events:none;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:8px 10px;font-size:.84rem;line-height:1.45;white-space:nowrap;box-shadow:0 2px 10px #0002;z-index:2}
+details{margin:12px 0}summary{cursor:pointer;color:var(--link)}
+code{background:var(--soft);padding:1px 5px;border-radius:4px;font-size:.88em}
+blockquote{margin:12px 0;padding:10px 16px;background:var(--soft);border-radius:6px;font-size:.93rem}
+</style></head><body><main>
+
+<h1>How much of a graph survives an LLM summary?</h1>
+<p class="lead">A paper reports that beyond a few dozen nodes, most relations of a knowledge graph disappear when an LLM turns it into text. We reproduced what can be checked, then repeated the experiment with a current model. The drop is real with the paper's prompt. It vanishes when the model is asked to restate every relation and given enough room.</p>
+<p class="note">An independent check of <a href="https://neurips.cc/virtual/2026/164818"><em>From Structure Explicitation to Abstraction in LLM Processing of Knowledge Graphs</em></a> by Max Marian and Subati Abulikemu (<a href="https://github.com/dr-macro/structure-to-abstraction">original code</a>). This page is not by the authors.</p>
+
+<h2>The experiment</h2>
+<p>A source graph (G1) of 4 to 256 nodes is given to an LLM, which writes a brief. A second graph (G2) is extracted from that brief alone. Two questions follow: how many relations of G1 are still in G2, and how much of a large reference graph (G0, 1,095 relations drawn from 1,097 news headlines) can be recovered at the end.</p>
+
+<h2>The prompt drives most of the loss</h2>
+<p>We sent the published entity graphs to <code>gpt-6.1-terra</code>, since the original <code>gpt-5-mini</code> is retired. The paper's prompt asks to summarize the overall situation in about 1,000 words. A second prompt asks to restate every relation.</p>
+<div class="legend" id="legend"></div>
+<figure><div class="chart" id="c1"></div>
+<figcaption>Share of source relations found again, graphs covering four themes. Mean of three briefs. The two "every relation" lines overlap up to 128 nodes.</figcaption></figure>
+<ul>
+<li><strong>At 128 nodes, length is not the limit.</strong> With about 1,000 words in both cases, the exhaustive prompt keeps 98% of relations and the paper's prompt 57%.</li>
+<li><strong>At 256 nodes, length becomes the limit.</strong> Listing all 407 relations takes about 1,900 words. Held to 1,000, the model stopped early in two briefs and declined in the third.</li>
+<li><strong>The extractor loses little.</strong> On sentences generated without any writing model, it misses 0 to 4% of relations.</li>
+<li><strong>The newer model keeps more.</strong> With the same prompt, it retains 29% of relations at 256 nodes, against 6% in the published run.</li>
+</ul>
+<p>The exhaustive briefs are close to verbatim lists of relations, not syntheses. So this does not show that a model can summarize without loss. It shows that the drop reflects what the model was asked to do, more than a ceiling on what text can carry.</p>
+<details><summary>Values for this chart</summary><div class="scroll" id="t1"></div></details>
+
+<h2>The best graph size mostly holds</h2>
+<p>With the paper's prompt, recovery of the reference graph still rises and then falls when two or more themes are covered. The peak stays at 24 nodes for three themes and 32 for four. It moves from 16 to 32 for two themes. With one theme, no fall is visible up to 64 nodes.</p>
+<figure><div class="grid" id="c2"></div>
+<figcaption>Share of the reference graph recovered end to end, by number of themes. Vertical bars show the range over three briefs.</figcaption></figure>
+<p>Without a length limit, the exhaustive prompt shows no peak for four themes: recovery reaches 23.7% at 256 nodes, against 11.3% with the paper's prompt.</p>
+<details><summary>Values for these charts</summary><div class="scroll" id="t2"></div></details>
+
+<h2>What we could reproduce</h2>
+<p>The published scripts run without an API key and regenerate their tables byte for byte. That only checks the last step, so we also rescored the entity graphs with independent code, from the raw graphs stored in the authors' <a href="dashboard/graph_linkage_explorer.html">interactive explorer</a>.</p>
+<div class="scroll"><table><thead><tr><th>Quantity, over 20 graphs</th><th>Published mean</th><th>Mean gap</th></tr></thead><tbody>
+<tr><td>Reference graph recovered from G2</td><td>7.1%</td><td>0.04 pt</td></tr>
+<tr><td>Reference graph covered by G1</td><td>11.7%</td><td>0.06 pt</td></tr>
+<tr><td>G1 relations found in G2</td><td>67.8%</td><td>0.06 pt</td></tr>
+<tr><td>G2 relations that exist in G1</td><td>78.3%</td><td>0.17 pt</td></tr>
+</tbody></table></div>
+<details><summary>Figures 3 to 6, redrawn from the published tables</summary>
+<figure><img loading="lazy" src="reproduction/plots/fig3.png" alt="Figure 3: relations extracted against graph size and brief length"><figcaption>Figure 3. Relations extracted, by graph size and brief length.</figcaption></figure>
+<figure><img loading="lazy" src="reproduction/plots/fig4.png" alt="Figure 4: end-to-end recovery for three graph construction methods"><figcaption>Figure 4. End-to-end recovery for the three ways of building graphs.</figcaption></figure>
+<figure><img loading="lazy" src="reproduction/plots/fig5.png" alt="Figure 5: recovery across pairs of models"><figcaption>Figure 5. Recovery across pairs of models.</figcaption></figure>
+<figure><img loading="lazy" src="reproduction/plots/fig6.png" alt="Figure 6: single-pass against multi-pass extraction"><figcaption>Figure 6. Single-pass against multi-pass extraction.</figcaption></figure>
+</details>
+
+<h3>The ceiling of about 100 relations depends on the extractor</h3>
+<p>The paper reports that G2 levels off near 100 relations. Its own appendix data shows a higher level when each brief is extracted in chunks, over three passes.</p>
+<div class="scroll"><table><thead><tr><th>Published briefs, 4 themes, 256 nodes</th><th>Relations</th><th>G1 relations found</th><th>Precision</th></tr></thead><tbody>
+<tr><td>One pass, 1,000 words</td><td>62</td><td>6%</td><td>36%</td></tr>
+<tr><td>One pass, 2,000 words</td><td>113</td><td>12%</td><td>42%</td></tr>
+<tr><td>Three passes, 1,000 words</td><td>141</td><td>9%</td><td>26%</td></tr>
+<tr><td>Three passes, 2,000 words</td><td>258</td><td>18%</td><td>29%</td></tr>
+</tbody></table></div>
+
+<!--STUDIES-->
+
+<h2>Limits</h2>
+<ul>
+<li><strong>One graph family.</strong> We tested entity graphs only. The raw concept graphs, the cross-model runs and the graphs behind the LLM-judge table are not published.</li>
+<li><strong>Two changes at once.</strong> The gap between the published run and ours mixes a new model with small prompt differences. We could not test the exhaustive prompt on the original model. The explorer does not store edge directions, so we sent one line per undirected relation.</li>
+<li><strong>Few repetitions.</strong> Three briefs per graph, one corpus, one reasoning setting (low).</li>
+<li><strong>Full rerun impossible.</strong> The headlines are not redistributed and the original model is retired.</li>
+</ul>
+
+<h2>Run it yourself</h2>
+<p>The method, scripts, briefs and extracted graphs are in <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/reproduction"><code>reproduction/</code></a>. Rescoring takes seconds and needs no key. The calls to the current model cost $1.97 for the main rerun and $0.94 for the order test.</p>
+</main>
+<script>
+const D=/*DATA*/null;
+const NAME={published:"Published run (gpt-5-mini)",paper:"Paper's prompt, current model",exhaustive_1000:"Every relation, 1,000 words",exhaustive_free:"Every relation, no limit"};
+const C=Object.keys(NAME),pct=(v,d=0)=>(100*v).toFixed(d)+"%",$=id=>document.getElementById(id);
+$("legend").innerHTML=C.map(c=>`<span style="--c:var(--${c})">${NAME[c]}</span>`).join("");
+const rows=(c,s)=>D[c].filter(r=>r.s===s).sort((a,b)=>a.N-b.N);
+function chart(el,o){
+  const W=o.w,H=o.h,m={l:44,r:14,t:o.title?30:12,b:44},xs=[...new Set(o.series.flatMap(c=>rows(c,o.s).map(r=>r.N)))].sort((a,b)=>a-b);
+  const lx=Math.log2(xs[0]),hx=Math.log2(xs.at(-1)),X=n=>m.l+(Math.log2(n)-lx)/(hx-lx)*(W-m.l-m.r),Y=v=>H-m.b-v/o.max*(H-m.t-m.b);
+  let g="";
+  for(const v of o.ticks)g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${m.l-8}" y="${Y(v)+4}" text-anchor="end">${pct(v)}</text>`;
+  for(const n of xs)g+=`<text x="${X(n)}" y="${H-m.b+20}" text-anchor="middle">${n}</text>`;
+  g+=`<text x="${(m.l+W-m.r)/2}" y="${H-4}" text-anchor="middle">Nodes in the source graph</text>`;
+  if(o.title)g+=`<text class="t" x="${m.l}" y="16">${o.title}</text>`;
+  g+=`<line class="x" y1="${m.t}" y2="${H-m.b}" stroke="var(--ink2)" visibility="hidden"/>`;
+  for(const c of o.series){const r=rows(c,o.s);
+    if(o.range)for(const p of r)g+=`<line x1="${X(p.N)}" x2="${X(p.N)}" y1="${Y(p.lo)}" y2="${Y(p.hi)}" stroke="var(--${c})" stroke-width="1.5" opacity=".6"/>`;
+    g+=`<polyline fill="none" stroke="var(--${c})" stroke-width="2" stroke-linejoin="round" points="${r.map(p=>X(p.N)+","+Y(p[o.v])).join(" ")}"/>`;
+    for(const p of r)g+=`<circle cx="${X(p.N)}" cy="${Y(p[o.v])}" r="4.5" fill="var(--${c})" stroke="var(--bg)" stroke-width="2"/>`}
+  el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${o.label}">${g}</svg><div class="tip" hidden></div>`;
+  const svg=el.firstChild,tip=el.lastChild,line=svg.querySelector(".x");
+  svg.onpointermove=e=>{const b=svg.getBoundingClientRect(),px=(e.clientX-b.left)/b.width*W;
+    const n=xs.reduce((a,c)=>Math.abs(X(c)-px)<Math.abs(X(a)-px)?c:a);
+    line.setAttribute("x1",X(n));line.setAttribute("x2",X(n));line.setAttribute("visibility","visible");
+    tip.innerHTML=`<strong>${n} nodes</strong><br>`+o.series.map(c=>[c,rows(c,o.s).find(r=>r.N===n)]).filter(a=>a[1]).map(([c,r])=>`${NAME[c]}: ${pct(r[o.v],1)}`).join("<br>");
+    tip.hidden=false;const left=X(n)/W*b.width;tip.style.top="8px";
+    tip.style.left=Math.max(0,Math.min(left+12+tip.offsetWidth>b.width?left-12-tip.offsetWidth:left+12,b.width-tip.offsetWidth))+"px"};
+  svg.onpointerleave=()=>{tip.hidden=true;line.setAttribute("visibility","hidden")};
+}
+const small=innerWidth<560;
+chart($("c1"),{s:4,v:"rec",series:C,max:1,ticks:[0,.25,.5,.75,1],w:small?400:820,h:small?300:380,label:"Share of source relations found again by graph size, four themes. Values in the table below."});
+for(const s of[1,2,3,4]){const d=document.createElement("div");d.className="chart";$("c2").append(d);
+  chart(d,{s,v:"cov",range:true,series:["published","paper"],max:.2,ticks:[0,.05,.1,.15,.2],w:400,h:270,title:s+(s>1?" themes":" theme"),label:`Reference graph recovered by graph size, ${s} theme(s). Values in the table below.`})}
+const table=(head,body)=>`<table><thead><tr>${head.map(h=>`<th>${h}</th>`).join("")}</tr></thead><tbody>${body.map(r=>`<tr>${r.map(x=>`<td>${x}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+$("t1").innerHTML=table(["Condition",...rows("paper",4).map(r=>r.N+" nodes")],C.map(c=>[NAME[c],...rows(c,4).map(r=>pct(r.rec,1))]));
+$("t2").innerHTML=table(["Themes","Nodes","Published run","Paper's prompt, current model","Every relation, no limit"],[1,2,3,4].flatMap(s=>rows("paper",s).map(r=>{const f=c=>{const q=rows(c,s).find(x=>x.N===r.N);return q?pct(q.cov,1):"not run"};return[s,r.N,f("published"),f("paper"),f("exhaustive_free")]})));
+</script></body></html>
