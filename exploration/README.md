@@ -1,89 +1,94 @@
-# Études exploratoires
+# Exploratory stress tests
 
-Lancées le 29/12/2026, sans appel d'API, sur les données déjà publiées : graphes TNL de
-`dashboard/graph_linkage_explorer.html` (20 tailles, 3 répétitions) et tableaux de `experiments/`.
-Analyses choisies après lecture des données, donc à confirmer sur de nouvelles notes.
+Run on 2026-12-29, no API call. Data: the published TNL graphs in `dashboard/graph_linkage_explorer.html`
+(20 cells, 3 briefs each), the published tables, and for tests 1, 5 and 6 the briefs of a current model
+(`gpt-6.1-terra`, `reproduction/out_rerun` on branch `claude/project-thread-tp9btw`).
+The tests were chosen after looking at the data, so they are leads, not confirmations.
 
 ```bash
 pip install -r requirements.txt scipy networkx
 python exploration/explore.py && python exploration/explore2.py && python exploration/explore3.py
+python exploration/explore4.py DIR      # DIR holds scores.csv and graphs.json of the rerun
 python exploration/make_figure.py
 ```
 
-N = nœuds du graphe source G1. G0 = graphe du corpus. G2 = graphe relu dans la note.
+N = nodes in the source graph G1. G0 = corpus graph. G2 = graph re-extracted from the brief.
 
-## Mesuré
+## Measured
 
-**1. Le maximum apparaît sans hypothèse d'abstraction.** Témoin : garder au hasard, dans G1, autant de
-relations que la note en restitue. Il atteint son maximum aux mêmes tailles que le score observé, pour
-1, 2, 3 et 4 thèmes (32, 16, 24, 32 nœuds) ; corrélation 0,90 sur 20 tailles. Le témoin prend le nombre
-de relations restituées comme donné : il n'explique pas pourquoi ce nombre baisse. `out/null_bump.csv`
+**1. Does the peak need abstraction?** Control: keep a random subset of G1 edges, as many as the brief
+preserved, and score it against G0. It peaks at the same size as the observed score for 1, 2, 3 and 4 themes
+(32, 16, 24, 32 nodes; correlation 0.90 over 20 cells). With the current model and the paper's prompt, the peaks
+match for 3 theme counts out of 4 (correlation 0.92).
+*Caveat:* the control takes the number of preserved edges as given; it does not explain why that number falls.
+`out/null_bump.csv`, `out/rerun_null_bump.csv`
 
-![Score observé et témoin au hasard](out/null_bump.png)
+![Observed score and random control](out/null_bump.png)
 
-**2. Mais les grandes notes font mieux que le hasard.** À 4 thèmes et 256 nœuds : 4,9 % du corpus
-retrouvé contre 1,3 % pour le témoin (128 nœuds : 8,3 % contre 4,5 %). Les relations gardées couvrent plus de corpus (2,5 %), et le reste
-vient de relations nouvelles ou de libellés reformulés.
+**2. Are large briefs just random losses?** No. With 4 themes and 256 nodes, briefs recover 4.9 % of the corpus
+against 1.3 % for the control (128 nodes: 8.3 % against 4.5 %). The current model shows the same gap, smaller:
+11.3 % against 6.5 % at 256 nodes.
+*Caveat:* part of the gap comes from new or reworded labels, not only from a better choice of edges. Same files.
 
-**3. La taille du maximum dépend du seuil de similarité.** `out/threshold_peaks.csv`
+**3. Does the peak size depend on the matching threshold?** Yes. The drop at the largest sizes holds at every
+threshold tested, but the peak moves. `out/threshold_peaks.csv`, `out/bootstrap_peak.csv`
 
-| Seuil | 1 thème | 2 thèmes | 3 thèmes | 4 thèmes |
+| Cosine threshold | 1 theme | 2 themes | 3 themes | 4 themes |
 |---|---|---|---|---|
-| 0,35 | 8 | 16 | 12 | 16 |
-| 0,45 (publié) | 32 | 16 | 24 | 32 |
-| 0,55 | 32 | 64 | 48 | 32 |
-| 0,70 | 32 | 64 | 48 | 64 |
+| 0.35 | 8 | 16 | 12 | 16 |
+| 0.45 (published) | 32 | 16 | 24 | 32 |
+| 0.55 | 32 | 64 | 48 | 32 |
+| 0.70 | 32 | 64 | 48 | 64 |
 
-La baisse aux plus grandes tailles subsiste à tous les seuils testés. Au seuil publié, elle résiste au
-rééchantillonnage (4 thèmes : 4 à 11 points entre le maximum et 256 nœuds), mais la position du maximum
-est moins sûre : 62 % des tirages donnent 32 nœuds pour 1 thème, 87 % pour 4 thèmes. `out/bootstrap_peak.csv`
+At 0.45, resampling corpus edges and briefs keeps the published peak size in 62 to 87 % of draws. The drop from
+the peak to 256 nodes (4 themes) is 4 to 11 points (95 % interval).
 
-**4. Score proche du hasard pour les graphes de concepts.** Scores publiés de bout en bout, moyenne sur
-20 tailles : TNL 7,1 % contre 2,2 % au hasard ; ACG 4,7 % contre 3,2 % ; DCG 1,9 % contre 1,3 %.
+**4. How far are scores from chance?** Published end-to-end scores averaged over 20 cells: TNL 7.1 % against 2.2 % at
+chance, ACG 4.7 % against 3.2 %, DCG 1.9 % against 1.3 %. The concept-graph arms are close to chance.
 `out/chance_all_arms.csv`
 
-**5. Une partie de la perte vient de l'extracteur.** À 256 nœuds, une note cite dans une même phrase les
-deux bouts de 96 relations sources ; l'extraction en une passe en retrouve 25, celle en trois passes 40.
-Être cité ensemble ne suffit pas : sur 20 paires manquées relues, 5 sont clairement affirmées (à 64 nœuds,
-environ 8 sur 20). Estimation grossière : environ 45 relations écrites à 256 nœuds contre environ 90 à
-64 nœuds. La baisse est donc réelle, mais surestimée. Relecture faite par un modèle, un seul lecteur,
-non aveugle. `out/extractor_free.csv`
+**5. Does repeating the prompt recover more?** Little. At 256 nodes, the union of three published briefs holds 14 % of
+source edges against 6 % for one; the briefs overlap 6 times more than independent draws would.
+Current model: 38 % against 26 %, where independent draws would give 60 %.
+*Caveat:* rerun labels are matched by string, which misses some abbreviations. `out/repetition_union.csv`,
+`out/rerun_repetition_union.csv`
 
-**6. Répéter la même consigne aide peu.** À 256 nœuds, trois notes réunies retrouvent 14 % des relations,
-contre 6 % pour une seule. Leur recouvrement est 6 fois celui de tirages indépendants : le modèle
-garde les mêmes relations. `out/repetition_union.csv`
+**6. Does position in the prompt matter?** Not established. In the published briefs, the first theme keeps 17 % of its
+edges at 256 nodes against 1 to 4 % for the others. The current model does not repeat this (36, 37, 32, 18 %).
+Order and topic are confounded in both. `out/position_theme.csv`, `out/rerun_position_theme.csv`
 
-**7. L'ordre dans la consigne pourrait compter.** À 256 nœuds, 17 % des relations internes du premier
-thème sont gardées, contre 1 à 4 % pour les trois autres. L'ordre est confondu avec le sujet du thème : non tranché.
-`out/position_theme.csv`
+**7. How much is lost by the extractor?** Some, on dense prose. At 256 nodes a published brief names both ends of 96
+source edges within one sentence; the single pass returns 25 of the source edges, three passes about 40. Of 20 missed
+pairs read, about 5 were clearly asserted.
+*Caveat:* one reader, a language model, not blind. On plain template sentences the current extractor loses only
+2 to 4 %, so this concerns prose and the published extractor. `out/extractor_free.csv`
 
-**8. Les relations nouvelles relient souvent des nœuds voisins.** À 4 thèmes et 64 à 256 nœuds, 28 à
-63 % d'entre elles relient deux nœuds à distance 2 dans G1, soit environ deux fois plus que des paires témoins.
-Compatible avec une composition de relations, mais aussi avec des erreurs de rattachement des libellés.
-`out/new_relations_distance.csv`
+**8. Are new relations shortcuts through the graph?** Often. With 4 themes and 64 to 256 nodes, 28 to 63 % of the new
+relations link nodes two steps apart in G1, about twice the rate of control pairs.
+*Caveat:* composition and label-matching errors both produce this. `out/new_relations_distance.csv`
 
-**9. La part jugée abstraite baisse avec la taille.** 49 %, 43 %, 36 % ; p = 0,048 en permutant les notes
-entières. La baisse vient des graphes de concepts ; elle n'est pas nette pour TNL (55 %, 50 %, 50 %).
+**9. Does abstraction grow with size?** Not in the judge labels. The share of relations judged abstractive falls:
+49, 43, 36 % (p = 0.048, permuting whole briefs). The fall comes from the concept graphs; TNL is flat (55, 50, 50 %).
 
-## Résultats nuls
+## Null results
 
-- **Doublons de libellés dans G1** (« strait of hormuz » deux fois) : au plus 4 % des relations perdues, effet négligeable.
-- **Découper par thème**, à nombre de mots par thème comparable : pas de gain régulier. Avec 64 nœuds par thème,
-  33 % des relations gardées avec une note dédiée de 600 mots, 31 % dans une note de 2 000 mots sur 4 thèmes.
-  Mesuré sur un seul thème, le premier de la consigne. `out/split_by_theme.csv`
-- **Degré des nœuds** : il ne prédit pas quelles relations survivent. `out/edge_selection.csv`
+- **Duplicate labels in G1:** they make at most 4 % of edges unrecoverable. Negligible.
+- **One brief per theme,** at similar words per theme: no consistent gain. With 64 nodes per theme, 33 % of edges kept in
+  a dedicated 600-word brief against 31 % within a 2,000-word brief on four themes. Tested on one theme only.
+  `out/split_by_theme.csv`
+- **Node degree** does not predict which edges survive. `out/edge_selection.csv`
 
-## Interprétation
+## Reading
 
-Les données TNL s'expliquent d'abord par deux effets : un grand graphe couvre plus de corpus, et une note de
-longueur fixe en restitue moins de relations. Elles ne demandent pas un changement de régime vers l'abstraction.
-Le signal le plus intéressant pour l'abstraction est le point 2 : ce que gardent les grandes notes n'est pas quelconque.
+For TNL, two effects account for most of the curve: larger graphs cover more of the corpus, and a summary keeps a
+limited number of their edges. A switch to abstraction is not needed to get the peak. Test 2 is the best lead for the
+abstraction claim: what large briefs keep is not arbitrary.
 
-## À explorer
+## Next
 
-1. Permuter l'ordre des thèmes et des relations dans la consigne, à contenu identique.
-2. Comparer au témoin au hasard chaque nouveau modèle et chaque nouvelle consigne.
-3. Demander pour chaque relation source si la note l'affirme, au lieu d'extraire puis d'apparier des libellés.
-4. Faire annoter l'abstraction par deux humains, en aveugle, avec des paires témoins à distance 2.
-5. Donner à chaque note les relations que les précédentes ont omises, au lieu de répéter la même consigne.
-6. Refaire l'analyse sur un second corpus, avec un protocole fixé à l'avance.
+1. Shuffle themes and edges in the prompt, with the same content.
+2. Report the random control next to every score, for each model and prompt.
+3. Ask, for each source edge, whether the brief states it, instead of extracting and matching labels.
+4. Have two people label abstraction blind, with two-step control pairs mixed in.
+5. Tell each new brief what the previous ones left out, instead of repeating the prompt.
+6. Repeat on a second corpus with the analysis fixed in advance.
