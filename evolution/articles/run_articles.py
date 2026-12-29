@@ -115,7 +115,7 @@ def one(apis, texts, job):
         x = apis[m].chat(E.WRITE_SYS, write_prompt(w, c, o, texts), tag); brief = E.R.parse(x).get("brief", ""); ok = x["finish"] == "stop"
         brief = brief if isinstance(brief, str) else json.dumps(brief, ensure_ascii=False)
     out = []
-    for rd in ["luna"] + (["terra"] if m == "luna" and c == "articles" and w["id"] in RECHECK else []):
+    for rd in ["luna"] + (["terra"] if m == "luna" and c in ("articles", "log") else []):
         x = apis[rd].chat(E.READ_SYS, read_prompt(w, brief), f"read_{rd}_{tag}"); a = E.R.parse(x)
         out.append(dict(writer=m, window=w["id"], cond=c, order=o, reader=rd, ok=ok and bool(brief.strip()) and x["finish"] == "stop" and len(a) == len(w["topics"]),
                         words=len(brief.split()), brief=brief, answers=a))
@@ -171,16 +171,19 @@ def analyse(out):
     save = lambda t, n: (t.round(4).to_csv(out / f"{n}.csv"), print(f"\n{n}\n{t.round(3).to_string()}"))
     save(d[d.cond == "fixed"].groupby("kind").said.value_counts(normalize=True).unstack(fill_value=0), "reader_check")
     rows = [dict(writer=m, reader=rd, windows="all" if ws is None else "recheck", contrast=k, **E.test(v, rng))
-            for m, rd, ws in (("luna", "luna", None), ("nano", "luna", None), ("luna", "luna", RECHECK), ("luna", "terra", RECHECK))
+            for m, rd, ws in (("luna", "luna", None), ("nano", "luna", None), ("luna", "terra", None), ("luna", "luna", RECHECK), ("luna", "terra", RECHECK))
             for k, v in contrasts(d, m, rd, ws).items() if v.notna().sum() > 1]
     save(pd.DataFrame(rows), "tests")
     L = d[(d.reader == "luna") & (d.cond != "fixed")]
     save(L[L.kind.isin(list(FLIP))].groupby(["writer", "cond", "order", "kind"]).reported.agg(["mean", "size"]), "rates")
     save(L.groupby(["writer", "cond", "kind"]).said.value_counts(normalize=True).unstack(fill_value=0), "said")
+    Z = d[(d.reader == "terra")]
+    save(Z.groupby(["cond", "kind"]).said.value_counts(normalize=True).unstack(fill_value=0), "said_larger_reader")
+    save(Z[Z.kind.isin(list(FLIP))].groupby(["cond", "order", "kind"]).reported.agg(["mean", "size"]), "rates_larger_reader")
     b = L[L.kind.isin(list(FLIP)) & (L.cond == "articles")].copy(); b["size"] = np.where(b.total >= 10, "10 articles or more", "fewer than 10")
     save(b.groupby(["writer", "size", "kind"]).reported.mean().unstack(), "by_size")
-    r = d[(d.writer == "luna") & (d.cond == "articles") & d.window.isin(RECHECK)]
-    q = r.pivot_table(index=["window", "order", "topic"], columns="reader", values="said", aggfunc="first").dropna()
+    r = d[(d.writer == "luna") & d.cond.isin(["articles", "log"])]
+    q = r.pivot_table(index=["window", "cond", "order", "topic"], columns="reader", values="said", aggfunc="first").dropna()
     if len(q.columns) == 2:
         print("\nreaders agree on", round(float((q.luna == q.terra).mean()), 3), "of topics")
 
@@ -206,7 +209,7 @@ def estimate(folder):
             if m != "none":
                 add(m, len(write_prompt(w, c, o, texts)) / 4, b)
             add("luna", len(read_prompt(w, "")) / 4 + b, 9 * len(w["topics"]))
-            if m == "luna" and c == "articles" and w["id"] in RECHECK:
+            if m == "luna" and c in ("articles", "log"):
                 add("terra", len(read_prompt(w, "")) / 4 + b, 9 * len(w["topics"]))
         print(f"{len(list(jobs(wins)))} texts, {guess} hidden reasoning tokens per call:", {k: round(v, 2) for k, v in tot.items()}, f"total ${sum(tot.values()):.2f}")
 

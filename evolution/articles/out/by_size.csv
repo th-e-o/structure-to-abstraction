@@ -1,0 +1,5 @@
+writer,size,ends,enters
+luna,10 articles or more,0.3594,0.7812
+luna,fewer than 10,0.4151,0.6415
+nano,10 articles or more,0.2656,0.6562
+nano,fewer than 10,0.0755,0.3962

@@ -69,3 +69,12 @@ briefs of 16 windows; share of lasting and absent topics said to start or end; r
 ## Budget
 
 Estimated $1.45 to $2.85. Hard limits in `run_articles.py`; spending stops before $3.90.
+
+# Added after the first results, before the calls of this part
+
+With the planned reader, B1, B2 and B3 pass. But on the 16 windows read twice, the larger reader does not show the B1 gap (+5 points with `gpt-6.1-terra`, -20
+with `gpt-6-luna`, 20 events; they agree on 84 % of topics). The disagreements read by hand have one cause: "in period 6, X becomes the central story".
+The small reader calls it an entry, the larger one "other". A brief told period by period implies an entry more easily than an exit, and the readers differ on what is implied.
+
+So `gpt-6.1-terra` now reads **all** `articles` and `log` briefs of the main writer. Rule, fixed before these calls: B1 and B2 are reported as established only
+if they pass 0.0167 with **both** readers. Within the same spending limits.
