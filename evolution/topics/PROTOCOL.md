@@ -39,3 +39,29 @@ Editors' categories are not a list of what matters. `frequent` has no direction 
   fewer than 10 topics.
 - `ceiling` takes every candidate name: no ranking can do better.
 - On false endings, early windows suggest that silences under 3 periods are mostly false (about two in three return) and longer ones rarely. Prediction for the later windows: same order.
+
+## Part 2: does the chosen list make the brief better?
+
+Written before any model call. Only free models, not from OpenAI; the names are recorded with the results.
+
+- 18 two-weekly windows with at least one reference change (134 changes). The writer receives **all** the articles of the window, headline and 25 words, and writes 280-320 words.
+- Conditions: `articles` (nothing added), `random` (10 names drawn at random, counted the same way), `auto` (the 10 topics of `mixed`), `editors` (up to 10 reference changes: an upper
+  bound). Lists have the same format.
+- Two readers from different model families say, for each category, whether the brief mentions it and says that it enters or leaves. Up to 8 categories without a clear entry or exit are
+  included: the brief should not say that they enter or leave.
+- **Primary tests**, share of reference changes stated: `auto` minus `articles` and `auto` minus `random`, paired by window, threshold 0.025, **with both readers**. If the
+  readers differ, the result is reported as not established.
+- If the service cannot take the longest prompts (about 60,000 tokens), windows that fail are left out in all conditions and counted.
+
+## Part 3: does the first subject of a real press review survive better?
+
+Repeats the prompt-order test of `../../exploration/` on real articles.
+
+- 24 reviews: 4 subjects of 6 articles each, no article naming two of the subjects, no article used twice. Four orders of the subjects, each in each place once: 96 briefs of 130-160 words.
+- Two readers say for each article whether the brief reports its specific news, in an order unrelated to the prompt.
+- **Primary test:** first place minus the mean of the others, by review, threshold 0.025, with both readers. Prediction: positive. Last place: secondary.
+
+## Part 4: earlier comparisons on a free model
+
+Same code, prompts and tests as `../run.py` (`snapshots` and `log`) and `../articles/run_articles.py` (`articles` and `log`), with a free writer and two free readers. A result of the first study
+is said to hold there if it passes the original threshold with both readers.
