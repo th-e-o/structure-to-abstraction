@@ -49,7 +49,7 @@ def blocks(A, kmax=16, starts=8):
 def program2(A, L):
     _, _, lab = blocks(A); k = lab.max() + 1
     if k == 1:
-        return ["No groups found."]
+        return hub(A, L)                                   # no group is worth its description: fall back to the hub list
     order = np.argsort(-np.bincount(lab), kind="stable"); num = {g: i + 1 for i, g in enumerate(order)}; Z = np.eye(k)[lab]; s = Z.sum(0); C = Z.T @ A @ Z; dens = A.sum() / (len(A) * (len(A) - 1)); R = []
     for g in range(k):
         for h in range(g, k):
