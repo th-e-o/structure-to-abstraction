@@ -30,6 +30,8 @@ PAGES = {
          "Does a theme keep more of its relations because it is listed first in the prompt?"),
         ("omissions", "What gets left out", "Summaries leave out the same things",
          "Which relations disappear, whether it is by chance, and whether the brief says so."),
+        ("abstraction", "Abstraction or loss?", "Do summaries abstract, or just lose relations?",
+         "Can a reader work out the relations a summary leaves out? And does the paper's evidence for abstraction hold up?"),
         ("reproduction", "Reproducing the paper", "What we could reproduce",
          "The paper's own numbers, checked from its published tables and graphs."),
         ("studies", "Exploratory studies", "Simpler explanations we tested",
@@ -48,6 +50,8 @@ PAGES = {
          "Un thème garde-t-il plus de relations parce qu'il est cité en premier dans la consigne ?"),
         ("omissions", "Ce qui est omis", "Les résumés laissent de côté les mêmes choses",
          "Quelles relations disparaissent, si c'est par hasard, et si la note le dit."),
+        ("abstraction", "Abstraction ou perte ?", "Les résumés font-ils abstraction, ou perdent-ils des relations ?",
+         "Un lecteur peut-il deviner les relations qu'un résumé laisse de côté ? Et les indices d'abstraction de l'article tiennent-ils ?"),
         ("reproduction", "Reproduire l'article", "Ce que nous avons pu reproduire",
          "Les chiffres de l'article, vérifiés à partir de ses tableaux et de ses graphes publiés."),
         ("studies", "Études exploratoires", "Les explications plus simples que nous avons testées",
@@ -81,6 +85,7 @@ FR = {"Drought": "Sécheresse", "Harvest": "Récolte", "Fuel prices": "Prix du c
       "Share of the map recovered peaks at 32 nodes": "La part de la carte retrouvée culmine à 32 nœuds",
       "Nodes in the source graph": "Nœuds du graphe source",
       "Listed first": "Cité en premier", "Second": "Deuxième", "Third": "Troisième", "Last": "Dernier",
+      "No text": "Sans texte", "Paper's summary": "Résumé de l'article", "Guided summary": "Résumé guidé", "Random list": "Liste au hasard", "Grouped list": "Liste groupée",
       "theme": "thème", "themes": "thèmes", "Published briefs": "Notes publiées", "Random draw of the same size": "Tirage au hasard de même taille",
       "Observed recovery and random draw by graph size": "Part retrouvée et tirage au hasard selon la taille du graphe",
       "Share of the reference graph recovered, published briefs. The two curves peak at the same graph sizes.":
@@ -221,6 +226,10 @@ def drawings(scores):
                               "Share of the map recovered peaks at 32 nodes") + "</div>")
     D["ORDER_BARS"] = bars([("Listed first", 47), ("Second", 39), ("Third", 34), ("Last", 25)], 55)
     D["NULL_BUMP"] = null_bump()
+    m = pd.read_csv(ROOT / "graph_tests/out/reader_means.csv").query("N == 256 and words == 1000 and writer == 'luna'").set_index(["prompt", "text"])
+    a = lambda p, t, c="auc": 100 * m.loc[(p, t), c]
+    D["READER_BARS"] = bars([("No text", a("paper", "synthesis", "auc_prior")), ("Paper's summary", a("paper", "synthesis")), ("Guided summary", a("abstract", "synthesis")),
+                             ("Random list", a("paper", "random list")), ("Grouped list", a("paper", "grouped list"))], 100)
     return D
 
 

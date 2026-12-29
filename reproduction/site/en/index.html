@@ -6,6 +6,7 @@
 <li><strong><a href="new-model.html">The prompt drives most of the loss.</a></strong> On graphs of 128 nodes, asking for a summary keeps 57% of relations. Asking for every relation, in the same number of words, keeps 98%.</li>
 <li><strong><a href="new-model.html#best-size">The best graph size mostly holds.</a></strong> With the paper's prompt, recovery still peaks at 32 nodes for graphs covering four themes.</li>
 <li><strong><a href="order.html">What comes first survives better.</a></strong> At 256 nodes, a theme keeps 47% of its relations when listed first, 25% when listed last. A smaller model shows the same pattern at that size.</li>
+<li><strong><a href="abstraction.html">We do not clearly see abstraction with the paper's prompt.</a></strong> At 1,000 words, a reader learns less about the graph's links from a summary than from a random list of the same length. Asking for general statements helps.</li>
 <li><strong><a href="omissions.html">The same relations go missing every time.</a></strong> At 256 nodes, 21% of relations are absent from all 18 briefs by the larger model, and 10% for the smaller one. A word search found no larger-model brief that says so.</li>
 <li><strong><a href="reproduction.html">The published numbers check out.</a></strong> Scores recomputed from the authors' entity graphs match theirs almost exactly. The concept graphs could not be checked.</li>
 <li><strong><a href="studies.html">A random draw peaks at the same sizes.</a></strong> So the peak alone does not prove that the model switches to abstraction.</li>

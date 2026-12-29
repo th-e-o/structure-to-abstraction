@@ -77,7 +77,7 @@ def main():
     pd.DataFrame(rev).to_csv(OUT / "direction_reversed.csv", index=False)
     rng = np.random.default_rng(0); res = []
     for (run, N), x in d.groupby(["run", "N"]):
-        f = lambda y: (y.unstated.sum() / y.found.sum(), (y.reversed.sum() + y.both.sum()) / max(1, (y.same + y.reversed + y.both).sum()), y.same.sum() / y.source.sum())
+        f = lambda y: (y.unstated.sum() / max(1, y.found.sum()), (y.reversed.sum() + y.both.sum()) / max(1, (y.same + y.reversed + y.both).sum()), y.same.sum() / y.source.sum())
         B = np.array([f(x.iloc[rng.integers(0, len(x), len(x))]) for _ in range(2000)]) if len(x) > 1 else np.full((1, 3), np.nan)
         lo, hi = np.nanpercentile(B, [2.5, 97.5], axis=0) if len(x) > 1 else (np.full(3, np.nan),) * 2
         u, r, k = f(x)

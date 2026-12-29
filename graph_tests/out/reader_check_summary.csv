@@ -1,0 +1,5 @@
+text,auc,auc_prior,auc_omitted,auc_omitted_prior,omitted_gain,p_vs_random_list,p_omitted
+grouped list,0.9742,0.6649,0.625,0.6789,-0.0539,0.002,0.1094
+random list,0.8778,0.6649,0.6676,0.6527,0.0148,1.0,0.3594
+synthesis,0.7495,0.6649,0.6392,0.6036,0.0355,0.002,0.0391
+"synthesis, abstract prompt",0.8264,0.6649,0.6857,0.5953,0.0903,0.0215,0.0059
