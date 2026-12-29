@@ -63,3 +63,7 @@ Share of planted changes reported correctly (`out/rates.csv`, tests in `out/test
 
 In a short search, not a systematic review, we found no measure of which types of change disappear when a model summarises
 the evolution of a graph.
+
+## Next: real, dated articles
+
+`articles/` holds the protocol and code of the same question on real press articles. No model call made yet, no result.
