@@ -73,3 +73,15 @@ own family. If time allows, everything is repeated with the writer `deepseek-4-1
 
 After a trial of 2 windows and 2 reviews, one change: the readers think before answering and some ran out of room, so the maximum answer length goes from 6,000 to 20,000 tokens.
 Prompts, measures and tests are unchanged.
+
+## Part 5: topics coded by a small model, counted by a program
+
+Why: after part 2, a breakdown of its 134 changes showed that half of them match no proper name in the articles at all ("Software", "Ohio" filed by an editor and not written), and
+that when a change is in the automatic list the brief states it much more often. The weak link is the coding of the articles, not the counting. This part was designed after that result.
+
+- `gemma4-26b-moe` reads each article alone in groups of 20 taken at random over the whole period, headline and 25 words, and gives 3 to 6 topics, as an editor would file them. It never sees the dates, the
+  categories or the windows. The topics then replace the names in `choose.py`; merging, counting and the `mixed` ranking stay the same.
+- The prompt and small choices (topics alone, or topics and names together) are settled on the windows before 2008. Then the windows from 2008 are used, knowing that they already served in part 1.
+- **Primary test:** recall of `mixed` with coded topics minus `mixed` with names, 14-day windows from 2008, threshold 0.05, two-sided. The 7-day windows are a repeat.
+- If it holds, the brief of part 2 is written again with this list, with the same readers. Test there: coded list minus no list, and coded list minus the list of names, threshold 0.025 each, both readers.
+- Limit known beforehand: the model may have seen Wikinews and its categories in its training.

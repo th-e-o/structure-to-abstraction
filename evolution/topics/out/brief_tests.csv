@@ -1,0 +1,7 @@
+writer,reader,contrast,n,diff,lo,hi,p
+gemma4-26b-moe,mistral-5-nano,auto - articles,18,0.0652,0.0119,0.1201,0.0358
+gemma4-26b-moe,mistral-5-nano,auto - random,17,0.0347,-0.0305,0.1019,0.3476
+gemma4-26b-moe,mistral-5-nano,auto - editors,18,-0.5348,-0.6789,-0.3926,0.0
+gemma4-26b-moe,qwen4-35b-moe,auto - articles,18,0.0892,0.023,0.1573,0.0214
+gemma4-26b-moe,qwen4-35b-moe,auto - random,18,0.0554,-0.0144,0.127,0.1663
+gemma4-26b-moe,qwen4-35b-moe,auto - editors,18,-0.5375,-0.6692,-0.4074,0.0001
