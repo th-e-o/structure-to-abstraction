@@ -86,7 +86,7 @@ abstraction claim: what large briefs keep is not arbitrary.
 
 ## Next
 
-1. Rotate theme order across several briefs of the same graph and merge them. (Shuffling order: done, see below.)
+1. Shuffle order in the prompt (done, see below); next, check it on other models.
 2. Report the random control next to every score, for each model and prompt.
 3. Ask, for each source edge, whether the brief states it, instead of extracting and matching labels.
 4. Have two people label abstraction blind, with two-step control pairs mixed in.
@@ -110,5 +110,8 @@ Theme order was rotated so that each theme takes each position equally often.
 - **The effect is already in the text.** Pairs named together in one sentence, a measure that uses no extractor, fall from
   45 % in first position to 24 % in last at 256 nodes (73 to 63 % at 128). Checked afterwards, outside the protocol:
   `order_text_check.py`, `out/order_text_check.csv`.
+- **Rotating the order helps a little when merging briefs.** Three merged briefs hold 52 % of source edges with different orders
+  and 48 % with the same order at 256 nodes (86 against 81 % at 128). Also outside the protocol, no significance test:
+  `order_merge_check.py`.
 
 *Caveats:* one model, one corpus, four theme orders. This revises test 6 above, where the published order gave no clear answer.
