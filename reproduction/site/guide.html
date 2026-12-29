@@ -1,0 +1,66 @@
+{{MARKERS}}
+<h2>A graph is a map of who influences what</h2>
+<p>Each box is a thing: a country, a price, an event. Each arrow says that one thing influences another. Specialists call the boxes <strong>nodes</strong>, the arrows <strong>relations</strong>, and the whole drawing a <strong>knowledge graph</strong>.</p>
+<figure class="narrow">{{EX_SOURCE}}<figcaption>An invented example with 6 nodes and 6 relations. The real graphs come from news headlines and hold 4 to 256 nodes.</figcaption></figure>
+
+<h2>The question: what gets lost when a graph becomes text?</h2>
+<p>AI models such as ChatGPT, called <strong>LLMs</strong>, are often asked to turn complex information into a short text. The text reads well, but does it still say everything the graph said? The paper tests this with a round trip.</p>
+<div class="steps">
+<figure><h3>1. Start from a graph</h3>{{EX_SOURCE}}</figure>
+<figure><h3>2. An LLM writes a brief</h3><blockquote>A drought has cut the harvest, and that pushes food prices up. Expensive fuel makes this worse. Families pay the bill, squeezed by both food and fuel.</blockquote></figure>
+<figure><h3>3. Redraw the graph from the text</h3>{{EX_AFTER}}</figure>
+</div>
+<p>In step 3, the reader is also an LLM. It sees only the text, never the original graph.</p>
+
+<h2>Comparing the two graphs shows what survived</h2>
+<div class="pair">
+<figure>{{EX_COMPARE}}</figure>
+<ul class="key">
+<li class="kept"><strong>4 kept.</strong> The relation is in both graphs.</li>
+<li class="lost"><strong>2 lost.</strong> The text never mentioned transport costs, so both of their arrows are gone.</li>
+<li class="new"><strong>1 added.</strong> The text links fuel directly to families. The source graph only did so through other boxes.</li>
+</ul>
+</div>
+<p>Here 4 relations out of 6 survive, or 67%. The added arrow is not absurd: it is a shortcut that sums up a chain. This is what the paper means by <strong>abstraction</strong>. Its authors argue that a lost arrow is not always lost information, because the idea may survive in a more general form.</p>
+
+<h2>What the paper found: there is a best size</h2>
+<p>The authors also built a large reference map from 1,097 headlines. Each source graph covers only a part of it. They measured how much of that map can be recovered at the end of the round trip.</p>
+<figure>{{BIG_MAP}}<figcaption>The real reference map. In blue, what one 32-node graph recovers after the round trip: {{BIG_MAP_N}} relations.</figcaption></figure>
+<p>Two effects pull in opposite directions as the source graph grows:</p>
+{{WHY_PEAK}}
+<p class="note">Published results, graphs covering four themes. Each chart has its own vertical scale.</p>
+<p>Small graphs survive well but say little. Large graphs say a lot but barely survive. The best result falls in between, here at 32 nodes.</p>
+
+<h2>Our main test: ask for a list instead of a summary</h2>
+<p>The paper asks the model to summarize the overall situation. Leaving things out is part of that job. So we ran the test again with a second instruction: restate every relation. Both briefs below come from the same graph of 128 nodes and have about 1,000 words.</p>
+<div class="two">
+<figure><h3>"Summarize the situation"</h3>{{REAL_SUMMARY}}<figcaption>{{REAL_SUMMARY_N}} relations kept</figcaption></figure>
+<figure><h3>"Restate every relation"</h3>{{REAL_LIST}}<figcaption>{{REAL_LIST_N}} relations kept</figcaption></figure>
+</div>
+<p class="note">Blue lines survived, grey lines were lost. Dots are nodes.</p>
+<p>Over three briefs each, 57% of relations survive the summary and 98% survive the list. So at this size, the loss comes mostly from what the model was asked to do, not from a limit on what 1,000 words can hold.</p>
+<p>There is a catch. The "every relation" text is little more than a list of sentences such as "oil influences the Strait of Hormuz". It keeps everything but explains nothing. Whether a text can be both complete and pleasant to read remains open.</p>
+
+<h2>Our second test: what comes first survives better</h2>
+<p>The largest graphs cover four themes, such as energy or the war in Ukraine. We changed the order in which the themes were listed, so that each one took every place. The first theme keeps almost twice as many relations as the last.</p>
+<figure>{{ORDER_BARS}}<figcaption>Share of a theme's relations that survive, by its place in the instruction. Graphs of 256 nodes.</figcaption></figure>
+
+<h2>What to remember</h2>
+<ul>
+<li><strong>A good summary can hide large gaps.</strong> Nothing in the text tells the reader what was left out.</li>
+<li><strong>The instruction matters.</strong> If every relation counts, ask for every relation, and allow enough room.</li>
+<li><strong>Splitting may help.</strong> Smaller graphs lose a smaller share of their relations. In a <a href="studies.html">limited check</a>, though, one brief per theme brought no consistent gain.</li>
+<li><strong>These are early results.</strong> They rest on one set of news headlines and a few models. See <a href="method.html">the limits</a>.</li>
+</ul>
+
+<h2>Words used on this site</h2>
+<dl>
+<dt>Node</dt><dd>A thing in the graph: a person, a country, a price, an event.</dd>
+<dt>Relation, or edge</dt><dd>A link between two nodes. Here, one influences the other.</dd>
+<dt>Brief</dt><dd>The text the LLM writes from the graph.</dd>
+<dt>Extraction</dt><dd>Reading a text to redraw a graph from it.</dd>
+<dt>G1, G2, G0</dt><dd>The source graph, the graph redrawn from the brief, and the large reference map.</dd>
+<dt>Precision</dt><dd>Among the relations in the redrawn graph, the share that really were in the source.</dd>
+<dt>Chance level</dt><dd>The score obtained when the matches between the graphs are shuffled at random. A result only means something above it.</dd>
+<dt>Prompt</dt><dd>The instruction given to the LLM.</dd>
+</dl>

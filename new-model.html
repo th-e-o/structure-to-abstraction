@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The prompt drives most of the loss | Graphs and LLM summaries</title>
+<meta name="description" content="The same experiment on a current model, with the paper's prompt and with one that asks for every relation.">
+<link rel="stylesheet" href="assets/site.css"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="side" aria-label="Pages"><a class="brand" href="index.html">Graphs and LLM summaries</a><ul><li><a href="index.html">Overview</a></li><li><a href="guide.html">Explained simply</a></li></ul><p>Results</p><ul><li><a href="new-model.html" aria-current="page">Summarize or list?</a></li><li><a href="order.html">Order in the prompt</a></li><li><a href="reproduction.html">Reproducing the paper</a></li><li><a href="studies.html">Exploratory studies</a></li></ul><p>Reference</p><ul><li><a href="method.html">Limits and method</a></li><li><a href="dashboard/graph_linkage_explorer.html">Graph explorer</a></li></ul></nav>
+<details class="top"><summary>Menu: Summarize or list?</summary><nav aria-label="Pages"><ul><li><a href="index.html">Overview</a></li><li><a href="guide.html">Explained simply</a></li></ul><p>Results</p><ul><li><a href="new-model.html" aria-current="page">Summarize or list?</a></li><li><a href="order.html">Order in the prompt</a></li><li><a href="reproduction.html">Reproducing the paper</a></li><li><a href="studies.html">Exploratory studies</a></li></ul><p>Reference</p><ul><li><a href="method.html">Limits and method</a></li><li><a href="dashboard/graph_linkage_explorer.html">Graph explorer</a></li></ul></nav></details>
+<main id="main"><h1>The prompt drives most of the loss</h1>
+<p class="lead">The same experiment on a current model, with the paper's prompt and with one that asks for every relation.</p>
+<p>We sent the published entity graphs to <code>gpt-6.1-terra</code>, since the original <code>gpt-5-mini</code> is retired. The paper's prompt asks to summarize the overall situation in about 1,000 words. A second prompt asks to restate every relation.</p>
+<div class="legend" id="legend"></div>
+<figure><div class="chart" id="c1"></div>
+<figcaption>Share of source relations found again, graphs covering four themes. Mean of three briefs. The two "every relation" lines overlap up to 128 nodes.</figcaption></figure>
+<ul>
+<li><strong>At 128 nodes, length is not the limit.</strong> With about 1,000 words in both cases, the exhaustive prompt keeps 98% of relations and the paper's prompt 57%.</li>
+<li><strong>At 256 nodes, length becomes the limit.</strong> Listing all 407 relations takes about 1,900 words. Held to 1,000, the model stopped early in two briefs and declined in the third.</li>
+<li><strong>The extractor loses little.</strong> On sentences generated without any writing model, it misses 0 to 4% of relations.</li>
+<li><strong>The newer model keeps more.</strong> With the same prompt, it retains 29% of relations at 256 nodes, against 6% in the published run.</li>
+</ul>
+<p>The exhaustive briefs are close to verbatim lists of relations, not syntheses. So this does not show that a model can summarize without loss. It shows that the drop reflects what the model was asked to do, more than a ceiling on what text can carry.</p>
+<details><summary>Values for this chart</summary><div class="scroll" id="t1"></div></details>
+
+<h2 id="best-size">The best graph size mostly holds</h2>
+<p>With the paper's prompt, recovery of the reference graph still rises and then falls when two or more themes are covered. The peak stays at 24 nodes for three themes and 32 for four. It moves from 16 to 32 for two themes. With one theme, no fall is visible up to 64 nodes.</p>
+<figure><div class="grid" id="c2"></div>
+<figcaption>Share of the reference graph recovered end to end, by number of themes. Vertical bars show the range over three briefs.</figcaption></figure>
+<p>Without a length limit, the exhaustive prompt shows no peak for four themes: recovery reaches 23.7% at 256 nodes, against 11.3% with the paper's prompt.</p>
+<details><summary>Values for these charts</summary><div class="scroll" id="t2"></div></details>
+
+
+<p class="pager"><a class="next" href="order.html">Next: Order in the prompt</a></p>
+<footer>An independent check of <a href="https://neurips.cc/virtual/2026/164818"><em>From Structure Explicitation to Abstraction in LLM Processing of Knowledge Graphs</em></a> by Max Marian and Subati Abulikemu (<a href="https://github.com/dr-macro/structure-to-abstraction">original code</a>). This site is not by the authors.</footer></main></div><script src="assets/data.js"></script><script src="assets/site.js"></script></body></html>
