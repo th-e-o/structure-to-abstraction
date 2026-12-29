@@ -6,8 +6,8 @@
 <link rel="stylesheet" href="../assets/site.css"></head><body>
 <a class="skip" href="#main">Aller au contenu</a>
 <div class="shell">
-<nav class="side" aria-label="Pages"><a class="brand" href="index.html">Graphes et résumés par LLM</a><ul><li><a href="index.html">Vue d'ensemble</a></li><li><a href="guide.html">Expliqué simplement</a></li></ul><p>Résultats</p><ul><li><a href="new-model.html">Résumer ou lister ?</a></li><li><a href="order.html">Ordre dans la consigne</a></li><li><a href="omissions.html">Ce qui est omis</a></li><li><a href="abstraction.html" aria-current="page">Abstraction ou perte ?</a></li><li><a href="evolving.html">Quand le graphe évolue</a></li><li><a href="reproduction.html">Reproduire l'article</a></li><li><a href="studies.html">Études exploratoires</a></li></ul><p>Référence</p><ul><li><a href="method.html">Limites et méthode</a></li><li><a href="../dashboard/graph_linkage_explorer.html">Explorateur de graphes (en anglais)</a></li></ul></nav>
-<div class="bar"><details class="top"><summary>Menu : Abstraction ou perte ?</summary><nav aria-label="Pages"><ul><li><a href="index.html">Vue d'ensemble</a></li><li><a href="guide.html">Expliqué simplement</a></li></ul><p>Résultats</p><ul><li><a href="new-model.html">Résumer ou lister ?</a></li><li><a href="order.html">Ordre dans la consigne</a></li><li><a href="omissions.html">Ce qui est omis</a></li><li><a href="abstraction.html" aria-current="page">Abstraction ou perte ?</a></li><li><a href="evolving.html">Quand le graphe évolue</a></li><li><a href="reproduction.html">Reproduire l'article</a></li><li><a href="studies.html">Études exploratoires</a></li></ul><p>Référence</p><ul><li><a href="method.html">Limites et méthode</a></li><li><a href="../dashboard/graph_linkage_explorer.html">Explorateur de graphes (en anglais)</a></li></ul></nav></details>
+<nav class="side" aria-label="Pages"><a class="brand" href="index.html">Graphes et résumés par LLM</a><ul><li><a href="index.html">Vue d'ensemble</a></li><li><a href="guide.html">Expliqué simplement</a></li></ul><p>Résultats</p><ul><li><a href="new-model.html">Résumer ou lister ?</a></li><li><a href="order.html">Ordre dans la consigne</a></li><li><a href="omissions.html">Ce qui est omis</a></li><li><a href="abstraction.html" aria-current="page">Abstraction ou perte ?</a></li><li><a href="logic.html">Vérifié par la logique</a></li><li><a href="evolving.html">Quand le graphe évolue</a></li><li><a href="reproduction.html">Reproduire l'article</a></li><li><a href="studies.html">Études exploratoires</a></li></ul><p>Référence</p><ul><li><a href="method.html">Limites et méthode</a></li><li><a href="../dashboard/graph_linkage_explorer.html">Explorateur de graphes (en anglais)</a></li></ul></nav>
+<div class="bar"><details class="top"><summary>Menu : Abstraction ou perte ?</summary><nav aria-label="Pages"><ul><li><a href="index.html">Vue d'ensemble</a></li><li><a href="guide.html">Expliqué simplement</a></li></ul><p>Résultats</p><ul><li><a href="new-model.html">Résumer ou lister ?</a></li><li><a href="order.html">Ordre dans la consigne</a></li><li><a href="omissions.html">Ce qui est omis</a></li><li><a href="abstraction.html" aria-current="page">Abstraction ou perte ?</a></li><li><a href="logic.html">Vérifié par la logique</a></li><li><a href="evolving.html">Quand le graphe évolue</a></li><li><a href="reproduction.html">Reproduire l'article</a></li><li><a href="studies.html">Études exploratoires</a></li></ul><p>Référence</p><ul><li><a href="method.html">Limites et méthode</a></li><li><a href="../dashboard/graph_linkage_explorer.html">Explorateur de graphes (en anglais)</a></li></ul></nav></details>
 <div class="lang" role="group" aria-label="Langue"><a href="abstraction.html" lang="fr" hreflang="fr" title="Français" aria-current="true">FR</a><a href="../abstraction.html" lang="en" hreflang="en" title="English">EN</a></div></div>
 <main id="main"><h1>Les résumés font-ils abstraction, ou perdent-ils des relations ?</h1>
 <p class="lead">Un lecteur peut-il deviner les relations qu'un résumé laisse de côté ? Et les indices d'abstraction de l'article tiennent-ils ?</p>
@@ -20,15 +20,13 @@
 <p>À 1 000 mots, la longueur de l'article, l'écart avec la liste au hasard est net pour les deux modèles rédacteurs (p = 0,002 et 0,004). Notre test principal, fixé à l'avance à 300 mots, va dans le même sens mais n'atteint pas son seuil (67 % contre 70 %, p = 0,066).</p>
 <p>Des questions sur des liens isolés avantagent les listes. Ce test mesure ce qu'un texte transmet du graphe, pas s'il est plus utile à lire.</p>
 
-<h2>Les liens manquants semblent plus faciles à déduire si on le demande</h2>
+<h2>Rien n'indique que les liens non énoncés se déduisent</h2>
 <p>Ici, nous ne gardons que les vrais liens que le texte n'énonce pas. Si le résumé les portait à un niveau plus général, le lire devrait aider.</p>
-<div class="scroll"><table><thead><tr><th>Liens non énoncés classés au-dessus des faux</th><th>Sans le texte</th><th>Avec le texte</th><th>p</th></tr></thead><tbody>
-<tr><td>Consigne de l'article, petit lecteur</td><td>60 %</td><td>60 %</td><td>0,96</td></tr>
-<tr><td>Consigne de l'article, grand lecteur (ajouté)</td><td>60 %</td><td>64 %</td><td>0,039</td></tr>
-<tr><td>Consigne guidée, petit lecteur</td><td>59 %</td><td>65 %</td><td>0,027</td></tr>
-<tr><td>Consigne guidée, grand lecteur (ajouté)</td><td>60 %</td><td>69 %</td><td>0,006</td></tr>
-</tbody></table></div>
-<p>Notre seuil était 0,01. Seule la dernière ligne l'atteint, et cette vérification a été ajoutée après coup. C'est une piste prometteuse : les modèles semblent capables d'écrire des énoncés qui couvrent des liens non dits, mais la consigne de l'article ne le fait pas clairement apparaître.</p>
+<p>Dans un premier test, la consigne guidée semblait aider. Nous l'avons refait sur 20 nouveaux résumés, avec une règle fixée à l'avance et les synonymes comptés comme un même nœud. <strong>L'effet n'a pas tenu :</strong> le grand lecteur ne classe pas mieux ces liens avec le texte que sans lui (un écart de -0,5 point, p = 0,78). La consigne de l'article n'apporte pas de gain non plus.</p>
+<p>Nous avons aussi donné au modèle rédacteur les groupes et les carrefours du graphe, calculés par un programme. Le gain par rapport à la consigne guidée n'atteint pas notre seuil (p = 0,023), et le texte énonce moins de liens.</p>
+
+<h2>Une liste au hasard gagne aussi sur les questions d'ensemble</h2>
+<p>Les listes pourraient ne gagner que sur les détails. Nous avons donc posé deux questions plus larges : deux nœuds ont-ils un voisin commun, et lequel des deux a le plus de liens ? Le résumé guidé obtient 74 %, contre 80 % pour une liste au hasard de même longueur. Les questions sur les thèmes ou le récit ne sont pas couvertes.</p>
 
 <h2>L'étiquette « fusionné » suit les noms, pas la relation</h2>
 <p>Dans l'article, un modèle classe les relations qui ne correspondent à aucun lien source, et en range beaucoup dans « nœuds fusionnés ». Il ne voit que les deux noms. Nous avons donné les mêmes instructions à deux modèles actuels, avec des paires témoins cachées parmi les vraies.</p>
@@ -46,20 +44,20 @@
 <h2>La moitié des flèches ou plus perdent leur sens</h2>
 <p>Les relations sources ont un sens : A influence B. Le score de l'article n'en tient pas compte. À 256 nœuds, 66 % des relations retrouvées dans les résumés du grand modèle ne disent plus dans quel sens elles vont, et 50 % pour le petit. Elles deviennent « A est lié à B ». Les inversions franches sont rares, environ 1 %.</p>
 <p>Les sens d'origine ne sont pas publics, donc les flèches données aux modèles étaient arbitraires. Ce test mesure si un résumé suit son graphe, pas s'il dit vrai sur le monde.</p>
+<p>Dans un second test, avec des sens et des signes tirés au hasard (« renforce » ou « affaiblit »), un lecteur retrouve 77 % des sens et 73 % des signes après un résumé, contre 90 % et 95 % après une liste au hasard. Les signes contraires à l'intuition survivent aussi bien que les autres.</p>
 
 <h2>La forme d'ensemble n'est pas clairement mieux gardée</h2>
 <p>Un résumé pourrait perdre des liens tout en gardant les grands carrefours et les groupes. Comparé à une perte au hasard de même taille, il laisse un peu mieux retrouver les groupes, mais il respecte moins bien l'équilibre entre eux, et ne garde pas mieux les carrefours. Selon notre règle, une forme mieux gardée n'est pas démontrée.</p>
 
 <h2>Ce qu'il reste à tester</h2>
 <ul>
-<li><strong>De meilleures synthèses.</strong> Améliorer la consigne guidée, avec pour score ce qu'un lecteur peut en déduire.</li>
-<li><strong>Le sens et le signe.</strong> Vérifier si la perte des flèches change les conclusions d'un lecteur.</li>
+<li><strong>Le programme d'abord, le modèle ensuite.</strong> Laisser un programme trouver ce qui peut se condenser dans un graphe, puis le modèle rédiger. Le <a href="logic.html">test par la logique</a> montre pourquoi.</li>
 <li><strong>Quand un graphe aide à répondre.</strong> Une <a href="https://proceedings.iclr.cc/paper_files/paper/2026/file/6c9e01d6cefbbf4cdd265032550e767f-Paper-Conference.pdf">évaluation de 2026</a> trouve un gain sur les questions complexes, et aucun sur les faits simples.</li>
 <li><strong>Un second corpus et des juges humains,</strong> avec les mêmes paires témoins.</li>
 </ul>
 
 <h2>Limites</h2>
-<p>Un seul corpus, un graphe par taille et deux modèles d'un même fournisseur, qui écrivent, lisent et jugent. Dix résumés par cas dans le test de lecture.</p>
+<p>Un seul corpus, un graphe par taille et deux modèles d'un même fournisseur, qui écrivent, lisent et jugent. Dix à vingt résumés par cas dans les tests de lecture.</p>
 
-<p class="pager"><a href="evolving.html">Suite : Quand le graphe évolue</a></p>
+<p class="pager"><a href="logic.html">Suite : Vérifié par la logique</a></p>
 <footer>Une vérification indépendante de <a href="https://neurips.cc/virtual/2026/164818"><em>From Structure Explicitation to Abstraction in LLM Processing of Knowledge Graphs</em></a>, de Max Marian et Subati Abulikemu (<a href="https://github.com/dr-macro/structure-to-abstraction">code d'origine</a>). Ce site n'est pas réalisé par les auteurs.</footer></main></div></body></html>

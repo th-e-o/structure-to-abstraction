@@ -91,7 +91,7 @@ def run(mock=False):
         return rows, dict(text=n, rep=r, words=len(t.split()), brief=t)
     names = ["no text", "program only", "paper", "guided", "structure first", "random list"]; js = [(r, n) for r in REPS for n in names if n != "random list"]; rows, B = [], []
     for part in (js, [(r, "random list") for r in REPS]):          # the lists wait for the guided briefs, whose length they copy
-        with ThreadPoolExecutor(24) as ex:
+        with ThreadPoolExecutor(12) as ex:
             for j, u in [(j, ex.submit(job, *j)) for j in part]:
                 try:
                     a, b = u.result(); rows += a; B.append(b)

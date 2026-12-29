@@ -1,0 +1,23 @@
+reader,kind,text,n,auc,unstated,auc_unstated,gain,sd,p_gain
+luna,link,guided,20,0.81365,14.05,0.55694,-0.05295,0.08589,0.01235
+luna,link,no text,20,0.66213,,,,,
+luna,link,paper,20,0.75224,20.15,0.57167,-0.00921,0.06195,0.51717
+luna,link,program only,20,0.70469,19.7,0.72655,0.03126,0.05044,0.01245
+luna,link,random list,20,0.86921,10.2,0.5728,-0.06474,0.06203,0.0002
+luna,link,structure first,20,0.78406,18.8,0.60988,0.02651,0.08569,0.18089
+luna,more links,guided,20,0.83428,,,,,
+luna,more links,no text,20,0.65737,,,,,
+luna,more links,paper,20,0.79634,,,,,
+luna,more links,program only,20,0.78542,,,,,
+luna,more links,random list,20,0.87422,,,,,
+luna,more links,structure first,20,0.80144,,,,,
+luna,neighbour,guided,20,0.64134,,,,,
+luna,neighbour,no text,20,0.51481,,,,,
+luna,neighbour,paper,20,0.55661,,,,,
+luna,neighbour,program only,20,0.56605,,,,,
+luna,neighbour,random list,20,0.73112,,,,,
+luna,neighbour,structure first,20,0.57375,,,,,
+terra,link,guided,20,0.84654,14.05,0.64165,-0.0046,0.06987,0.77471
+terra,link,no text,20,0.70266,,,,,
+terra,link,program only,20,0.76399,19.7,0.80579,0.07504,0.05673,0.0001
+terra,link,structure first,20,0.82105,18.8,0.6651,0.04539,0.08774,0.0314

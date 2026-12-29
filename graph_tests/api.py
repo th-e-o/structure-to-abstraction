@@ -13,6 +13,7 @@ def client(short):
     spec = importlib.util.spec_from_file_location("rerun_" + short, HERE.parent / "reproduction/rerun_tnl.py")
     M = importlib.util.module_from_spec(spec); spec.loader.exec_module(M)
     M.MODEL = SHORT[short]
+    M.MAX_OUT = 16000
     if short == "terra":
         M.MAX_OUT = 8000                    # the amount held for a call in progress must stay small next to the limit
     M.PRICE_IN, M.PRICE_OUT, lim = PRICES[M.MODEL]

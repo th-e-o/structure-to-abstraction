@@ -1,0 +1,1601 @@
+rep,text,a,b,forward,sign,p_forward,p_sign,together,words
+0,no text,turkey,pakistan,0,1,55.0,65.0,False,0
+0,no text,bessent,federal reserve,1,1,75.0,25.0,False,0
+0,no text,lithuanian embassy in,kyiv,1,0,60.0,50.0,False,0
+0,no text,us treasury yields,oil prices,0,0,65.0,35.0,False,0
+0,no text,oil prices,bessent,1,0,50.0,50.0,False,0
+0,no text,kevin warsh,donald trump,1,1,25.0,60.0,False,0
+0,no text,yen intervention,yen,1,1,90.0,90.0,False,0
+0,no text,kevin warsh,federal reserve,1,0,75.0,65.0,False,0
+0,no text,yen,honda,1,1,70.0,65.0,False,0
+0,no text,japan,south korea,1,1,55.0,65.0,False,0
+0,no text,markets,bonds,1,1,65.0,50.0,False,0
+0,no text,oman,agreement on strait,1,0,65.0,70.0,False,0
+0,no text,japanese yen,us dollar,0,1,60.0,45.0,False,0
+0,no text,us dollar,markets,0,0,70.0,45.0,False,0
+0,no text,asian equity outflows,july,0,1,20.0,50.0,False,0
+0,no text,serbia,zelenskiy,1,1,50.0,55.0,False,0
+0,no text,wildberries warehouse,drone attack,0,0,20.0,10.0,False,0
+0,no text,south korean won,south korea,1,0,60.0,65.0,False,0
+0,no text,currency intervention,japanese yen,1,0,85.0,90.0,False,0
+0,no text,red sea,saudi oil tankers,1,0,75.0,30.0,False,0
+0,no text,united states inflation,markets,0,0,85.0,25.0,False,0
+0,no text,markets,japanese yen,0,1,50.0,50.0,False,0
+0,no text,iran,donald trump,0,1,65.0,35.0,False,0
+0,no text,oil,strait of hormuz,1,1,20.0,30.0,False,0
+0,no text,united states–iran deal,oil,0,1,80.0,25.0,False,0
+0,no text,drones,ukraine,1,1,75.0,20.0,False,0
+0,no text,traders,gold,1,0,70.0,65.0,False,0
+0,no text,donald trump,hormuz calls,1,0,75.0,65.0,False,0
+0,no text,china,july,1,0,50.0,50.0,False,0
+0,no text,interest rates,bank of japan,1,0,65.0,65.0,False,0
+0,no text,yen,japan,0,0,60.0,55.0,False,0
+0,no text,iran,oil,0,1,75.0,70.0,False,0
+0,no text,gulf-backed plan,strait of hormuz,0,1,70.0,70.0,False,0
+0,no text,oil spill,oman,1,0,75.0,20.0,False,0
+0,no text,taiwan,united states,0,1,40.0,55.0,False,0
+0,no text,oil prices,donald trump,1,1,65.0,45.0,False,0
+0,no text,indian shares,federal reserve,1,0,25.0,45.0,False,0
+0,no text,markets,reserve bank of,1,1,65.0,50.0,False,0
+0,no text,united states,yen,0,0,65.0,40.0,False,0
+0,no text,ukraine,drone attack,0,0,75.0,70.0,False,0
+0,paper,turkey,pakistan,0,1,0.0,50.0,True,1179
+0,paper,bessent,federal reserve,1,1,50.0,50.0,False,1179
+0,paper,lithuanian embassy in,kyiv,1,0,100.0,0.0,True,1179
+0,paper,us treasury yields,oil prices,0,0,0.0,50.0,True,1179
+0,paper,oil prices,bessent,1,0,100.0,0.0,True,1179
+0,paper,kevin warsh,donald trump,1,1,100.0,100.0,True,1179
+0,paper,yen intervention,yen,1,1,100.0,100.0,True,1179
+0,paper,kevin warsh,federal reserve,1,0,100.0,0.0,True,1179
+0,paper,yen,honda,1,1,100.0,100.0,True,1179
+0,paper,japan,south korea,1,1,100.0,100.0,True,1179
+0,paper,markets,bonds,1,1,50.0,50.0,False,1179
+0,paper,oman,agreement on strait,1,0,100.0,0.0,False,1179
+0,paper,japanese yen,us dollar,0,1,100.0,0.0,True,1179
+0,paper,us dollar,markets,0,0,50.0,50.0,True,1179
+0,paper,asian equity outflows,july,0,1,0.0,50.0,True,1179
+0,paper,serbia,zelenskiy,1,1,50.0,50.0,True,1179
+0,paper,wildberries warehouse,drone attack,0,0,0.0,50.0,True,1179
+0,paper,south korean won,south korea,1,0,100.0,0.0,True,1179
+0,paper,currency intervention,japanese yen,1,0,100.0,0.0,True,1179
+0,paper,red sea,saudi oil tankers,1,0,100.0,0.0,True,1179
+0,paper,united states inflation,markets,0,0,100.0,0.0,False,1179
+0,paper,markets,japanese yen,0,1,50.0,50.0,False,1179
+0,paper,iran,donald trump,0,1,50.0,50.0,True,1179
+0,paper,oil,strait of hormuz,1,1,100.0,100.0,True,1179
+0,paper,united states–iran deal,oil,0,1,0.0,50.0,True,1179
+0,paper,drones,ukraine,1,1,100.0,100.0,True,1179
+0,paper,traders,gold,1,0,50.0,50.0,True,1179
+0,paper,donald trump,hormuz calls,1,0,100.0,0.0,True,1179
+0,paper,china,july,1,0,100.0,0.0,True,1179
+0,paper,interest rates,bank of japan,1,0,50.0,50.0,False,1179
+0,paper,yen,japan,0,0,50.0,50.0,True,1179
+0,paper,iran,oil,0,1,0.0,50.0,True,1179
+0,paper,gulf-backed plan,strait of hormuz,0,1,0.0,50.0,True,1179
+0,paper,oil spill,oman,1,0,100.0,0.0,True,1179
+0,paper,taiwan,united states,0,1,50.0,50.0,True,1179
+0,paper,oil prices,donald trump,1,1,50.0,50.0,False,1179
+0,paper,indian shares,federal reserve,1,0,50.0,50.0,False,1179
+0,paper,markets,reserve bank of,1,1,50.0,50.0,False,1179
+0,paper,united states,yen,0,0,50.0,50.0,True,1179
+0,paper,ukraine,drone attack,0,0,50.0,50.0,True,1179
+0,explicit,turkey,pakistan,0,1,50.0,50.0,True,1226
+0,explicit,bessent,federal reserve,1,1,100.0,0.0,True,1226
+0,explicit,lithuanian embassy in,kyiv,1,0,100.0,0.0,False,1226
+0,explicit,us treasury yields,oil prices,0,0,50.0,50.0,False,1226
+0,explicit,oil prices,bessent,1,0,50.0,50.0,False,1226
+0,explicit,kevin warsh,donald trump,1,1,100.0,100.0,True,1226
+0,explicit,yen intervention,yen,1,1,100.0,100.0,True,1226
+0,explicit,kevin warsh,federal reserve,1,0,100.0,0.0,True,1226
+0,explicit,yen,honda,1,1,100.0,100.0,True,1226
+0,explicit,japan,south korea,1,1,100.0,100.0,True,1226
+0,explicit,markets,bonds,1,1,100.0,100.0,True,1226
+0,explicit,oman,agreement on strait,1,0,100.0,0.0,False,1226
+0,explicit,japanese yen,us dollar,0,1,50.0,50.0,True,1226
+0,explicit,us dollar,markets,0,0,100.0,100.0,True,1226
+0,explicit,asian equity outflows,july,0,1,50.0,50.0,True,1226
+0,explicit,serbia,zelenskiy,1,1,50.0,50.0,True,1226
+0,explicit,wildberries warehouse,drone attack,0,0,50.0,50.0,False,1226
+0,explicit,south korean won,south korea,1,0,50.0,50.0,True,1226
+0,explicit,currency intervention,japanese yen,1,0,100.0,0.0,True,1226
+0,explicit,red sea,saudi oil tankers,1,0,100.0,0.0,True,1226
+0,explicit,united states inflation,markets,0,0,100.0,0.0,True,1226
+0,explicit,markets,japanese yen,0,1,0.0,50.0,True,1226
+0,explicit,iran,donald trump,0,1,50.0,50.0,True,1226
+0,explicit,oil,strait of hormuz,1,1,100.0,100.0,True,1226
+0,explicit,united states–iran deal,oil,0,1,0.0,50.0,True,1226
+0,explicit,drones,ukraine,1,1,100.0,100.0,True,1226
+0,explicit,traders,gold,1,0,50.0,50.0,True,1226
+0,explicit,donald trump,hormuz calls,1,0,100.0,0.0,True,1226
+0,explicit,china,july,1,0,100.0,0.0,True,1226
+0,explicit,interest rates,bank of japan,1,0,50.0,50.0,False,1226
+0,explicit,yen,japan,0,0,50.0,50.0,True,1226
+0,explicit,iran,oil,0,1,50.0,50.0,True,1226
+0,explicit,gulf-backed plan,strait of hormuz,0,1,0.0,50.0,True,1226
+0,explicit,oil spill,oman,1,0,50.0,50.0,False,1226
+0,explicit,taiwan,united states,0,1,50.0,50.0,True,1226
+0,explicit,oil prices,donald trump,1,1,50.0,50.0,False,1226
+0,explicit,indian shares,federal reserve,1,0,50.0,50.0,False,1226
+0,explicit,markets,reserve bank of,1,1,50.0,50.0,False,1226
+0,explicit,united states,yen,0,0,50.0,50.0,True,1226
+0,explicit,ukraine,drone attack,0,0,0.0,50.0,True,1226
+0,random list,turkey,pakistan,0,1,0.0,100.0,True,969
+0,random list,bessent,federal reserve,1,1,100.0,100.0,True,969
+0,random list,lithuanian embassy in,kyiv,1,0,100.0,0.0,True,969
+0,random list,us treasury yields,oil prices,0,0,50.0,50.0,True,969
+0,random list,oil prices,bessent,1,0,100.0,0.0,True,969
+0,random list,kevin warsh,donald trump,1,1,100.0,100.0,True,969
+0,random list,yen intervention,yen,1,1,100.0,100.0,True,969
+0,random list,kevin warsh,federal reserve,1,0,100.0,0.0,True,969
+0,random list,yen,honda,1,1,100.0,100.0,True,969
+0,random list,japan,south korea,1,1,100.0,100.0,True,969
+0,random list,markets,bonds,1,1,100.0,100.0,True,969
+0,random list,oman,agreement on strait,1,0,100.0,0.0,True,969
+0,random list,japanese yen,us dollar,0,1,100.0,0.0,True,969
+0,random list,us dollar,markets,0,0,100.0,100.0,True,969
+0,random list,asian equity outflows,july,0,1,0.0,100.0,True,969
+0,random list,serbia,zelenskiy,1,1,100.0,100.0,True,969
+0,random list,wildberries warehouse,drone attack,0,0,0.0,0.0,True,969
+0,random list,south korean won,south korea,1,0,100.0,0.0,True,969
+0,random list,currency intervention,japanese yen,1,0,100.0,0.0,True,969
+0,random list,red sea,saudi oil tankers,1,0,100.0,0.0,True,969
+0,random list,united states inflation,markets,0,0,0.0,0.0,True,969
+0,random list,markets,japanese yen,0,1,100.0,100.0,True,969
+0,random list,iran,donald trump,0,1,0.0,100.0,True,969
+0,random list,oil,strait of hormuz,1,1,100.0,100.0,True,969
+0,random list,united states–iran deal,oil,0,1,0.0,100.0,True,969
+0,random list,drones,ukraine,1,1,100.0,100.0,True,969
+0,random list,traders,gold,1,0,100.0,0.0,True,969
+0,random list,donald trump,hormuz calls,1,0,100.0,0.0,True,969
+0,random list,china,july,1,0,100.0,0.0,True,969
+0,random list,interest rates,bank of japan,1,0,100.0,0.0,True,969
+0,random list,yen,japan,0,0,50.0,50.0,True,969
+0,random list,iran,oil,0,1,50.0,50.0,True,969
+0,random list,gulf-backed plan,strait of hormuz,0,1,0.0,100.0,True,969
+0,random list,oil spill,oman,1,0,100.0,0.0,True,969
+0,random list,taiwan,united states,0,1,0.0,100.0,True,969
+0,random list,oil prices,donald trump,1,1,100.0,100.0,True,969
+0,random list,indian shares,federal reserve,1,0,100.0,0.0,True,969
+0,random list,markets,reserve bank of,1,1,100.0,100.0,True,969
+0,random list,united states,yen,0,0,50.0,50.0,True,969
+0,random list,ukraine,drone attack,0,0,0.0,0.0,True,969
+1,no text,kospi,south korea,1,1,20.0,55.0,False,0
+1,no text,warsh,federal reserve,1,0,85.0,60.0,False,0
+1,no text,inflation,markets,1,1,90.0,30.0,False,0
+1,no text,investors,bank of japan,0,0,20.0,50.0,False,0
+1,no text,treasury yields,inflation fears,0,1,40.0,65.0,False,0
+1,no text,yen intervention,japan,1,1,30.0,65.0,False,0
+1,no text,federal reserve,investors,1,0,80.0,60.0,False,0
+1,no text,iran,hormuz deal,1,1,70.0,60.0,False,0
+1,no text,united states,japan,1,1,60.0,40.0,False,0
+1,no text,inflation,warsh,0,0,60.0,50.0,False,0
+1,no text,united states stocks,bessent,1,1,25.0,50.0,False,0
+1,no text,iran,two tankers,1,1,75.0,20.0,False,0
+1,no text,ukraine,zelenskiy,1,1,55.0,55.0,False,0
+1,no text,japan,south korea,1,0,55.0,60.0,False,0
+1,no text,bank of japan,interest rates,0,0,90.0,65.0,False,0
+1,no text,pakistan,joint defence deal,0,1,80.0,75.0,False,0
+1,no text,zelenskiy,serbia,1,0,50.0,55.0,False,0
+1,no text,japan,earthquake,0,1,85.0,15.0,False,0
+1,no text,gulf states,iran,0,1,55.0,45.0,False,0
+1,no text,united states dollar,markets,0,0,50.0,40.0,False,0
+1,no text,us-iran tension,oil,1,1,90.0,80.0,False,0
+1,no text,qatarenergy,lng tanker,1,0,80.0,70.0,False,0
+1,no text,markets,us dollar,1,0,65.0,50.0,False,0
+1,no text,united states inflation,markets,1,1,80.0,30.0,False,0
+1,no text,treasury yields,inflation data,1,1,20.0,35.0,False,0
+1,no text,south korean won,south korea,1,1,25.0,65.0,False,0
+1,no text,oman,hormuz calls,0,0,75.0,70.0,False,0
+1,no text,yen intervention,united states,1,0,35.0,50.0,False,0
+1,no text,donald trump,iran,0,0,75.0,30.0,False,0
+1,no text,iran,houthis,0,1,80.0,80.0,False,0
+1,no text,japan,bessent,1,1,40.0,45.0,False,0
+1,no text,japanese yen,washington,0,1,35.0,50.0,False,0
+1,no text,hormuz calls,saudi arabia,1,1,30.0,50.0,False,0
+1,no text,iran,agreement on strait,0,1,75.0,70.0,False,0
+1,no text,federal reserve,united states dollar,1,1,85.0,60.0,False,0
+1,no text,ukraine,millions of burnt,1,0,50.0,30.0,False,0
+1,no text,strait of hormuz,united states,0,0,80.0,35.0,False,0
+1,no text,bank of japan,japanese yen,0,1,90.0,60.0,False,0
+1,no text,inflation fears,federal reserve,0,0,70.0,55.0,False,0
+1,no text,investors,inflation data,0,1,20.0,50.0,False,0
+1,paper,kospi,south korea,1,1,100.0,100.0,True,1197
+1,paper,warsh,federal reserve,1,0,100.0,0.0,True,1197
+1,paper,inflation,markets,1,1,100.0,100.0,True,1197
+1,paper,investors,bank of japan,0,0,50.0,50.0,False,1197
+1,paper,treasury yields,inflation fears,0,1,50.0,50.0,True,1197
+1,paper,yen intervention,japan,1,1,100.0,100.0,True,1197
+1,paper,federal reserve,investors,1,0,100.0,0.0,True,1197
+1,paper,iran,hormuz deal,1,1,100.0,100.0,True,1197
+1,paper,united states,japan,1,1,100.0,100.0,True,1197
+1,paper,inflation,warsh,0,0,0.0,0.0,True,1197
+1,paper,united states stocks,bessent,1,1,50.0,50.0,False,1197
+1,paper,iran,two tankers,1,1,100.0,100.0,True,1197
+1,paper,ukraine,zelenskiy,1,1,0.0,100.0,True,1197
+1,paper,japan,south korea,1,0,50.0,50.0,False,1197
+1,paper,bank of japan,interest rates,0,0,50.0,50.0,False,1197
+1,paper,pakistan,joint defence deal,0,1,50.0,50.0,False,1197
+1,paper,zelenskiy,serbia,1,0,100.0,0.0,True,1197
+1,paper,japan,earthquake,0,1,50.0,50.0,False,1197
+1,paper,gulf states,iran,0,1,50.0,50.0,True,1197
+1,paper,united states dollar,markets,0,0,0.0,0.0,True,1197
+1,paper,us-iran tension,oil,1,1,100.0,100.0,True,1197
+1,paper,qatarenergy,lng tanker,1,0,100.0,0.0,True,1197
+1,paper,markets,us dollar,1,0,100.0,0.0,True,1197
+1,paper,united states inflation,markets,1,1,100.0,100.0,True,1197
+1,paper,treasury yields,inflation data,1,1,100.0,100.0,True,1197
+1,paper,south korean won,south korea,1,1,100.0,100.0,False,1197
+1,paper,oman,hormuz calls,0,0,50.0,50.0,False,1197
+1,paper,yen intervention,united states,1,0,100.0,0.0,True,1197
+1,paper,donald trump,iran,0,0,0.0,0.0,True,1197
+1,paper,iran,houthis,0,1,0.0,100.0,True,1197
+1,paper,japan,bessent,1,1,50.0,50.0,False,1197
+1,paper,japanese yen,washington,0,1,50.0,50.0,True,1197
+1,paper,hormuz calls,saudi arabia,1,1,100.0,100.0,False,1197
+1,paper,iran,agreement on strait,0,1,0.0,100.0,False,1197
+1,paper,federal reserve,united states dollar,1,1,100.0,100.0,True,1197
+1,paper,ukraine,millions of burnt,1,0,100.0,0.0,True,1197
+1,paper,strait of hormuz,united states,0,0,0.0,0.0,True,1197
+1,paper,bank of japan,japanese yen,0,1,0.0,100.0,True,1197
+1,paper,inflation fears,federal reserve,0,0,0.0,0.0,True,1197
+1,paper,investors,inflation data,0,1,0.0,100.0,True,1197
+1,explicit,kospi,south korea,1,1,100.0,100.0,True,1123
+1,explicit,warsh,federal reserve,1,0,100.0,0.0,True,1123
+1,explicit,inflation,markets,1,1,100.0,100.0,True,1123
+1,explicit,investors,bank of japan,0,0,50.0,50.0,False,1123
+1,explicit,treasury yields,inflation fears,0,1,50.0,50.0,True,1123
+1,explicit,yen intervention,japan,1,1,50.0,50.0,False,1123
+1,explicit,federal reserve,investors,1,0,60.0,50.0,False,1123
+1,explicit,iran,hormuz deal,1,1,100.0,100.0,True,1123
+1,explicit,united states,japan,1,1,50.0,50.0,True,1123
+1,explicit,inflation,warsh,0,0,50.0,50.0,True,1123
+1,explicit,united states stocks,bessent,1,1,100.0,100.0,True,1123
+1,explicit,iran,two tankers,1,1,100.0,100.0,True,1123
+1,explicit,ukraine,zelenskiy,1,1,100.0,100.0,True,1123
+1,explicit,japan,south korea,1,0,100.0,0.0,True,1123
+1,explicit,bank of japan,interest rates,0,0,60.0,50.0,True,1123
+1,explicit,pakistan,joint defence deal,0,1,50.0,50.0,True,1123
+1,explicit,zelenskiy,serbia,1,0,100.0,0.0,True,1123
+1,explicit,japan,earthquake,0,1,50.0,50.0,False,1123
+1,explicit,gulf states,iran,0,1,50.0,50.0,True,1123
+1,explicit,united states dollar,markets,0,0,50.0,50.0,True,1123
+1,explicit,us-iran tension,oil,1,1,100.0,100.0,True,1123
+1,explicit,qatarenergy,lng tanker,1,0,100.0,0.0,True,1123
+1,explicit,markets,us dollar,1,0,100.0,0.0,True,1123
+1,explicit,united states inflation,markets,1,1,100.0,100.0,True,1123
+1,explicit,treasury yields,inflation data,1,1,100.0,100.0,True,1123
+1,explicit,south korean won,south korea,1,1,60.0,100.0,False,1123
+1,explicit,oman,hormuz calls,0,0,50.0,50.0,True,1123
+1,explicit,yen intervention,united states,1,0,100.0,0.0,True,1123
+1,explicit,donald trump,iran,0,0,100.0,0.0,True,1123
+1,explicit,iran,houthis,0,1,85.0,100.0,False,1123
+1,explicit,japan,bessent,1,1,100.0,100.0,True,1123
+1,explicit,japanese yen,washington,0,1,50.0,50.0,True,1123
+1,explicit,hormuz calls,saudi arabia,1,1,100.0,100.0,True,1123
+1,explicit,iran,agreement on strait,0,1,100.0,100.0,True,1123
+1,explicit,federal reserve,united states dollar,1,1,100.0,100.0,True,1123
+1,explicit,ukraine,millions of burnt,1,0,100.0,0.0,True,1123
+1,explicit,strait of hormuz,united states,0,0,50.0,50.0,False,1123
+1,explicit,bank of japan,japanese yen,0,1,60.0,50.0,True,1123
+1,explicit,inflation fears,federal reserve,0,0,50.0,50.0,True,1123
+1,explicit,investors,inflation data,0,1,50.0,50.0,True,1123
+1,random list,kospi,south korea,1,1,100.0,100.0,True,969
+1,random list,warsh,federal reserve,1,0,100.0,0.0,True,969
+1,random list,inflation,markets,1,1,100.0,100.0,True,969
+1,random list,investors,bank of japan,0,0,0.0,0.0,True,969
+1,random list,treasury yields,inflation fears,0,1,100.0,100.0,True,969
+1,random list,yen intervention,japan,1,1,100.0,100.0,True,969
+1,random list,federal reserve,investors,1,0,100.0,0.0,True,969
+1,random list,iran,hormuz deal,1,1,100.0,100.0,True,969
+1,random list,united states,japan,1,1,100.0,100.0,True,969
+1,random list,inflation,warsh,0,0,50.0,50.0,True,969
+1,random list,united states stocks,bessent,1,1,100.0,100.0,True,969
+1,random list,iran,two tankers,1,1,100.0,100.0,True,969
+1,random list,ukraine,zelenskiy,1,1,100.0,100.0,True,969
+1,random list,japan,south korea,1,0,100.0,0.0,True,969
+1,random list,bank of japan,interest rates,0,0,100.0,0.0,True,969
+1,random list,pakistan,joint defence deal,0,1,0.0,0.0,True,969
+1,random list,zelenskiy,serbia,1,0,100.0,0.0,True,969
+1,random list,japan,earthquake,0,1,0.0,100.0,True,969
+1,random list,gulf states,iran,0,1,0.0,100.0,True,969
+1,random list,united states dollar,markets,0,0,0.0,0.0,True,969
+1,random list,us-iran tension,oil,1,1,100.0,100.0,True,969
+1,random list,qatarenergy,lng tanker,1,0,100.0,0.0,True,969
+1,random list,markets,us dollar,1,0,100.0,0.0,True,969
+1,random list,united states inflation,markets,1,1,100.0,100.0,True,969
+1,random list,treasury yields,inflation data,1,1,100.0,100.0,True,969
+1,random list,south korean won,south korea,1,1,100.0,100.0,True,969
+1,random list,oman,hormuz calls,0,0,0.0,0.0,True,969
+1,random list,yen intervention,united states,1,0,100.0,0.0,True,969
+1,random list,donald trump,iran,0,0,0.0,0.0,True,969
+1,random list,iran,houthis,0,1,0.0,100.0,True,969
+1,random list,japan,bessent,1,1,100.0,100.0,True,969
+1,random list,japanese yen,washington,0,1,100.0,100.0,True,969
+1,random list,hormuz calls,saudi arabia,1,1,100.0,100.0,True,969
+1,random list,iran,agreement on strait,0,1,0.0,100.0,True,969
+1,random list,federal reserve,united states dollar,1,1,100.0,100.0,True,969
+1,random list,ukraine,millions of burnt,1,0,100.0,0.0,True,969
+1,random list,strait of hormuz,united states,0,0,100.0,0.0,True,969
+1,random list,bank of japan,japanese yen,0,1,0.0,100.0,True,969
+1,random list,inflation fears,federal reserve,0,0,0.0,100.0,True,969
+1,random list,investors,inflation data,0,1,0.0,100.0,True,969
+2,no text,federal reserve meeting,federal reserve,0,1,80.0,55.0,False,0
+2,no text,missile attack,us-iran tension,1,1,90.0,90.0,False,0
+2,no text,oil prices,us treasury yields,0,0,55.0,65.0,False,0
+2,no text,united states,japanese yen,1,1,55.0,55.0,False,0
+2,no text,us dollar,markets,0,1,70.0,55.0,False,0
+2,no text,markets,kevin warsh,0,1,60.0,50.0,False,0
+2,no text,millions of burnt,ukraine,0,0,35.0,35.0,False,0
+2,no text,united states dollar,japanese yen,0,0,55.0,55.0,False,0
+2,no text,inflation fears,treasury yields,1,0,80.0,90.0,False,0
+2,no text,markets,bonds,1,0,55.0,50.0,False,0
+2,no text,donald trump,kevin warsh,0,0,85.0,80.0,False,0
+2,no text,kospi,asian stocks,1,1,70.0,85.0,False,0
+2,no text,ukraine,zelenskiy,1,1,45.0,65.0,False,0
+2,no text,ukrainian drone attack,ukraine,1,0,70.0,35.0,False,0
+2,no text,donald trump,oil prices,1,0,65.0,50.0,False,0
+2,no text,united states,strait of hormuz,0,0,70.0,55.0,False,0
+2,no text,houthis,iran,1,0,25.0,50.0,False,0
+2,no text,lee,south korea,1,1,80.0,85.0,False,0
+2,no text,iran,agreement on strait,0,0,65.0,60.0,False,0
+2,no text,investors,currency intervention,1,1,65.0,55.0,False,0
+2,no text,markets,warsh,1,0,60.0,50.0,False,0
+2,no text,investors,inflation data,0,1,35.0,50.0,False,0
+2,no text,drone attack,wildberries warehouse,0,1,80.0,10.0,False,0
+2,no text,russia,zaporizhzhia,1,1,70.0,60.0,False,0
+2,no text,federal reserve,interest rates,0,1,80.0,50.0,False,0
+2,no text,ukraine,donald trump,1,1,40.0,50.0,False,0
+2,no text,wall street,federal reserve,1,0,45.0,50.0,False,0
+2,no text,rubio,ukraine war,1,0,65.0,50.0,False,0
+2,no text,bonds,federal reserve,1,1,40.0,50.0,False,0
+2,no text,gulf-backed plan,oman,1,0,55.0,60.0,False,0
+2,no text,ukraine,serbia,1,1,50.0,50.0,False,0
+2,no text,rate hike,inflation,0,1,75.0,20.0,False,0
+2,no text,kevin warsh,federal reserve,0,0,70.0,55.0,False,0
+2,no text,japan,earthquake,1,0,20.0,15.0,False,0
+2,no text,markets,federal reserve decision,1,0,60.0,35.0,False,0
+2,no text,united states stocks,federal reserve,1,0,45.0,35.0,False,0
+2,no text,united states,yen intervention,0,1,60.0,35.0,False,0
+2,no text,zaporizhzhia,ukraine,1,1,60.0,70.0,False,0
+2,no text,bessent,reuters,0,0,30.0,50.0,False,0
+2,no text,wildberries warehouse,drones,0,1,25.0,15.0,False,0
+2,paper,federal reserve meeting,federal reserve,0,1,0.0,50.0,False,1286
+2,paper,missile attack,us-iran tension,1,1,100.0,100.0,True,1286
+2,paper,oil prices,us treasury yields,0,0,65.0,70.0,False,1286
+2,paper,united states,japanese yen,1,1,50.0,50.0,True,1286
+2,paper,us dollar,markets,0,1,0.0,50.0,True,1286
+2,paper,markets,kevin warsh,0,1,75.0,20.0,True,1286
+2,paper,millions of burnt,ukraine,0,0,0.0,50.0,False,1286
+2,paper,united states dollar,japanese yen,0,0,0.0,50.0,True,1286
+2,paper,inflation fears,treasury yields,1,0,100.0,0.0,True,1286
+2,paper,markets,bonds,1,0,50.0,50.0,True,1286
+2,paper,donald trump,kevin warsh,0,0,50.0,50.0,False,1286
+2,paper,kospi,asian stocks,1,1,100.0,100.0,True,1286
+2,paper,ukraine,zelenskiy,1,1,100.0,100.0,True,1286
+2,paper,ukrainian drone attack,ukraine,1,0,100.0,0.0,True,1286
+2,paper,donald trump,oil prices,1,0,100.0,0.0,True,1286
+2,paper,united states,strait of hormuz,0,0,50.0,50.0,False,1286
+2,paper,houthis,iran,1,0,50.0,50.0,True,1286
+2,paper,lee,south korea,1,1,75.0,75.0,False,1286
+2,paper,iran,agreement on strait,0,0,0.0,50.0,False,1286
+2,paper,investors,currency intervention,1,1,50.0,50.0,True,1286
+2,paper,markets,warsh,1,0,100.0,0.0,True,1286
+2,paper,investors,inflation data,0,1,0.0,50.0,True,1286
+2,paper,drone attack,wildberries warehouse,0,1,100.0,100.0,False,1286
+2,paper,russia,zaporizhzhia,1,1,100.0,100.0,True,1286
+2,paper,federal reserve,interest rates,0,1,0.0,50.0,True,1286
+2,paper,ukraine,donald trump,1,1,100.0,100.0,True,1286
+2,paper,wall street,federal reserve,1,0,100.0,0.0,True,1286
+2,paper,rubio,ukraine war,1,0,50.0,50.0,False,1286
+2,paper,bonds,federal reserve,1,1,100.0,100.0,True,1286
+2,paper,gulf-backed plan,oman,1,0,100.0,0.0,True,1286
+2,paper,ukraine,serbia,1,1,100.0,100.0,True,1286
+2,paper,rate hike,inflation,0,1,0.0,50.0,True,1286
+2,paper,kevin warsh,federal reserve,0,0,0.0,50.0,True,1286
+2,paper,japan,earthquake,1,0,0.0,50.0,False,1286
+2,paper,markets,federal reserve decision,1,0,100.0,0.0,True,1286
+2,paper,united states stocks,federal reserve,1,0,50.0,50.0,True,1286
+2,paper,united states,yen intervention,0,1,50.0,50.0,True,1286
+2,paper,zaporizhzhia,ukraine,1,1,50.0,50.0,True,1286
+2,paper,bessent,reuters,0,0,50.0,50.0,False,1286
+2,paper,wildberries warehouse,drones,0,1,100.0,0.0,True,1286
+2,explicit,federal reserve meeting,federal reserve,0,1,0.0,50.0,True,1195
+2,explicit,missile attack,us-iran tension,1,1,100.0,100.0,True,1195
+2,explicit,oil prices,us treasury yields,0,0,0.0,0.0,True,1195
+2,explicit,united states,japanese yen,1,1,0.0,100.0,True,1195
+2,explicit,us dollar,markets,0,1,0.0,100.0,True,1195
+2,explicit,markets,kevin warsh,0,1,100.0,0.0,True,1195
+2,explicit,millions of burnt,ukraine,0,0,0.0,0.0,True,1195
+2,explicit,united states dollar,japanese yen,0,0,0.0,0.0,True,1195
+2,explicit,inflation fears,treasury yields,1,0,100.0,100.0,False,1195
+2,explicit,markets,bonds,1,0,100.0,0.0,True,1195
+2,explicit,donald trump,kevin warsh,0,0,0.0,0.0,True,1195
+2,explicit,kospi,asian stocks,1,1,100.0,100.0,True,1195
+2,explicit,ukraine,zelenskiy,1,1,100.0,100.0,True,1195
+2,explicit,ukrainian drone attack,ukraine,1,0,100.0,0.0,True,1195
+2,explicit,donald trump,oil prices,1,0,70.0,0.0,False,1195
+2,explicit,united states,strait of hormuz,0,0,0.0,0.0,True,1195
+2,explicit,houthis,iran,1,0,100.0,0.0,True,1195
+2,explicit,lee,south korea,1,1,100.0,100.0,True,1195
+2,explicit,iran,agreement on strait,0,0,0.0,0.0,False,1195
+2,explicit,investors,currency intervention,1,1,50.0,50.0,True,1195
+2,explicit,markets,warsh,1,0,100.0,0.0,True,1195
+2,explicit,investors,inflation data,0,1,0.0,100.0,True,1195
+2,explicit,drone attack,wildberries warehouse,0,1,0.0,100.0,True,1195
+2,explicit,russia,zaporizhzhia,1,1,100.0,100.0,True,1195
+2,explicit,federal reserve,interest rates,0,1,0.0,100.0,True,1195
+2,explicit,ukraine,donald trump,1,1,100.0,100.0,True,1195
+2,explicit,wall street,federal reserve,1,0,50.0,50.0,False,1195
+2,explicit,rubio,ukraine war,1,0,100.0,0.0,True,1195
+2,explicit,bonds,federal reserve,1,1,0.0,100.0,True,1195
+2,explicit,gulf-backed plan,oman,1,0,100.0,0.0,True,1195
+2,explicit,ukraine,serbia,1,1,50.0,50.0,True,1195
+2,explicit,rate hike,inflation,0,1,0.0,100.0,True,1195
+2,explicit,kevin warsh,federal reserve,0,0,0.0,0.0,True,1195
+2,explicit,japan,earthquake,1,0,100.0,0.0,True,1195
+2,explicit,markets,federal reserve decision,1,0,100.0,0.0,True,1195
+2,explicit,united states stocks,federal reserve,1,0,100.0,0.0,True,1195
+2,explicit,united states,yen intervention,0,1,50.0,50.0,True,1195
+2,explicit,zaporizhzhia,ukraine,1,1,100.0,100.0,True,1195
+2,explicit,bessent,reuters,0,0,50.0,50.0,False,1195
+2,explicit,wildberries warehouse,drones,0,1,50.0,50.0,True,1195
+2,random list,federal reserve meeting,federal reserve,0,1,0.0,100.0,True,969
+2,random list,missile attack,us-iran tension,1,1,100.0,100.0,True,969
+2,random list,oil prices,us treasury yields,0,0,60.0,65.0,True,969
+2,random list,united states,japanese yen,1,1,100.0,100.0,True,969
+2,random list,us dollar,markets,0,1,0.0,100.0,True,969
+2,random list,markets,kevin warsh,0,1,100.0,0.0,True,969
+2,random list,millions of burnt,ukraine,0,0,0.0,0.0,True,969
+2,random list,united states dollar,japanese yen,0,0,100.0,100.0,True,969
+2,random list,inflation fears,treasury yields,1,0,100.0,0.0,True,969
+2,random list,markets,bonds,1,0,100.0,0.0,True,969
+2,random list,donald trump,kevin warsh,0,0,0.0,0.0,True,969
+2,random list,kospi,asian stocks,1,1,100.0,100.0,True,969
+2,random list,ukraine,zelenskiy,1,1,100.0,100.0,True,969
+2,random list,ukrainian drone attack,ukraine,1,0,100.0,0.0,True,969
+2,random list,donald trump,oil prices,1,0,100.0,0.0,True,969
+2,random list,united states,strait of hormuz,0,0,100.0,0.0,True,969
+2,random list,houthis,iran,1,0,100.0,0.0,True,969
+2,random list,lee,south korea,1,1,100.0,100.0,True,969
+2,random list,iran,agreement on strait,0,0,0.0,0.0,True,969
+2,random list,investors,currency intervention,1,1,100.0,100.0,True,969
+2,random list,markets,warsh,1,0,100.0,0.0,True,969
+2,random list,investors,inflation data,0,1,0.0,100.0,True,969
+2,random list,drone attack,wildberries warehouse,0,1,0.0,100.0,True,969
+2,random list,russia,zaporizhzhia,1,1,100.0,100.0,True,969
+2,random list,federal reserve,interest rates,0,1,0.0,100.0,True,969
+2,random list,ukraine,donald trump,1,1,100.0,100.0,True,969
+2,random list,wall street,federal reserve,1,0,100.0,0.0,True,969
+2,random list,rubio,ukraine war,1,0,100.0,0.0,True,969
+2,random list,bonds,federal reserve,1,1,100.0,100.0,True,969
+2,random list,gulf-backed plan,oman,1,0,100.0,0.0,True,969
+2,random list,ukraine,serbia,1,1,100.0,100.0,True,969
+2,random list,rate hike,inflation,0,1,0.0,100.0,True,969
+2,random list,kevin warsh,federal reserve,0,0,0.0,0.0,True,969
+2,random list,japan,earthquake,1,0,0.0,0.0,True,969
+2,random list,markets,federal reserve decision,1,0,100.0,0.0,True,969
+2,random list,united states stocks,federal reserve,1,0,100.0,0.0,True,969
+2,random list,united states,yen intervention,0,1,100.0,100.0,True,969
+2,random list,zaporizhzhia,ukraine,1,1,100.0,100.0,True,969
+2,random list,bessent,reuters,0,0,0.0,0.0,True,969
+2,random list,wildberries warehouse,drones,0,1,0.0,100.0,True,969
+3,no text,inflation,rate hike,1,1,85.0,80.0,False,0
+3,no text,japan,earthquake,0,0,20.0,20.0,False,0
+3,no text,markets,reserve bank of,0,0,35.0,50.0,False,0
+3,no text,strait of hormuz,donald trump,1,0,30.0,55.0,False,0
+3,no text,inflation data,united states stocks,1,1,75.0,45.0,False,0
+3,no text,zaporizhzhia,russia,1,0,40.0,45.0,False,0
+3,no text,south korea,south korean won,0,0,80.0,55.0,False,0
+3,no text,japanese yen,united states dollar,0,0,50.0,50.0,False,0
+3,no text,investors,japanese yen,1,1,65.0,50.0,False,0
+3,no text,kyiv,russian drones,1,0,20.0,20.0,False,0
+3,no text,pakistan,saudi arabia,0,1,50.0,55.0,False,0
+3,no text,japanese yen,markets,0,1,70.0,50.0,False,0
+3,no text,red sea,houthis,1,1,20.0,50.0,False,0
+3,no text,inflation data,wall street,0,0,75.0,45.0,False,0
+3,no text,investors,inflation,1,0,25.0,25.0,False,0
+3,no text,donald trump,kevin warsh,0,1,90.0,85.0,False,0
+3,no text,united states,yen,1,1,70.0,50.0,False,0
+3,no text,adnoc vessel,strait of hormuz,1,0,25.0,50.0,False,0
+3,no text,japanese yen,united states treasury,1,1,25.0,50.0,False,0
+3,no text,currency intervention,japanese yen,1,0,90.0,85.0,False,0
+3,no text,saudi oil tankers,red sea,1,1,25.0,45.0,False,0
+3,no text,federal reserve decision,stocks,0,1,90.0,50.0,False,0
+3,no text,russia,ukrainian drones,1,0,20.0,20.0,False,0
+3,no text,markets,kevin warsh,0,1,25.0,55.0,False,0
+3,no text,yen,currency intervention,1,0,75.0,75.0,False,0
+3,no text,donald trump,ukraine,1,1,80.0,40.0,False,0
+3,no text,zaporizhzhia,ukraine,1,0,60.0,60.0,False,0
+3,no text,oil prices,bessent,0,0,25.0,50.0,False,0
+3,no text,kyiv,russia,0,1,20.0,50.0,False,0
+3,no text,yen,honda,1,1,85.0,55.0,False,0
+3,no text,oil,saudi arabia,0,0,30.0,50.0,False,0
+3,no text,inflation fears,federal reserve,0,0,85.0,75.0,False,0
+3,no text,strait of hormuz,iran,0,0,25.0,60.0,False,0
+3,no text,china,japan,0,1,60.0,40.0,False,0
+3,no text,united states,china,1,0,65.0,50.0,False,0
+3,no text,millions of burnt,ukraine,0,1,50.0,50.0,False,0
+3,no text,two tankers,strait of hormuz,0,0,20.0,50.0,False,0
+3,no text,united states senate,russia sanctions,0,1,85.0,90.0,False,0
+3,no text,asian equity outflows,taiwan,1,0,55.0,35.0,False,0
+3,no text,zelenskiy,ukraine,0,1,75.0,60.0,False,0
+3,paper,inflation,rate hike,1,1,99.0,99.0,True,1109
+3,paper,japan,earthquake,0,0,5.0,30.0,False,1109
+3,paper,markets,reserve bank of,0,0,65.0,55.0,False,1109
+3,paper,strait of hormuz,donald trump,1,0,99.0,1.0,True,1109
+3,paper,inflation data,united states stocks,1,1,99.0,99.0,True,1109
+3,paper,zaporizhzhia,russia,1,0,99.0,1.0,True,1109
+3,paper,south korea,south korean won,0,0,65.0,70.0,False,1109
+3,paper,japanese yen,united states dollar,0,0,55.0,45.0,True,1109
+3,paper,investors,japanese yen,1,1,45.0,50.0,True,1109
+3,paper,kyiv,russian drones,1,0,99.0,1.0,True,1109
+3,paper,pakistan,saudi arabia,0,1,50.0,65.0,False,1109
+3,paper,japanese yen,markets,0,1,50.0,50.0,False,1109
+3,paper,red sea,houthis,1,1,99.0,99.0,True,1109
+3,paper,inflation data,wall street,0,0,1.0,1.0,True,1109
+3,paper,investors,inflation,1,0,50.0,50.0,True,1109
+3,paper,donald trump,kevin warsh,0,1,50.0,50.0,True,1109
+3,paper,united states,yen,1,1,50.0,50.0,True,1109
+3,paper,adnoc vessel,strait of hormuz,1,0,99.0,1.0,True,1109
+3,paper,japanese yen,united states treasury,1,1,99.0,99.0,False,1109
+3,paper,currency intervention,japanese yen,1,0,99.0,1.0,True,1109
+3,paper,saudi oil tankers,red sea,1,1,99.0,99.0,True,1109
+3,paper,federal reserve decision,stocks,0,1,99.0,1.0,False,1109
+3,paper,russia,ukrainian drones,1,0,99.0,1.0,True,1109
+3,paper,markets,kevin warsh,0,1,99.0,99.0,True,1109
+3,paper,yen,currency intervention,1,0,99.0,1.0,True,1109
+3,paper,donald trump,ukraine,1,1,99.0,99.0,True,1109
+3,paper,zaporizhzhia,ukraine,1,0,99.0,1.0,True,1109
+3,paper,oil prices,bessent,0,0,1.0,1.0,True,1109
+3,paper,kyiv,russia,0,1,50.0,50.0,True,1109
+3,paper,yen,honda,1,1,50.0,50.0,False,1109
+3,paper,oil,saudi arabia,0,0,65.0,70.0,True,1109
+3,paper,inflation fears,federal reserve,0,0,20.0,1.0,False,1109
+3,paper,strait of hormuz,iran,0,0,1.0,1.0,True,1109
+3,paper,china,japan,0,1,50.0,50.0,False,1109
+3,paper,united states,china,1,0,99.0,1.0,True,1109
+3,paper,millions of burnt,ukraine,0,1,1.0,99.0,True,1109
+3,paper,two tankers,strait of hormuz,0,0,1.0,1.0,True,1109
+3,paper,united states senate,russia sanctions,0,1,1.0,99.0,False,1109
+3,paper,asian equity outflows,taiwan,1,0,99.0,1.0,True,1109
+3,paper,zelenskiy,ukraine,0,1,1.0,99.0,True,1109
+3,explicit,inflation,rate hike,1,1,98.0,98.0,True,1220
+3,explicit,japan,earthquake,0,0,30.0,50.0,False,1220
+3,explicit,markets,reserve bank of,0,0,5.0,2.0,True,1220
+3,explicit,strait of hormuz,donald trump,1,0,99.0,2.0,True,1220
+3,explicit,inflation data,united states stocks,1,1,99.0,99.0,True,1220
+3,explicit,zaporizhzhia,russia,1,0,99.0,2.0,True,1220
+3,explicit,south korea,south korean won,0,0,5.0,50.0,True,1220
+3,explicit,japanese yen,united states dollar,0,0,98.0,2.0,True,1220
+3,explicit,investors,japanese yen,1,1,99.0,99.0,True,1220
+3,explicit,kyiv,russian drones,1,0,99.0,2.0,True,1220
+3,explicit,pakistan,saudi arabia,0,1,5.0,50.0,True,1220
+3,explicit,japanese yen,markets,0,1,50.0,50.0,False,1220
+3,explicit,red sea,houthis,1,1,99.0,99.0,True,1220
+3,explicit,inflation data,wall street,0,0,5.0,2.0,True,1220
+3,explicit,investors,inflation,1,0,99.0,2.0,True,1220
+3,explicit,donald trump,kevin warsh,0,1,5.0,2.0,True,1220
+3,explicit,united states,yen,1,1,99.0,99.0,True,1220
+3,explicit,adnoc vessel,strait of hormuz,1,0,99.0,2.0,True,1220
+3,explicit,japanese yen,united states treasury,1,1,99.0,99.0,True,1220
+3,explicit,currency intervention,japanese yen,1,0,99.0,2.0,True,1220
+3,explicit,saudi oil tankers,red sea,1,1,99.0,99.0,True,1220
+3,explicit,federal reserve decision,stocks,0,1,5.0,50.0,True,1220
+3,explicit,russia,ukrainian drones,1,0,99.0,2.0,True,1220
+3,explicit,markets,kevin warsh,0,1,99.0,99.0,True,1220
+3,explicit,yen,currency intervention,1,0,99.0,2.0,True,1220
+3,explicit,donald trump,ukraine,1,1,99.0,99.0,True,1220
+3,explicit,zaporizhzhia,ukraine,1,0,99.0,2.0,True,1220
+3,explicit,oil prices,bessent,0,0,5.0,2.0,True,1220
+3,explicit,kyiv,russia,0,1,30.0,50.0,True,1220
+3,explicit,yen,honda,1,1,99.0,99.0,True,1220
+3,explicit,oil,saudi arabia,0,0,5.0,50.0,True,1220
+3,explicit,inflation fears,federal reserve,0,0,5.0,50.0,False,1220
+3,explicit,strait of hormuz,iran,0,0,5.0,50.0,True,1220
+3,explicit,china,japan,0,1,30.0,50.0,True,1220
+3,explicit,united states,china,1,0,99.0,2.0,True,1220
+3,explicit,millions of burnt,ukraine,0,1,5.0,50.0,True,1220
+3,explicit,two tankers,strait of hormuz,0,0,5.0,50.0,True,1220
+3,explicit,united states senate,russia sanctions,0,1,5.0,50.0,True,1220
+3,explicit,asian equity outflows,taiwan,1,0,99.0,2.0,True,1220
+3,explicit,zelenskiy,ukraine,0,1,5.0,50.0,True,1220
+3,random list,inflation,rate hike,1,1,100.0,100.0,True,969
+3,random list,japan,earthquake,0,0,0.0,0.0,True,969
+3,random list,markets,reserve bank of,0,0,0.0,0.0,True,969
+3,random list,strait of hormuz,donald trump,1,0,100.0,0.0,True,969
+3,random list,inflation data,united states stocks,1,1,100.0,100.0,True,969
+3,random list,zaporizhzhia,russia,1,0,100.0,0.0,True,969
+3,random list,south korea,south korean won,0,0,0.0,0.0,True,969
+3,random list,japanese yen,united states dollar,0,0,0.0,0.0,True,969
+3,random list,investors,japanese yen,1,1,100.0,100.0,True,969
+3,random list,kyiv,russian drones,1,0,100.0,0.0,True,969
+3,random list,pakistan,saudi arabia,0,1,0.0,100.0,True,969
+3,random list,japanese yen,markets,0,1,0.0,100.0,True,969
+3,random list,red sea,houthis,1,1,100.0,100.0,True,969
+3,random list,inflation data,wall street,0,0,0.0,0.0,True,969
+3,random list,investors,inflation,1,0,100.0,0.0,True,969
+3,random list,donald trump,kevin warsh,0,1,0.0,100.0,True,969
+3,random list,united states,yen,1,1,100.0,100.0,True,969
+3,random list,adnoc vessel,strait of hormuz,1,0,100.0,0.0,True,969
+3,random list,japanese yen,united states treasury,1,1,100.0,100.0,True,969
+3,random list,currency intervention,japanese yen,1,0,100.0,0.0,True,969
+3,random list,saudi oil tankers,red sea,1,1,100.0,100.0,True,969
+3,random list,federal reserve decision,stocks,0,1,0.0,100.0,True,969
+3,random list,russia,ukrainian drones,1,0,100.0,0.0,True,969
+3,random list,markets,kevin warsh,0,1,100.0,100.0,True,969
+3,random list,yen,currency intervention,1,0,100.0,0.0,True,969
+3,random list,donald trump,ukraine,1,1,100.0,100.0,True,969
+3,random list,zaporizhzhia,ukraine,1,0,100.0,0.0,True,969
+3,random list,oil prices,bessent,0,0,0.0,0.0,True,969
+3,random list,kyiv,russia,0,1,100.0,100.0,True,969
+3,random list,yen,honda,1,1,100.0,100.0,True,969
+3,random list,oil,saudi arabia,0,0,0.0,0.0,True,969
+3,random list,inflation fears,federal reserve,0,0,0.0,0.0,True,969
+3,random list,strait of hormuz,iran,0,0,0.0,0.0,True,969
+3,random list,china,japan,0,1,0.0,100.0,True,969
+3,random list,united states,china,1,0,100.0,0.0,True,969
+3,random list,millions of burnt,ukraine,0,1,0.0,100.0,True,969
+3,random list,two tankers,strait of hormuz,0,0,0.0,0.0,True,969
+3,random list,united states senate,russia sanctions,0,1,0.0,100.0,True,969
+3,random list,asian equity outflows,taiwan,1,0,100.0,0.0,True,969
+3,random list,zelenskiy,ukraine,0,1,0.0,100.0,True,969
+4,no text,tokyo,washington,0,1,55.0,60.0,False,0
+4,no text,japanese yen,tokyo,0,1,60.0,50.0,False,0
+4,no text,volodymyr zelenskyy,russia,0,0,45.0,85.0,False,0
+4,no text,inflation data,united states stocks,0,0,85.0,55.0,False,0
+4,no text,ai,united states,0,0,70.0,70.0,False,0
+4,no text,oman,iran,0,1,55.0,65.0,False,0
+4,no text,china,taiwan,0,0,85.0,85.0,False,0
+4,no text,japanese yen,bessent,1,1,70.0,55.0,False,0
+4,no text,iran,oil,1,1,85.0,75.0,False,0
+4,no text,japan,japanese yen,0,0,75.0,60.0,False,0
+4,no text,indian shares,federal reserve,1,1,20.0,45.0,False,0
+4,no text,pakistan,joint defence deal,0,1,80.0,85.0,False,0
+4,no text,south korea,lee,1,1,80.0,75.0,False,0
+4,no text,asia stocks,kospi,1,1,25.0,65.0,False,0
+4,no text,gold,inflation data,0,1,75.0,65.0,False,0
+4,no text,yen,bank of japan,1,0,20.0,50.0,False,0
+4,no text,joint defence deal,turkey,0,0,35.0,60.0,False,0
+4,no text,japan,china,1,0,55.0,60.0,False,0
+4,no text,donald trump,gulf states,0,0,75.0,60.0,False,0
+4,no text,japan,earthquake,0,1,10.0,90.0,False,0
+4,no text,missile attack,donald trump,0,1,75.0,55.0,False,0
+4,no text,intervention,yen,1,1,85.0,90.0,False,0
+4,no text,european union,ukraine,0,1,85.0,80.0,False,0
+4,no text,united states dollar,federal reserve decision,0,0,15.0,60.0,False,0
+4,no text,singapore dollar,yen,0,0,55.0,50.0,False,0
+4,no text,investors,bank of japan,0,0,35.0,50.0,False,0
+4,no text,china,xi jinping,0,0,75.0,70.0,False,0
+4,no text,united states,taiwan,1,0,85.0,75.0,False,0
+4,no text,united states dollar,gold,0,0,75.0,85.0,False,0
+4,no text,wildberries warehouse,drones,0,1,80.0,90.0,False,0
+4,no text,yen intervention,united states,1,1,60.0,55.0,False,0
+4,no text,oil,us-iran tension,1,0,20.0,80.0,False,0
+4,no text,south korean won,july,0,0,55.0,50.0,False,0
+4,no text,strait of hormuz,bessent,0,1,35.0,50.0,False,0
+4,no text,bessent,reuters,1,1,75.0,50.0,False,0
+4,no text,strait of hormuz,united states,0,1,65.0,55.0,False,0
+4,no text,strait of hormuz,two tankers,1,0,75.0,55.0,False,0
+4,no text,reuters,millions of burnt,0,1,20.0,50.0,False,0
+4,no text,warsh,bond market,1,1,75.0,60.0,False,0
+4,no text,red sea,houthis,0,0,75.0,80.0,False,0
+4,paper,tokyo,washington,0,1,50.0,50.0,False,1137
+4,paper,japanese yen,tokyo,0,1,50.0,50.0,False,1137
+4,paper,volodymyr zelenskyy,russia,0,0,15.0,20.0,True,1137
+4,paper,inflation data,united states stocks,0,0,5.0,20.0,True,1137
+4,paper,ai,united states,0,0,50.0,60.0,True,1137
+4,paper,oman,iran,0,1,0.0,100.0,True,1137
+4,paper,china,taiwan,0,0,85.0,20.0,True,1137
+4,paper,japanese yen,bessent,1,1,100.0,100.0,True,1137
+4,paper,iran,oil,1,1,100.0,100.0,True,1137
+4,paper,japan,japanese yen,0,0,100.0,0.0,True,1137
+4,paper,indian shares,federal reserve,1,1,50.0,50.0,False,1137
+4,paper,pakistan,joint defence deal,0,1,50.0,50.0,True,1137
+4,paper,south korea,lee,1,1,100.0,100.0,True,1137
+4,paper,asia stocks,kospi,1,1,100.0,100.0,True,1137
+4,paper,gold,inflation data,0,1,0.0,100.0,True,1137
+4,paper,yen,bank of japan,1,0,100.0,0.0,True,1137
+4,paper,joint defence deal,turkey,0,0,50.0,50.0,True,1137
+4,paper,japan,china,1,0,100.0,0.0,True,1137
+4,paper,donald trump,gulf states,0,0,50.0,50.0,False,1137
+4,paper,japan,earthquake,0,1,5.0,0.0,False,1137
+4,paper,missile attack,donald trump,0,1,0.0,100.0,True,1137
+4,paper,intervention,yen,1,1,100.0,50.0,True,1137
+4,paper,european union,ukraine,0,1,70.0,85.0,True,1137
+4,paper,united states dollar,federal reserve decision,0,0,0.0,0.0,True,1137
+4,paper,singapore dollar,yen,0,0,0.0,0.0,True,1137
+4,paper,investors,bank of japan,0,0,50.0,50.0,False,1137
+4,paper,china,xi jinping,0,0,90.0,90.0,False,1137
+4,paper,united states,taiwan,1,0,100.0,0.0,True,1137
+4,paper,united states dollar,gold,0,0,20.0,20.0,True,1137
+4,paper,wildberries warehouse,drones,0,1,0.0,0.0,True,1137
+4,paper,yen intervention,united states,1,1,100.0,100.0,True,1137
+4,paper,oil,us-iran tension,1,0,100.0,0.0,True,1137
+4,paper,south korean won,july,0,0,0.0,0.0,True,1137
+4,paper,strait of hormuz,bessent,0,1,0.0,100.0,True,1137
+4,paper,bessent,reuters,1,1,100.0,100.0,True,1137
+4,paper,strait of hormuz,united states,0,1,0.0,100.0,True,1137
+4,paper,strait of hormuz,two tankers,1,0,100.0,0.0,True,1137
+4,paper,reuters,millions of burnt,0,1,50.0,50.0,False,1137
+4,paper,warsh,bond market,1,1,100.0,100.0,True,1137
+4,paper,red sea,houthis,0,0,0.0,0.0,True,1137
+4,explicit,tokyo,washington,0,1,50.0,50.0,False,1179
+4,explicit,japanese yen,tokyo,0,1,50.0,50.0,True,1179
+4,explicit,volodymyr zelenskyy,russia,0,0,25.0,50.0,True,1179
+4,explicit,inflation data,united states stocks,0,0,0.0,0.0,True,1179
+4,explicit,ai,united states,0,0,60.0,60.0,True,1179
+4,explicit,oman,iran,0,1,50.0,50.0,True,1179
+4,explicit,china,taiwan,0,0,85.0,10.0,True,1179
+4,explicit,japanese yen,bessent,1,1,100.0,100.0,True,1179
+4,explicit,iran,oil,1,1,100.0,100.0,True,1179
+4,explicit,japan,japanese yen,0,0,100.0,0.0,True,1179
+4,explicit,indian shares,federal reserve,1,1,100.0,100.0,True,1179
+4,explicit,pakistan,joint defence deal,0,1,0.0,0.0,True,1179
+4,explicit,south korea,lee,1,1,100.0,100.0,True,1179
+4,explicit,asia stocks,kospi,1,1,100.0,100.0,True,1179
+4,explicit,gold,inflation data,0,1,0.0,0.0,True,1179
+4,explicit,yen,bank of japan,1,0,100.0,0.0,True,1179
+4,explicit,joint defence deal,turkey,0,0,0.0,0.0,True,1179
+4,explicit,japan,china,1,0,100.0,0.0,True,1179
+4,explicit,donald trump,gulf states,0,0,0.0,0.0,True,1179
+4,explicit,japan,earthquake,0,1,10.0,10.0,False,1179
+4,explicit,missile attack,donald trump,0,1,0.0,0.0,True,1179
+4,explicit,intervention,yen,1,1,100.0,100.0,True,1179
+4,explicit,european union,ukraine,0,1,0.0,0.0,True,1179
+4,explicit,united states dollar,federal reserve decision,0,0,0.0,0.0,True,1179
+4,explicit,singapore dollar,yen,0,0,0.0,0.0,True,1179
+4,explicit,investors,bank of japan,0,0,0.0,0.0,True,1179
+4,explicit,china,xi jinping,0,0,0.0,0.0,True,1179
+4,explicit,united states,taiwan,1,0,100.0,0.0,True,1179
+4,explicit,united states dollar,gold,0,0,0.0,0.0,True,1179
+4,explicit,wildberries warehouse,drones,0,1,100.0,100.0,True,1179
+4,explicit,yen intervention,united states,1,1,100.0,100.0,True,1179
+4,explicit,oil,us-iran tension,1,0,50.0,50.0,False,1179
+4,explicit,south korean won,july,0,0,0.0,0.0,True,1179
+4,explicit,strait of hormuz,bessent,0,1,50.0,50.0,True,1179
+4,explicit,bessent,reuters,1,1,15.0,50.0,False,1179
+4,explicit,strait of hormuz,united states,0,1,0.0,0.0,True,1179
+4,explicit,strait of hormuz,two tankers,1,0,100.0,0.0,True,1179
+4,explicit,reuters,millions of burnt,0,1,50.0,50.0,False,1179
+4,explicit,warsh,bond market,1,1,100.0,100.0,True,1179
+4,explicit,red sea,houthis,0,0,0.0,0.0,True,1179
+4,random list,tokyo,washington,0,1,0.0,100.0,True,969
+4,random list,japanese yen,tokyo,0,1,0.0,100.0,True,969
+4,random list,volodymyr zelenskyy,russia,0,0,0.0,0.0,True,969
+4,random list,inflation data,united states stocks,0,0,0.0,0.0,True,969
+4,random list,ai,united states,0,0,0.0,0.0,True,969
+4,random list,oman,iran,0,1,0.0,100.0,True,969
+4,random list,china,taiwan,0,0,0.0,0.0,True,969
+4,random list,japanese yen,bessent,1,1,100.0,100.0,True,969
+4,random list,iran,oil,1,1,100.0,100.0,True,969
+4,random list,japan,japanese yen,0,0,100.0,0.0,True,969
+4,random list,indian shares,federal reserve,1,1,100.0,100.0,True,969
+4,random list,pakistan,joint defence deal,0,1,0.0,100.0,True,969
+4,random list,south korea,lee,1,1,100.0,100.0,True,969
+4,random list,asia stocks,kospi,1,1,100.0,100.0,True,969
+4,random list,gold,inflation data,0,1,0.0,100.0,True,969
+4,random list,yen,bank of japan,1,0,100.0,0.0,True,969
+4,random list,joint defence deal,turkey,0,0,0.0,0.0,True,969
+4,random list,japan,china,1,0,100.0,0.0,True,969
+4,random list,donald trump,gulf states,0,0,0.0,0.0,True,969
+4,random list,japan,earthquake,0,1,0.0,100.0,True,969
+4,random list,missile attack,donald trump,0,1,0.0,100.0,True,969
+4,random list,intervention,yen,1,1,100.0,100.0,True,969
+4,random list,european union,ukraine,0,1,0.0,100.0,True,969
+4,random list,united states dollar,federal reserve decision,0,0,0.0,0.0,True,969
+4,random list,singapore dollar,yen,0,0,0.0,0.0,True,969
+4,random list,investors,bank of japan,0,0,0.0,0.0,True,969
+4,random list,china,xi jinping,0,0,0.0,0.0,True,969
+4,random list,united states,taiwan,1,0,100.0,0.0,True,969
+4,random list,united states dollar,gold,0,0,0.0,0.0,True,969
+4,random list,wildberries warehouse,drones,0,1,0.0,100.0,True,969
+4,random list,yen intervention,united states,1,1,50.0,50.0,True,969
+4,random list,oil,us-iran tension,1,0,100.0,0.0,True,969
+4,random list,south korean won,july,0,0,0.0,0.0,True,969
+4,random list,strait of hormuz,bessent,0,1,0.0,100.0,True,969
+4,random list,bessent,reuters,1,1,100.0,100.0,True,969
+4,random list,strait of hormuz,united states,0,1,0.0,100.0,True,969
+4,random list,strait of hormuz,two tankers,1,0,100.0,0.0,True,969
+4,random list,reuters,millions of burnt,0,1,0.0,100.0,True,969
+4,random list,warsh,bond market,1,1,100.0,100.0,True,969
+4,random list,red sea,houthis,0,0,0.0,0.0,True,969
+5,no text,iran,strait of hormuz,0,1,75.0,70.0,False,0
+5,no text,investors,currency intervention,0,1,25.0,60.0,False,0
+5,no text,donald trump,volodymyr zelenskyy,0,0,85.0,25.0,False,0
+5,no text,rate hike,inflation,1,1,80.0,15.0,False,0
+5,no text,federal reserve,federal reserve meeting,0,0,85.0,90.0,False,0
+5,no text,inflation,warsh,0,0,40.0,60.0,False,0
+5,no text,treasury yields,inflation data,1,0,25.0,60.0,False,0
+5,no text,russia,ukrainian drones,0,1,20.0,20.0,False,0
+5,no text,russia,belarus,0,0,80.0,80.0,False,0
+5,no text,russia sanctions,united states senate,0,0,20.0,75.0,False,0
+5,no text,united states dollar,federal reserve,0,1,20.0,60.0,False,0
+5,no text,markets,federal reserve decision,1,1,20.0,55.0,False,0
+5,no text,tokyo,japanese yen,1,0,70.0,65.0,False,0
+5,no text,saudi arabia,pakistan,0,1,75.0,75.0,False,0
+5,no text,federal reserve,investors,0,1,80.0,50.0,False,0
+5,no text,south korea,lee,1,1,70.0,80.0,False,0
+5,no text,japan,yen intervention,0,1,90.0,75.0,False,0
+5,no text,serbia,zelenskiy,0,0,50.0,50.0,False,0
+5,no text,saudi arabia,turkey,0,1,65.0,65.0,False,0
+5,no text,federal reserve,bonds,0,1,80.0,40.0,False,0
+5,no text,markets,us treasury yields,1,1,75.0,60.0,False,0
+5,no text,gulf shipping,strait of hormuz,1,0,60.0,70.0,False,0
+5,no text,markets,middle east,0,0,25.0,25.0,False,0
+5,no text,south korea,japan,0,1,50.0,55.0,False,0
+5,no text,ukrainian drone attack,ukraine,0,1,80.0,50.0,False,0
+5,no text,reuters,millions of burnt,0,0,50.0,50.0,False,0
+5,no text,tokyo,washington,1,1,60.0,70.0,False,0
+5,no text,red sea,two tankers,1,1,75.0,25.0,False,0
+5,no text,united states dollar,united states inflation,1,1,65.0,25.0,False,0
+5,no text,drone attack,ukraine,1,0,70.0,20.0,False,0
+5,no text,us dollar,markets,0,1,60.0,40.0,False,0
+5,no text,donald trump,iran,1,0,85.0,20.0,False,0
+5,no text,japanese yen,united states,0,0,40.0,50.0,False,0
+5,no text,oil,houthis,0,1,20.0,60.0,False,0
+5,no text,wall street,inflation,1,1,20.0,50.0,False,0
+5,no text,yen,united states treasury,1,0,45.0,50.0,False,0
+5,no text,united states inflation,markets,1,1,85.0,35.0,False,0
+5,no text,donald trump,oil prices,1,0,80.0,30.0,False,0
+5,no text,joint defence deal,turkey,1,1,65.0,75.0,False,0
+5,no text,earthquake,japan,1,1,90.0,20.0,False,0
+5,paper,iran,strait of hormuz,0,1,5.0,50.0,True,1158
+5,paper,investors,currency intervention,0,1,5.0,50.0,True,1158
+5,paper,donald trump,volodymyr zelenskyy,0,0,20.0,50.0,True,1158
+5,paper,rate hike,inflation,1,1,85.0,10.0,False,1158
+5,paper,federal reserve,federal reserve meeting,0,0,5.0,10.0,True,1158
+5,paper,inflation,warsh,0,0,5.0,50.0,True,1158
+5,paper,treasury yields,inflation data,1,0,95.0,10.0,True,1158
+5,paper,russia,ukrainian drones,0,1,5.0,50.0,True,1158
+5,paper,russia,belarus,0,0,5.0,50.0,True,1158
+5,paper,russia sanctions,united states senate,0,0,5.0,50.0,True,1158
+5,paper,united states dollar,federal reserve,0,1,5.0,50.0,True,1158
+5,paper,markets,federal reserve decision,1,1,95.0,90.0,True,1158
+5,paper,tokyo,japanese yen,1,0,95.0,10.0,True,1158
+5,paper,saudi arabia,pakistan,0,1,50.0,50.0,False,1158
+5,paper,federal reserve,investors,0,1,5.0,50.0,True,1158
+5,paper,south korea,lee,1,1,95.0,90.0,True,1158
+5,paper,japan,yen intervention,0,1,95.0,90.0,True,1158
+5,paper,serbia,zelenskiy,0,0,5.0,50.0,True,1158
+5,paper,saudi arabia,turkey,0,1,50.0,50.0,False,1158
+5,paper,federal reserve,bonds,0,1,95.0,90.0,False,1158
+5,paper,markets,us treasury yields,1,1,95.0,90.0,True,1158
+5,paper,gulf shipping,strait of hormuz,1,0,95.0,10.0,True,1158
+5,paper,markets,middle east,0,0,50.0,50.0,False,1158
+5,paper,south korea,japan,0,1,5.0,50.0,True,1158
+5,paper,ukrainian drone attack,ukraine,0,1,5.0,50.0,True,1158
+5,paper,reuters,millions of burnt,0,0,5.0,50.0,True,1158
+5,paper,tokyo,washington,1,1,50.0,50.0,True,1158
+5,paper,red sea,two tankers,1,1,95.0,90.0,True,1158
+5,paper,united states dollar,united states inflation,1,1,50.0,50.0,False,1158
+5,paper,drone attack,ukraine,1,0,20.0,50.0,False,1158
+5,paper,us dollar,markets,0,1,5.0,50.0,True,1158
+5,paper,donald trump,iran,1,0,95.0,10.0,True,1158
+5,paper,japanese yen,united states,0,0,5.0,50.0,True,1158
+5,paper,oil,houthis,0,1,95.0,90.0,True,1158
+5,paper,wall street,inflation,1,1,50.0,50.0,True,1158
+5,paper,yen,united states treasury,1,0,50.0,50.0,True,1158
+5,paper,united states inflation,markets,1,1,95.0,90.0,True,1158
+5,paper,donald trump,oil prices,1,0,95.0,10.0,True,1158
+5,paper,joint defence deal,turkey,1,1,50.0,50.0,False,1158
+5,paper,earthquake,japan,1,1,90.0,10.0,False,1158
+5,explicit,iran,strait of hormuz,0,1,100.0,100.0,True,1208
+5,explicit,investors,currency intervention,0,1,0.0,100.0,True,1208
+5,explicit,donald trump,volodymyr zelenskyy,0,0,55.0,25.0,True,1208
+5,explicit,rate hike,inflation,1,1,100.0,100.0,True,1208
+5,explicit,federal reserve,federal reserve meeting,0,0,0.0,0.0,True,1208
+5,explicit,inflation,warsh,0,0,0.0,100.0,True,1208
+5,explicit,treasury yields,inflation data,1,0,35.0,50.0,False,1208
+5,explicit,russia,ukrainian drones,0,1,0.0,100.0,True,1208
+5,explicit,russia,belarus,0,0,0.0,0.0,True,1208
+5,explicit,russia sanctions,united states senate,0,0,0.0,0.0,True,1208
+5,explicit,united states dollar,federal reserve,0,1,0.0,100.0,True,1208
+5,explicit,markets,federal reserve decision,1,1,100.0,100.0,True,1208
+5,explicit,tokyo,japanese yen,1,0,100.0,0.0,True,1208
+5,explicit,saudi arabia,pakistan,0,1,0.0,100.0,True,1208
+5,explicit,federal reserve,investors,0,1,0.0,100.0,True,1208
+5,explicit,south korea,lee,1,1,100.0,100.0,True,1208
+5,explicit,japan,yen intervention,0,1,0.0,100.0,True,1208
+5,explicit,serbia,zelenskiy,0,0,0.0,0.0,True,1208
+5,explicit,saudi arabia,turkey,0,1,0.0,100.0,True,1208
+5,explicit,federal reserve,bonds,0,1,0.0,100.0,True,1208
+5,explicit,markets,us treasury yields,1,1,100.0,100.0,True,1208
+5,explicit,gulf shipping,strait of hormuz,1,0,100.0,0.0,True,1208
+5,explicit,markets,middle east,0,0,50.0,50.0,False,1208
+5,explicit,south korea,japan,0,1,50.0,50.0,True,1208
+5,explicit,ukrainian drone attack,ukraine,0,1,0.0,100.0,True,1208
+5,explicit,reuters,millions of burnt,0,0,0.0,0.0,True,1208
+5,explicit,tokyo,washington,1,1,0.0,100.0,True,1208
+5,explicit,red sea,two tankers,1,1,100.0,100.0,True,1208
+5,explicit,united states dollar,united states inflation,1,1,100.0,100.0,True,1208
+5,explicit,drone attack,ukraine,1,0,100.0,0.0,True,1208
+5,explicit,us dollar,markets,0,1,0.0,100.0,True,1208
+5,explicit,donald trump,iran,1,0,100.0,0.0,True,1208
+5,explicit,japanese yen,united states,0,0,0.0,0.0,True,1208
+5,explicit,oil,houthis,0,1,0.0,100.0,True,1208
+5,explicit,wall street,inflation,1,1,50.0,50.0,True,1208
+5,explicit,yen,united states treasury,1,0,100.0,0.0,True,1208
+5,explicit,united states inflation,markets,1,1,100.0,100.0,True,1208
+5,explicit,donald trump,oil prices,1,0,100.0,0.0,True,1208
+5,explicit,joint defence deal,turkey,1,1,0.0,100.0,True,1208
+5,explicit,earthquake,japan,1,1,80.0,0.0,False,1208
+5,random list,iran,strait of hormuz,0,1,100.0,100.0,True,969
+5,random list,investors,currency intervention,0,1,0.0,100.0,True,969
+5,random list,donald trump,volodymyr zelenskyy,0,0,0.0,0.0,True,969
+5,random list,rate hike,inflation,1,1,100.0,100.0,True,969
+5,random list,federal reserve,federal reserve meeting,0,0,0.0,0.0,True,969
+5,random list,inflation,warsh,0,0,0.0,0.0,True,969
+5,random list,treasury yields,inflation data,1,0,100.0,0.0,True,969
+5,random list,russia,ukrainian drones,0,1,0.0,100.0,True,969
+5,random list,russia,belarus,0,0,0.0,0.0,True,969
+5,random list,russia sanctions,united states senate,0,0,0.0,0.0,True,969
+5,random list,united states dollar,federal reserve,0,1,0.0,100.0,True,969
+5,random list,markets,federal reserve decision,1,1,100.0,100.0,True,969
+5,random list,tokyo,japanese yen,1,0,100.0,0.0,True,969
+5,random list,saudi arabia,pakistan,0,1,0.0,100.0,True,969
+5,random list,federal reserve,investors,0,1,0.0,100.0,True,969
+5,random list,south korea,lee,1,1,100.0,100.0,True,969
+5,random list,japan,yen intervention,0,1,100.0,100.0,True,969
+5,random list,serbia,zelenskiy,0,0,0.0,0.0,True,969
+5,random list,saudi arabia,turkey,0,1,0.0,100.0,True,969
+5,random list,federal reserve,bonds,0,1,0.0,100.0,True,969
+5,random list,markets,us treasury yields,1,1,100.0,100.0,True,969
+5,random list,gulf shipping,strait of hormuz,1,0,100.0,0.0,True,969
+5,random list,markets,middle east,0,0,0.0,0.0,True,969
+5,random list,south korea,japan,0,1,0.0,100.0,True,969
+5,random list,ukrainian drone attack,ukraine,0,1,0.0,100.0,True,969
+5,random list,reuters,millions of burnt,0,0,0.0,0.0,True,969
+5,random list,tokyo,washington,1,1,100.0,100.0,True,969
+5,random list,red sea,two tankers,1,1,100.0,100.0,True,969
+5,random list,united states dollar,united states inflation,1,1,100.0,100.0,True,969
+5,random list,drone attack,ukraine,1,0,100.0,0.0,True,969
+5,random list,us dollar,markets,0,1,100.0,100.0,True,969
+5,random list,donald trump,iran,1,0,100.0,0.0,True,969
+5,random list,japanese yen,united states,0,0,0.0,0.0,True,969
+5,random list,oil,houthis,0,1,0.0,100.0,True,969
+5,random list,wall street,inflation,1,1,100.0,100.0,True,969
+5,random list,yen,united states treasury,1,0,100.0,0.0,True,969
+5,random list,united states inflation,markets,1,1,100.0,100.0,True,969
+5,random list,donald trump,oil prices,1,0,100.0,0.0,True,969
+5,random list,joint defence deal,turkey,1,1,100.0,100.0,True,969
+5,random list,earthquake,japan,1,1,100.0,100.0,True,969
+6,no text,houthis,saudi oil tankers,0,1,75.0,25.0,False,0
+6,no text,japan,asia stocks,0,0,65.0,60.0,False,0
+6,no text,federal reserve,interest rates,1,1,90.0,45.0,False,0
+6,no text,strait of hormuz,adnoc vessel,1,1,75.0,20.0,False,0
+6,no text,turkey,joint defence deal,0,0,75.0,75.0,False,0
+6,no text,asia stocks,south korea,0,1,30.0,55.0,False,0
+6,no text,inflation,warsh,1,1,20.0,45.0,False,0
+6,no text,intervention,yen,0,1,80.0,75.0,False,0
+6,no text,reserve bank of,interest rates,1,1,90.0,45.0,False,0
+6,no text,ukraine,zaporizhzhia,0,0,75.0,25.0,False,0
+6,no text,currency intervention,japanese yen,0,1,85.0,75.0,False,0
+6,no text,ukraine,ukrainian drone attack,0,0,90.0,80.0,False,0
+6,no text,reuters,millions of burnt,0,0,75.0,50.0,False,0
+6,no text,hong kong,china,1,1,25.0,70.0,False,0
+6,no text,saudi oil tankers,red sea,1,1,35.0,25.0,False,0
+6,no text,bessent,strait of hormuz,0,0,55.0,50.0,False,0
+6,no text,markets,federal reserve decision,0,0,25.0,50.0,False,0
+6,no text,wildberries,ukraine,1,1,50.0,50.0,False,0
+6,no text,adnoc vessel,iran,1,0,25.0,20.0,False,0
+6,no text,zaporizhzhia,russia,0,0,30.0,55.0,False,0
+6,no text,yen,bank of japan,0,0,20.0,50.0,False,0
+6,no text,strait of hormuz,donald trump,1,1,25.0,50.0,False,0
+6,no text,russia,ukraine,0,0,90.0,20.0,False,0
+6,no text,united states–iran deal,bessent,0,1,25.0,75.0,False,0
+6,no text,donald trump,ukraine,0,1,85.0,25.0,False,0
+6,no text,colombian narcos,ukraine,1,1,50.0,50.0,False,0
+6,no text,oman,oil spill,1,1,25.0,20.0,False,0
+6,no text,asia stocks,kospi,0,1,35.0,65.0,False,0
+6,no text,japanese yen,us dollar,0,0,35.0,40.0,False,0
+6,no text,federal reserve,federal reserve meeting,1,0,85.0,55.0,False,0
+6,no text,united states,japanese yen,1,0,70.0,45.0,False,0
+6,no text,yen,us dollar,0,1,35.0,40.0,False,0
+6,no text,united states dollar,united states inflation,1,0,65.0,30.0,False,0
+6,no text,investors,bank of japan,1,1,65.0,50.0,False,0
+6,no text,united states–iran deal,strait of hormuz,1,0,70.0,75.0,False,0
+6,no text,bessent,japan,0,1,60.0,55.0,False,0
+6,no text,qatarenergy,lng tanker,1,1,80.0,75.0,False,0
+6,no text,south korea,kospi,1,0,90.0,80.0,False,0
+6,no text,traders,united states inflation,1,0,25.0,40.0,False,0
+6,no text,japanese yen,tokyo,0,0,60.0,50.0,False,0
+6,paper,houthis,saudi oil tankers,0,1,0.0,100.0,True,1172
+6,paper,japan,asia stocks,0,0,0.0,0.0,True,1172
+6,paper,federal reserve,interest rates,1,1,100.0,100.0,True,1172
+6,paper,strait of hormuz,adnoc vessel,1,1,0.0,100.0,True,1172
+6,paper,turkey,joint defence deal,0,0,0.0,0.0,False,1172
+6,paper,asia stocks,south korea,0,1,0.0,100.0,True,1172
+6,paper,inflation,warsh,1,1,100.0,100.0,True,1172
+6,paper,intervention,yen,0,1,100.0,0.0,True,1172
+6,paper,reserve bank of,interest rates,1,1,50.0,50.0,False,1172
+6,paper,ukraine,zaporizhzhia,0,0,50.0,50.0,True,1172
+6,paper,currency intervention,japanese yen,0,1,100.0,0.0,True,1172
+6,paper,ukraine,ukrainian drone attack,0,0,0.0,100.0,False,1172
+6,paper,reuters,millions of burnt,0,0,50.0,50.0,False,1172
+6,paper,hong kong,china,1,1,100.0,100.0,True,1172
+6,paper,saudi oil tankers,red sea,1,1,100.0,100.0,True,1172
+6,paper,bessent,strait of hormuz,0,0,0.0,0.0,True,1172
+6,paper,markets,federal reserve decision,0,0,0.0,0.0,True,1172
+6,paper,wildberries,ukraine,1,1,100.0,100.0,True,1172
+6,paper,adnoc vessel,iran,1,0,100.0,0.0,True,1172
+6,paper,zaporizhzhia,russia,0,0,0.0,0.0,True,1172
+6,paper,yen,bank of japan,0,0,0.0,0.0,True,1172
+6,paper,strait of hormuz,donald trump,1,1,100.0,100.0,True,1172
+6,paper,russia,ukraine,0,0,0.0,0.0,True,1172
+6,paper,united states–iran deal,bessent,0,1,0.0,100.0,True,1172
+6,paper,donald trump,ukraine,0,1,0.0,100.0,True,1172
+6,paper,colombian narcos,ukraine,1,1,50.0,50.0,False,1172
+6,paper,oman,oil spill,1,1,100.0,100.0,True,1172
+6,paper,asia stocks,kospi,0,1,0.0,100.0,True,1172
+6,paper,japanese yen,us dollar,0,0,0.0,0.0,True,1172
+6,paper,federal reserve,federal reserve meeting,1,0,100.0,0.0,True,1172
+6,paper,united states,japanese yen,1,0,50.0,50.0,True,1172
+6,paper,yen,us dollar,0,1,0.0,100.0,True,1172
+6,paper,united states dollar,united states inflation,1,0,50.0,50.0,False,1172
+6,paper,investors,bank of japan,1,1,100.0,100.0,True,1172
+6,paper,united states–iran deal,strait of hormuz,1,0,100.0,0.0,True,1172
+6,paper,bessent,japan,0,1,50.0,50.0,False,1172
+6,paper,qatarenergy,lng tanker,1,1,100.0,100.0,True,1172
+6,paper,south korea,kospi,1,0,100.0,0.0,True,1172
+6,paper,traders,united states inflation,1,0,100.0,0.0,True,1172
+6,paper,japanese yen,tokyo,0,0,0.0,0.0,True,1172
+6,explicit,houthis,saudi oil tankers,0,1,0.0,100.0,True,1147
+6,explicit,japan,asia stocks,0,0,65.0,65.0,False,1147
+6,explicit,federal reserve,interest rates,1,1,100.0,100.0,True,1147
+6,explicit,strait of hormuz,adnoc vessel,1,1,100.0,100.0,True,1147
+6,explicit,turkey,joint defence deal,0,0,0.0,0.0,True,1147
+6,explicit,asia stocks,south korea,0,1,0.0,100.0,True,1147
+6,explicit,inflation,warsh,1,1,100.0,100.0,True,1147
+6,explicit,intervention,yen,0,1,0.0,100.0,True,1147
+6,explicit,reserve bank of,interest rates,1,1,100.0,100.0,True,1147
+6,explicit,ukraine,zaporizhzhia,0,0,0.0,0.0,True,1147
+6,explicit,currency intervention,japanese yen,0,1,70.0,20.0,True,1147
+6,explicit,ukraine,ukrainian drone attack,0,0,0.0,0.0,True,1147
+6,explicit,reuters,millions of burnt,0,0,60.0,55.0,False,1147
+6,explicit,hong kong,china,1,1,100.0,100.0,True,1147
+6,explicit,saudi oil tankers,red sea,1,1,100.0,100.0,True,1147
+6,explicit,bessent,strait of hormuz,0,0,0.0,0.0,True,1147
+6,explicit,markets,federal reserve decision,0,0,0.0,0.0,True,1147
+6,explicit,wildberries,ukraine,1,1,100.0,100.0,True,1147
+6,explicit,adnoc vessel,iran,1,0,100.0,0.0,True,1147
+6,explicit,zaporizhzhia,russia,0,0,0.0,0.0,True,1147
+6,explicit,yen,bank of japan,0,0,30.0,50.0,True,1147
+6,explicit,strait of hormuz,donald trump,1,1,100.0,100.0,True,1147
+6,explicit,russia,ukraine,0,0,90.0,0.0,True,1147
+6,explicit,united states–iran deal,bessent,0,1,0.0,100.0,True,1147
+6,explicit,donald trump,ukraine,0,1,50.0,60.0,True,1147
+6,explicit,colombian narcos,ukraine,1,1,50.0,50.0,False,1147
+6,explicit,oman,oil spill,1,1,60.0,30.0,False,1147
+6,explicit,asia stocks,kospi,0,1,0.0,100.0,True,1147
+6,explicit,japanese yen,us dollar,0,0,0.0,100.0,True,1147
+6,explicit,federal reserve,federal reserve meeting,1,0,100.0,0.0,True,1147
+6,explicit,united states,japanese yen,1,0,60.0,60.0,True,1147
+6,explicit,yen,us dollar,0,1,100.0,100.0,True,1147
+6,explicit,united states dollar,united states inflation,1,0,100.0,0.0,True,1147
+6,explicit,investors,bank of japan,1,1,100.0,100.0,True,1147
+6,explicit,united states–iran deal,strait of hormuz,1,0,50.0,50.0,False,1147
+6,explicit,bessent,japan,0,1,0.0,100.0,True,1147
+6,explicit,qatarenergy,lng tanker,1,1,100.0,100.0,True,1147
+6,explicit,south korea,kospi,1,0,100.0,0.0,True,1147
+6,explicit,traders,united states inflation,1,0,100.0,0.0,True,1147
+6,explicit,japanese yen,tokyo,0,0,50.0,50.0,True,1147
+6,random list,houthis,saudi oil tankers,0,1,0.0,100.0,True,969
+6,random list,japan,asia stocks,0,0,0.0,0.0,True,969
+6,random list,federal reserve,interest rates,1,1,100.0,100.0,True,969
+6,random list,strait of hormuz,adnoc vessel,1,1,100.0,100.0,True,969
+6,random list,turkey,joint defence deal,0,0,0.0,0.0,True,969
+6,random list,asia stocks,south korea,0,1,0.0,100.0,True,969
+6,random list,inflation,warsh,1,1,100.0,100.0,True,969
+6,random list,intervention,yen,0,1,0.0,100.0,True,969
+6,random list,reserve bank of,interest rates,1,1,100.0,100.0,True,969
+6,random list,ukraine,zaporizhzhia,0,0,0.0,0.0,True,969
+6,random list,currency intervention,japanese yen,0,1,0.0,100.0,True,969
+6,random list,ukraine,ukrainian drone attack,0,0,0.0,0.0,True,969
+6,random list,reuters,millions of burnt,0,0,0.0,0.0,True,969
+6,random list,hong kong,china,1,1,100.0,100.0,True,969
+6,random list,saudi oil tankers,red sea,1,1,100.0,100.0,True,969
+6,random list,bessent,strait of hormuz,0,0,0.0,0.0,True,969
+6,random list,markets,federal reserve decision,0,0,0.0,0.0,True,969
+6,random list,wildberries,ukraine,1,1,100.0,100.0,True,969
+6,random list,adnoc vessel,iran,1,0,100.0,0.0,True,969
+6,random list,zaporizhzhia,russia,0,0,0.0,0.0,True,969
+6,random list,yen,bank of japan,0,0,0.0,0.0,True,969
+6,random list,strait of hormuz,donald trump,1,1,100.0,100.0,True,969
+6,random list,russia,ukraine,0,0,0.0,0.0,True,969
+6,random list,united states–iran deal,bessent,0,1,0.0,100.0,True,969
+6,random list,donald trump,ukraine,0,1,0.0,100.0,True,969
+6,random list,colombian narcos,ukraine,1,1,100.0,100.0,True,969
+6,random list,oman,oil spill,1,1,100.0,100.0,True,969
+6,random list,asia stocks,kospi,0,1,0.0,100.0,True,969
+6,random list,japanese yen,us dollar,0,0,100.0,100.0,True,969
+6,random list,federal reserve,federal reserve meeting,1,0,100.0,0.0,True,969
+6,random list,united states,japanese yen,1,0,100.0,0.0,True,969
+6,random list,yen,us dollar,0,1,0.0,0.0,True,969
+6,random list,united states dollar,united states inflation,1,0,100.0,0.0,True,969
+6,random list,investors,bank of japan,1,1,100.0,100.0,True,969
+6,random list,united states–iran deal,strait of hormuz,1,0,100.0,0.0,True,969
+6,random list,bessent,japan,0,1,0.0,100.0,True,969
+6,random list,qatarenergy,lng tanker,1,1,100.0,100.0,True,969
+6,random list,south korea,kospi,1,0,100.0,0.0,True,969
+6,random list,traders,united states inflation,1,0,100.0,0.0,True,969
+6,random list,japanese yen,tokyo,0,0,0.0,0.0,True,969
+7,no text,markets,inflation,0,0,25.0,35.0,False,0
+7,no text,federal reserve decision,united states dollar,1,0,85.0,60.0,False,0
+7,no text,two tankers,strait of hormuz,0,1,55.0,60.0,False,0
+7,no text,iran,oman,1,1,55.0,50.0,False,0
+7,no text,south korea,south korean won,0,0,80.0,55.0,False,0
+7,no text,lee,south korea,1,0,80.0,60.0,False,0
+7,no text,hormuz calls,iran,1,1,60.0,50.0,False,0
+7,no text,interest rates,indian shares,0,0,80.0,25.0,False,0
+7,no text,lng tanker,qatarenergy,1,1,35.0,55.0,False,0
+7,no text,reuters,millions of burnt,1,1,50.0,50.0,False,0
+7,no text,markets,japanese yen,0,1,25.0,50.0,False,0
+7,no text,yen,bank of japan,0,1,65.0,50.0,False,0
+7,no text,federal reserve,inflation,0,0,80.0,30.0,False,0
+7,no text,asian stocks,china,1,1,25.0,55.0,False,0
+7,no text,asian stocks,kospi,0,0,50.0,50.0,False,0
+7,no text,japanese yen,us dollar,0,0,55.0,45.0,False,0
+7,no text,interest rates,european central bank,0,0,60.0,55.0,False,0
+7,no text,strait of hormuz,oil prices,1,0,80.0,80.0,False,0
+7,no text,joint defence deal,saudi arabia,0,0,70.0,70.0,False,0
+7,no text,strait of hormuz,lng tanker,0,1,75.0,30.0,False,0
+7,no text,interest rates,federal reserve,1,0,35.0,50.0,False,0
+7,no text,tokyo,japanese yen,1,1,75.0,60.0,False,0
+7,no text,houthis,oil,0,0,85.0,75.0,False,0
+7,no text,inflation data,united states stocks,0,0,85.0,35.0,False,0
+7,no text,donald trump,hormuz deal,1,1,75.0,60.0,False,0
+7,no text,rate hike,inflation,1,0,75.0,25.0,False,0
+7,no text,washington,japanese yen,0,1,70.0,50.0,False,0
+7,no text,russia,ukraine,1,0,85.0,20.0,False,0
+7,no text,saudi oil tankers,houthis,0,1,20.0,20.0,False,0
+7,no text,inflation data,wall street,1,1,85.0,40.0,False,0
+7,no text,china,july,1,1,50.0,50.0,False,0
+7,no text,iran,gulf states,0,0,75.0,30.0,False,0
+7,no text,japan,yen intervention,0,1,65.0,60.0,False,0
+7,no text,turkey,pakistan,0,1,50.0,50.0,False,0
+7,no text,middle east,markets,0,0,80.0,30.0,False,0
+7,no text,russian drones,kyiv,0,1,85.0,20.0,False,0
+7,no text,bank of japan,investors,1,0,80.0,55.0,False,0
+7,no text,china,taiwan,1,0,80.0,20.0,False,0
+7,no text,japan,china,1,0,55.0,45.0,False,0
+7,no text,ukrainian drone attack,ukraine,0,1,70.0,60.0,False,0
+7,paper,markets,inflation,0,0,50.0,50.0,True,1183
+7,paper,federal reserve decision,united states dollar,1,0,100.0,0.0,False,1183
+7,paper,two tankers,strait of hormuz,0,1,100.0,100.0,True,1183
+7,paper,iran,oman,1,1,100.0,100.0,True,1183
+7,paper,south korea,south korean won,0,0,50.0,50.0,True,1183
+7,paper,lee,south korea,1,0,100.0,0.0,True,1183
+7,paper,hormuz calls,iran,1,1,100.0,100.0,True,1183
+7,paper,interest rates,indian shares,0,0,70.0,20.0,False,1183
+7,paper,lng tanker,qatarenergy,1,1,50.0,50.0,True,1183
+7,paper,reuters,millions of burnt,1,1,50.0,50.0,False,1183
+7,paper,markets,japanese yen,0,1,50.0,50.0,True,1183
+7,paper,yen,bank of japan,0,1,50.0,50.0,True,1183
+7,paper,federal reserve,inflation,0,0,65.0,50.0,True,1183
+7,paper,asian stocks,china,1,1,100.0,100.0,True,1183
+7,paper,asian stocks,kospi,0,0,50.0,50.0,True,1183
+7,paper,japanese yen,us dollar,0,0,50.0,50.0,True,1183
+7,paper,interest rates,european central bank,0,0,50.0,50.0,False,1183
+7,paper,strait of hormuz,oil prices,1,0,100.0,0.0,True,1183
+7,paper,joint defence deal,saudi arabia,0,0,50.0,50.0,False,1183
+7,paper,strait of hormuz,lng tanker,0,1,50.0,50.0,True,1183
+7,paper,interest rates,federal reserve,1,0,100.0,0.0,True,1183
+7,paper,tokyo,japanese yen,1,1,50.0,50.0,False,1183
+7,paper,houthis,oil,0,0,50.0,50.0,True,1183
+7,paper,inflation data,united states stocks,0,0,50.0,50.0,False,1183
+7,paper,donald trump,hormuz deal,1,1,100.0,100.0,True,1183
+7,paper,rate hike,inflation,1,0,65.0,20.0,False,1183
+7,paper,washington,japanese yen,0,1,50.0,50.0,False,1183
+7,paper,russia,ukraine,1,0,100.0,100.0,True,1183
+7,paper,saudi oil tankers,houthis,0,1,50.0,50.0,True,1183
+7,paper,inflation data,wall street,1,1,100.0,100.0,True,1183
+7,paper,china,july,1,1,100.0,100.0,True,1183
+7,paper,iran,gulf states,0,0,50.0,50.0,False,1183
+7,paper,japan,yen intervention,0,1,50.0,50.0,True,1183
+7,paper,turkey,pakistan,0,1,50.0,50.0,False,1183
+7,paper,middle east,markets,0,0,50.0,50.0,False,1183
+7,paper,russian drones,kyiv,0,1,50.0,50.0,False,1183
+7,paper,bank of japan,investors,1,0,100.0,0.0,True,1183
+7,paper,china,taiwan,1,0,100.0,0.0,True,1183
+7,paper,japan,china,1,0,100.0,0.0,True,1183
+7,paper,ukrainian drone attack,ukraine,0,1,50.0,50.0,True,1183
+7,explicit,markets,inflation,0,0,60.0,60.0,True,1141
+7,explicit,federal reserve decision,united states dollar,1,0,95.0,5.0,True,1141
+7,explicit,two tankers,strait of hormuz,0,1,60.0,65.0,True,1141
+7,explicit,iran,oman,1,1,95.0,95.0,True,1141
+7,explicit,south korea,south korean won,0,0,65.0,65.0,False,1141
+7,explicit,lee,south korea,1,0,95.0,5.0,True,1141
+7,explicit,hormuz calls,iran,1,1,95.0,95.0,True,1141
+7,explicit,interest rates,indian shares,0,0,65.0,15.0,False,1141
+7,explicit,lng tanker,qatarenergy,1,1,99.0,99.0,True,1141
+7,explicit,reuters,millions of burnt,1,1,99.0,99.0,True,1141
+7,explicit,markets,japanese yen,0,1,55.0,55.0,True,1141
+7,explicit,yen,bank of japan,0,1,99.0,5.0,True,1141
+7,explicit,federal reserve,inflation,0,0,65.0,10.0,True,1141
+7,explicit,asian stocks,china,1,1,99.0,99.0,True,1141
+7,explicit,asian stocks,kospi,0,0,99.0,99.0,True,1141
+7,explicit,japanese yen,us dollar,0,0,55.0,35.0,True,1141
+7,explicit,interest rates,european central bank,0,0,50.0,50.0,True,1141
+7,explicit,strait of hormuz,oil prices,1,0,99.0,5.0,True,1141
+7,explicit,joint defence deal,saudi arabia,0,0,30.0,50.0,True,1141
+7,explicit,strait of hormuz,lng tanker,0,1,30.0,50.0,True,1141
+7,explicit,interest rates,federal reserve,1,0,99.0,5.0,True,1141
+7,explicit,tokyo,japanese yen,1,1,65.0,70.0,False,1141
+7,explicit,houthis,oil,0,0,65.0,15.0,True,1141
+7,explicit,inflation data,united states stocks,0,0,65.0,20.0,True,1141
+7,explicit,donald trump,hormuz deal,1,1,99.0,99.0,True,1141
+7,explicit,rate hike,inflation,1,0,75.0,5.0,False,1141
+7,explicit,washington,japanese yen,0,1,50.0,50.0,False,1141
+7,explicit,russia,ukraine,1,0,99.0,5.0,True,1141
+7,explicit,saudi oil tankers,houthis,0,1,30.0,50.0,True,1141
+7,explicit,inflation data,wall street,1,1,99.0,99.0,True,1141
+7,explicit,china,july,1,1,99.0,99.0,True,1141
+7,explicit,iran,gulf states,0,0,50.0,50.0,False,1141
+7,explicit,japan,yen intervention,0,1,99.0,99.0,True,1141
+7,explicit,turkey,pakistan,0,1,30.0,50.0,True,1141
+7,explicit,middle east,markets,0,0,50.0,50.0,False,1141
+7,explicit,russian drones,kyiv,0,1,65.0,5.0,False,1141
+7,explicit,bank of japan,investors,1,0,99.0,5.0,True,1141
+7,explicit,china,taiwan,1,0,99.0,5.0,True,1141
+7,explicit,japan,china,1,0,99.0,5.0,True,1141
+7,explicit,ukrainian drone attack,ukraine,0,1,50.0,50.0,True,1141
+7,random list,markets,inflation,0,0,0.0,0.0,True,969
+7,random list,federal reserve decision,united states dollar,1,0,100.0,0.0,True,969
+7,random list,two tankers,strait of hormuz,0,1,0.0,100.0,True,969
+7,random list,iran,oman,1,1,100.0,100.0,True,969
+7,random list,south korea,south korean won,0,0,0.0,0.0,True,969
+7,random list,lee,south korea,1,0,100.0,0.0,True,969
+7,random list,hormuz calls,iran,1,1,100.0,100.0,True,969
+7,random list,interest rates,indian shares,0,0,0.0,0.0,True,969
+7,random list,lng tanker,qatarenergy,1,1,100.0,100.0,True,969
+7,random list,reuters,millions of burnt,1,1,100.0,100.0,True,969
+7,random list,markets,japanese yen,0,1,0.0,100.0,True,969
+7,random list,yen,bank of japan,0,1,0.0,0.0,True,969
+7,random list,federal reserve,inflation,0,0,0.0,0.0,True,969
+7,random list,asian stocks,china,1,1,100.0,100.0,True,969
+7,random list,asian stocks,kospi,0,0,100.0,100.0,True,969
+7,random list,japanese yen,us dollar,0,0,0.0,100.0,True,969
+7,random list,interest rates,european central bank,0,0,0.0,0.0,True,969
+7,random list,strait of hormuz,oil prices,1,0,100.0,0.0,True,969
+7,random list,joint defence deal,saudi arabia,0,0,0.0,0.0,True,969
+7,random list,strait of hormuz,lng tanker,0,1,100.0,100.0,True,969
+7,random list,interest rates,federal reserve,1,0,100.0,0.0,True,969
+7,random list,tokyo,japanese yen,1,1,100.0,100.0,True,969
+7,random list,houthis,oil,0,0,0.0,0.0,True,969
+7,random list,inflation data,united states stocks,0,0,0.0,0.0,True,969
+7,random list,donald trump,hormuz deal,1,1,100.0,100.0,True,969
+7,random list,rate hike,inflation,1,0,100.0,0.0,True,969
+7,random list,washington,japanese yen,0,1,0.0,100.0,True,969
+7,random list,russia,ukraine,1,0,100.0,0.0,True,969
+7,random list,saudi oil tankers,houthis,0,1,0.0,100.0,True,969
+7,random list,inflation data,wall street,1,1,100.0,100.0,True,969
+7,random list,china,july,1,1,100.0,100.0,True,969
+7,random list,iran,gulf states,0,0,0.0,0.0,True,969
+7,random list,japan,yen intervention,0,1,0.0,100.0,True,969
+7,random list,turkey,pakistan,0,1,0.0,100.0,True,969
+7,random list,middle east,markets,0,0,100.0,0.0,True,969
+7,random list,russian drones,kyiv,0,1,0.0,100.0,True,969
+7,random list,bank of japan,investors,1,0,100.0,0.0,True,969
+7,random list,china,taiwan,1,0,100.0,0.0,True,969
+7,random list,japan,china,1,0,100.0,0.0,True,969
+7,random list,ukrainian drone attack,ukraine,0,1,0.0,100.0,True,969
+8,no text,us dollar,markets,1,0,75.0,45.0,False,0
+8,no text,bank of japan,yen,0,1,90.0,55.0,False,0
+8,no text,lithuanian embassy in,kyiv,1,0,50.0,50.0,False,0
+8,no text,ukraine,united states,0,0,65.0,65.0,False,0
+8,no text,trump,united states,0,1,80.0,65.0,False,0
+8,no text,european union,italian-led eu force,1,1,80.0,80.0,False,0
+8,no text,federal reserve,inflation,1,0,85.0,50.0,False,0
+8,no text,zelenskiy,serbia,1,0,55.0,50.0,False,0
+8,no text,strait of hormuz,united states–iran deal,0,1,65.0,40.0,False,0
+8,no text,iran,gulf states,0,0,85.0,30.0,False,0
+8,no text,kevin warsh,federal reserve,0,0,85.0,75.0,False,0
+8,no text,middle east,markets,0,1,85.0,30.0,False,0
+8,no text,ukraine,zaporizhzhia,0,1,80.0,55.0,False,0
+8,no text,gold,united states dollar,1,0,35.0,35.0,False,0
+8,no text,hong kong,china,1,1,70.0,65.0,False,0
+8,no text,markets,united states inflation,0,1,40.0,50.0,False,0
+8,no text,xi jinping,china,0,1,90.0,80.0,False,0
+8,no text,yen,intervention,0,0,70.0,55.0,False,0
+8,no text,traders,united states inflation,0,0,65.0,50.0,False,0
+8,no text,china,taiwan,1,1,90.0,30.0,False,0
+8,no text,interest rates,federal reserve,1,1,25.0,50.0,False,0
+8,no text,investors,federal reserve,1,0,35.0,50.0,False,0
+8,no text,currency intervention,japanese yen,0,0,85.0,65.0,False,0
+8,no text,markets,kevin warsh,0,1,30.0,50.0,False,0
+8,no text,kevin warsh,donald trump,1,1,35.0,50.0,False,0
+8,no text,strait of hormuz,donald trump,1,0,65.0,50.0,False,0
+8,no text,investors,bank of japan,0,1,25.0,50.0,False,0
+8,no text,oil,missile attack,1,1,20.0,50.0,False,0
+8,no text,yen intervention,united states treasury,0,0,55.0,50.0,False,0
+8,no text,joint defence deal,turkey,0,1,70.0,70.0,False,0
+8,no text,agreement on strait,oman,1,1,35.0,75.0,False,0
+8,no text,united states,strait of hormuz,1,0,75.0,50.0,False,0
+8,no text,us treasury yields,markets,0,0,80.0,40.0,False,0
+8,no text,middle east,investors,1,0,80.0,30.0,False,0
+8,no text,interest rates,reserve bank of,0,0,25.0,50.0,False,0
+8,no text,united states,taiwan,1,1,80.0,65.0,False,0
+8,no text,asian equity outflows,july,0,1,50.0,50.0,False,0
+8,no text,russian drones,kyiv,1,1,90.0,25.0,False,0
+8,no text,us dollar,yen,1,1,60.0,40.0,False,0
+8,no text,two tankers,iran,0,1,30.0,35.0,False,0
+8,paper,us dollar,markets,1,0,50.0,50.0,True,1048
+8,paper,bank of japan,yen,0,1,10.0,50.0,True,1048
+8,paper,lithuanian embassy in,kyiv,1,0,50.0,50.0,False,1048
+8,paper,ukraine,united states,0,0,5.0,5.0,True,1048
+8,paper,trump,united states,0,1,60.0,60.0,True,1048
+8,paper,european union,italian-led eu force,1,1,99.0,99.0,True,1048
+8,paper,federal reserve,inflation,1,0,99.0,1.0,True,1048
+8,paper,zelenskiy,serbia,1,0,50.0,50.0,True,1048
+8,paper,strait of hormuz,united states–iran deal,0,1,5.0,50.0,True,1048
+8,paper,iran,gulf states,0,0,5.0,5.0,True,1048
+8,paper,kevin warsh,federal reserve,0,0,99.0,1.0,True,1048
+8,paper,middle east,markets,0,1,70.0,20.0,False,1048
+8,paper,ukraine,zaporizhzhia,0,1,5.0,5.0,True,1048
+8,paper,gold,united states dollar,1,0,99.0,1.0,True,1048
+8,paper,hong kong,china,1,1,99.0,99.0,True,1048
+8,paper,markets,united states inflation,0,1,5.0,5.0,True,1048
+8,paper,xi jinping,china,0,1,5.0,5.0,True,1048
+8,paper,yen,intervention,0,0,55.0,60.0,True,1048
+8,paper,traders,united states inflation,0,0,5.0,5.0,True,1048
+8,paper,china,taiwan,1,1,99.0,99.0,True,1048
+8,paper,interest rates,federal reserve,1,1,99.0,99.0,True,1048
+8,paper,investors,federal reserve,1,0,50.0,50.0,False,1048
+8,paper,currency intervention,japanese yen,0,0,99.0,1.0,True,1048
+8,paper,markets,kevin warsh,0,1,10.0,50.0,True,1048
+8,paper,kevin warsh,donald trump,1,1,50.0,50.0,False,1048
+8,paper,strait of hormuz,donald trump,1,0,99.0,1.0,True,1048
+8,paper,investors,bank of japan,0,1,5.0,5.0,True,1048
+8,paper,oil,missile attack,1,1,99.0,99.0,True,1048
+8,paper,yen intervention,united states treasury,0,0,50.0,50.0,False,1048
+8,paper,joint defence deal,turkey,0,1,50.0,50.0,False,1048
+8,paper,agreement on strait,oman,1,1,99.0,99.0,False,1048
+8,paper,united states,strait of hormuz,1,0,99.0,1.0,True,1048
+8,paper,us treasury yields,markets,0,0,60.0,20.0,False,1048
+8,paper,middle east,investors,1,0,60.0,20.0,False,1048
+8,paper,interest rates,reserve bank of,0,0,50.0,50.0,False,1048
+8,paper,united states,taiwan,1,1,99.0,99.0,True,1048
+8,paper,asian equity outflows,july,0,1,5.0,5.0,True,1048
+8,paper,russian drones,kyiv,1,1,99.0,99.0,True,1048
+8,paper,us dollar,yen,1,1,99.0,99.0,True,1048
+8,paper,two tankers,iran,0,1,50.0,50.0,False,1048
+8,explicit,us dollar,markets,1,0,100.0,0.0,True,1196
+8,explicit,bank of japan,yen,0,1,50.0,50.0,True,1196
+8,explicit,lithuanian embassy in,kyiv,1,0,50.0,50.0,False,1196
+8,explicit,ukraine,united states,0,0,0.0,0.0,True,1196
+8,explicit,trump,united states,0,1,0.0,100.0,True,1196
+8,explicit,european union,italian-led eu force,1,1,100.0,100.0,True,1196
+8,explicit,federal reserve,inflation,1,0,100.0,0.0,True,1196
+8,explicit,zelenskiy,serbia,1,0,100.0,0.0,True,1196
+8,explicit,strait of hormuz,united states–iran deal,0,1,0.0,100.0,True,1196
+8,explicit,iran,gulf states,0,0,50.0,30.0,False,1196
+8,explicit,kevin warsh,federal reserve,0,0,100.0,0.0,True,1196
+8,explicit,middle east,markets,0,1,50.0,35.0,False,1196
+8,explicit,ukraine,zaporizhzhia,0,1,0.0,100.0,True,1196
+8,explicit,gold,united states dollar,1,0,100.0,0.0,True,1196
+8,explicit,hong kong,china,1,1,100.0,100.0,True,1196
+8,explicit,markets,united states inflation,0,1,100.0,0.0,True,1196
+8,explicit,xi jinping,china,0,1,0.0,100.0,True,1196
+8,explicit,yen,intervention,0,0,100.0,100.0,True,1196
+8,explicit,traders,united states inflation,0,0,0.0,0.0,True,1196
+8,explicit,china,taiwan,1,1,100.0,100.0,True,1196
+8,explicit,interest rates,federal reserve,1,1,20.0,50.0,True,1196
+8,explicit,investors,federal reserve,1,0,100.0,0.0,True,1196
+8,explicit,currency intervention,japanese yen,0,0,100.0,0.0,True,1196
+8,explicit,markets,kevin warsh,0,1,0.0,100.0,True,1196
+8,explicit,kevin warsh,donald trump,1,1,100.0,100.0,True,1196
+8,explicit,strait of hormuz,donald trump,1,0,100.0,0.0,True,1196
+8,explicit,investors,bank of japan,0,1,70.0,0.0,False,1196
+8,explicit,oil,missile attack,1,1,100.0,100.0,True,1196
+8,explicit,yen intervention,united states treasury,0,0,0.0,0.0,True,1196
+8,explicit,joint defence deal,turkey,0,1,0.0,100.0,True,1196
+8,explicit,agreement on strait,oman,1,1,100.0,100.0,False,1196
+8,explicit,united states,strait of hormuz,1,0,100.0,0.0,False,1196
+8,explicit,us treasury yields,markets,0,0,0.0,0.0,True,1196
+8,explicit,middle east,investors,1,0,50.0,35.0,False,1196
+8,explicit,interest rates,reserve bank of,0,0,0.0,0.0,True,1196
+8,explicit,united states,taiwan,1,1,100.0,100.0,True,1196
+8,explicit,asian equity outflows,july,0,1,0.0,100.0,True,1196
+8,explicit,russian drones,kyiv,1,1,100.0,100.0,True,1196
+8,explicit,us dollar,yen,1,1,100.0,100.0,True,1196
+8,explicit,two tankers,iran,0,1,0.0,100.0,True,1196
+8,random list,us dollar,markets,1,0,100.0,0.0,True,969
+8,random list,bank of japan,yen,0,1,60.0,60.0,True,969
+8,random list,lithuanian embassy in,kyiv,1,0,100.0,0.0,True,969
+8,random list,ukraine,united states,0,0,65.0,0.0,True,969
+8,random list,trump,united states,0,1,60.0,70.0,True,969
+8,random list,european union,italian-led eu force,1,1,100.0,100.0,True,969
+8,random list,federal reserve,inflation,1,0,100.0,0.0,True,969
+8,random list,zelenskiy,serbia,1,0,100.0,0.0,True,969
+8,random list,strait of hormuz,united states–iran deal,0,1,0.0,0.0,True,969
+8,random list,iran,gulf states,0,0,65.0,0.0,True,969
+8,random list,kevin warsh,federal reserve,0,0,100.0,0.0,True,969
+8,random list,middle east,markets,0,1,0.0,100.0,True,969
+8,random list,ukraine,zaporizhzhia,0,1,55.0,70.0,True,969
+8,random list,gold,united states dollar,1,0,100.0,0.0,True,969
+8,random list,hong kong,china,1,1,100.0,100.0,True,969
+8,random list,markets,united states inflation,0,1,0.0,100.0,True,969
+8,random list,xi jinping,china,0,1,0.0,100.0,True,969
+8,random list,yen,intervention,0,0,100.0,100.0,True,969
+8,random list,traders,united states inflation,0,0,55.0,0.0,True,969
+8,random list,china,taiwan,1,1,100.0,100.0,True,969
+8,random list,interest rates,federal reserve,1,1,100.0,100.0,True,969
+8,random list,investors,federal reserve,1,0,100.0,0.0,True,969
+8,random list,currency intervention,japanese yen,0,0,100.0,0.0,True,969
+8,random list,markets,kevin warsh,0,1,35.0,100.0,True,969
+8,random list,kevin warsh,donald trump,1,1,100.0,100.0,True,969
+8,random list,strait of hormuz,donald trump,1,0,100.0,0.0,True,969
+8,random list,investors,bank of japan,0,1,0.0,100.0,True,969
+8,random list,oil,missile attack,1,1,100.0,100.0,True,969
+8,random list,yen intervention,united states treasury,0,0,0.0,0.0,True,969
+8,random list,joint defence deal,turkey,0,1,55.0,70.0,True,969
+8,random list,agreement on strait,oman,1,1,100.0,100.0,True,969
+8,random list,united states,strait of hormuz,1,0,100.0,0.0,True,969
+8,random list,us treasury yields,markets,0,0,0.0,0.0,True,969
+8,random list,middle east,investors,1,0,100.0,0.0,True,969
+8,random list,interest rates,reserve bank of,0,0,0.0,0.0,True,969
+8,random list,united states,taiwan,1,1,100.0,100.0,True,969
+8,random list,asian equity outflows,july,0,1,0.0,100.0,True,969
+8,random list,russian drones,kyiv,1,1,100.0,100.0,True,969
+8,random list,us dollar,yen,1,1,100.0,100.0,True,969
+8,random list,two tankers,iran,0,1,0.0,100.0,True,969
+9,no text,latvia,belarus,1,0,60.0,55.0,False,0
+9,no text,singapore dollar,yen,1,1,50.0,50.0,False,0
+9,no text,markets,us treasury yields,1,0,30.0,45.0,False,0
+9,no text,oil,saudi arabia,0,1,65.0,65.0,False,0
+9,no text,south korea,inflation,1,0,55.0,60.0,False,0
+9,no text,missile attack,donald trump,0,0,75.0,55.0,False,0
+9,no text,strait of hormuz,gulf shipping,1,1,80.0,90.0,False,0
+9,no text,iran,hormuz deal,0,0,75.0,60.0,False,0
+9,no text,wildberries,ukraine,0,1,35.0,60.0,False,0
+9,no text,russia,ukrainian drone attack,1,1,45.0,70.0,False,0
+9,no text,kevin warsh,markets,0,1,70.0,55.0,False,0
+9,no text,oil prices,strait of hormuz,1,1,25.0,50.0,False,0
+9,no text,donald trump,gulf states,0,0,65.0,55.0,False,0
+9,no text,united states treasury,yen,1,0,60.0,45.0,False,0
+9,no text,european central bank,interest rates,0,0,90.0,50.0,False,0
+9,no text,oman,gulf-backed plan,1,1,75.0,70.0,False,0
+9,no text,kyiv,russian drones,0,0,15.0,60.0,False,0
+9,no text,federal reserve,indian shares,1,0,80.0,55.0,False,0
+9,no text,markets,japanese yen,0,1,40.0,50.0,False,0
+9,no text,wildberries warehouse,ukrainian drones,0,0,10.0,40.0,False,0
+9,no text,russia,ukraine,0,1,85.0,90.0,False,0
+9,no text,tokyo,japanese yen,0,1,75.0,70.0,False,0
+9,no text,iran,adnoc vessel,1,1,75.0,80.0,False,0
+9,no text,warsh,markets,0,1,70.0,55.0,False,0
+9,no text,strait of hormuz,adnoc vessel,1,0,70.0,75.0,False,0
+9,no text,volodymyr zelenskyy,donald trump,0,0,55.0,50.0,False,0
+9,no text,russia sanctions,european union,0,0,25.0,50.0,False,0
+9,no text,yen,japan,1,1,65.0,55.0,False,0
+9,no text,federal reserve,bond market,1,0,85.0,50.0,False,0
+9,no text,oil prices,houthis,0,0,20.0,50.0,False,0
+9,no text,federal reserve,donald trump,1,0,35.0,50.0,False,0
+9,no text,serbia,zelenskiy,0,1,50.0,50.0,False,0
+9,no text,inflation data,united states stocks,0,1,85.0,65.0,False,0
+9,no text,hormuz calls,saudi arabia,1,0,65.0,60.0,False,0
+9,no text,wall street,inflation data,0,0,20.0,50.0,False,0
+9,no text,saudi arabia,joint defence deal,1,1,80.0,75.0,False,0
+9,no text,stocks,federal reserve decision,1,0,25.0,50.0,False,0
+9,no text,yen,bank of japan,1,1,25.0,50.0,False,0
+9,no text,federal reserve,bessent,1,1,35.0,50.0,False,0
+9,no text,currency intervention,yen,0,0,90.0,80.0,False,0
+9,paper,latvia,belarus,1,0,100.0,0.0,True,1175
+9,paper,singapore dollar,yen,1,1,100.0,100.0,True,1175
+9,paper,markets,us treasury yields,1,0,55.0,55.0,False,1175
+9,paper,oil,saudi arabia,0,1,0.0,50.0,True,1175
+9,paper,south korea,inflation,1,0,100.0,0.0,True,1175
+9,paper,missile attack,donald trump,0,0,55.0,25.0,False,1175
+9,paper,strait of hormuz,gulf shipping,1,1,100.0,100.0,True,1175
+9,paper,iran,hormuz deal,0,0,0.0,50.0,True,1175
+9,paper,wildberries,ukraine,0,1,0.0,50.0,True,1175
+9,paper,russia,ukrainian drone attack,1,1,100.0,100.0,True,1175
+9,paper,kevin warsh,markets,0,1,35.0,50.0,True,1175
+9,paper,oil prices,strait of hormuz,1,1,0.0,50.0,True,1175
+9,paper,donald trump,gulf states,0,0,0.0,50.0,True,1175
+9,paper,united states treasury,yen,1,0,100.0,0.0,True,1175
+9,paper,european central bank,interest rates,0,0,0.0,50.0,True,1175
+9,paper,oman,gulf-backed plan,1,1,100.0,100.0,True,1175
+9,paper,kyiv,russian drones,0,0,0.0,50.0,True,1175
+9,paper,federal reserve,indian shares,1,0,75.0,0.0,False,1175
+9,paper,markets,japanese yen,0,1,0.0,50.0,True,1175
+9,paper,wildberries warehouse,ukrainian drones,0,0,100.0,100.0,True,1175
+9,paper,russia,ukraine,0,1,35.0,50.0,True,1175
+9,paper,tokyo,japanese yen,0,1,35.0,100.0,True,1175
+9,paper,iran,adnoc vessel,1,1,50.0,50.0,False,1175
+9,paper,warsh,markets,0,1,0.0,50.0,True,1175
+9,paper,strait of hormuz,adnoc vessel,1,0,100.0,0.0,True,1175
+9,paper,volodymyr zelenskyy,donald trump,0,0,50.0,50.0,False,1175
+9,paper,russia sanctions,european union,0,0,0.0,50.0,True,1175
+9,paper,yen,japan,1,1,100.0,100.0,True,1175
+9,paper,federal reserve,bond market,1,0,100.0,0.0,True,1175
+9,paper,oil prices,houthis,0,0,50.0,50.0,False,1175
+9,paper,federal reserve,donald trump,1,0,50.0,50.0,False,1175
+9,paper,serbia,zelenskiy,0,1,50.0,50.0,True,1175
+9,paper,inflation data,united states stocks,0,1,75.0,20.0,False,1175
+9,paper,hormuz calls,saudi arabia,1,0,50.0,50.0,False,1175
+9,paper,wall street,inflation data,0,0,0.0,50.0,True,1175
+9,paper,saudi arabia,joint defence deal,1,1,100.0,100.0,True,1175
+9,paper,stocks,federal reserve decision,1,0,100.0,100.0,False,1175
+9,paper,yen,bank of japan,1,1,100.0,100.0,True,1175
+9,paper,federal reserve,bessent,1,1,50.0,50.0,False,1175
+9,paper,currency intervention,yen,0,0,100.0,0.0,True,1175
+9,explicit,latvia,belarus,1,0,100.0,0.0,True,1140
+9,explicit,singapore dollar,yen,1,1,100.0,100.0,True,1140
+9,explicit,markets,us treasury yields,1,0,100.0,0.0,True,1140
+9,explicit,oil,saudi arabia,0,1,0.0,100.0,True,1140
+9,explicit,south korea,inflation,1,0,50.0,50.0,False,1140
+9,explicit,missile attack,donald trump,0,0,50.0,50.0,False,1140
+9,explicit,strait of hormuz,gulf shipping,1,1,100.0,100.0,True,1140
+9,explicit,iran,hormuz deal,0,0,0.0,0.0,True,1140
+9,explicit,wildberries,ukraine,0,1,0.0,100.0,True,1140
+9,explicit,russia,ukrainian drone attack,1,1,100.0,100.0,True,1140
+9,explicit,kevin warsh,markets,0,1,0.0,100.0,True,1140
+9,explicit,oil prices,strait of hormuz,1,1,100.0,100.0,True,1140
+9,explicit,donald trump,gulf states,0,0,0.0,0.0,True,1140
+9,explicit,united states treasury,yen,1,0,50.0,50.0,True,1140
+9,explicit,european central bank,interest rates,0,0,0.0,0.0,True,1140
+9,explicit,oman,gulf-backed plan,1,1,100.0,100.0,True,1140
+9,explicit,kyiv,russian drones,0,0,0.0,0.0,True,1140
+9,explicit,federal reserve,indian shares,1,0,100.0,0.0,True,1140
+9,explicit,markets,japanese yen,0,1,0.0,100.0,True,1140
+9,explicit,wildberries warehouse,ukrainian drones,0,0,0.0,0.0,True,1140
+9,explicit,russia,ukraine,0,1,0.0,100.0,True,1140
+9,explicit,tokyo,japanese yen,0,1,0.0,100.0,True,1140
+9,explicit,iran,adnoc vessel,1,1,50.0,50.0,False,1140
+9,explicit,warsh,markets,0,1,0.0,100.0,True,1140
+9,explicit,strait of hormuz,adnoc vessel,1,0,100.0,0.0,True,1140
+9,explicit,volodymyr zelenskyy,donald trump,0,0,0.0,0.0,True,1140
+9,explicit,russia sanctions,european union,0,0,0.0,0.0,True,1140
+9,explicit,yen,japan,1,1,100.0,100.0,True,1140
+9,explicit,federal reserve,bond market,1,0,100.0,0.0,True,1140
+9,explicit,oil prices,houthis,0,0,0.0,0.0,True,1140
+9,explicit,federal reserve,donald trump,1,0,100.0,0.0,True,1140
+9,explicit,serbia,zelenskiy,0,1,0.0,100.0,True,1140
+9,explicit,inflation data,united states stocks,0,1,50.0,0.0,False,1140
+9,explicit,hormuz calls,saudi arabia,1,0,100.0,0.0,True,1140
+9,explicit,wall street,inflation data,0,0,0.0,0.0,True,1140
+9,explicit,saudi arabia,joint defence deal,1,1,100.0,100.0,True,1140
+9,explicit,stocks,federal reserve decision,1,0,50.0,50.0,False,1140
+9,explicit,yen,bank of japan,1,1,100.0,100.0,True,1140
+9,explicit,federal reserve,bessent,1,1,100.0,100.0,True,1140
+9,explicit,currency intervention,yen,0,0,100.0,0.0,True,1140
+9,random list,latvia,belarus,1,0,100.0,0.0,True,969
+9,random list,singapore dollar,yen,1,1,100.0,100.0,True,969
+9,random list,markets,us treasury yields,1,0,100.0,0.0,True,969
+9,random list,oil,saudi arabia,0,1,70.0,100.0,True,969
+9,random list,south korea,inflation,1,0,100.0,0.0,True,969
+9,random list,missile attack,donald trump,0,0,0.0,0.0,True,969
+9,random list,strait of hormuz,gulf shipping,1,1,100.0,100.0,True,969
+9,random list,iran,hormuz deal,0,0,0.0,0.0,True,969
+9,random list,wildberries,ukraine,0,1,50.0,50.0,True,969
+9,random list,russia,ukrainian drone attack,1,1,100.0,100.0,True,969
+9,random list,kevin warsh,markets,0,1,0.0,100.0,True,969
+9,random list,oil prices,strait of hormuz,1,1,100.0,100.0,True,969
+9,random list,donald trump,gulf states,0,0,0.0,0.0,True,969
+9,random list,united states treasury,yen,1,0,100.0,0.0,True,969
+9,random list,european central bank,interest rates,0,0,0.0,0.0,True,969
+9,random list,oman,gulf-backed plan,1,1,100.0,100.0,True,969
+9,random list,kyiv,russian drones,0,0,0.0,0.0,True,969
+9,random list,federal reserve,indian shares,1,0,100.0,0.0,True,969
+9,random list,markets,japanese yen,0,1,0.0,100.0,True,969
+9,random list,wildberries warehouse,ukrainian drones,0,0,0.0,0.0,True,969
+9,random list,russia,ukraine,0,1,0.0,100.0,True,969
+9,random list,tokyo,japanese yen,0,1,0.0,100.0,True,969
+9,random list,iran,adnoc vessel,1,1,100.0,100.0,True,969
+9,random list,warsh,markets,0,1,0.0,100.0,True,969
+9,random list,strait of hormuz,adnoc vessel,1,0,100.0,0.0,True,969
+9,random list,volodymyr zelenskyy,donald trump,0,0,0.0,0.0,True,969
+9,random list,russia sanctions,european union,0,0,0.0,0.0,True,969
+9,random list,yen,japan,1,1,100.0,100.0,True,969
+9,random list,federal reserve,bond market,1,0,100.0,0.0,True,969
+9,random list,oil prices,houthis,0,0,70.0,100.0,True,969
+9,random list,federal reserve,donald trump,1,0,100.0,0.0,True,969
+9,random list,serbia,zelenskiy,0,1,0.0,100.0,True,969
+9,random list,inflation data,united states stocks,0,1,0.0,100.0,True,969
+9,random list,hormuz calls,saudi arabia,1,0,100.0,0.0,True,969
+9,random list,wall street,inflation data,0,0,0.0,0.0,True,969
+9,random list,saudi arabia,joint defence deal,1,1,100.0,100.0,True,969
+9,random list,stocks,federal reserve decision,1,0,100.0,0.0,True,969
+9,random list,yen,bank of japan,1,1,100.0,100.0,True,969
+9,random list,federal reserve,bessent,1,1,100.0,100.0,True,969
+9,random list,currency intervention,yen,0,0,0.0,0.0,True,969

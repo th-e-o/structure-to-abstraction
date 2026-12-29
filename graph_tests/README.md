@@ -11,8 +11,9 @@ python graph_tests/judge.py analyse && python graph_tests/reader.py analyse     
 
 ## Answer
 
-With the paper's prompt we find no sign that a synthesis carries the relations it leaves out. A prompt that asks for it does better, so the
-capacity exists. The "merged nodes" label of Table 1 reacts to how the ends are named, and its fall with size comes from the sample mix.
+**Partly corrected by the second round, at the end of this file:** the guided-prompt result below was not confirmed on new briefs.
+
+With the paper's prompt we find no sign that a synthesis carries the relations it leaves out. A prompt that asks for it did better here. The "merged nodes" label of Table 1 reacts to how the ends are named, and its fall with size comes from the sample mix.
 
 ## 1. What a reader recovers from a text of fixed length (`reader.py`)
 
@@ -117,3 +118,84 @@ Papers above were read through assisted extraction, not in full.
 ## Limits
 
 One corpus, one graph per size, two models of one provider, which write, extract, read and judge. Nested graphs. Readers know the news topics, hence the no-text baseline.
+
+---
+
+# Second round: when does a synthesis abstract?
+
+Same day, protocol committed before the calls: `PROTOCOL_2.md`. $0.94 more ($2.78 in all). Scripts: `strict.py`, `maths.py`, `maths_added.py`, `structure.py`, `signs.py`.
+
+## Answer
+
+- **The guided-prompt lead of test 1 is not confirmed.** On 20 new briefs, with synonyms handled, readers infer nothing beyond what the text states.
+- **On a graph where a few statements imply all the rest, ordinary prompts still do not abstract.** Told the rule, the larger model compresses the graph
+  without loss, 5 times out of 5. The small model does not. So the ability exists, but asking for a summary does not trigger it.
+
+## 6. Correction of test 1 (`strict.py`, exploratory)
+
+"Not stated" used exact labels. With synonyms merged, at 256 nodes and 1,000 words, the gain on unstated links is 0.00 (larger reader) and -0.02 (small reader) for the paper's
+prompt, so its +0.04 above was a labelling effect. The guided prompt kept +0.07 (p = 0.004) with the larger reader, hence a new test.
+
+## 7. New briefs on the news graph (`structure.py`)
+
+20 briefs per prompt, 256 nodes, 1,000 words. "Structure first" adds groups, hubs and links between groups computed by a program.
+
+| | All links, small / larger reader | Gain on unstated links, larger reader | Overview questions |
+|---|---|---|---|
+| No text | 0.66 / 0.70 | | 0.59 |
+| Paper's prompt | 0.75 / not run | not run (small reader: -0.01) | 0.68 |
+| Guided prompt | 0.81 / 0.85 | **-0.01 (p = 0.78): not confirmed** | 0.74 |
+| Structure first | 0.78 / 0.82 | +0.05 (p = 0.031) | 0.69 |
+| Random list | **0.87** / not run | not run (small reader: -0.07) | **0.80** |
+
+- **Main tests:** (1) guided gain above zero: not shown. (2) Structure first minus guided on unstated links: +0.05, p = 0.023, not shown; it states fewer links overall.
+  (3) Overview, guided minus random list: -0.06, p = 0.001, the opposite of what a useful overview predicts.
+- Overview = do two nodes share a neighbour, and which of two has more links. A random list is a fair sample of the graph, which helps on both. Other
+  overview questions (themes, story) are not covered.
+- The guided prompt does beat the paper's (+0.06 on all links, p < 0.001), because it states more links.
+- *Caveat on "unstated":* when a text is silent about a pair, readers lower their answer, so the zero is not neutral (random list: -0.07). The program's text names whole groups in one sentence, which
+  counts all their pairs as stated; its own gain (+0.08) is not comparable.
+
+## 8. A graph where abstraction can be checked by logic (`maths.py`)
+
+55 concepts, 274 implications ("every field is a commutative ring"), all of which follow from 65 of them. Briefs of 200 words.
+"Derivable" = share of the 274 that follows by logic from what the text asserts.
+
+| Derivable | Invented names | Real names |
+|---|---|---|
+| Paper's prompt, small model | **16 %** | 18 % |
+| Guided prompt, small model | 19 % | 19 % |
+| Random list, same length (mean of its two versions) | **40 %** | 21 % |
+| Program: the 65 essential ones, cut at the same length | 97 % | 31 % (names are longer, so fewer fit) |
+
+- Main test: paper's prompt minus random list, -25 points, p = 0.002. Guided minus paper's: +4, p = 0.24. With real names, no difference from the list (-2, p = 0.38).
+- Briefs describe the graph ("a large central web links...") instead of stating implications. The extraction drops such vague links; on the lists it recovers 99.8 % or more on average.
+
+**Added, exploratory, invented names (`maths_added.py`):** a prompt saying that implications chain, and asking for only those from which the others follow.
+
+| Derivable | Small model | Larger model |
+|---|---|---|
+| Paper's prompt | 16 % (10 briefs) | 9 % (5 briefs) |
+| Prompt that gives the rule | 8 % (10 briefs) | **100 %, five times out of five** |
+
+- The larger model finds the 65 essential implications among 274 shuffled ones. The small one mostly explains why the task is hard.
+- *Caveat:* this prompt nearly gives the algorithm. It shows a capacity, not a habit. News relations have no such rule, so nothing guarantees a comparable compression there.
+
+## 9. Direction and sign (`signs.py`)
+
+128 nodes, random arrows and random signs (strengthens or weakens), 1,000 words, 10 briefs each, small model. Chance is 50 %.
+
+| Read back correctly | Direction | Sign |
+|---|---|---|
+| Paper's prompt | 77 % | 73 % |
+| Plus "say which acts on which, and whether it strengthens or weakens" | 80 % | 81 % |
+| Random list | 90 % | 95 % |
+
+- The extra sentence is not shown to help (+3 points, p = 0.39; +8, p = 0.12).
+- **No pull of intuition:** signs that go against what the model finds natural survive as well as the others (75 against 75 %). The random list is no different (p = 0.67).
+
+## What this changes in the ranking above
+
+1. Look for the compressible part of a graph with a program (implications, inheritance, repeated patterns), then let the model write. Test 8 shows the gap between the two.
+2. The guided prompt alone is no longer a priority.
+3. Hierarchies and maths are a good test bed, because logic replaces the judge. A graph with approximate rules would be the next step towards news.

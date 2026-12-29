@@ -7,15 +7,13 @@
 <p>At 1,000 words, the paper's length, the gap with the random list is clear for both writing models (p = 0.002 and 0.004). Our main test, fixed in advance at 300 words, points the same way but misses its threshold (67% against 70%, p = 0.066).</p>
 <p>Questions about single links favour lists. This measures what a text passes on about the graph, not whether it is more useful to read.</p>
 
-<h2>Missing links seem easier to infer when the prompt asks for it</h2>
+<h2>No sign that unstated links can be inferred</h2>
 <p>Here we keep only the true links that the text does not state. If the summary carried them at a higher level, reading it should help.</p>
-<div class="scroll"><table><thead><tr><th>Unstated links ranked above false ones</th><th>Without the text</th><th>With the text</th><th>p</th></tr></thead><tbody>
-<tr><td>Paper's prompt, small reader</td><td>60%</td><td>60%</td><td>0.96</td></tr>
-<tr><td>Paper's prompt, larger reader (added)</td><td>60%</td><td>64%</td><td>0.039</td></tr>
-<tr><td>Guided prompt, small reader</td><td>59%</td><td>65%</td><td>0.027</td></tr>
-<tr><td>Guided prompt, larger reader (added)</td><td>60%</td><td>69%</td><td>0.006</td></tr>
-</tbody></table></div>
-<p>Our threshold was 0.01. Only the last row passes it, and that check was added later. It is a promising lead: models seem able to write statements that cover unstated links, but the paper's prompt does not clearly bring this out.</p>
+<p>In a first test, the guided prompt seemed to help. We repeated it on 20 new summaries, with the rule fixed in advance and synonyms counted as the same node. <strong>The effect did not hold:</strong> the larger reader ranks these links no better with the text than without it (a change of -0.5 points, p = 0.78). The paper's prompt shows no gain either.</p>
+<p>We also gave the writing model the groups and hubs of the graph, computed by a program. The gain over the guided prompt misses our threshold (p = 0.023), and the text states fewer links.</p>
+
+<h2>A random list also wins on overview questions</h2>
+<p>Lists might only win on details. So we asked two broader questions: do two nodes share a neighbour, and which of two nodes has more links? The guided summary scores 74%, against 80% for a random list of the same length. Questions about themes or storylines are not covered.</p>
 
 <h2>The "merged" label follows the names, not the relation</h2>
 <p>In the paper, a model classifies relations that match no source link, and calls many of them "merged nodes". It sees only the two names. We gave the same instructions to two current models, with control pairs hidden among the real ones.</p>
@@ -33,17 +31,17 @@
 <h2>Half or more of the arrows lose their direction</h2>
 <p>Source relations have a direction: A influences B. The paper's score ignores it. At 256 nodes, 66% of the relations found in the larger model's summaries no longer say which way they go, and 50% for the smaller one. They become "A is linked to B". Clear reversals are rare, about 1%.</p>
 <p>The original directions are not public, so the arrows we gave the models were arbitrary. This measures whether a summary follows its graph, not whether it is right about the world.</p>
+<p>In a second test with random directions and signs ("strengthens" or "weakens"), a reader gets 77% of directions and 73% of signs right after a summary, against 90% and 95% after a random list. Signs that go against intuition survive as well as the others.</p>
 
 <h2>The overall shape is not clearly better kept</h2>
 <p>A summary could lose links and still keep the main hubs and groups. Compared with a random loss of the same size, groups are slightly easier to find again, but the balance between groups is worse, and main hubs are no better kept. By our rule, a better-kept shape is not shown.</p>
 
 <h2>What to test next</h2>
 <ul>
-<li><strong>Better syntheses.</strong> Improve the guided prompt, using what a reader can infer as the score.</li>
-<li><strong>Direction and sign.</strong> Check whether losing the arrows changes a reader's conclusions.</li>
+<li><strong>Program first, model second.</strong> Let a program find what can be compressed in a graph, then let the model write. The <a href="logic.html">logic test</a> shows why.</li>
 <li><strong>When a graph helps to answer.</strong> A <a href="https://proceedings.iclr.cc/paper_files/paper/2026/file/6c9e01d6cefbbf4cdd265032550e767f-Paper-Conference.pdf">2026 benchmark</a> finds a gain on complex questions and none on simple facts.</li>
 <li><strong>A second corpus and human judges,</strong> with the same control pairs.</li>
 </ul>
 
 <h2>Limits</h2>
-<p>One corpus, one graph per size and two models from one provider, which write, read and judge. Ten summaries per case in the reading test.</p>
+<p>One corpus, one graph per size and two models from one provider, which write, read and judge. Ten to twenty summaries per case in the reading tests.</p>

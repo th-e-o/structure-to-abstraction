@@ -32,6 +32,8 @@ PAGES = {
          "Which relations disappear, whether it is by chance, and whether the brief says so."),
         ("abstraction", "Abstraction or loss?", "Do summaries abstract, or just lose relations?",
          "Can a reader work out the relations a summary leaves out? And does the paper's evidence for abstraction hold up?"),
+        ("logic", "Checked by logic", "Can a model abstract when it is possible?",
+         "In a graph of implications, a few statements are enough to recover all the others. Does a summary keep those?"),
         ("evolving", "When the graph evolves", "Endings vanish from summaries of an evolving graph",
          "When press narratives change over the months, which changes does an LLM brief report, and which does it lose?"),
         ("reproduction", "Reproducing the paper", "What we could reproduce",
@@ -54,6 +56,8 @@ PAGES = {
          "Quelles relations disparaissent, si c'est par hasard, et si la note le dit."),
         ("abstraction", "Abstraction ou perte ?", "Les résumés font-ils abstraction, ou perdent-ils des relations ?",
          "Un lecteur peut-il deviner les relations qu'un résumé laisse de côté ? Et les indices d'abstraction de l'article tiennent-ils ?"),
+        ("logic", "Vérifié par la logique", "Un modèle sait-il faire abstraction quand c'est possible ?",
+         "Dans un graphe d'implications, quelques énoncés suffisent à retrouver tous les autres. Un résumé garde-t-il ceux-là ?"),
         ("evolving", "Quand le graphe évolue", "Les résumés d'un graphe qui évolue oublient les fins",
          "Quand des narratifs de presse changent au fil des mois, quels changements une note de LLM rapporte-t-elle, et lesquels perd-elle ?"),
         ("reproduction", "Reproduire l'article", "Ce que nous avons pu reproduire",
@@ -89,6 +93,7 @@ FR = {"Drought": "Sécheresse", "Harvest": "Récolte", "Fuel prices": "Prix du c
       "Share of the map recovered peaks at 32 nodes": "La part de la carte retrouvée culmine à 32 nœuds",
       "Nodes in the source graph": "Nœuds du graphe source",
       "Listed first": "Cité en premier", "Second": "Deuxième", "Third": "Troisième", "Last": "Dernier",
+      "Essential ones": "Les essentielles", "Small, with rule": "Petit, avec règle", "Large, with rule": "Grand, avec règle", "Large, summary": "Grand, résumé",
       "No text": "Sans texte", "Paper's summary": "Résumé de l'article", "Guided summary": "Résumé guidé", "Random list": "Liste au hasard", "Grouped list": "Liste groupée",
       "Appears": "Apparaît", "Reverses": "S'inverse", "Two-month reversal": "S'inverse deux mois", "Leaves the news": "Quitte l'actualité",
       "From the monthly graphs": "À partir des graphes mensuels", "From the computed list of changes": "À partir de la liste calculée des changements",
@@ -236,6 +241,10 @@ def drawings(scores):
     a = lambda p, t, c="auc": 100 * m.loc[(p, t), c]
     D["READER_BARS"] = bars([("No text", a("paper", "synthesis", "auc_prior")), ("Paper's summary", a("paper", "synthesis")), ("Guided summary", a("abstract", "synthesis")),
                              ("Random list", a("paper", "random list")), ("Grouped list", a("paper", "grouped list"))], 100)
+    m = pd.read_csv(ROOT / "graph_tests/out/maths_means.csv").query("world == 'invented'").set_index(["prompt", "text"]).derivable * 100
+    D["LOGIC_BARS"] = bars([("Paper's summary", m["paper", "paper"]), ("Guided summary", m["abstract", "abstract"]), ("Random list", m["paper", "random list"]), ("Essential ones", m["paper", "program"])], 105)
+    m = pd.read_csv(ROOT / "graph_tests/out/maths_added.csv").groupby(["writer", "prompt"]).derivable.mean() * 100
+    D["LOGIC_RULE_BARS"] = bars([("Small, with rule", m["luna", "chain"]), ("Large, summary", m["terra", "paper"]), ("Large, with rule", m["terra", "chain"])], 105)
     D["EVOLVING_BARS"] = evolving_bars()
     return D
 
