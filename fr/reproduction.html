@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ce que nous avons pu reproduire | Graphes et résumés par LLM</title>
+<meta name="description" content="Les chiffres de l'article, vérifiés à partir de ses tableaux et de ses graphes publiés.">
+<link rel="alternate" hreflang="en" href="../reproduction.html"><link rel="alternate" hreflang="fr" href="reproduction.html">
+<link rel="stylesheet" href="../assets/site.css"></head><body>
+<a class="skip" href="#main">Aller au contenu</a>
+<div class="shell">
+<nav class="side" aria-label="Pages"><a class="brand" href="index.html">Graphes et résumés par LLM</a><ul><li><a href="index.html">Vue d'ensemble</a></li><li><a href="guide.html">Expliqué simplement</a></li></ul><p>Résultats</p><ul><li><a href="new-model.html">Résumer ou lister ?</a></li><li><a href="order.html">Ordre dans la consigne</a></li><li><a href="reproduction.html" aria-current="page">Reproduire l'article</a></li><li><a href="studies.html">Études exploratoires</a></li></ul><p>Référence</p><ul><li><a href="method.html">Limites et méthode</a></li><li><a href="../dashboard/graph_linkage_explorer.html">Explorateur de graphes (en anglais)</a></li></ul></nav>
+<div class="bar"><details class="top"><summary>Menu : Reproduire l'article</summary><nav aria-label="Pages"><ul><li><a href="index.html">Vue d'ensemble</a></li><li><a href="guide.html">Expliqué simplement</a></li></ul><p>Résultats</p><ul><li><a href="new-model.html">Résumer ou lister ?</a></li><li><a href="order.html">Ordre dans la consigne</a></li><li><a href="reproduction.html" aria-current="page">Reproduire l'article</a></li><li><a href="studies.html">Études exploratoires</a></li></ul><p>Référence</p><ul><li><a href="method.html">Limites et méthode</a></li><li><a href="../dashboard/graph_linkage_explorer.html">Explorateur de graphes (en anglais)</a></li></ul></nav></details>
+<div class="lang" role="group" aria-label="Langue"><a href="reproduction.html" lang="fr" hreflang="fr" title="Français" aria-current="true">FR</a><a href="../reproduction.html" lang="en" hreflang="en" title="English">EN</a></div></div>
+<main id="main"><h1>Ce que nous avons pu reproduire</h1>
+<p class="lead">Les chiffres de l'article, vérifiés à partir de ses tableaux et de ses graphes publiés.</p>
+<p>Les scripts publiés tournent sans clé d'API et régénèrent leurs tableaux à l'octet près. Cela ne vérifie que la dernière étape. Nous avons donc aussi recalculé les scores des graphes d'entités avec un code indépendant, à partir des graphes bruts contenus dans <a href="../dashboard/graph_linkage_explorer.html">l'explorateur interactif</a> des auteurs (en anglais).</p>
+<div class="scroll"><table><thead><tr><th>Mesure, sur 20 graphes</th><th>Moyenne publiée</th><th>Écart moyen</th></tr></thead><tbody>
+<tr><td>Carte de référence retrouvée depuis G2</td><td>7,1 %</td><td>0,04 pt</td></tr>
+<tr><td>Carte de référence couverte par G1</td><td>11,7 %</td><td>0,06 pt</td></tr>
+<tr><td>Relations de G1 présentes dans G2</td><td>67,8 %</td><td>0,06 pt</td></tr>
+<tr><td>Relations de G2 qui existent dans G1</td><td>78,3 %</td><td>0,17 pt</td></tr>
+</tbody></table></div>
+<details><summary>Figures 3 à 6, redessinées d'après les tableaux publiés (légendes en anglais)</summary>
+<figure><img loading="lazy" src="../reproduction/plots/fig3.png" alt="Figure 3 : relations extraites selon la taille du graphe et la longueur de la note"><figcaption>Figure 3. Relations extraites, selon la taille du graphe et la longueur de la note.</figcaption></figure>
+<figure><img loading="lazy" src="../reproduction/plots/fig4.png" alt="Figure 4 : part retrouvée de bout en bout pour trois méthodes de construction"><figcaption>Figure 4. Part retrouvée de bout en bout, pour les trois façons de construire les graphes.</figcaption></figure>
+<figure><img loading="lazy" src="../reproduction/plots/fig5.png" alt="Figure 5 : part retrouvée selon les couples de modèles"><figcaption>Figure 5. Part retrouvée, selon les couples de modèles.</figcaption></figure>
+<figure><img loading="lazy" src="../reproduction/plots/fig6.png" alt="Figure 6 : extraction en une passe ou en plusieurs passes"><figcaption>Figure 6. Extraction en une passe ou en plusieurs passes.</figcaption></figure>
+</details>
+
+<h2>Le plafond d'environ 100 relations dépend de l'extracteur</h2>
+<p>L'article indique que G2 plafonne vers 100 relations. Les données de sa propre annexe donnent un niveau plus élevé quand chaque note est extraite par morceaux, en trois passes.</p>
+<div class="scroll"><table><thead><tr><th>Notes publiées, 4 thèmes, 256 nœuds</th><th>Relations</th><th>Relations de G1 retrouvées</th><th>Précision</th></tr></thead><tbody>
+<tr><td>Une passe, 1 000 mots</td><td>62</td><td>6 %</td><td>36 %</td></tr>
+<tr><td>Une passe, 2 000 mots</td><td>113</td><td>12 %</td><td>42 %</td></tr>
+<tr><td>Trois passes, 1 000 mots</td><td>141</td><td>9 %</td><td>26 %</td></tr>
+<tr><td>Trois passes, 2 000 mots</td><td>258</td><td>18 %</td><td>29 %</td></tr>
+</tbody></table></div>
+
+<p class="pager"><a href="studies.html">Suite : Études exploratoires</a></p>
+<footer>Une vérification indépendante de <a href="https://neurips.cc/virtual/2026/164818"><em>From Structure Explicitation to Abstraction in LLM Processing of Knowledge Graphs</em></a>, de Max Marian et Subati Abulikemu (<a href="https://github.com/dr-macro/structure-to-abstraction">code d'origine</a>). Ce site n'est pas réalisé par les auteurs.</footer></main></div></body></html>

@@ -1,0 +1,10 @@
+<h2>Limites</h2>
+<ul>
+<li><strong>Une seule famille de graphes.</strong> Nous n'avons testé que les graphes d'entités. Les graphes de concepts bruts, les essais entre modèles et les graphes utilisés pour le tableau du LLM juge ne sont pas publiés.</li>
+<li><strong>Deux changements à la fois.</strong> L'écart entre les résultats publiés et les nôtres mêle un nouveau modèle et de petites différences de consigne. Nous n'avons pas pu tester la consigne exhaustive sur le modèle d'origine. L'explorateur ne conserve pas le sens des relations, donc nous avons envoyé une ligne par relation non orientée.</li>
+<li><strong>Peu de répétitions.</strong> Trois notes par graphe, un seul corpus, un seul réglage de raisonnement (faible).</li>
+<li><strong>Reprise complète impossible.</strong> Les titres de presse ne sont pas redistribués et le modèle d'origine n'est plus disponible.</li>
+</ul>
+
+<h2>Refaire les calculs</h2>
+<p>La méthode, les scripts, les notes et les graphes extraits sont dans <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/reproduction"><code>reproduction/</code></a> (en anglais). Recalculer les scores prend quelques secondes et ne demande pas de clé. Les appels au modèle actuel ont coûté 1,97 $ pour l'expérience principale et 0,94 $ pour le test d'ordre.</p>

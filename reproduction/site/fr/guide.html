@@ -1,0 +1,66 @@
+{{MARKERS}}
+<h2>Un graphe est une carte de qui influence quoi</h2>
+<p>Chaque case est une chose : un pays, un prix, un événement. Chaque flèche dit qu'une chose en influence une autre. Les spécialistes appellent les cases des <strong>nœuds</strong>, les flèches des <strong>relations</strong>, et le dessin entier un <strong>graphe de connaissances</strong>.</p>
+<figure class="narrow">{{EX_SOURCE}}<figcaption>Un exemple inventé, avec 6 nœuds et 6 relations. Les vrais graphes viennent de titres de presse et comptent de 4 à 256 nœuds.</figcaption></figure>
+
+<h2>La question : que perd-on quand un graphe devient un texte ?</h2>
+<p>On demande souvent aux modèles d'IA comme ChatGPT, appelés <strong>LLM</strong>, de transformer une information complexe en un texte court. Le texte se lit bien, mais dit-il encore tout ce que disait le graphe ? L'article le teste par un aller-retour.</p>
+<div class="steps">
+<figure><h3>1. Partir d'un graphe</h3>{{EX_SOURCE}}</figure>
+<figure><h3>2. Un LLM écrit une note</h3><blockquote>Une sécheresse a réduit la récolte, ce qui fait monter le prix des aliments. Le carburant cher aggrave la situation. Les familles paient l'addition, prises entre l'alimentation et le carburant.</blockquote></figure>
+<figure><h3>3. Redessiner le graphe d'après le texte</h3>{{EX_AFTER}}</figure>
+</div>
+<p>À l'étape 3, le lecteur est aussi un LLM. Il ne voit que le texte, jamais le graphe de départ.</p>
+
+<h2>Comparer les deux graphes montre ce qui a survécu</h2>
+<div class="pair">
+<figure>{{EX_COMPARE}}</figure>
+<ul class="key">
+<li class="kept"><strong>4 gardées.</strong> La relation est dans les deux graphes.</li>
+<li class="lost"><strong>2 perdues.</strong> Le texte ne parle pas du transport, donc ses deux flèches ont disparu.</li>
+<li class="new"><strong>1 ajoutée.</strong> Le texte relie directement le carburant aux familles. Le graphe source ne le faisait qu'en passant par d'autres cases.</li>
+</ul>
+</div>
+<p>Ici, 4 relations sur 6 survivent, soit 67 %. La flèche ajoutée n'est pas absurde : c'est un raccourci qui résume une chaîne. C'est ce que l'article appelle l'<strong>abstraction</strong>. Pour ses auteurs, une flèche perdue n'est pas toujours une information perdue, car l'idée peut survivre sous une forme plus générale.</p>
+
+<h2>Ce que l'article a trouvé : il existe une taille idéale</h2>
+<p>Les auteurs ont aussi construit une grande carte de référence à partir de 1 097 titres de presse. Chaque graphe source n'en couvre qu'une partie. Ils ont mesuré quelle part de cette carte on retrouve à la fin de l'aller-retour.</p>
+<figure>{{BIG_MAP}}<figcaption>La vraie carte de référence. En bleu, ce qu'un graphe de 32 nœuds permet de retrouver après l'aller-retour : {{BIG_MAP_N}} relations.</figcaption></figure>
+<p>Deux effets s'opposent quand le graphe source grandit :</p>
+{{WHY_PEAK}}
+<p class="note">Résultats publiés, graphes à quatre thèmes. Chaque courbe a sa propre échelle verticale.</p>
+<p>Les petits graphes survivent bien mais disent peu. Les grands en disent beaucoup mais survivent à peine. Le meilleur résultat se trouve entre les deux, ici à 32 nœuds.</p>
+
+<h2>Notre test principal : demander une liste au lieu d'un résumé</h2>
+<p>L'article demande au modèle de résumer la situation d'ensemble. Laisser des choses de côté fait partie de ce travail. Nous avons donc refait le test avec une seconde consigne : restituer chaque relation. Les deux notes ci-dessous viennent du même graphe de 128 nœuds et font environ 1 000 mots.</p>
+<div class="two">
+<figure><h3>« Résume la situation »</h3>{{REAL_SUMMARY}}<figcaption>{{REAL_SUMMARY_N}} relations gardées</figcaption></figure>
+<figure><h3>« Restitue chaque relation »</h3>{{REAL_LIST}}<figcaption>{{REAL_LIST_N}} relations gardées</figcaption></figure>
+</div>
+<p class="note">Les lignes bleues ont survécu, les grises ont été perdues. Les points sont les nœuds.</p>
+<p>Sur trois notes dans chaque cas, 57 % des relations survivent au résumé et 98 % à la liste. À cette taille, la perte vient donc surtout de ce qu'on a demandé au modèle, et non d'une limite de ce que 1 000 mots peuvent contenir.</p>
+<p>Il y a un prix à payer. Le texte qui restitue « chaque relation » n'est guère qu'une liste de phrases comme « le pétrole influence le détroit d'Ormuz ». Il garde tout mais n'explique rien. On ne sait pas encore si un texte peut être à la fois complet et agréable à lire.</p>
+
+<h2>Notre second test : ce qui vient en premier survit mieux</h2>
+<p>Les plus grands graphes couvrent quatre thèmes, comme l'énergie ou la guerre en Ukraine. Nous avons changé l'ordre dans lequel ils étaient cités, pour que chacun occupe chaque place. Le premier thème garde presque deux fois plus de relations que le dernier.</p>
+<figure>{{ORDER_BARS}}<figcaption>Part des relations d'un thème qui survivent, selon sa place dans la consigne. Graphes de 256 nœuds.</figcaption></figure>
+
+<h2>À retenir</h2>
+<ul>
+<li><strong>Un bon résumé peut cacher de grands trous.</strong> Rien dans le texte ne dit au lecteur ce qui a été laissé de côté.</li>
+<li><strong>La consigne compte.</strong> Si chaque relation est importante, demandez chaque relation et laissez assez de place.</li>
+<li><strong>Découper peut aider.</strong> Les petits graphes perdent une plus faible part de leurs relations. Dans une <a href="studies.html">vérification limitée</a>, une note par thème n'a pourtant pas apporté de gain régulier.</li>
+<li><strong>Ces résultats sont préliminaires.</strong> Ils reposent sur un seul ensemble de titres de presse et quelques modèles. Voir <a href="method.html">les limites</a>.</li>
+</ul>
+
+<h2>Les mots utilisés sur ce site</h2>
+<dl>
+<dt>Nœud</dt><dd>Une chose dans le graphe : une personne, un pays, un prix, un événement.</dd>
+<dt>Relation, ou arête</dt><dd>Un lien entre deux nœuds. Ici, l'un influence l'autre.</dd>
+<dt>Note</dt><dd>Le texte que le LLM écrit à partir du graphe.</dd>
+<dt>Extraction</dt><dd>Lire un texte pour en redessiner un graphe.</dd>
+<dt>G1, G2, G0</dt><dd>Le graphe source, le graphe redessiné d'après la note, et la grande carte de référence.</dd>
+<dt>Précision</dt><dd>Parmi les relations du graphe redessiné, la part qui était vraiment dans le graphe source.</dd>
+<dt>Niveau du hasard</dt><dd>Le score obtenu quand on mélange au hasard les correspondances entre les graphes. Un résultat n'a de sens qu'au-dessus de ce niveau.</dd>
+<dt>Consigne, ou prompt</dt><dd>L'instruction donnée au LLM.</dd>
+</dl>

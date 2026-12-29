@@ -1,0 +1,14 @@
+<p class="lead">Un article montre qu'au-delà de quelques dizaines de nœuds, la plupart des relations d'un graphe de connaissances disparaissent quand un LLM le transforme en texte. Nous avons vérifié ses chiffres, puis mené de nouveaux tests sur un modèle actuel. La chute est réelle avec la consigne de l'article, et une bonne partie vient du fait qu'on demande un résumé.</p>
+<p>Vous découvrez le sujet ? Commencez par <a href="guide.html">l'explication simple</a>, avec des schémas.</p>
+
+<h2>Principaux résultats</h2>
+<ul class="finds">
+<li><strong><a href="new-model.html">La consigne explique l'essentiel de la perte.</a></strong> Sur des graphes de 128 nœuds, demander un résumé conserve 57 % des relations. Demander chaque relation, avec le même nombre de mots, en conserve 98 %.</li>
+<li><strong><a href="new-model.html#best-size">La taille idéale se confirme en grande partie.</a></strong> Avec la consigne de l'article, le maximum reste à 32 nœuds pour les graphes à quatre thèmes.</li>
+<li><strong><a href="order.html">Ce qui vient en premier survit mieux.</a></strong> À 256 nœuds, un thème garde 47 % de ses relations s'il est cité en premier, 25 % s'il l'est en dernier.</li>
+<li><strong><a href="reproduction.html">Les chiffres publiés sont confirmés.</a></strong> Les scores recalculés à partir des graphes d'entités des auteurs sont presque identiques aux leurs. Les graphes de concepts n'ont pas pu être vérifiés.</li>
+<li><strong><a href="studies.html">Un tirage au hasard culmine aux mêmes tailles.</a></strong> Le maximum ne prouve donc pas, à lui seul, que le modèle passe à l'abstraction.</li>
+</ul>
+
+<h2>L'expérience en bref</h2>
+<p>On donne à un LLM un graphe source de 4 à 256 nœuds, et il en tire une note. On extrait ensuite un second graphe de cette note seule. Comparer les deux montre quelles relations ont survécu. Le code de l'article appelle G1 le graphe source, G2 le graphe tiré de la note, et G0 la grande carte de référence du corpus de presse.</p>
