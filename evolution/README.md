@@ -63,3 +63,8 @@ Share of planted changes reported correctly (`out/rates.csv`, tests in `out/test
 
 In a short search, not a systematic review, we found no measure of which types of change disappear when a model summarises
 the evolution of a graph.
+
+## Real, dated articles
+
+`articles/` asks the same question of 77 real press reviews. A counted list of topics helps there too, with both readers. The gap between beginnings and endings is found by
+the small reader, not by the larger one, so it is not established on real articles.

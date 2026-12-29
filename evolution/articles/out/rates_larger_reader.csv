@@ -1,0 +1,9 @@
+cond,order,kind,mean,size
+articles,fwd,ends,0.434,53
+articles,fwd,enters,0.4375,64
+articles,rev,ends,0.2188,64
+articles,rev,enters,0.2453,53
+log,fwd,ends,0.8491,53
+log,fwd,enters,0.8906,64
+log,rev,ends,0.875,64
+log,rev,enters,0.8113,53
