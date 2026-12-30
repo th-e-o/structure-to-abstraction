@@ -307,3 +307,37 @@ News graph, 256 nodes, 1,000 words, paper's prompt, 10 briefs per writer. "State
 - **What a reader learns follows the share of links stated**, whoever writes. No writer scores above a list that states as much. This is what loss predicts, not abstraction. The cross-reading was added after two models gave opposite results.
 - Logic test, invented names, derivable share: 6, 21, 25 and 28 % for the four free models against 34 to 38 % for the random list. Same direction everywhere; the 0.01 threshold is met for `gemma4-26b` (p = 0.002) and `mistral-5-nano` (0.005), not for `deepseek` (0.015) and `qwen4-35b` (0.066).
 
+## 16. Told that groups exist (`rules.py told`, test H)
+
+One more sentence in the guided prompt: there are hidden groups, find them first. Relations moved 0 / 10 / 20 / 40 %.
+
+- `gemma4-26b`: 0.54 / 0.53 / 0.48 / 0.48. Told minus guided: -0.00 (p = 0.80).
+- `qwen4-35b`: 0.74 / 0.57 / 0.57 / 0.54, on 21 briefs only: 19 of 40 came back empty, the model still reasoning after 24,000 tokens. Too many missing to conclude; far below the program's list in any case.
+
+## 17. Does measured regularity predict when condensing helps? (`which_graphs.py`, test I)
+
+24 graphs, invented names, 5 shuffles each. Rank correlation between the excess saving of test D and the advantage of the program's text over the list by hub: -0.34 (p = 0.10) and 0.03 (p = 0.91). **Our prediction fails.**
+Condensed first minus paper's prompt: 0.33 (p = 0.11) and 0.49 (p = 0.015), below the threshold.
+
+- Even a perfect reader gives 0.19 (p = 0.36): the exact program can need more than 200 words, and saving says nothing about what fits in a given length.
+- **Stars are the exception where the paper's prompt wins:** when one node is linked to almost all others, it scores 0.88 to 1.00 with `qwen4-35b` and 0.73 to 1.00 with `gemma4-26b`, and lists do worse because they enumerate.
+
+## 18. Which regularities does a model state by itself? (`kinds.py`, test M)
+
+64 nodes, 10 % of relations moved, invented names, 10 graphs per kind.
+
+| | Communities | 8 hubs | Linked groups |
+|---|---|---|---|
+| `qwen4-35b`, paper's prompt | **0.74** | 0.57 | 0.55 |
+| `qwen4-35b`, guided prompt | **0.88** | 0.65 | 0.55 |
+| `qwen4-35b`, program | 0.94 | 0.96 | 0.90 |
+| `gemma4-26b`, paper's prompt | 0.48 | 0.55 | 0.49 |
+
+We predicted hubs first. Instead, `qwen4-35b` finds groups whose members are linked to each other (communities minus linked groups +0.19, p = 0.002), not hubs (+0.02, p = 0.23). With 8 hubs it names the right ones, then says the others
+have "one or two edges" to them, while they are linked to nearly all 8. The planned main test (hubs minus linked groups) fails with both models (p = 0.048 and 0.23).
+
+## 19. Groups with a meaning (`meaning.py`, `false_groups.py`, `medical.py`, tests L and N)
+
+Same planted graphs, but each hidden group is a familiar category (metals, fruits, sports...). Control: the same names dealt at random.
+
+MEANING
