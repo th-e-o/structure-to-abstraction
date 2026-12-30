@@ -1,0 +1,9 @@
+model,prompt,names,briefs,categories,any
+gemma,guided,aligned,40,1.925,0.75
+gemma,guided,shuffled,40,1.05,0.45
+gemma,paper,aligned,40,1.15,0.5
+gemma,paper,shuffled,40,0.25,0.175
+qwen35,guided,aligned,40,7.4,1.0
+qwen35,guided,shuffled,40,7.225,1.0
+qwen35,paper,aligned,40,7.1,1.0
+qwen35,paper,shuffled,40,6.3,0.975
