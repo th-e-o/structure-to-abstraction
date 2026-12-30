@@ -1,0 +1,15 @@
+graph,writer,text,n,auc,words
+core,-,hub list,10,0.83278,1000.0
+core,-,no text,10,0.51212,0.0
+core,-,program,10,0.75019,1000.0
+core,deepseek,condensed first,10,0.67431,691.1
+core,deepseek,paper,10,0.54281,803.9
+core,qwen35,condensed first,9,0.69979,842.11111
+core,qwen35,paper,10,0.53453,804.8
+year,-,hub list,10,0.85488,999.4
+year,-,no text,10,0.52375,0.0
+year,-,program,10,0.77394,999.5
+year,deepseek,condensed first,10,0.65603,781.7
+year,deepseek,paper,10,0.55853,825.8
+year,qwen35,condensed first,10,0.69662,835.7
+year,qwen35,paper,10,0.57844,851.6

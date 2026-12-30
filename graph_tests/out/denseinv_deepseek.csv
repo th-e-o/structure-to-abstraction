@@ -1,0 +1,41 @@
+writer,graph,sample,text,words,auc
+deepseek,core,0,paper,679,0.528125
+deepseek,core,0,condensed first,579,0.6175
+deepseek,core,1,paper,719,0.5584375
+deepseek,core,1,condensed first,637,0.6596875
+deepseek,core,2,paper,790,0.5340625
+deepseek,core,2,condensed first,733,0.6940625
+deepseek,core,3,paper,790,0.536875
+deepseek,core,3,condensed first,761,0.7359375
+deepseek,core,4,paper,866,0.540625
+deepseek,core,4,condensed first,720,0.65875
+deepseek,core,5,paper,813,0.5090625
+deepseek,core,5,condensed first,759,0.7146875
+deepseek,core,6,paper,786,0.5953125
+deepseek,core,6,condensed first,801,0.5603125
+deepseek,core,7,paper,823,0.5471875
+deepseek,core,7,condensed first,636,0.679375
+deepseek,core,8,paper,773,0.536875
+deepseek,core,8,condensed first,739,0.6746875
+deepseek,core,9,paper,1000,0.5415625
+deepseek,core,9,condensed first,546,0.748125
+deepseek,year,0,paper,936,0.5721875
+deepseek,year,0,condensed first,717,0.7153125
+deepseek,year,1,paper,767,0.5609375
+deepseek,year,1,condensed first,775,0.665625
+deepseek,year,2,paper,826,0.5975
+deepseek,year,2,condensed first,751,0.740625
+deepseek,year,3,paper,719,0.55
+deepseek,year,3,condensed first,800,0.6478125
+deepseek,year,4,paper,925,0.529375
+deepseek,year,4,condensed first,705,0.5975
+deepseek,year,5,paper,843,0.541875
+deepseek,year,5,condensed first,875,0.58875
+deepseek,year,6,paper,799,0.5084375
+deepseek,year,6,condensed first,726,0.7109375
+deepseek,year,7,paper,680,0.6221875
+deepseek,year,7,condensed first,602,0.5628125
+deepseek,year,8,paper,1000,0.5271875
+deepseek,year,8,condensed first,866,0.6628125
+deepseek,year,9,paper,763,0.575625
+deepseek,year,9,condensed first,1000,0.668125

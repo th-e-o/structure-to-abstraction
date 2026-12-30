@@ -1,0 +1,7 @@
+labels,guess,classes,bits,bits_control,excess,p_bits,gain_over_themes,shuffled_gain,p_gain
+shared neighbours,0.68314,,,,,,,,
+themes,0.86,4.0,1.33707,0.01135,1.32572,0.00498,0.0,,
+categories (gemma),0.61114,12.0,0.32789,0.13895,0.18893,0.00498,-0.24886,,
+theme x category (gemma),0.82207,42.0,2.00156,0.99311,1.00845,0.00498,-0.03793,-0.05529,0.06468
+categories (qwen35),0.59779,12.0,0.30399,0.14323,0.16076,0.00498,-0.26221,,
+theme x category (qwen35),0.81771,41.0,2.0475,1.07698,0.97052,0.00498,-0.04229,-0.05719,0.29353

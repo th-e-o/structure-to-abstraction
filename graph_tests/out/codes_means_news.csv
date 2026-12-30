@@ -1,0 +1,7 @@
+,stated,stated,auc,auc,words,words
+codes,False,True,False,True,False,True
+writer,,,,,,
+deepseek,0.6819,0.5945,0.8137,0.7656,988.3,1198.6
+gemma,0.1796,0.3073,0.6354,0.6735,951.4,952.5
+mistral,0.4156,0.3909,0.6988,0.7135,981.0,1063.9
+qwen35,0.6627,0.498,0.8501,0.6922,1024.7,1127.9

@@ -1,0 +1,91 @@
+writer,rep,text,kind,words,auc
+mistral,0,synthesis,central,881,0.92
+mistral,0,synthesis,groups,881,0.68375
+mistral,0,synthesis,between,881,0.8888888888888888
+mistral,0,random list,central,881,0.97
+mistral,0,random list,groups,881,0.5975
+mistral,0,random list,between,881,0.8379629629629629
+mistral,0,grouped list,central,879,0.9625
+mistral,0,grouped list,groups,879,0.63125
+mistral,0,grouped list,between,879,0.8981481481481481
+mistral,1,synthesis,central,810,0.93375
+mistral,1,synthesis,groups,810,0.5475
+mistral,1,synthesis,between,810,0.9675925925925926
+mistral,1,random list,central,807,0.98875
+mistral,1,random list,groups,807,0.5225
+mistral,1,random list,between,807,0.8194444444444444
+mistral,1,grouped list,central,807,0.97875
+mistral,1,grouped list,groups,807,0.6425
+mistral,1,grouped list,between,807,0.9675925925925926
+mistral,2,synthesis,central,816,0.9675
+mistral,2,synthesis,groups,816,0.535
+mistral,2,synthesis,between,816,0.7916666666666666
+mistral,2,random list,central,816,0.9775
+mistral,2,random list,groups,816,0.59
+mistral,2,random list,between,816,0.8703703703703703
+mistral,2,grouped list,central,814,1.0
+mistral,2,grouped list,groups,814,0.56625
+mistral,2,grouped list,between,814,0.8240740740740741
+mistral,3,synthesis,central,794,0.955
+mistral,3,synthesis,groups,794,0.51375
+mistral,3,synthesis,between,794,0.8796296296296297
+mistral,3,random list,central,793,0.9825
+mistral,3,random list,groups,793,0.545
+mistral,3,random list,between,793,0.9351851851851852
+mistral,3,grouped list,central,794,0.975
+mistral,3,grouped list,groups,794,0.73875
+mistral,3,grouped list,between,794,0.9305555555555556
+mistral,4,synthesis,central,748,0.97625
+mistral,4,synthesis,groups,748,0.6025
+mistral,4,synthesis,between,748,0.8842592592592593
+mistral,4,random list,central,745,0.94375
+mistral,4,random list,groups,745,0.57375
+mistral,4,random list,between,745,0.8657407407407407
+mistral,4,grouped list,central,747,0.955
+mistral,4,grouped list,groups,747,0.545
+mistral,4,grouped list,between,747,0.8981481481481481
+mistral,5,synthesis,central,809,0.9925
+mistral,5,synthesis,groups,809,0.5
+mistral,5,synthesis,between,809,0.9907407407407407
+mistral,5,random list,central,807,0.9675
+mistral,5,random list,groups,807,0.54875
+mistral,5,random list,between,807,0.7916666666666666
+mistral,5,grouped list,central,808,0.9675
+mistral,5,grouped list,groups,808,0.65375
+mistral,5,grouped list,between,808,0.7731481481481481
+mistral,6,synthesis,central,745,0.995
+mistral,6,synthesis,groups,745,0.53625
+mistral,6,synthesis,between,745,0.8518518518518519
+mistral,6,random list,central,741,0.9425
+mistral,6,random list,groups,741,0.60875
+mistral,6,random list,between,741,0.8518518518518519
+mistral,6,grouped list,central,740,0.955
+mistral,6,grouped list,groups,740,0.59625
+mistral,6,grouped list,between,740,0.9351851851851852
+mistral,7,synthesis,central,794,0.95875
+mistral,7,synthesis,groups,794,0.725
+mistral,7,synthesis,between,794,0.8425925925925926
+mistral,7,random list,central,792,0.99375
+mistral,7,random list,groups,792,0.4975
+mistral,7,random list,between,792,0.9351851851851852
+mistral,7,grouped list,central,793,0.995
+mistral,7,grouped list,groups,793,0.59625
+mistral,7,grouped list,between,793,0.9629629629629629
+mistral,8,synthesis,central,921,0.94125
+mistral,8,synthesis,groups,921,0.565
+mistral,8,synthesis,between,921,0.9351851851851852
+mistral,8,random list,central,919,0.98125
+mistral,8,random list,groups,919,0.49875
+mistral,8,random list,between,919,0.9953703703703703
+mistral,8,grouped list,central,921,0.99125
+mistral,8,grouped list,groups,921,0.695
+mistral,8,grouped list,between,921,0.8611111111111112
+mistral,9,synthesis,central,833,0.96875
+mistral,9,synthesis,groups,833,0.79875
+mistral,9,synthesis,between,833,0.8842592592592593
+mistral,9,random list,central,830,1.0
+mistral,9,random list,groups,830,0.605
+mistral,9,random list,between,830,0.6296296296296297
+mistral,9,grouped list,central,833,1.0
+mistral,9,grouped list,groups,833,0.68
+mistral,9,grouped list,between,833,0.7870370370370371

@@ -1,0 +1,201 @@
+relation,names,shuffle,text,words,auc
+affects,real,700,no text,0,0.5946875
+affects,real,700,hub list,200,0.666875
+affects,real,700,paper,234,0.5965625
+affects,real,700,guided,200,0.5734375
+affects,shuffled,700,no text,0,0.5478125
+affects,shuffled,700,hub list,200,0.623125
+affects,shuffled,700,paper,213,0.625625
+affects,shuffled,700,guided,206,0.6796875
+result_of,real,700,no text,0,0.6790625
+result_of,real,700,hub list,200,0.7775
+result_of,real,700,paper,194,0.6065625
+result_of,real,700,guided,214,0.680625
+result_of,shuffled,700,no text,0,0.473125
+result_of,shuffled,700,hub list,200,0.725625
+result_of,shuffled,700,paper,208,0.66625
+result_of,shuffled,700,guided,208,0.6325
+isa,real,700,no text,0,0.623125
+isa,real,700,hub list,200,0.8046875
+isa,real,700,paper,192,0.78
+isa,real,700,guided,192,0.8534375
+isa,shuffled,700,no text,0,0.571875
+isa,shuffled,700,hub list,200,0.6309375
+isa,shuffled,700,paper,178,0.568125
+isa,shuffled,700,guided,197,0.57875
+process_of,real,700,no text,0,0.5109375
+process_of,real,700,hub list,200,0.648125
+process_of,real,700,paper,235,0.60625
+process_of,real,700,guided,215,0.666875
+process_of,shuffled,700,no text,0,0.568125
+process_of,shuffled,700,hub list,200,0.6459375
+process_of,shuffled,700,paper,199,0.6246875
+process_of,shuffled,700,guided,189,0.7309375
+interacts_with,real,700,no text,0,0.5040625
+interacts_with,real,700,hub list,200,0.721875
+interacts_with,real,700,paper,197,0.5440625
+interacts_with,real,700,guided,210,0.56375
+interacts_with,shuffled,700,no text,0,0.568125
+interacts_with,shuffled,700,hub list,200,0.7153125
+interacts_with,shuffled,700,paper,196,0.525625
+interacts_with,shuffled,700,guided,195,0.531875
+affects,real,701,no text,0,0.62375
+affects,real,701,hub list,200,0.66125
+affects,real,701,paper,224,0.599375
+affects,real,701,guided,205,0.526875
+affects,shuffled,701,no text,0,0.443125
+affects,shuffled,701,hub list,200,0.508125
+affects,shuffled,701,paper,214,0.4546875
+affects,shuffled,701,guided,189,0.654375
+result_of,real,701,no text,0,0.5378125
+result_of,real,701,hub list,200,0.769375
+result_of,real,701,paper,202,0.8078125
+result_of,real,701,guided,220,0.695
+result_of,shuffled,701,no text,0,0.5490625
+result_of,shuffled,701,hub list,200,0.7365625
+result_of,shuffled,701,paper,184,0.57
+result_of,shuffled,701,guided,198,0.6590625
+isa,real,701,no text,0,0.7690625
+isa,real,701,hub list,200,0.8
+isa,real,701,paper,179,0.801875
+isa,real,701,guided,188,0.8359375
+isa,shuffled,701,no text,0,0.4421875
+isa,shuffled,701,hub list,200,0.593125
+isa,shuffled,701,paper,192,0.47375
+isa,shuffled,701,guided,185,0.6153125
+process_of,real,701,no text,0,0.581875
+process_of,real,701,hub list,200,0.6803125
+process_of,real,701,paper,198,0.5453125
+process_of,real,701,guided,195,0.769375
+process_of,shuffled,701,no text,0,0.543125
+process_of,shuffled,701,hub list,200,0.6484375
+process_of,shuffled,701,paper,190,0.6371875
+process_of,shuffled,701,guided,201,0.7084375
+interacts_with,real,701,no text,0,0.3896875
+interacts_with,real,701,hub list,200,0.598125
+interacts_with,real,701,paper,213,0.4715625
+interacts_with,real,701,guided,201,0.4740625
+interacts_with,shuffled,701,no text,0,0.500625
+interacts_with,shuffled,701,hub list,200,0.6359375
+interacts_with,shuffled,701,paper,196,0.5134375
+interacts_with,shuffled,701,guided,199,0.5140625
+affects,real,702,no text,0,0.47
+affects,real,702,hub list,200,0.515625
+affects,real,702,paper,217,0.4815625
+affects,real,702,guided,207,0.476875
+affects,shuffled,702,no text,0,0.435625
+affects,shuffled,702,hub list,200,0.5190625
+affects,shuffled,702,paper,208,0.434375
+affects,shuffled,702,guided,181,0.5421875
+result_of,real,702,no text,0,0.663125
+result_of,real,702,hub list,200,0.7228125
+result_of,real,702,paper,211,0.7640625
+result_of,real,702,guided,209,0.7365625
+result_of,shuffled,702,no text,0,0.506875
+result_of,shuffled,702,hub list,200,0.63375
+result_of,shuffled,702,paper,196,0.6453125
+result_of,shuffled,702,guided,196,0.610625
+isa,real,702,no text,0,0.7325
+isa,real,702,hub list,200,0.7965625
+isa,real,702,paper,232,0.74875
+isa,real,702,guided,232,0.8225
+isa,shuffled,702,no text,0,0.5209375
+isa,shuffled,702,hub list,200,0.4809375
+isa,shuffled,702,paper,206,0.6165625
+isa,shuffled,702,guided,241,0.6834375
+process_of,real,702,no text,0,0.6028125
+process_of,real,702,hub list,200,0.7690625
+process_of,real,702,paper,215,0.5878125
+process_of,real,702,guided,197,0.6340625
+process_of,shuffled,702,no text,0,0.5815625
+process_of,shuffled,702,hub list,200,0.7140625
+process_of,shuffled,702,paper,203,0.6446875
+process_of,shuffled,702,guided,221,0.578125
+interacts_with,real,702,no text,0,0.4246875
+interacts_with,real,702,hub list,200,0.7171875
+interacts_with,real,702,paper,194,0.4903125
+interacts_with,real,702,guided,197,0.5890625
+interacts_with,shuffled,702,no text,0,0.449375
+interacts_with,shuffled,702,hub list,200,0.6646875
+interacts_with,shuffled,702,paper,197,0.5309375
+interacts_with,shuffled,702,guided,196,0.5815625
+affects,real,703,no text,0,0.4940625
+affects,real,703,hub list,200,0.595
+affects,real,703,paper,190,0.4790625
+affects,real,703,guided,221,0.4603125
+affects,shuffled,703,no text,0,0.4515625
+affects,shuffled,703,hub list,200,0.6540625
+affects,shuffled,703,paper,216,0.443125
+affects,shuffled,703,guided,200,0.576875
+result_of,real,703,no text,0,0.6784375
+result_of,real,703,hub list,200,0.7803125
+result_of,real,703,paper,208,0.69125
+result_of,real,703,guided,219,0.6821875
+result_of,shuffled,703,no text,0,0.478125
+result_of,shuffled,703,hub list,200,0.68
+result_of,shuffled,703,paper,215,0.56625
+result_of,shuffled,703,guided,196,0.6271875
+isa,real,703,no text,0,0.8034375
+isa,real,703,hub list,200,0.7903125
+isa,real,703,paper,158,0.765
+isa,real,703,guided,197,0.881875
+isa,shuffled,703,no text,0,0.4234375
+isa,shuffled,703,hub list,200,0.53625
+isa,shuffled,703,paper,205,0.4915625
+isa,shuffled,703,guided,196,0.5675
+process_of,real,703,no text,0,0.555
+process_of,real,703,hub list,200,0.6003125
+process_of,real,703,paper,207,0.61125
+process_of,real,703,guided,217,0.6509375
+process_of,shuffled,703,no text,0,0.45375
+process_of,shuffled,703,hub list,200,0.64125
+process_of,shuffled,703,paper,189,0.6290625
+process_of,shuffled,703,guided,194,0.6171875
+interacts_with,real,703,no text,0,0.4515625
+interacts_with,real,703,hub list,200,0.6928125
+interacts_with,real,703,paper,185,0.556875
+interacts_with,real,703,guided,196,0.6765625
+interacts_with,shuffled,703,no text,0,0.4784375
+interacts_with,shuffled,703,hub list,200,0.7009375
+interacts_with,shuffled,703,paper,200,0.57
+interacts_with,shuffled,703,guided,190,0.544375
+affects,real,704,no text,0,0.6028125
+affects,real,704,hub list,200,0.5634375
+affects,real,704,paper,225,0.544375
+affects,real,704,guided,229,0.5159375
+affects,shuffled,704,no text,0,0.4571875
+affects,shuffled,704,hub list,200,0.5059375
+affects,shuffled,704,paper,238,0.474375
+affects,shuffled,704,guided,214,0.524375
+result_of,real,704,no text,0,0.5934375
+result_of,real,704,hub list,200,0.7471875
+result_of,real,704,paper,221,0.68375
+result_of,real,704,guided,213,0.70125
+result_of,shuffled,704,no text,0,0.57375
+result_of,shuffled,704,hub list,200,0.6525
+result_of,shuffled,704,paper,238,0.654375
+result_of,shuffled,704,guided,253,0.7209375
+isa,real,704,no text,0,0.785
+isa,real,704,hub list,200,0.6878125
+isa,real,704,paper,208,0.85875
+isa,real,704,guided,198,0.91625
+isa,shuffled,704,no text,0,0.576875
+isa,shuffled,704,hub list,200,0.6403125
+isa,shuffled,704,paper,197,0.6396875
+isa,shuffled,704,guided,196,0.6909375
+process_of,real,704,no text,0,0.6159375
+process_of,real,704,hub list,200,0.648125
+process_of,real,704,paper,201,0.679375
+process_of,real,704,guided,221,0.80875
+process_of,shuffled,704,no text,0,0.5365625
+process_of,shuffled,704,hub list,200,0.6234375
+process_of,shuffled,704,paper,196,0.633125
+process_of,shuffled,704,guided,205,0.8046875
+interacts_with,real,704,no text,0,0.4115625
+interacts_with,real,704,hub list,200,0.653125
+interacts_with,real,704,paper,203,0.4675
+interacts_with,real,704,guided,223,0.6478125
+interacts_with,shuffled,704,no text,0,0.4853125
+interacts_with,shuffled,704,hub list,200,0.6875
+interacts_with,shuffled,704,paper,190,0.5309375
+interacts_with,shuffled,704,guided,197,0.5309375

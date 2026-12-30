@@ -1,0 +1,721 @@
+model,prompt,names,moved,grouped
+deepseek,paper,aligned,0.0,7
+deepseek,guided,aligned,0.0,7
+deepseek,paper,shuffled,0.0,3
+deepseek,guided,shuffled,0.0,7
+deepseek,paper,aligned,0.1,4
+deepseek,guided,aligned,0.1,8
+deepseek,paper,shuffled,0.1,7
+deepseek,guided,shuffled,0.1,3
+deepseek,paper,aligned,0.2,8
+deepseek,guided,aligned,0.2,5
+deepseek,paper,shuffled,0.2,6
+deepseek,guided,shuffled,0.2,8
+deepseek,paper,aligned,0.4,7
+deepseek,guided,aligned,0.4,4
+deepseek,paper,shuffled,0.4,0
+deepseek,guided,shuffled,0.4,6
+deepseek,paper,aligned,0.0,8
+deepseek,guided,aligned,0.0,4
+deepseek,paper,shuffled,0.0,7
+deepseek,guided,shuffled,0.0,5
+deepseek,paper,aligned,0.1,7
+deepseek,guided,aligned,0.1,7
+deepseek,paper,shuffled,0.1,8
+deepseek,guided,shuffled,0.1,6
+deepseek,paper,aligned,0.2,7
+deepseek,guided,aligned,0.2,6
+deepseek,paper,shuffled,0.2,4
+deepseek,guided,shuffled,0.2,3
+deepseek,paper,aligned,0.4,2
+deepseek,guided,aligned,0.4,8
+deepseek,paper,shuffled,0.4,5
+deepseek,guided,shuffled,0.4,3
+deepseek,paper,aligned,0.0,8
+deepseek,guided,aligned,0.0,8
+deepseek,paper,shuffled,0.0,2
+deepseek,guided,shuffled,0.0,7
+deepseek,paper,aligned,0.1,8
+deepseek,guided,aligned,0.1,4
+deepseek,paper,shuffled,0.1,7
+deepseek,guided,shuffled,0.1,7
+deepseek,paper,aligned,0.2,2
+deepseek,guided,aligned,0.2,0
+deepseek,paper,shuffled,0.2,8
+deepseek,guided,shuffled,0.2,1
+deepseek,paper,aligned,0.4,8
+deepseek,guided,aligned,0.4,5
+deepseek,paper,shuffled,0.4,7
+deepseek,guided,shuffled,0.4,3
+deepseek,paper,aligned,0.0,8
+deepseek,guided,aligned,0.0,8
+deepseek,paper,shuffled,0.0,3
+deepseek,guided,shuffled,0.0,7
+deepseek,paper,aligned,0.1,6
+deepseek,guided,aligned,0.1,3
+deepseek,paper,shuffled,0.1,0
+deepseek,guided,shuffled,0.1,5
+deepseek,paper,aligned,0.2,6
+deepseek,guided,aligned,0.2,3
+deepseek,paper,shuffled,0.2,1
+deepseek,guided,shuffled,0.2,0
+deepseek,paper,aligned,0.4,2
+deepseek,guided,aligned,0.4,6
+deepseek,paper,shuffled,0.4,7
+deepseek,guided,shuffled,0.4,1
+deepseek,paper,aligned,0.0,7
+deepseek,guided,aligned,0.0,2
+deepseek,paper,shuffled,0.0,2
+deepseek,guided,shuffled,0.0,1
+deepseek,paper,aligned,0.1,7
+deepseek,guided,aligned,0.1,8
+deepseek,paper,shuffled,0.1,3
+deepseek,guided,shuffled,0.1,5
+deepseek,paper,aligned,0.2,8
+deepseek,guided,aligned,0.2,8
+deepseek,paper,shuffled,0.2,4
+deepseek,guided,shuffled,0.2,1
+deepseek,paper,aligned,0.4,5
+deepseek,guided,aligned,0.4,2
+deepseek,paper,shuffled,0.4,8
+deepseek,guided,shuffled,0.4,4
+deepseek,paper,aligned,0.0,8
+deepseek,guided,aligned,0.0,8
+deepseek,paper,shuffled,0.0,1
+deepseek,guided,shuffled,0.0,1
+deepseek,paper,aligned,0.1,4
+deepseek,guided,aligned,0.1,7
+deepseek,paper,shuffled,0.1,0
+deepseek,guided,shuffled,0.1,8
+deepseek,paper,aligned,0.2,1
+deepseek,guided,aligned,0.2,5
+deepseek,paper,shuffled,0.2,2
+deepseek,guided,shuffled,0.2,2
+deepseek,paper,aligned,0.4,8
+deepseek,guided,aligned,0.4,3
+deepseek,paper,shuffled,0.4,5
+deepseek,guided,shuffled,0.4,3
+deepseek,paper,aligned,0.0,6
+deepseek,guided,aligned,0.0,8
+deepseek,paper,shuffled,0.0,7
+deepseek,guided,shuffled,0.0,3
+deepseek,paper,aligned,0.1,7
+deepseek,guided,aligned,0.1,1
+deepseek,paper,shuffled,0.1,8
+deepseek,guided,shuffled,0.1,3
+deepseek,paper,aligned,0.2,6
+deepseek,guided,aligned,0.2,5
+deepseek,paper,shuffled,0.2,0
+deepseek,guided,shuffled,0.2,6
+deepseek,paper,aligned,0.4,7
+deepseek,guided,aligned,0.4,4
+deepseek,paper,shuffled,0.4,0
+deepseek,guided,shuffled,0.4,1
+deepseek,paper,aligned,0.0,7
+deepseek,guided,aligned,0.0,8
+deepseek,paper,shuffled,0.0,4
+deepseek,guided,shuffled,0.0,1
+deepseek,paper,aligned,0.1,8
+deepseek,guided,aligned,0.1,7
+deepseek,paper,shuffled,0.1,2
+deepseek,guided,shuffled,0.1,8
+deepseek,paper,aligned,0.2,3
+deepseek,guided,aligned,0.2,8
+deepseek,paper,shuffled,0.2,1
+deepseek,guided,shuffled,0.2,1
+deepseek,paper,aligned,0.4,4
+deepseek,guided,aligned,0.4,4
+deepseek,paper,shuffled,0.4,3
+deepseek,guided,shuffled,0.4,2
+deepseek,paper,aligned,0.0,2
+deepseek,guided,aligned,0.0,8
+deepseek,paper,shuffled,0.0,8
+deepseek,guided,shuffled,0.0,7
+deepseek,paper,aligned,0.1,8
+deepseek,guided,aligned,0.1,6
+deepseek,paper,shuffled,0.1,0
+deepseek,guided,shuffled,0.1,3
+deepseek,paper,aligned,0.2,7
+deepseek,guided,aligned,0.2,7
+deepseek,paper,shuffled,0.2,8
+deepseek,guided,shuffled,0.2,8
+deepseek,paper,aligned,0.4,8
+deepseek,guided,aligned,0.4,5
+deepseek,paper,shuffled,0.4,5
+deepseek,guided,shuffled,0.4,3
+deepseek,paper,aligned,0.0,8
+deepseek,guided,aligned,0.0,8
+deepseek,paper,shuffled,0.0,1
+deepseek,guided,shuffled,0.0,5
+deepseek,paper,aligned,0.1,8
+deepseek,guided,aligned,0.1,8
+deepseek,paper,shuffled,0.1,2
+deepseek,guided,shuffled,0.1,5
+deepseek,paper,aligned,0.2,8
+deepseek,guided,aligned,0.2,7
+deepseek,paper,shuffled,0.2,2
+deepseek,guided,shuffled,0.2,1
+deepseek,paper,aligned,0.4,7
+deepseek,guided,aligned,0.4,6
+deepseek,paper,shuffled,0.4,6
+deepseek,guided,shuffled,0.4,5
+gemma,paper,aligned,0.0,1
+gemma,guided,aligned,0.0,1
+gemma,paper,shuffled,0.0,0
+gemma,guided,shuffled,0.0,0
+gemma,paper,aligned,0.1,0
+gemma,guided,aligned,0.1,0
+gemma,paper,shuffled,0.1,0
+gemma,guided,shuffled,0.1,1
+gemma,paper,aligned,0.2,1
+gemma,guided,aligned,0.2,5
+gemma,paper,shuffled,0.2,0
+gemma,guided,shuffled,0.2,0
+gemma,paper,aligned,0.4,0
+gemma,guided,aligned,0.4,0
+gemma,paper,shuffled,0.4,0
+gemma,guided,shuffled,0.4,5
+gemma,paper,aligned,0.0,1
+gemma,guided,aligned,0.0,1
+gemma,paper,shuffled,0.0,0
+gemma,guided,shuffled,0.0,0
+gemma,paper,aligned,0.1,7
+gemma,guided,aligned,0.1,4
+gemma,paper,shuffled,0.1,0
+gemma,guided,shuffled,0.1,1
+gemma,paper,aligned,0.2,1
+gemma,guided,aligned,0.2,1
+gemma,paper,shuffled,0.2,0
+gemma,guided,shuffled,0.2,0
+gemma,paper,aligned,0.4,0
+gemma,guided,aligned,0.4,0
+gemma,paper,shuffled,0.4,0
+gemma,guided,shuffled,0.4,0
+gemma,paper,aligned,0.0,0
+gemma,guided,aligned,0.0,1
+gemma,paper,shuffled,0.0,0
+gemma,guided,shuffled,0.0,3
+gemma,paper,aligned,0.1,2
+gemma,guided,aligned,0.1,1
+gemma,paper,shuffled,0.1,0
+gemma,guided,shuffled,0.1,0
+gemma,paper,aligned,0.2,0
+gemma,guided,aligned,0.2,2
+gemma,paper,shuffled,0.2,0
+gemma,guided,shuffled,0.2,0
+gemma,paper,aligned,0.4,1
+gemma,guided,aligned,0.4,3
+gemma,paper,shuffled,0.4,0
+gemma,guided,shuffled,0.4,0
+gemma,paper,aligned,0.0,0
+gemma,guided,aligned,0.0,2
+gemma,paper,shuffled,0.0,0
+gemma,guided,shuffled,0.0,2
+gemma,paper,aligned,0.1,2
+gemma,guided,aligned,0.1,3
+gemma,paper,shuffled,0.1,0
+gemma,guided,shuffled,0.1,0
+gemma,paper,aligned,0.2,6
+gemma,guided,aligned,0.2,1
+gemma,paper,shuffled,0.2,0
+gemma,guided,shuffled,0.2,0
+gemma,paper,aligned,0.4,2
+gemma,guided,aligned,0.4,0
+gemma,paper,shuffled,0.4,1
+gemma,guided,shuffled,0.4,1
+gemma,paper,aligned,0.0,0
+gemma,guided,aligned,0.0,0
+gemma,paper,shuffled,0.0,2
+gemma,guided,shuffled,0.0,0
+gemma,paper,aligned,0.1,2
+gemma,guided,aligned,0.1,2
+gemma,paper,shuffled,0.1,0
+gemma,guided,shuffled,0.1,0
+gemma,paper,aligned,0.2,1
+gemma,guided,aligned,0.2,1
+gemma,paper,shuffled,0.2,0
+gemma,guided,shuffled,0.2,0
+gemma,paper,aligned,0.4,0
+gemma,guided,aligned,0.4,1
+gemma,paper,shuffled,0.4,1
+gemma,guided,shuffled,0.4,0
+gemma,paper,aligned,0.0,0
+gemma,guided,aligned,0.0,7
+gemma,paper,shuffled,0.0,0
+gemma,guided,shuffled,0.0,0
+gemma,paper,aligned,0.1,1
+gemma,guided,aligned,0.1,1
+gemma,paper,shuffled,0.1,0
+gemma,guided,shuffled,0.1,3
+gemma,paper,aligned,0.2,0
+gemma,guided,aligned,0.2,0
+gemma,paper,shuffled,0.2,0
+gemma,guided,shuffled,0.2,0
+gemma,paper,aligned,0.4,0
+gemma,guided,aligned,0.4,0
+gemma,paper,shuffled,0.4,0
+gemma,guided,shuffled,0.4,2
+gemma,paper,aligned,0.0,3
+gemma,guided,aligned,0.0,3
+gemma,paper,shuffled,0.0,2
+gemma,guided,shuffled,0.0,0
+gemma,paper,aligned,0.1,2
+gemma,guided,aligned,0.1,2
+gemma,paper,shuffled,0.1,0
+gemma,guided,shuffled,0.1,3
+gemma,paper,aligned,0.2,0
+gemma,guided,aligned,0.2,1
+gemma,paper,shuffled,0.2,0
+gemma,guided,shuffled,0.2,0
+gemma,paper,aligned,0.4,0
+gemma,guided,aligned,0.4,1
+gemma,paper,shuffled,0.4,0
+gemma,guided,shuffled,0.4,0
+gemma,paper,aligned,0.0,0
+gemma,guided,aligned,0.0,1
+gemma,paper,shuffled,0.0,0
+gemma,guided,shuffled,0.0,0
+gemma,paper,aligned,0.1,3
+gemma,guided,aligned,0.1,0
+gemma,paper,shuffled,0.1,0
+gemma,guided,shuffled,0.1,0
+gemma,paper,aligned,0.2,0
+gemma,guided,aligned,0.2,4
+gemma,paper,shuffled,0.2,2
+gemma,guided,shuffled,0.2,4
+gemma,paper,aligned,0.4,1
+gemma,guided,aligned,0.4,0
+gemma,paper,shuffled,0.4,0
+gemma,guided,shuffled,0.4,1
+gemma,paper,aligned,0.0,1
+gemma,guided,aligned,0.0,4
+gemma,paper,shuffled,0.0,0
+gemma,guided,shuffled,0.0,3
+gemma,paper,aligned,0.1,0
+gemma,guided,aligned,0.1,8
+gemma,paper,shuffled,0.1,1
+gemma,guided,shuffled,0.1,1
+gemma,paper,aligned,0.2,0
+gemma,guided,aligned,0.2,5
+gemma,paper,shuffled,0.2,0
+gemma,guided,shuffled,0.2,1
+gemma,paper,aligned,0.4,0
+gemma,guided,aligned,0.4,2
+gemma,paper,shuffled,0.4,0
+gemma,guided,shuffled,0.4,1
+gemma,paper,aligned,0.0,6
+gemma,guided,aligned,0.0,2
+gemma,paper,shuffled,0.0,0
+gemma,guided,shuffled,0.0,0
+gemma,paper,aligned,0.1,2
+gemma,guided,aligned,0.1,6
+gemma,paper,shuffled,0.1,0
+gemma,guided,shuffled,0.1,4
+gemma,paper,aligned,0.2,0
+gemma,guided,aligned,0.2,1
+gemma,paper,shuffled,0.2,1
+gemma,guided,shuffled,0.2,4
+gemma,paper,aligned,0.4,0
+gemma,guided,aligned,0.4,0
+gemma,paper,shuffled,0.4,0
+gemma,guided,shuffled,0.4,2
+mistral,paper,aligned,0.0,7
+mistral,guided,aligned,0.0,7
+mistral,paper,shuffled,0.0,1
+mistral,guided,shuffled,0.0,4
+mistral,paper,aligned,0.1,4
+mistral,guided,aligned,0.1,2
+mistral,paper,shuffled,0.1,5
+mistral,guided,shuffled,0.1,2
+mistral,paper,aligned,0.2,2
+mistral,guided,aligned,0.2,4
+mistral,paper,shuffled,0.2,2
+mistral,guided,shuffled,0.2,4
+mistral,paper,aligned,0.4,3
+mistral,guided,aligned,0.4,1
+mistral,paper,shuffled,0.4,1
+mistral,guided,shuffled,0.4,8
+mistral,paper,aligned,0.0,7
+mistral,guided,aligned,0.0,8
+mistral,paper,shuffled,0.0,1
+mistral,guided,shuffled,0.0,1
+mistral,paper,aligned,0.1,4
+mistral,guided,aligned,0.1,7
+mistral,paper,shuffled,0.1,5
+mistral,guided,shuffled,0.1,0
+mistral,paper,aligned,0.2,5
+mistral,guided,aligned,0.2,7
+mistral,paper,shuffled,0.2,2
+mistral,guided,shuffled,0.2,1
+mistral,paper,aligned,0.4,3
+mistral,guided,aligned,0.4,2
+mistral,paper,shuffled,0.4,3
+mistral,guided,shuffled,0.4,3
+mistral,paper,aligned,0.0,7
+mistral,guided,aligned,0.0,6
+mistral,paper,shuffled,0.0,3
+mistral,guided,shuffled,0.0,4
+mistral,paper,aligned,0.1,4
+mistral,guided,aligned,0.1,2
+mistral,paper,shuffled,0.1,5
+mistral,guided,shuffled,0.1,4
+mistral,paper,aligned,0.2,6
+mistral,guided,aligned,0.2,0
+mistral,paper,shuffled,0.2,1
+mistral,guided,shuffled,0.2,2
+mistral,paper,aligned,0.4,2
+mistral,guided,aligned,0.4,3
+mistral,paper,shuffled,0.4,1
+mistral,guided,shuffled,0.4,3
+mistral,paper,aligned,0.0,8
+mistral,guided,aligned,0.0,8
+mistral,paper,shuffled,0.0,2
+mistral,guided,shuffled,0.0,5
+mistral,paper,aligned,0.1,8
+mistral,guided,aligned,0.1,7
+mistral,paper,shuffled,0.1,0
+mistral,guided,shuffled,0.1,2
+mistral,paper,aligned,0.2,4
+mistral,guided,aligned,0.2,5
+mistral,paper,shuffled,0.2,4
+mistral,guided,shuffled,0.2,3
+mistral,paper,aligned,0.4,4
+mistral,guided,aligned,0.4,1
+mistral,paper,shuffled,0.4,1
+mistral,guided,shuffled,0.4,3
+mistral,paper,aligned,0.0,6
+mistral,guided,aligned,0.0,8
+mistral,paper,shuffled,0.0,3
+mistral,guided,shuffled,0.0,5
+mistral,paper,aligned,0.1,4
+mistral,guided,aligned,0.1,3
+mistral,paper,shuffled,0.1,1
+mistral,guided,shuffled,0.1,0
+mistral,paper,aligned,0.2,3
+mistral,guided,aligned,0.2,3
+mistral,paper,shuffled,0.2,0
+mistral,guided,shuffled,0.2,1
+mistral,paper,aligned,0.4,6
+mistral,guided,aligned,0.4,1
+mistral,paper,shuffled,0.4,7
+mistral,guided,shuffled,0.4,1
+mistral,paper,aligned,0.0,7
+mistral,guided,aligned,0.0,8
+mistral,paper,shuffled,0.0,2
+mistral,guided,shuffled,0.0,5
+mistral,paper,aligned,0.1,5
+mistral,guided,aligned,0.1,5
+mistral,paper,shuffled,0.1,2
+mistral,guided,shuffled,0.1,3
+mistral,paper,aligned,0.2,4
+mistral,guided,aligned,0.2,4
+mistral,paper,shuffled,0.2,2
+mistral,guided,shuffled,0.2,1
+mistral,paper,aligned,0.4,4
+mistral,guided,aligned,0.4,2
+mistral,paper,shuffled,0.4,1
+mistral,guided,shuffled,0.4,6
+mistral,paper,aligned,0.0,6
+mistral,guided,aligned,0.0,8
+mistral,paper,shuffled,0.0,1
+mistral,guided,shuffled,0.0,4
+mistral,paper,aligned,0.1,6
+mistral,guided,aligned,0.1,3
+mistral,paper,shuffled,0.1,6
+mistral,guided,shuffled,0.1,2
+mistral,paper,aligned,0.2,4
+mistral,guided,aligned,0.2,5
+mistral,paper,shuffled,0.2,0
+mistral,guided,shuffled,0.2,8
+mistral,paper,aligned,0.4,5
+mistral,guided,aligned,0.4,3
+mistral,paper,shuffled,0.4,4
+mistral,guided,shuffled,0.4,5
+mistral,paper,aligned,0.0,5
+mistral,guided,aligned,0.0,8
+mistral,paper,shuffled,0.0,1
+mistral,guided,shuffled,0.0,6
+mistral,paper,aligned,0.1,6
+mistral,guided,aligned,0.1,6
+mistral,paper,shuffled,0.1,3
+mistral,guided,shuffled,0.1,3
+mistral,paper,aligned,0.2,2
+mistral,guided,aligned,0.2,2
+mistral,paper,shuffled,0.2,1
+mistral,guided,shuffled,0.2,7
+mistral,paper,aligned,0.4,4
+mistral,guided,aligned,0.4,4
+mistral,paper,shuffled,0.4,3
+mistral,guided,shuffled,0.4,4
+mistral,paper,aligned,0.0,8
+mistral,guided,aligned,0.0,2
+mistral,paper,shuffled,0.0,1
+mistral,guided,shuffled,0.0,2
+mistral,paper,aligned,0.1,5
+mistral,guided,aligned,0.1,2
+mistral,paper,shuffled,0.1,3
+mistral,guided,shuffled,0.1,2
+mistral,paper,aligned,0.2,6
+mistral,guided,aligned,0.2,7
+mistral,paper,shuffled,0.2,3
+mistral,guided,shuffled,0.2,7
+mistral,paper,aligned,0.4,4
+mistral,guided,aligned,0.4,4
+mistral,paper,shuffled,0.4,4
+mistral,guided,shuffled,0.4,7
+mistral,paper,aligned,0.0,8
+mistral,guided,aligned,0.0,6
+mistral,paper,shuffled,0.0,0
+mistral,guided,shuffled,0.0,1
+mistral,paper,aligned,0.1,7
+mistral,guided,aligned,0.1,3
+mistral,paper,shuffled,0.1,0
+mistral,guided,shuffled,0.1,2
+mistral,paper,aligned,0.2,2
+mistral,guided,aligned,0.2,6
+mistral,paper,shuffled,0.2,0
+mistral,guided,shuffled,0.2,0
+mistral,paper,aligned,0.4,4
+mistral,guided,aligned,0.4,1
+mistral,paper,shuffled,0.4,1
+mistral,guided,shuffled,0.4,2
+qwen35,condensed first,aligned,0.0,8
+qwen35,condensed first,shuffled,0.0,0
+qwen35,condensed first,aligned,0.1,8
+qwen35,condensed first,shuffled,0.1,0
+qwen35,condensed first,aligned,0.2,8
+qwen35,condensed first,shuffled,0.2,0
+qwen35,condensed first,aligned,0.4,6
+qwen35,condensed first,shuffled,0.4,0
+qwen35,condensed first,aligned,0.0,7
+qwen35,condensed first,shuffled,0.0,2
+qwen35,condensed first,aligned,0.1,7
+qwen35,condensed first,shuffled,0.1,0
+qwen35,condensed first,aligned,0.2,3
+qwen35,condensed first,shuffled,0.2,8
+qwen35,condensed first,aligned,0.4,4
+qwen35,condensed first,shuffled,0.4,4
+qwen35,condensed first,aligned,0.0,7
+qwen35,condensed first,shuffled,0.0,0
+qwen35,condensed first,aligned,0.1,8
+qwen35,condensed first,shuffled,0.1,0
+qwen35,condensed first,aligned,0.2,6
+qwen35,condensed first,shuffled,0.2,3
+qwen35,condensed first,aligned,0.4,2
+qwen35,condensed first,shuffled,0.4,0
+qwen35,condensed first,aligned,0.0,8
+qwen35,condensed first,shuffled,0.0,0
+qwen35,condensed first,aligned,0.1,8
+qwen35,condensed first,shuffled,0.1,0
+qwen35,condensed first,aligned,0.2,2
+qwen35,condensed first,shuffled,0.2,0
+qwen35,condensed first,aligned,0.4,1
+qwen35,condensed first,shuffled,0.4,2
+qwen35,condensed first,aligned,0.0,8
+qwen35,condensed first,shuffled,0.0,0
+qwen35,condensed first,aligned,0.1,6
+qwen35,condensed first,shuffled,0.1,0
+qwen35,condensed first,aligned,0.2,4
+qwen35,condensed first,shuffled,0.2,1
+qwen35,condensed first,aligned,0.4,0
+qwen35,condensed first,shuffled,0.4,6
+qwen35,condensed first,aligned,0.0,8
+qwen35,condensed first,shuffled,0.0,0
+qwen35,condensed first,aligned,0.1,7
+qwen35,condensed first,shuffled,0.1,0
+qwen35,condensed first,aligned,0.2,4
+qwen35,condensed first,shuffled,0.2,0
+qwen35,condensed first,aligned,0.4,5
+qwen35,condensed first,shuffled,0.4,8
+qwen35,condensed first,aligned,0.0,6
+qwen35,condensed first,shuffled,0.0,0
+qwen35,condensed first,aligned,0.1,8
+qwen35,condensed first,shuffled,0.1,0
+qwen35,condensed first,aligned,0.2,5
+qwen35,condensed first,shuffled,0.2,0
+qwen35,condensed first,aligned,0.4,3
+qwen35,condensed first,shuffled,0.4,0
+qwen35,condensed first,aligned,0.0,8
+qwen35,condensed first,shuffled,0.0,0
+qwen35,condensed first,aligned,0.1,8
+qwen35,condensed first,shuffled,0.1,0
+qwen35,condensed first,aligned,0.2,5
+qwen35,condensed first,shuffled,0.2,0
+qwen35,condensed first,aligned,0.4,4
+qwen35,condensed first,shuffled,0.4,4
+qwen35,condensed first,aligned,0.0,8
+qwen35,condensed first,shuffled,0.0,0
+qwen35,condensed first,aligned,0.1,8
+qwen35,condensed first,shuffled,0.1,0
+qwen35,condensed first,aligned,0.2,4
+qwen35,condensed first,shuffled,0.2,0
+qwen35,condensed first,aligned,0.4,8
+qwen35,condensed first,shuffled,0.4,1
+qwen35,condensed first,aligned,0.0,8
+qwen35,condensed first,shuffled,0.0,0
+qwen35,condensed first,aligned,0.1,7
+qwen35,condensed first,shuffled,0.1,0
+qwen35,condensed first,aligned,0.2,5
+qwen35,condensed first,shuffled,0.2,0
+qwen35,condensed first,aligned,0.4,6
+qwen35,condensed first,shuffled,0.4,1
+qwen35,paper,aligned,0.0,8
+qwen35,guided,aligned,0.0,7
+qwen35,paper,shuffled,0.0,8
+qwen35,guided,shuffled,0.0,7
+qwen35,paper,aligned,0.1,8
+qwen35,guided,aligned,0.1,8
+qwen35,paper,shuffled,0.1,4
+qwen35,guided,shuffled,0.1,8
+qwen35,paper,aligned,0.2,8
+qwen35,guided,aligned,0.2,8
+qwen35,paper,shuffled,0.2,6
+qwen35,guided,shuffled,0.2,8
+qwen35,paper,aligned,0.4,6
+qwen35,guided,aligned,0.4,7
+qwen35,paper,shuffled,0.4,8
+qwen35,guided,shuffled,0.4,8
+qwen35,paper,aligned,0.0,7
+qwen35,guided,aligned,0.0,8
+qwen35,paper,shuffled,0.0,4
+qwen35,guided,shuffled,0.0,7
+qwen35,paper,aligned,0.1,6
+qwen35,guided,aligned,0.1,8
+qwen35,paper,shuffled,0.1,8
+qwen35,guided,shuffled,0.1,6
+qwen35,paper,aligned,0.2,4
+qwen35,guided,aligned,0.2,8
+qwen35,paper,shuffled,0.2,4
+qwen35,guided,shuffled,0.2,7
+qwen35,paper,aligned,0.4,8
+qwen35,guided,aligned,0.4,8
+qwen35,paper,shuffled,0.4,7
+qwen35,guided,shuffled,0.4,8
+qwen35,paper,aligned,0.0,8
+qwen35,guided,aligned,0.0,8
+qwen35,paper,shuffled,0.0,6
+qwen35,guided,shuffled,0.0,6
+qwen35,paper,aligned,0.1,8
+qwen35,guided,aligned,0.1,8
+qwen35,paper,shuffled,0.1,8
+qwen35,guided,shuffled,0.1,8
+qwen35,paper,aligned,0.2,8
+qwen35,guided,aligned,0.2,4
+qwen35,paper,shuffled,0.2,8
+qwen35,guided,shuffled,0.2,8
+qwen35,paper,aligned,0.4,4
+qwen35,guided,aligned,0.4,7
+qwen35,paper,shuffled,0.4,5
+qwen35,guided,shuffled,0.4,8
+qwen35,paper,aligned,0.0,8
+qwen35,guided,aligned,0.0,8
+qwen35,paper,shuffled,0.0,4
+qwen35,guided,shuffled,0.0,7
+qwen35,paper,aligned,0.1,8
+qwen35,guided,aligned,0.1,6
+qwen35,paper,shuffled,0.1,8
+qwen35,guided,shuffled,0.1,5
+qwen35,paper,aligned,0.2,6
+qwen35,guided,aligned,0.2,8
+qwen35,paper,shuffled,0.2,8
+qwen35,guided,shuffled,0.2,8
+qwen35,paper,aligned,0.4,4
+qwen35,guided,aligned,0.4,6
+qwen35,paper,shuffled,0.4,7
+qwen35,guided,shuffled,0.4,8
+qwen35,paper,aligned,0.0,8
+qwen35,guided,aligned,0.0,8
+qwen35,paper,shuffled,0.0,6
+qwen35,guided,shuffled,0.0,8
+qwen35,paper,aligned,0.1,8
+qwen35,guided,aligned,0.1,7
+qwen35,paper,shuffled,0.1,3
+qwen35,guided,shuffled,0.1,8
+qwen35,paper,aligned,0.2,8
+qwen35,guided,aligned,0.2,8
+qwen35,paper,shuffled,0.2,7
+qwen35,guided,shuffled,0.2,8
+qwen35,paper,aligned,0.4,4
+qwen35,guided,aligned,0.4,8
+qwen35,paper,shuffled,0.4,8
+qwen35,guided,shuffled,0.4,3
+qwen35,paper,aligned,0.0,8
+qwen35,guided,aligned,0.0,8
+qwen35,paper,shuffled,0.0,6
+qwen35,guided,shuffled,0.0,5
+qwen35,paper,aligned,0.1,8
+qwen35,guided,aligned,0.1,7
+qwen35,paper,shuffled,0.1,0
+qwen35,guided,shuffled,0.1,8
+qwen35,paper,aligned,0.2,8
+qwen35,guided,aligned,0.2,8
+qwen35,paper,shuffled,0.2,2
+qwen35,guided,shuffled,0.2,5
+qwen35,paper,aligned,0.4,7
+qwen35,guided,aligned,0.4,7
+qwen35,paper,shuffled,0.4,8
+qwen35,guided,shuffled,0.4,8
+qwen35,paper,aligned,0.0,8
+qwen35,guided,aligned,0.0,6
+qwen35,paper,shuffled,0.0,7
+qwen35,guided,shuffled,0.0,7
+qwen35,paper,aligned,0.1,8
+qwen35,guided,aligned,0.1,5
+qwen35,paper,shuffled,0.1,8
+qwen35,guided,shuffled,0.1,8
+qwen35,paper,aligned,0.2,8
+qwen35,guided,aligned,0.2,8
+qwen35,paper,shuffled,0.2,8
+qwen35,guided,shuffled,0.2,8
+qwen35,paper,aligned,0.4,8
+qwen35,guided,aligned,0.4,8
+qwen35,paper,shuffled,0.4,8
+qwen35,guided,shuffled,0.4,7
+qwen35,paper,aligned,0.0,8
+qwen35,guided,aligned,0.0,8
+qwen35,paper,shuffled,0.0,7
+qwen35,guided,shuffled,0.0,8
+qwen35,paper,aligned,0.1,8
+qwen35,guided,aligned,0.1,8
+qwen35,paper,shuffled,0.1,8
+qwen35,guided,shuffled,0.1,8
+qwen35,paper,aligned,0.2,6
+qwen35,guided,aligned,0.2,8
+qwen35,paper,shuffled,0.2,8
+qwen35,guided,shuffled,0.2,8
+qwen35,paper,aligned,0.4,8
+qwen35,guided,aligned,0.4,6
+qwen35,paper,shuffled,0.4,8
+qwen35,guided,shuffled,0.4,8
+qwen35,paper,aligned,0.0,8
+qwen35,guided,aligned,0.0,8
+qwen35,paper,shuffled,0.0,7
+qwen35,guided,shuffled,0.0,6
+qwen35,paper,aligned,0.1,8
+qwen35,guided,aligned,0.1,8
+qwen35,paper,shuffled,0.1,6
+qwen35,guided,shuffled,0.1,6
+qwen35,paper,aligned,0.2,8
+qwen35,guided,aligned,0.2,7
+qwen35,paper,shuffled,0.2,3
+qwen35,guided,shuffled,0.2,8
+qwen35,paper,aligned,0.4,1
+qwen35,guided,aligned,0.4,8
+qwen35,paper,shuffled,0.4,8
+qwen35,guided,shuffled,0.4,8
+qwen35,paper,aligned,0.0,8
+qwen35,guided,aligned,0.0,8
+qwen35,paper,shuffled,0.0,7
+qwen35,guided,shuffled,0.0,7
+qwen35,paper,aligned,0.1,8
+qwen35,guided,aligned,0.1,7
+qwen35,paper,shuffled,0.1,5
+qwen35,guided,shuffled,0.1,8
+qwen35,paper,aligned,0.2,8
+qwen35,guided,aligned,0.2,8
+qwen35,paper,shuffled,0.2,7
+qwen35,guided,shuffled,0.2,6
+qwen35,paper,aligned,0.4,5
+qwen35,guided,aligned,0.4,7
+qwen35,paper,shuffled,0.4,4
+qwen35,guided,shuffled,0.4,8

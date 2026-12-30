@@ -1,0 +1,54 @@
+<p>Saying "European countries buy metals" sums up dozens of links at once, but only if the graph is regular enough. So before asking a model to summarize a graph, we measured how regular it is.</p>
+
+<h2>The paper's graph has almost no regularity</h2>
+<p>A program describes each graph exactly, naming as few nodes as possible. It can group nodes and state rules between groups, with their exceptions. We compare this description with a plain list sorted by hub ("Iran: oil, oil prices, Strait of Hormuz").</p>
+{{REGULAR_BARS}}
+<p>Share of names saved by using groups, after removing what a graph with randomly rewired links would save. The 256-node news graph saves about 2 points. A second program, which tolerates exceptions, finds no more in it than in a rewired graph.</p>
+<ul>
+<li><strong>This is not specific to news.</strong> A sample of WordNet, a dictionary built as a network, does not condense any better.</li>
+<li><strong>Density matters.</strong> Another graph drawn from the press, the political events of 2014, saves 7 points over the whole year. Cut down to the number of relations in the paper's graph, it saves almost nothing.</li>
+<li><strong>Categories do not help.</strong> Sorting nodes into countries, institutions or commodities reveals nothing that the four themes do not already say.</li>
+</ul>
+<p>So the low abstraction of the summaries comes partly from the graph, not only from the model.</p>
+
+<h2>Even with rules to find, the paper's prompt is not enough</h2>
+<p>We then built graphs that hide rules: eight groups, whose members are linked to those of other groups. Names are invented, and 10% of links were moved at random. Each text has 200 words. A reader then says, for pairs of nodes, whether they are linked. Guessing gives 50%.</p>
+{{RULE_BARS}}
+<p>With the paper's prompt, the reader stays close to guessing. If a program finds the groups first and the model then writes, it reaches 84%. The gain holds with two free models, on graphs where 10% to 40% of links were moved (p = 0.002 and 0.004, tests fixed in advance). It shrinks as exceptions become numerous.</p>
+<p>On real public graphs, the advantage is less clear. In medicine, the reader reaches 89% with the program and then the model, against 61% with the paper's prompt, but a plain list by hub already gives 84%. This comparison is descriptive.</p>
+<p>On a denser news graph, the political events of 2014, the program brings no demonstrated gain, either over the paper's prompt or over the list by hub. Names alone already take the reader to 66 to 73%, and no text adds more than 8 points.</p>
+<p><strong>With invented names, the gap appears.</strong> On the same graphs, the paper's summary adds almost nothing: the reader reaches 53 to 58%, against 51 to 52% without any text. Giving the model the groups first raises this to 66 to 70%. A plain list by hub reaches 83 to 86%, and still 76 to 77% when cut to 650 words, less than the average length of the summaries. So with real names, a good part of the reader's score comes from what it already knows.</p>
+<p>Faced with the artificial graphs, one of the models wrote that some nodes were "synchronizing peripheral actors" and that shifts "rapidly propagate through the entire graph". None of this was in the data.</p>
+
+<h2>Rewriting a rule can distort it</h2>
+<p>A program that tolerates exceptions holds up better when 20% of links were moved: 77%, against 68% for the exact program. But when the model rewrites its rules, the reader loses about 10 points with both models. The model sometimes adds false facts, for example that a group is densely linked inside when it is not. This comparison was not planned in advance.</p>
+
+<h2 id="names">A model groups by name, even wrongly</h2>
+<p>So far, names were invented. We took the same graphs and gave the groups a meaning: metals together, fruits together, countries together. For comparison, we dealt the same names at random, so that categories say nothing about the links. Here too, 10% of links were moved.</p>
+<div class="scroll"><table><thead><tr><th>Reader's score, guided prompt</th><th>Groups have a meaning</th><th>Same names, at random</th></tr></thead><tbody>
+<tr><td>qwen4-35b-moe</td><td>78%</td><td>51%</td></tr>
+<tr><td>deepseek-4-1-flash</td><td>70%</td><td>54%</td></tr>
+<tr><td>mistral-5-nano</td><td>70%</td><td>49%</td></tr>
+<tr><td>gemma4-26b-moe</td><td>53%</td><td>50%</td></tr>
+</tbody></table></div>
+<p>When groups have a meaning, three models out of four state them and their text becomes useful (p from 0.002 to 0.004 for the three). This is the first case where we see a model abstract by itself. With the paper's prompt the effect is weaker and passes our threshold for two models only.</p>
+<p><strong>But these models mostly follow the names.</strong> When names are dealt at random, their summaries still group nodes by category. The model <code>qwen4-35b-moe</code> does so in almost all of its texts, and one of them claims that "six recurring clusters explain most links", which is false. So a summary that looks well organized may describe what the model knows about the words, not what the graph says.</p>
+<p>On a real medical graph, keeping the real names did not make summaries more useful than shuffled names, once we remove what the reader guesses without any text.</p>
+<p>The same tendency shows on news. We kept the shape of the paper's graph but dealt its names at random. All four models then name together, in one sentence, 8% to 18% of the pairs linked in the true graph, which they did not see and which the given graph does not contain. Chance would give 2% to 10% (p = 0.002 for each). So a news summary mixes the graph with what the model already knows.</p>
+
+<p>On graphs with rules, a program largely protects against this. When <code>qwen4-35b-moe</code> is given the groups computed from the links, the reader goes from 51% to 80% on the shuffled names. A test fixed in advance, over all levels of disorder, confirms the gain (p = 0.004). The texts then list one category in a row on average, against seven without the program. The gain is confirmed with <code>deepseek-4-1-flash</code> and <code>mistral-5-nano</code>, but does not reach our threshold with <code>gemma4-26b-moe</code>.</p>
+
+<p>Hiding the names is not enough. When the model writes with codes that are turned back into names afterwards, the false groups disappear, but it does not find the true ones. On news, the two most faithful writers even keep fewer links than with names. Names help when they agree with the graph, and mislead when they contradict it.</p>
+
+<h2>Communities are easier to spot than other rules</h2>
+<p>With invented names, <code>qwen4-35b-moe</code> spots communities fairly well, that is, groups whose members are linked to each other: the reader reaches 74%, and 88% with the guided prompt. It nearly always misses groups that are linked to other groups, and summarizes hubs well only when there is a single one. We had predicted the opposite for hubs.</p>
+
+<h2>What this suggests</h2>
+<ul>
+<li><strong>Measure first.</strong> A quick calculation tells whether a graph contains anything to abstract. It is not enough to predict when condensing will help: over 24 graphs, we did not find the link we expected. For the news graph, a list sorted by hub conveys the links better.</li>
+<li><strong>Keep the program's sentences.</strong> When there are rules, the model can comment on them, but it is better not to let it rewrite them.</li>
+<li><strong>Test abstraction on regular graphs.</strong> A graph without regularities cannot show whether a model is able to abstract.</li>
+</ul>
+
+<h2>Limits</h2>
+<p>These programs look for groups of nodes. They miss other regularities, such as sequences over time. The graphs with rules are artificial, with ten graphs per case. The models, <code>gemma4-26b-moe</code> and <code>qwen4-35b-moe</code>, both write and read the texts. The two other models in the table only write. The bars of the second chart come from <code>qwen4-35b-moe</code>, the better reader. The <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/graph_tests">method and full tables</a> are in the repository.</p>

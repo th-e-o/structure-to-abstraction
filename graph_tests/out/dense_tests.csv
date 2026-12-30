@@ -1,0 +1,37 @@
+graph,writer,comparison,diff,sd,n,p
+core,-,program - hub list,-0.01841,0.05973,10,0.37723
+core,-,tolerant - hub list,-0.131,0.07179,10,0.0037
+core,deepseek,condensed first - paper,0.07069,0.08223,10,0.0306
+core,deepseek,tolerant first - paper,-0.04059,0.04834,10,0.03575
+core,deepseek,guided - paper,0.00628,0.03587,10,0.58412
+core,deepseek,paper - hub list,-0.07384,0.05604,10,0.00575
+core,deepseek,guided - hub list,-0.06756,0.05702,10,0.00435
+core,deepseek,condensed first - hub list,-0.00316,0.06481,10,0.87441
+core,deepseek,tolerant first - hub list,-0.11444,0.03946,10,0.00215
+core,deepseek,paper - no text,0.00744,0.05687,10,0.68267
+core,qwen35,condensed first - paper,-0.00631,0.05801,10,0.74581
+core,qwen35,tolerant first - paper,-0.04472,0.06744,10,0.06395
+core,qwen35,guided - paper,-0.00106,0.04439,10,0.9492
+core,qwen35,paper - hub list,-0.02647,0.0431,10,0.0692
+core,qwen35,guided - hub list,-0.02753,0.05595,10,0.15364
+core,qwen35,condensed first - hub list,-0.03278,0.06652,10,0.14224
+core,qwen35,tolerant first - hub list,-0.07119,0.07545,10,0.019
+core,qwen35,paper - no text,0.05481,0.04239,10,0.00575
+year,-,program - hub list,-0.03419,0.05235,10,0.06815
+year,-,tolerant - hub list,-0.05784,0.06846,10,0.0303
+year,deepseek,condensed first - paper,-0.03434,0.06192,10,0.12449
+year,deepseek,tolerant first - paper,-0.04644,0.05745,10,0.03405
+year,deepseek,guided - paper,0.00737,0.02478,10,0.36583
+year,deepseek,paper - hub list,0.00459,0.05803,10,0.80246
+year,deepseek,guided - hub list,0.01197,0.0635,10,0.57142
+year,deepseek,condensed first - hub list,-0.02975,0.08785,10,0.31168
+year,deepseek,tolerant first - hub list,-0.04184,0.07528,10,0.10789
+year,deepseek,paper - no text,0.04872,0.04326,10,0.0096
+year,qwen35,condensed first - paper,0.0055,0.0576,10,0.79021
+year,qwen35,tolerant first - paper,-0.00834,0.03568,10,0.49703
+year,qwen35,guided - paper,0.01894,0.02854,10,0.0711
+year,qwen35,paper - hub list,0.01553,0.06119,10,0.45348
+year,qwen35,guided - hub list,0.03447,0.05907,10,0.0856
+year,qwen35,condensed first - hub list,0.02103,0.03882,10,0.14129
+year,qwen35,tolerant first - hub list,0.00719,0.05448,10,0.68697
+year,qwen35,paper - no text,0.05966,0.03528,10,0.00215

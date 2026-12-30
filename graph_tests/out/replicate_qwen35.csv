@@ -1,0 +1,71 @@
+test,rep,text,words,score,stated,extractor_recall
+logic,0,synthesis,218,0.01824817518248175,0.01824817518248175,
+logic,0,random list,216,0.43795620437956206,0.26277372262773724,1.0
+logic,0,program,195,1.0,0.23722627737226276,1.0
+news reader,0,no text,0,0.634375,,
+news reader,0,synthesis,946,0.824375,,
+news reader,0,random list,943,0.7478125,,
+news reader,0,grouped list,945,0.879375,,
+logic,1,synthesis,193,0.18248175182481752,0.12773722627737227,
+logic,1,random list,192,0.4306569343065693,0.23357664233576642,1.0
+logic,1,program,192,0.9963503649635036,0.23357664233576642,1.0
+news reader,1,no text,0,0.674375,,
+news reader,1,synthesis,1118,0.905625,,
+news reader,1,random list,1117,0.8665625,,
+news reader,1,grouped list,1118,0.9471875,,
+logic,2,synthesis,184,0.07664233576642336,0.072992700729927,
+logic,2,random list,183,0.3248175182481752,0.22262773722627738,1.0
+logic,2,program,183,0.8613138686131386,0.22262773722627738,1.0
+news reader,2,no text,0,0.58375,,
+news reader,2,synthesis,925,0.7384375,,
+news reader,2,random list,922,0.775625,,
+news reader,2,grouped list,925,0.8415625,,
+logic,3,synthesis,185,0.5328467153284672,0.3978102189781022,
+logic,3,random list,183,0.35036496350364965,0.22262773722627738,1.0
+logic,3,program,183,0.8722627737226277,0.22262773722627738,1.0
+news reader,3,no text,0,0.7340625,,
+news reader,3,synthesis,1009,0.8925,,
+news reader,3,random list,1009,0.8590625,,
+news reader,3,grouped list,1009,0.9134375,,
+logic,4,synthesis,196,0.354014598540146,0.2773722627737226,
+logic,4,random list,195,0.4416058394160584,0.23722627737226276,1.0
+logic,4,program,195,1.0,0.23722627737226276,1.0
+news reader,4,no text,0,0.6221875,,
+news reader,4,synthesis,1050,0.85,,
+news reader,4,random list,1047,0.8121875,,
+news reader,4,grouped list,1043,0.901875,,
+logic,5,synthesis,213,0.23357664233576642,0.21897810218978103,
+logic,5,random list,213,0.4416058394160584,0.2591240875912409,1.0
+logic,5,program,195,1.0,0.23722627737226276,1.0
+news reader,5,no text,0,0.6871875,,
+news reader,5,synthesis,1047,0.959375,,
+news reader,5,random list,1046,0.895625,,
+news reader,5,grouped list,1044,0.9484375,,
+logic,6,synthesis,185,0.20437956204379562,0.17883211678832117,
+logic,6,random list,183,0.3613138686131387,0.22262773722627738,1.0
+logic,6,program,183,0.8065693430656934,0.21532846715328466,0.9672131147540983
+news reader,6,no text,0,0.6090625,,
+news reader,6,synthesis,1068,0.809375,,
+news reader,6,random list,1065,0.8271875,,
+news reader,6,grouped list,1067,0.8775,,
+logic,7,synthesis,200,0.14233576642335766,0.1386861313868613,
+logic,7,random list,198,0.39416058394160586,0.24087591240875914,1.0
+logic,7,program,195,1.0,0.23722627737226276,1.0
+news reader,7,no text,0,0.6309375,,
+news reader,7,synthesis,1052,0.8153125,,
+news reader,7,random list,1050,0.8321875,,
+news reader,7,grouped list,1051,0.91375,,
+logic,8,synthesis,186,0.5912408759124088,0.5145985401459854,
+logic,8,random list,186,0.32116788321167883,0.22627737226277372,1.0
+logic,8,program,186,0.9598540145985401,0.22627737226277372,1.0
+news reader,8,no text,0,0.58625,,
+news reader,8,synthesis,1021,0.8759375,,
+news reader,8,random list,1016,0.8753125,,
+news reader,8,grouped list,1020,0.875,,
+logic,9,synthesis,192,0.10948905109489052,0.08759124087591241,
+logic,9,random list,192,0.3357664233576642,0.21897810218978103,0.9375
+logic,9,program,192,0.9343065693430657,0.23357664233576642,1.0
+news reader,9,no text,0,0.6103125,,
+news reader,9,synthesis,1011,0.7828125,,
+news reader,9,random list,1010,0.84,,
+news reader,9,grouped list,1011,0.9365625,,

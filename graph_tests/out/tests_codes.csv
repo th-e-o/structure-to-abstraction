@@ -1,0 +1,13 @@
+test,model,comparison,diff,sd,n,p
+planted,qwen35,"guided, aligned: codes - names",-0.15987,0.03632,10,0.00215
+planted,qwen35,"guided, shuffled: codes - names",0.03969,0.05788,10,0.04465
+planted,qwen35,"condensed first, aligned: codes - names",-0.06401,0.05876,10,0.00755
+planted,qwen35,"condensed first, shuffled: codes - names",-0.01039,0.05006,10,0.51232
+news,deepseek,stated: codes - names,-0.08741,0.05852,10,0.0047
+news,deepseek,auc: codes - names,-0.04806,0.02719,10,0.00215
+news,gemma,stated: codes - names,0.12771,0.1365,10,0.0209
+news,gemma,auc: codes - names,0.03812,0.04521,10,0.02575
+news,mistral,stated: codes - names,-0.02469,0.09252,10,0.40808
+news,mistral,auc: codes - names,0.01472,0.05152,10,0.39743
+news,qwen35,stated: codes - names,-0.16474,0.1224,10,0.0055
+news,qwen35,auc: codes - names,-0.15797,0.06846,10,0.00215

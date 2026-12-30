@@ -1,0 +1,14 @@
+writer,text,n,auc,stated,words
+-,no text,10,0.46628,0.0,0.0
+deepseek,grouped list,10,0.85375,0.78221,989.5
+deepseek,random list,10,0.74219,0.53609,988.1
+deepseek,synthesis,10,0.70181,0.53835,990.3
+gemma,grouped list,10,0.78306,0.66466,857.1
+gemma,random list,10,0.71869,0.46441,857.3
+gemma,synthesis,10,0.56775,0.1985,858.9
+mistral,grouped list,10,0.77091,0.62556,813.6
+mistral,random list,10,0.69025,0.4411,813.1
+mistral,synthesis,10,0.61747,0.32957,815.1
+qwen35,grouped list,10,0.83666,0.73684,937.5
+qwen35,random list,10,0.71838,0.50827,937.6
+qwen35,synthesis,10,0.63131,0.39398,938.9

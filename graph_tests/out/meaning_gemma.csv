@@ -1,0 +1,321 @@
+names,moved,graph,text,words,auc
+aligned,0.0,20,no text,0,0.376875
+aligned,0.0,20,hub list,200,0.5
+aligned,0.0,20,paper,173,0.444375
+aligned,0.0,20,guided,164,0.4884375
+shuffled,0.0,20,no text,0,0.54125
+shuffled,0.0,20,hub list,200,0.45
+shuffled,0.0,20,paper,171,0.5678125
+shuffled,0.0,20,guided,172,0.488125
+aligned,0.1,20,no text,0,0.40625
+aligned,0.1,20,hub list,199,0.6125
+aligned,0.1,20,paper,173,0.45375
+aligned,0.1,20,guided,168,0.4790625
+shuffled,0.1,20,no text,0,0.4759375
+shuffled,0.1,20,hub list,199,0.5875
+shuffled,0.1,20,paper,171,0.4515625
+shuffled,0.1,20,guided,171,0.443125
+aligned,0.2,20,no text,0,0.399375
+aligned,0.2,20,hub list,200,0.535625
+aligned,0.2,20,paper,168,0.4715625
+aligned,0.2,20,guided,168,0.475625
+shuffled,0.2,20,no text,0,0.4140625
+shuffled,0.2,20,hub list,200,0.5075
+shuffled,0.2,20,paper,168,0.509375
+shuffled,0.2,20,guided,162,0.4375
+aligned,0.4,20,no text,0,0.513125
+aligned,0.4,20,hub list,200,0.6375
+aligned,0.4,20,paper,168,0.5334375
+aligned,0.4,20,guided,163,0.47625
+shuffled,0.4,20,no text,0,0.49375
+shuffled,0.4,20,hub list,200,0.65
+shuffled,0.4,20,paper,179,0.46625
+shuffled,0.4,20,guided,173,0.5171875
+aligned,0.0,21,no text,0,0.444375
+aligned,0.0,21,hub list,200,0.575
+aligned,0.0,21,paper,184,0.575625
+aligned,0.0,21,guided,165,0.688125
+shuffled,0.0,21,no text,0,0.5125
+shuffled,0.0,21,hub list,200,0.575
+shuffled,0.0,21,paper,171,0.5190625
+shuffled,0.0,21,guided,165,0.5096875
+aligned,0.1,21,no text,0,0.436875
+aligned,0.1,21,hub list,199,0.5875
+aligned,0.1,21,paper,170,0.578125
+aligned,0.1,21,guided,172,0.539375
+shuffled,0.1,21,no text,0,0.56
+shuffled,0.1,21,hub list,199,0.6040625
+shuffled,0.1,21,paper,169,0.4503125
+shuffled,0.1,21,guided,171,0.5175
+aligned,0.2,21,no text,0,0.4365625
+aligned,0.2,21,hub list,200,0.6096875
+aligned,0.2,21,paper,164,0.4515625
+aligned,0.2,21,guided,169,0.501875
+shuffled,0.2,21,no text,0,0.45875
+shuffled,0.2,21,hub list,200,0.5375
+shuffled,0.2,21,paper,168,0.493125
+shuffled,0.2,21,guided,175,0.46
+aligned,0.4,21,no text,0,0.47625
+aligned,0.4,21,hub list,200,0.525
+aligned,0.4,21,paper,165,0.4659375
+aligned,0.4,21,guided,170,0.42625
+shuffled,0.4,21,no text,0,0.46
+shuffled,0.4,21,hub list,200,0.6778125
+shuffled,0.4,21,paper,170,0.554375
+shuffled,0.4,21,guided,167,0.539375
+aligned,0.0,22,no text,0,0.33375
+aligned,0.0,22,hub list,200,0.5125
+aligned,0.0,22,paper,176,0.5971875
+aligned,0.0,22,guided,174,0.5440625
+shuffled,0.0,22,no text,0,0.444375
+shuffled,0.0,22,hub list,200,0.4875
+shuffled,0.0,22,paper,169,0.5678125
+shuffled,0.0,22,guided,162,0.5165625
+aligned,0.1,22,no text,0,0.485625
+aligned,0.1,22,hub list,200,0.575
+aligned,0.1,22,paper,177,0.5609375
+aligned,0.1,22,guided,177,0.4759375
+shuffled,0.1,22,no text,0,0.4896875
+shuffled,0.1,22,hub list,200,0.551875
+shuffled,0.1,22,paper,174,0.6359375
+shuffled,0.1,22,guided,169,0.5715625
+aligned,0.2,22,no text,0,0.4471875
+aligned,0.2,22,hub list,200,0.5628125
+aligned,0.2,22,paper,176,0.4865625
+aligned,0.2,22,guided,174,0.5271875
+shuffled,0.2,22,no text,0,0.445625
+shuffled,0.2,22,hub list,200,0.6
+shuffled,0.2,22,paper,172,0.4528125
+shuffled,0.2,22,guided,171,0.4771875
+aligned,0.4,22,no text,0,0.4496875
+aligned,0.4,22,hub list,199,0.690625
+aligned,0.4,22,paper,162,0.5
+aligned,0.4,22,guided,172,0.499375
+shuffled,0.4,22,no text,0,0.5265625
+shuffled,0.4,22,hub list,199,0.6875
+shuffled,0.4,22,paper,167,0.4434375
+shuffled,0.4,22,guided,168,0.53375
+aligned,0.0,23,no text,0,0.311875
+aligned,0.0,23,hub list,196,0.5625
+aligned,0.0,23,paper,169,0.5084375
+aligned,0.0,23,guided,170,0.5596875
+shuffled,0.0,23,no text,0,0.414375
+shuffled,0.0,23,hub list,196,0.5
+shuffled,0.0,23,paper,172,0.409375
+shuffled,0.0,23,guided,166,0.4353125
+aligned,0.1,23,no text,0,0.514375
+aligned,0.1,23,hub list,199,0.5321875
+aligned,0.1,23,paper,173,0.5209375
+aligned,0.1,23,guided,168,0.48125
+shuffled,0.1,23,no text,0,0.56875
+shuffled,0.1,23,hub list,199,0.511875
+shuffled,0.1,23,paper,174,0.536875
+shuffled,0.1,23,guided,166,0.4790625
+aligned,0.2,23,no text,0,0.3709375
+aligned,0.2,23,hub list,200,0.514375
+aligned,0.2,23,paper,172,0.4571875
+aligned,0.2,23,guided,169,0.531875
+shuffled,0.2,23,no text,0,0.3275
+shuffled,0.2,23,hub list,200,0.65
+shuffled,0.2,23,paper,164,0.4228125
+shuffled,0.2,23,guided,169,0.4340625
+aligned,0.4,23,no text,0,0.471875
+aligned,0.4,23,hub list,200,0.625
+aligned,0.4,23,paper,177,0.51375
+aligned,0.4,23,guided,170,0.5396875
+shuffled,0.4,23,no text,0,0.5728125
+shuffled,0.4,23,hub list,200,0.5875
+shuffled,0.4,23,paper,164,0.5125
+shuffled,0.4,23,guided,165,0.5840625
+aligned,0.0,24,no text,0,0.5153125
+aligned,0.0,24,hub list,200,0.6375
+aligned,0.0,24,paper,169,0.5425
+aligned,0.0,24,guided,165,0.475625
+shuffled,0.0,24,no text,0,0.55
+shuffled,0.0,24,hub list,200,0.5875
+shuffled,0.0,24,paper,167,0.5490625
+shuffled,0.0,24,guided,180,0.6240625
+aligned,0.1,24,no text,0,0.3909375
+aligned,0.1,24,hub list,200,0.575
+aligned,0.1,24,paper,170,0.5153125
+aligned,0.1,24,guided,161,0.5275
+shuffled,0.1,24,no text,0,0.520625
+shuffled,0.1,24,hub list,200,0.5065625
+shuffled,0.1,24,paper,160,0.5240625
+shuffled,0.1,24,guided,171,0.47375
+aligned,0.2,24,no text,0,0.4565625
+aligned,0.2,24,hub list,196,0.4875
+aligned,0.2,24,paper,172,0.5009375
+aligned,0.2,24,guided,171,0.4421875
+shuffled,0.2,24,no text,0,0.5384375
+shuffled,0.2,24,hub list,196,0.58625
+shuffled,0.2,24,paper,172,0.5459375
+shuffled,0.2,24,guided,170,0.4709375
+aligned,0.4,24,no text,0,0.539375
+aligned,0.4,24,hub list,200,0.5625
+aligned,0.4,24,paper,172,0.5134375
+aligned,0.4,24,guided,168,0.613125
+shuffled,0.4,24,no text,0,0.4859375
+shuffled,0.4,24,hub list,200,0.575
+shuffled,0.4,24,paper,169,0.5696875
+shuffled,0.4,24,guided,175,0.4984375
+aligned,0.0,25,no text,0,0.4515625
+aligned,0.0,25,hub list,200,0.425
+aligned,0.0,25,paper,182,0.639375
+aligned,0.0,25,guided,175,0.6965625
+shuffled,0.0,25,no text,0,0.5378125
+shuffled,0.0,25,hub list,200,0.425
+shuffled,0.0,25,paper,175,0.4890625
+shuffled,0.0,25,guided,173,0.5634375
+aligned,0.1,25,no text,0,0.38375
+aligned,0.1,25,hub list,200,0.5121875
+aligned,0.1,25,paper,172,0.5784375
+aligned,0.1,25,guided,168,0.5425
+shuffled,0.1,25,no text,0,0.340625
+shuffled,0.1,25,hub list,200,0.5528125
+shuffled,0.1,25,paper,165,0.533125
+shuffled,0.1,25,guided,180,0.5371875
+aligned,0.2,25,no text,0,0.4084375
+aligned,0.2,25,hub list,200,0.525
+aligned,0.2,25,paper,175,0.55625
+aligned,0.2,25,guided,172,0.533125
+shuffled,0.2,25,no text,0,0.475625
+shuffled,0.2,25,hub list,200,0.5625
+shuffled,0.2,25,paper,172,0.561875
+shuffled,0.2,25,guided,170,0.5975
+aligned,0.4,25,no text,0,0.5315625
+aligned,0.4,25,hub list,200,0.61
+aligned,0.4,25,paper,169,0.5621875
+aligned,0.4,25,guided,174,0.47375
+shuffled,0.4,25,no text,0,0.409375
+shuffled,0.4,25,hub list,200,0.575
+shuffled,0.4,25,paper,178,0.441875
+shuffled,0.4,25,guided,165,0.4465625
+aligned,0.0,26,no text,0,0.340625
+aligned,0.0,26,hub list,196,0.6
+aligned,0.0,26,paper,168,0.570625
+aligned,0.0,26,guided,173,0.51875
+shuffled,0.0,26,no text,0,0.3984375
+shuffled,0.0,26,hub list,196,0.5625
+shuffled,0.0,26,paper,175,0.5346875
+shuffled,0.0,26,guided,166,0.4840625
+aligned,0.1,26,no text,0,0.44375
+aligned,0.1,26,hub list,197,0.625
+aligned,0.1,26,paper,174,0.5559375
+aligned,0.1,26,guided,167,0.6590625
+shuffled,0.1,26,no text,0,0.4559375
+shuffled,0.1,26,hub list,197,0.5409375
+shuffled,0.1,26,paper,166,0.4865625
+shuffled,0.1,26,guided,172,0.4828125
+aligned,0.2,26,no text,0,0.5
+aligned,0.2,26,hub list,200,0.5125
+aligned,0.2,26,paper,178,0.5396875
+aligned,0.2,26,guided,183,0.6346875
+shuffled,0.2,26,no text,0,0.4121875
+shuffled,0.2,26,hub list,200,0.55
+shuffled,0.2,26,paper,169,0.551875
+shuffled,0.2,26,guided,166,0.506875
+aligned,0.4,26,no text,0,0.494375
+aligned,0.4,26,hub list,200,0.6790625
+aligned,0.4,26,paper,172,0.5115625
+aligned,0.4,26,guided,166,0.5615625
+shuffled,0.4,26,no text,0,0.4578125
+shuffled,0.4,26,hub list,200,0.629375
+shuffled,0.4,26,paper,171,0.5090625
+shuffled,0.4,26,guided,159,0.57875
+aligned,0.0,27,no text,0,0.4128125
+aligned,0.0,27,hub list,196,0.55
+aligned,0.0,27,paper,164,0.5171875
+aligned,0.0,27,guided,167,0.554375
+shuffled,0.0,27,no text,0,0.51875
+shuffled,0.0,27,hub list,196,0.5375
+shuffled,0.0,27,paper,177,0.4659375
+shuffled,0.0,27,guided,164,0.4709375
+aligned,0.1,27,no text,0,0.5125
+aligned,0.1,27,hub list,200,0.5025
+aligned,0.1,27,paper,161,0.524375
+aligned,0.1,27,guided,167,0.52375
+shuffled,0.1,27,no text,0,0.524375
+shuffled,0.1,27,hub list,200,0.5278125
+shuffled,0.1,27,paper,174,0.5003125
+shuffled,0.1,27,guided,161,0.519375
+aligned,0.2,27,no text,0,0.411875
+aligned,0.2,27,hub list,200,0.6125
+aligned,0.2,27,paper,174,0.4909375
+aligned,0.2,27,guided,164,0.5390625
+shuffled,0.2,27,no text,0,0.44125
+shuffled,0.2,27,hub list,200,0.585
+shuffled,0.2,27,paper,164,0.5278125
+shuffled,0.2,27,guided,176,0.483125
+aligned,0.4,27,no text,0,0.4
+aligned,0.4,27,hub list,200,0.5890625
+aligned,0.4,27,paper,178,0.4771875
+aligned,0.4,27,guided,150,0.5259375
+shuffled,0.4,27,no text,0,0.594375
+shuffled,0.4,27,hub list,200,0.56875
+shuffled,0.4,27,paper,170,0.48375
+shuffled,0.4,27,guided,170,0.470625
+aligned,0.0,28,no text,0,0.450625
+aligned,0.0,28,hub list,196,0.575
+aligned,0.0,28,paper,164,0.5803125
+aligned,0.0,28,guided,170,0.525625
+shuffled,0.0,28,no text,0,0.4909375
+shuffled,0.0,28,hub list,196,0.5125
+shuffled,0.0,28,paper,167,0.526875
+shuffled,0.0,28,guided,169,0.54375
+aligned,0.1,28,no text,0,0.4265625
+aligned,0.1,28,hub list,196,0.5815625
+aligned,0.1,28,paper,174,0.5346875
+aligned,0.1,28,guided,180,0.625625
+shuffled,0.1,28,no text,0,0.4825
+shuffled,0.1,28,hub list,196,0.5875
+shuffled,0.1,28,paper,177,0.53375
+shuffled,0.1,28,guided,157,0.5353125
+aligned,0.2,28,no text,0,0.4575
+aligned,0.2,28,hub list,200,0.5046875
+aligned,0.2,28,paper,163,0.531875
+aligned,0.2,28,guided,166,0.39125
+shuffled,0.2,28,no text,0,0.49875
+shuffled,0.2,28,hub list,200,0.528125
+shuffled,0.2,28,paper,180,0.4675
+shuffled,0.2,28,guided,164,0.4715625
+aligned,0.4,28,no text,0,0.3965625
+aligned,0.4,28,hub list,200,0.6125
+aligned,0.4,28,paper,171,0.4984375
+aligned,0.4,28,guided,171,0.4665625
+shuffled,0.4,28,no text,0,0.500625
+shuffled,0.4,28,hub list,200,0.6615625
+shuffled,0.4,28,paper,174,0.4521875
+shuffled,0.4,28,guided,171,0.4896875
+aligned,0.0,29,no text,0,0.584375
+aligned,0.0,29,hub list,196,0.625
+aligned,0.0,29,paper,177,0.555
+aligned,0.0,29,guided,169,0.480625
+shuffled,0.0,29,no text,0,0.5303125
+shuffled,0.0,29,hub list,196,0.6
+shuffled,0.0,29,paper,162,0.5265625
+shuffled,0.0,29,guided,173,0.54
+aligned,0.1,29,no text,0,0.4353125
+aligned,0.1,29,hub list,196,0.425
+aligned,0.1,29,paper,167,0.5109375
+aligned,0.1,29,guided,171,0.4715625
+shuffled,0.1,29,no text,0,0.5309375
+shuffled,0.1,29,hub list,196,0.4778125
+shuffled,0.1,29,paper,174,0.51375
+shuffled,0.1,29,guided,169,0.4715625
+aligned,0.2,29,no text,0,0.49625
+aligned,0.2,29,hub list,200,0.5625
+aligned,0.2,29,paper,167,0.4671875
+aligned,0.2,29,guided,174,0.4865625
+shuffled,0.2,29,no text,0,0.5134375
+shuffled,0.2,29,hub list,200,0.5875
+shuffled,0.2,29,paper,171,0.4640625
+shuffled,0.2,29,guided,164,0.4575
+aligned,0.4,29,no text,0,0.4809375
+aligned,0.4,29,hub list,200,0.679375
+aligned,0.4,29,paper,174,0.5459375
+aligned,0.4,29,guided,169,0.4771875
+shuffled,0.4,29,no text,0,0.505
+shuffled,0.4,29,hub list,200,0.610625
+shuffled,0.4,29,paper,170,0.4584375
+shuffled,0.4,29,guided,168,0.505

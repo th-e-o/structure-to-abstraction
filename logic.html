@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can a model abstract when it is possible? | Graphs and LLM summaries</title>
+<meta name="description" content="In a graph of implications, a few statements are enough to recover all the others. Does a summary keep those?">
+<link rel="alternate" hreflang="en" href="logic.html"><link rel="alternate" hreflang="fr" href="fr/logic.html">
+<link rel="stylesheet" href="assets/site.css"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="side" aria-label="Pages"><a class="brand" href="index.html">Graphs and LLM summaries</a><ul><li><a href="index.html">Overview</a></li><li><a href="guide.html">Explained simply</a></li></ul><p>Results</p><ul><li><a href="new-model.html">Summarize or list?</a></li><li><a href="order.html">Order in the prompt</a></li><li><a href="omissions.html">What gets left out</a></li><li><a href="abstraction.html">Abstraction or loss?</a></li><li><a href="logic.html" aria-current="page">Checked by logic</a></li><li><a href="regular.html">Anything to condense?</a></li><li><a href="evolving.html">When the graph evolves</a></li><li><a href="reproduction.html">Reproducing the paper</a></li><li><a href="studies.html">Exploratory studies</a></li></ul><p>Reference</p><ul><li><a href="method.html">Limits and method</a></li><li><a href="dashboard/graph_linkage_explorer.html">Graph explorer</a></li></ul></nav>
+<div class="bar"><details class="top"><summary>Menu: Checked by logic</summary><nav aria-label="Pages"><ul><li><a href="index.html">Overview</a></li><li><a href="guide.html">Explained simply</a></li></ul><p>Results</p><ul><li><a href="new-model.html">Summarize or list?</a></li><li><a href="order.html">Order in the prompt</a></li><li><a href="omissions.html">What gets left out</a></li><li><a href="abstraction.html">Abstraction or loss?</a></li><li><a href="logic.html" aria-current="page">Checked by logic</a></li><li><a href="regular.html">Anything to condense?</a></li><li><a href="evolving.html">When the graph evolves</a></li><li><a href="reproduction.html">Reproducing the paper</a></li><li><a href="studies.html">Exploratory studies</a></li></ul><p>Reference</p><ul><li><a href="method.html">Limits and method</a></li><li><a href="dashboard/graph_linkage_explorer.html">Graph explorer</a></li></ul></nav></details>
+<div class="lang" role="group" aria-label="Language"><a href="fr/logic.html" lang="fr" hreflang="fr" title="Français">FR</a><a href="logic.html" lang="en" hreflang="en" title="English" aria-current="true">EN</a></div></div>
+<main id="main"><h1>Can a model abstract when it is possible?</h1>
+<p class="lead">In a graph of implications, a few statements are enough to recover all the others. Does a summary keep those?</p>
+<p>On news graphs, it is hard to tell whether a general statement "contains" a missing relation. In mathematics, logic decides. If every field is an integral domain, and every integral domain is a commutative ring, then every field is a commutative ring. There is no need to say it.</p>
+
+<h2>The test</h2>
+<p>We built a graph of 55 mathematical concepts and 274 implications. All 274 follow from only 65 of them. A good synthesis could therefore be short and lose nothing. The model had 200 words. We then counted how many of the 274 implications follow, by logic, from what its text states.</p>
+<p>To rule out memory, we repeated the test with invented names: "lapozaz implies gopurod".</p>
+
+<h2>An ordinary summary does worse than a random list</h2>
+<div class="bars"><div><span>Paper's summary</span><i style="width:calc((100% - 14.5rem)*0.149)"></i><b>16%</b></div><div><span>Guided summary</span><i style="width:calc((100% - 14.5rem)*0.183)"></i><b>19%</b></div><div><span>Random list</span><i style="width:calc((100% - 14.5rem)*0.384)"></i><b>40%</b></div><div><span>Essential ones</span><i style="width:calc((100% - 14.5rem)*0.945)"></i><b>99%</b></div></div>
+<p>Share of the 274 implications that can be deduced, with invented names, a small writing model and texts of equal length. "Essential ones" lists the 65 implications, found by a program. The gap between the paper's prompt and the random list is 25 points (p = 0.002, ten summaries, test fixed in advance).</p>
+<p>The summaries describe the graph, with phrases like "a large central web links...", rather than state what implies what. With real mathematical names, summaries and random lists are level, at 18% to 21%.</p>
+
+<p>Four free models from other providers point the same way: 6% to 28% after their summaries, against 34% to 38% after a random list. The gap passes our threshold for two of them.</p>
+
+<h2>Told the rule, the larger model loses nothing</h2>
+<p>We then added a prompt that says implications can be chained, and asks only for those from which the others follow.</p>
+<div class="bars"><div><span>Small, with rule</span><i style="width:calc((100% - 14.5rem)*0.077)"></i><b>8%</b></div><div><span>Large, summary</span><i style="width:calc((100% - 14.5rem)*0.083)"></i><b>9%</b></div><div><span>Large, with rule</span><i style="width:calc((100% - 14.5rem)*0.952)"></i><b>100%</b></div></div>
+<p>The larger model found the 65 essential implications among 274 shuffled ones, five times out of five. The small model mostly explained why the task is difficult. This check was added after the first results and is small: five summaries per bar for the larger model, ten for the small one.</p>
+
+<h2>What it means</h2>
+<ul>
+<li><strong>The ability exists, the habit does not.</strong> A model can compress a graph without loss, but asking for a summary did not trigger it.</li>
+<li><strong>A program can do this part.</strong> When relations follow a rule, finding the essential ones is a standard calculation. The model can then write from them.</li>
+<li><strong>News is harder.</strong> "Influences" does not chain like "implies". We then measured <a href="regular.html">how much of a news graph can be condensed</a>: almost nothing.</li>
+</ul>
+
+<h2>Limits</h2>
+<p>One graph, with implications written by hand, and two models from one provider for most measures. A model reads the implications out of each text, and it leaves out vague links. On plain lists it finds at least 99.8% of them on average. The <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/graph_tests">method and full tables</a> are in the repository.</p>
+
+<p class="pager"><a href="regular.html">Next: Anything to condense?</a></p>
+<footer>An independent check of <a href="https://neurips.cc/virtual/2026/164818"><em>From Structure Explicitation to Abstraction in LLM Processing of Knowledge Graphs</em></a> by Max Marian and Subati Abulikemu (<a href="https://github.com/dr-macro/structure-to-abstraction">original code</a>). This site is not by the authors.</footer></main></div></body></html>

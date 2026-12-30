@@ -1,0 +1,27 @@
+<p>Sur des graphes d'actualité, il est difficile de dire si un énoncé général « contient » une relation manquante. En mathématiques, la logique tranche. Si tout corps commutatif est un anneau intègre, et tout anneau intègre un anneau commutatif, alors tout corps commutatif est un anneau commutatif. Inutile de le dire.</p>
+
+<h2>Le test</h2>
+<p>Nous avons construit un graphe de 55 notions mathématiques et 274 implications. Les 274 découlent de 65 d'entre elles seulement. Une bonne synthèse pourrait donc être courte sans rien perdre. Le modèle avait 200 mots. Nous avons ensuite compté combien des 274 implications se déduisent, par la logique, de ce que son texte énonce.</p>
+<p>Pour écarter l'effet de mémoire, nous avons refait le test avec des noms inventés : « lapozaz implique gopurod ».</p>
+
+<h2>Un résumé ordinaire fait moins bien qu'une liste au hasard</h2>
+{{LOGIC_BARS}}
+<p>Part des 274 implications que l'on peut déduire, avec des noms inventés, un petit modèle rédacteur et des textes de même longueur. « Les essentielles » donne la liste des 65 implications trouvées par un programme. L'écart entre la consigne de l'article et la liste au hasard est de 25 points (p = 0,002, dix résumés, test fixé à l'avance).</p>
+<p>Les résumés décrivent le graphe, avec des phrases comme « une grande toile centrale relie... », plutôt que de dire ce qui implique quoi. Avec les vrais noms mathématiques, résumés et listes au hasard font jeu égal, entre 18 % et 21 %.</p>
+
+<p>Quatre modèles gratuits d'autres fournisseurs vont dans le même sens : 6 % à 28 % après leurs résumés, contre 34 % à 38 % après une liste au hasard. L'écart passe notre seuil pour deux d'entre eux.</p>
+
+<h2>Avec la règle, le grand modèle ne perd rien</h2>
+<p>Nous avons ensuite ajouté une consigne qui dit que les implications s'enchaînent, et ne demande que celles dont les autres découlent.</p>
+{{LOGIC_RULE_BARS}}
+<p>Le grand modèle a trouvé les 65 implications essentielles parmi 274 mélangées, cinq fois sur cinq. Le petit a surtout expliqué pourquoi la tâche est difficile. Cette vérification a été ajoutée après les premiers résultats et reste modeste : cinq résumés par barre pour le grand modèle, dix pour le petit.</p>
+
+<h2>Ce que cela veut dire</h2>
+<ul>
+<li><strong>La capacité existe, pas l'habitude.</strong> Un modèle peut condenser un graphe sans perte, mais demander un résumé ne l'a pas déclenché.</li>
+<li><strong>Un programme peut faire cette partie.</strong> Quand les relations suivent une règle, trouver les essentielles est un calcul classique. Le modèle peut ensuite rédiger à partir d'elles.</li>
+<li><strong>L'actualité est plus difficile.</strong> « Influence » ne s'enchaîne pas comme « implique ». Nous avons ensuite mesuré <a href="regular.html">ce qu'un graphe d'actualité permet de condenser</a> : presque rien.</li>
+</ul>
+
+<h2>Limites</h2>
+<p>Un seul graphe, dont les implications ont été écrites à la main, et deux modèles d'un même fournisseur pour la plupart des mesures. Un modèle relève les implications énoncées dans chaque texte et laisse de côté les liens vagues. Sur de simples listes, il en retrouve en moyenne au moins 99,8 %. La <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/graph_tests">méthode et les tableaux complets</a> sont dans le dépôt, en anglais.</p>

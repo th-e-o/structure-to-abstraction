@@ -1,0 +1,15 @@
+model,comparison,diff,sd,n,p
+deepseek,shuffled: condensed first - guided,0.27273,0.06226,10,0.00215
+deepseek,condensed first: aligned - shuffled,0.02146,0.07773,10,0.40473
+deepseek,aligned: condensed first - guided,0.1312,0.07861,10,0.00415
+gemma,shuffled: condensed first - guided,0.03257,0.03733,10,0.02265
+gemma,condensed first: aligned - shuffled,0.10059,0.06414,10,0.00215
+gemma,aligned: condensed first - guided,0.11282,0.03446,10,0.00215
+gemma,shuffled: condensed first - program,-0.05836,0.03731,10,0.00405
+mistral,shuffled: condensed first - guided,0.24304,0.06732,10,0.00215
+mistral,condensed first: aligned - shuffled,0.08026,0.0522,10,0.00605
+mistral,aligned: condensed first - guided,0.17368,0.06575,10,0.00215
+qwen35,shuffled: condensed first - guided,0.18801,0.1029,10,0.0037
+qwen35,condensed first: aligned - shuffled,0.0828,0.07509,10,0.00405
+qwen35,aligned: condensed first - guided,0.07884,0.06686,10,0.00895
+qwen35,shuffled: condensed first - program,-0.03954,0.09075,10,0.21209

@@ -1,0 +1,119 @@
+kind,graph,text,words,auc
+hubs,30,paper,180,0.59
+hubs,30,guided,173,0.5971875
+hubs,30,hub list,200,0.5759375
+hubs,30,program,198,0.6875
+communities,30,paper,168,0.5690625
+communities,30,guided,169,0.476875
+communities,30,hub list,200,0.725
+communities,30,program,198,0.825
+linked groups,30,paper,168,0.5421875
+linked groups,30,guided,178,0.528125
+linked groups,30,hub list,200,0.7125
+linked groups,30,program,199,0.633125
+hubs,31,paper,170,0.5090625
+hubs,31,guided,164,0.658125
+hubs,31,hub list,200,0.605
+hubs,31,program,200,0.7375
+communities,31,paper,175,0.5
+communities,31,guided,167,0.51
+communities,31,hub list,200,0.7875
+communities,31,program,197,0.8375
+linked groups,31,paper,170,0.598125
+linked groups,31,guided,159,0.5071875
+linked groups,31,hub list,200,0.55
+linked groups,31,program,200,0.6625
+hubs,32,paper,171,0.51375
+hubs,32,guided,177,0.4575
+hubs,32,hub list,200,0.6125
+hubs,32,program,199,0.7625
+communities,32,paper,174,0.4340625
+communities,32,guided,169,0.4709375
+communities,32,hub list,200,0.8375
+communities,32,program,200,0.8375
+linked groups,32,paper,179,0.4228125
+linked groups,32,guided,170,0.3584375
+linked groups,32,hub list,200,0.5125
+linked groups,32,program,198,0.5375
+hubs,33,paper,171,0.621875
+hubs,33,guided,165,0.5259375
+hubs,33,hub list,200,0.5671875
+hubs,33,program,200,0.8375
+communities,33,paper,174,0.5178125
+communities,33,guided,166,0.5153125
+communities,33,hub list,200,0.84875
+communities,33,program,200,0.775
+linked groups,33,paper,167,0.4559375
+linked groups,33,guided,171,0.465625
+linked groups,33,hub list,200,0.525
+linked groups,33,program,197,0.744375
+hubs,34,paper,162,0.5821875
+hubs,34,guided,171,0.713125
+hubs,34,hub list,200,0.6875
+hubs,34,program,200,0.7
+communities,34,paper,165,0.5246875
+communities,34,guided,161,0.539375
+communities,34,hub list,200,0.7625
+communities,34,program,197,0.675
+linked groups,34,paper,175,0.4590625
+linked groups,34,guided,169,0.45125
+linked groups,34,hub list,200,0.571875
+linked groups,34,program,200,0.65
+hubs,35,paper,165,0.605
+hubs,35,guided,176,0.5259375
+hubs,35,hub list,200,0.7
+hubs,35,program,196,0.875
+communities,35,paper,168,0.519375
+communities,35,guided,152,0.598125
+communities,35,hub list,200,0.8375
+communities,35,program,200,0.825
+linked groups,35,paper,172,0.533125
+linked groups,35,guided,170,0.53125
+linked groups,35,hub list,200,0.55
+linked groups,35,program,199,0.675
+hubs,36,paper,178,0.574375
+hubs,36,guided,171,0.57875
+hubs,36,hub list,200,0.65
+hubs,36,program,200,0.7625
+communities,36,paper,160,0.368125
+communities,36,guided,157,0.50875
+communities,36,hub list,200,0.85
+communities,36,program,197,0.8125
+linked groups,36,paper,166,0.4521875
+linked groups,36,guided,170,0.5634375
+linked groups,36,hub list,200,0.5725
+linked groups,36,program,200,0.6125
+hubs,37,paper,173,0.4490625
+hubs,37,guided,172,0.57875
+hubs,37,program,199,0.8175
+communities,37,paper,166,0.5134375
+communities,37,guided,174,0.596875
+communities,37,hub list,200,0.8990625
+communities,37,program,196,0.8375
+linked groups,37,paper,167,0.484375
+linked groups,37,hub list,200,0.575
+linked groups,37,program,200,0.7875
+hubs,38,paper,159,0.481875
+hubs,38,guided,175,0.55125
+hubs,38,hub list,200,0.6096875
+hubs,38,program,200,0.8
+communities,38,paper,168,0.44125
+communities,38,guided,176,0.4440625
+communities,38,hub list,200,0.8375
+communities,38,program,199,0.8375
+linked groups,38,paper,166,0.45875
+linked groups,38,guided,164,0.405
+linked groups,38,hub list,200,0.6
+linked groups,38,program,198,0.6
+hubs,39,paper,175,0.526875
+hubs,39,guided,178,0.5646875
+hubs,39,hub list,200,0.6125
+hubs,39,program,200,0.775
+communities,39,paper,171,0.4325
+communities,39,guided,167,0.431875
+communities,39,hub list,200,0.9
+communities,39,program,197,0.9
+linked groups,39,paper,172,0.4709375
+linked groups,39,guided,163,0.528125
+linked groups,39,hub list,200,0.5875
+linked groups,39,program,199,0.55

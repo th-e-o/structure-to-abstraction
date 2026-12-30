@@ -1,0 +1,161 @@
+names,moved,graph,text,words,auc
+aligned,0.0,20,condensed first,207,1.0
+aligned,0.0,20,program,102,1.0
+shuffled,0.0,20,condensed first,195,1.0
+shuffled,0.0,20,program,102,1.0
+aligned,0.1,20,condensed first,186,0.9384375
+aligned,0.1,20,program,200,0.8578125
+shuffled,0.1,20,condensed first,196,0.9825
+shuffled,0.1,20,program,200,0.925
+aligned,0.2,20,condensed first,198,0.77625
+aligned,0.2,20,program,200,0.625
+shuffled,0.2,20,condensed first,206,0.654375
+shuffled,0.2,20,program,200,0.6896875
+aligned,0.4,20,condensed first,190,0.6303125
+aligned,0.4,20,program,200,0.48375
+shuffled,0.4,20,condensed first,183,0.643125
+shuffled,0.4,20,program,200,0.5521875
+aligned,0.0,21,condensed first,188,0.9
+aligned,0.0,21,program,102,0.976875
+shuffled,0.0,21,condensed first,207,0.991875
+shuffled,0.0,21,program,102,0.981875
+aligned,0.1,21,condensed first,196,0.9928125
+aligned,0.1,21,program,199,0.8659375
+shuffled,0.1,21,condensed first,195,0.9828125
+shuffled,0.1,21,program,199,0.87
+aligned,0.2,21,condensed first,188,0.694375
+aligned,0.2,21,program,196,0.6390625
+shuffled,0.2,21,condensed first,197,0.528125
+shuffled,0.2,21,program,196,0.6984375
+aligned,0.4,21,condensed first,191,0.53125
+aligned,0.4,21,program,200,0.578125
+shuffled,0.4,21,condensed first,203,0.625
+shuffled,0.4,21,program,200,0.573125
+aligned,0.0,22,condensed first,208,1.0
+aligned,0.0,22,program,98,0.981875
+shuffled,0.0,22,condensed first,188,0.8878125
+shuffled,0.0,22,program,98,0.9840625
+aligned,0.1,22,condensed first,168,0.9825
+aligned,0.1,22,program,200,0.9146875
+shuffled,0.1,22,condensed first,144,0.8778125
+shuffled,0.1,22,program,200,0.919375
+aligned,0.2,22,condensed first,185,0.62875
+aligned,0.2,22,program,200,0.5125
+shuffled,0.2,22,condensed first,185,0.5971875
+shuffled,0.2,22,program,200,0.4996875
+aligned,0.4,22,condensed first,193,0.7603125
+aligned,0.4,22,program,197,0.6103125
+shuffled,0.4,22,condensed first,179,0.6425
+shuffled,0.4,22,program,197,0.58875
+aligned,0.0,23,condensed first,187,1.0
+aligned,0.0,23,program,116,1.0
+shuffled,0.0,23,condensed first,204,0.39875
+shuffled,0.0,23,program,116,0.8903125
+aligned,0.1,23,condensed first,191,0.5628125
+aligned,0.1,23,program,200,0.9475
+shuffled,0.1,23,condensed first,202,0.4025
+shuffled,0.1,23,program,200,0.9125
+aligned,0.2,23,condensed first,196,0.7953125
+aligned,0.2,23,program,196,0.6975
+shuffled,0.2,23,condensed first,197,0.6634375
+shuffled,0.2,23,program,196,0.7140625
+aligned,0.4,23,condensed first,185,0.6271875
+aligned,0.4,23,program,199,0.6253125
+shuffled,0.4,23,condensed first,193,0.5440625
+shuffled,0.4,23,program,199,0.505625
+aligned,0.0,24,condensed first,191,1.0
+aligned,0.0,24,program,108,0.99375
+shuffled,0.0,24,condensed first,191,0.93625
+shuffled,0.0,24,program,108,0.8965625
+aligned,0.1,24,condensed first,246,0.974375
+aligned,0.1,24,program,198,0.9228125
+shuffled,0.1,24,condensed first,193,0.87
+shuffled,0.1,24,program,198,0.9125
+aligned,0.2,24,condensed first,180,0.8859375
+aligned,0.2,24,program,197,0.7928125
+shuffled,0.2,24,condensed first,194,0.6434375
+shuffled,0.2,24,program,197,0.77375
+aligned,0.4,24,condensed first,214,0.625
+aligned,0.4,24,program,193,0.520625
+shuffled,0.4,24,condensed first,184,0.5228125
+shuffled,0.4,24,program,193,0.5640625
+aligned,0.0,25,condensed first,184,0.781875
+aligned,0.0,25,program,104,1.0
+shuffled,0.0,25,condensed first,188,0.9978125
+shuffled,0.0,25,program,104,1.0
+aligned,0.1,25,condensed first,197,0.7971875
+aligned,0.1,25,program,200,0.889375
+shuffled,0.1,25,condensed first,194,0.618125
+shuffled,0.1,25,program,200,0.8859375
+aligned,0.2,25,condensed first,170,0.6609375
+aligned,0.2,25,program,200,0.6046875
+shuffled,0.2,25,condensed first,193,0.51875
+shuffled,0.2,25,program,200,0.5503125
+aligned,0.4,25,condensed first,169,0.58125
+aligned,0.4,25,program,200,0.4840625
+shuffled,0.4,25,condensed first,197,0.474375
+shuffled,0.4,25,program,200,0.544375
+aligned,0.0,26,condensed first,200,1.0
+aligned,0.0,26,program,106,1.0
+shuffled,0.0,26,condensed first,188,1.0
+shuffled,0.0,26,program,106,0.92875
+aligned,0.1,26,condensed first,176,0.9175
+aligned,0.1,26,program,196,0.944375
+shuffled,0.1,26,condensed first,161,0.8140625
+shuffled,0.1,26,program,196,0.90875
+aligned,0.2,26,condensed first,197,0.895
+aligned,0.2,26,program,200,0.6565625
+shuffled,0.2,26,condensed first,192,0.853125
+shuffled,0.2,26,program,200,0.68125
+aligned,0.4,26,condensed first,211,0.6628125
+aligned,0.4,26,program,200,0.5828125
+shuffled,0.4,26,condensed first,192,0.596875
+shuffled,0.4,26,program,200,0.5815625
+aligned,0.0,27,condensed first,206,1.0
+aligned,0.0,27,program,120,0.98375
+shuffled,0.0,27,condensed first,211,0.6678125
+shuffled,0.0,27,program,120,0.97875
+aligned,0.1,27,condensed first,180,0.8740625
+aligned,0.1,27,program,197,0.8790625
+shuffled,0.1,27,condensed first,185,0.816875
+shuffled,0.1,27,program,197,0.9040625
+aligned,0.2,27,condensed first,210,0.826875
+aligned,0.2,27,program,193,0.7115625
+shuffled,0.2,27,condensed first,193,0.659375
+shuffled,0.2,27,program,193,0.689375
+aligned,0.4,27,condensed first,187,0.531875
+aligned,0.4,27,program,200,0.586875
+shuffled,0.4,27,condensed first,194,0.46625
+shuffled,0.4,27,program,200,0.476875
+aligned,0.0,28,condensed first,186,1.0
+aligned,0.0,28,program,106,1.0
+shuffled,0.0,28,condensed first,208,1.0
+shuffled,0.0,28,program,106,0.98
+aligned,0.1,28,condensed first,157,0.87625
+aligned,0.1,28,program,196,0.903125
+shuffled,0.1,28,condensed first,152,0.9565625
+shuffled,0.1,28,program,196,0.9303125
+aligned,0.2,28,condensed first,198,0.7775
+aligned,0.2,28,program,200,0.5753125
+shuffled,0.2,28,condensed first,197,0.54875
+shuffled,0.2,28,program,200,0.5784375
+aligned,0.4,28,condensed first,181,0.639375
+aligned,0.4,28,program,198,0.519375
+shuffled,0.4,28,condensed first,171,0.5271875
+shuffled,0.4,28,program,198,0.48875
+aligned,0.0,29,condensed first,197,1.0
+aligned,0.0,29,program,106,1.0
+shuffled,0.0,29,condensed first,194,0.9765625
+shuffled,0.0,29,program,106,1.0
+aligned,0.1,29,condensed first,189,0.8721875
+aligned,0.1,29,program,197,0.91
+shuffled,0.1,29,condensed first,192,0.660625
+shuffled,0.1,29,program,197,0.8821875
+aligned,0.2,29,condensed first,181,0.7759375
+aligned,0.2,29,program,194,0.695
+shuffled,0.2,29,condensed first,186,0.8215625
+shuffled,0.2,29,program,194,0.6828125
+aligned,0.4,29,condensed first,185,0.574375
+aligned,0.4,29,program,200,0.47
+shuffled,0.4,29,condensed first,97,0.669375
+shuffled,0.4,29,program,200,0.4959375

@@ -1,0 +1,161 @@
+writer,graph,sample,text,words,auc
+qwen35,core,0,paper,989,0.66875
+qwen35,core,0,guided,776,0.6225
+qwen35,core,0,condensed first,1000,0.6228125
+qwen35,core,0,tolerant first,980,0.6709375
+-,core,0,no text,0,0.6325
+-,core,0,hub list,1000,0.7159375
+-,core,0,program,998,0.695625
+-,core,0,tolerant,353,0.633125
+qwen35,core,1,paper,967,0.7615625
+qwen35,core,1,guided,1000,0.7690625
+qwen35,core,1,condensed first,1000,0.78
+qwen35,core,1,tolerant first,810,0.6346875
+-,core,1,no text,0,0.6425
+-,core,1,hub list,1000,0.72375
+-,core,1,program,998,0.724375
+-,core,1,tolerant,353,0.5821875
+qwen35,core,2,paper,1000,0.655625
+qwen35,core,2,guided,940,0.7309375
+qwen35,core,2,condensed first,1000,0.716875
+qwen35,core,2,tolerant first,925,0.63375
+-,core,2,no text,0,0.6284375
+-,core,2,hub list,1000,0.774375
+-,core,2,program,998,0.8053125
+-,core,2,tolerant,353,0.631875
+qwen35,core,3,paper,1000,0.6784375
+qwen35,core,3,guided,1000,0.74
+qwen35,core,3,condensed first,1000,0.8015625
+qwen35,core,3,tolerant first,978,0.750625
+-,core,3,no text,0,0.6990625
+-,core,3,hub list,1000,0.6928125
+-,core,3,program,998,0.733125
+-,core,3,tolerant,353,0.7059375
+qwen35,core,4,paper,1000,0.715625
+qwen35,core,4,guided,1000,0.729375
+qwen35,core,4,condensed first,1000,0.6978125
+qwen35,core,4,tolerant first,1000,0.7171875
+-,core,4,no text,0,0.626875
+-,core,4,hub list,1000,0.7015625
+-,core,4,program,998,0.683125
+-,core,4,tolerant,353,0.568125
+qwen35,core,5,paper,1000,0.7040625
+qwen35,core,5,guided,973,0.7090625
+qwen35,core,5,condensed first,1000,0.660625
+qwen35,core,5,tolerant first,936,0.633125
+-,core,5,no text,0,0.644375
+-,core,5,hub list,1000,0.7059375
+-,core,5,program,998,0.7434375
+-,core,5,tolerant,353,0.60625
+qwen35,core,6,paper,890,0.695625
+qwen35,core,6,guided,905,0.65
+qwen35,core,6,condensed first,1000,0.6665625
+qwen35,core,6,tolerant first,1000,0.626875
+-,core,6,no text,0,0.6071875
+-,core,6,hub list,1000,0.73625
+-,core,6,program,998,0.6215625
+-,core,6,tolerant,353,0.5571875
+qwen35,core,7,paper,1000,0.7871875
+qwen35,core,7,guided,1000,0.7290625
+qwen35,core,7,condensed first,1000,0.746875
+qwen35,core,7,tolerant first,943,0.6275
+-,core,7,no text,0,0.6959375
+-,core,7,hub list,1000,0.8240625
+-,core,7,program,998,0.7034375
+-,core,7,tolerant,353,0.5528125
+qwen35,core,8,paper,1000,0.7396875
+qwen35,core,8,guided,1000,0.7196875
+qwen35,core,8,condensed first,1000,0.676875
+qwen35,core,8,tolerant first,1000,0.7253125
+-,core,8,no text,0,0.69875
+-,core,8,hub list,1000,0.7465625
+-,core,8,program,998,0.7746875
+-,core,8,tolerant,353,0.613125
+qwen35,core,9,paper,886,0.7190625
+qwen35,core,9,guided,1000,0.7153125
+qwen35,core,9,condensed first,989,0.6925
+qwen35,core,9,tolerant first,1000,0.6584375
+-,core,9,no text,0,0.701875
+-,core,9,hub list,1000,0.7690625
+-,core,9,program,998,0.7215625
+-,core,9,tolerant,353,0.6296875
+qwen35,year,0,paper,986,0.8553125
+qwen35,year,0,guided,936,0.850625
+qwen35,year,0,condensed first,1000,0.85125
+qwen35,year,0,tolerant first,1000,0.8565625
+-,year,0,no text,0,0.8546875
+-,year,0,hub list,1000,0.8175
+-,year,0,program,1000,0.8815625
+-,year,0,tolerant,760,0.824375
+qwen35,year,1,paper,1000,0.61625
+qwen35,year,1,guided,1000,0.664375
+qwen35,year,1,condensed first,1000,0.7584375
+qwen35,year,1,tolerant first,1000,0.63125
+-,year,1,no text,0,0.560625
+-,year,1,hub list,1000,0.7121875
+-,year,1,program,1000,0.6871875
+-,year,1,tolerant,792,0.644375
+qwen35,year,2,paper,1000,0.8596875
+qwen35,year,2,guided,1000,0.8359375
+qwen35,year,2,condensed first,1000,0.8665625
+qwen35,year,2,tolerant first,1000,0.82875
+-,year,2,no text,0,0.735
+-,year,2,hub list,1000,0.82
+-,year,2,program,1000,0.731875
+-,year,2,tolerant,835,0.7915625
+qwen35,year,3,paper,914,0.7915625
+qwen35,year,3,guided,1000,0.8421875
+qwen35,year,3,condensed first,1000,0.7675
+qwen35,year,3,tolerant first,1000,0.7825
+-,year,3,no text,0,0.7434375
+-,year,3,hub list,1000,0.820625
+-,year,3,program,996,0.795
+-,year,3,tolerant,774,0.7421875
+qwen35,year,4,paper,1000,0.828125
+qwen35,year,4,guided,1000,0.80875
+qwen35,year,4,condensed first,1000,0.813125
+qwen35,year,4,tolerant first,1000,0.794375
+-,year,4,no text,0,0.774375
+-,year,4,hub list,999,0.7740625
+-,year,4,program,1000,0.708125
+-,year,4,tolerant,702,0.74375
+qwen35,year,5,paper,981,0.8915625
+qwen35,year,5,guided,1000,0.91
+qwen35,year,5,condensed first,1000,0.88625
+qwen35,year,5,tolerant first,1000,0.8103125
+-,year,5,no text,0,0.784375
+-,year,5,hub list,1000,0.8359375
+-,year,5,program,1000,0.82
+-,year,5,tolerant,812,0.7140625
+qwen35,year,6,paper,1000,0.715625
+qwen35,year,6,guided,1000,0.7396875
+qwen35,year,6,condensed first,1000,0.7590625
+qwen35,year,6,tolerant first,986,0.765
+-,year,6,no text,0,0.6646875
+-,year,6,hub list,1000,0.751875
+-,year,6,program,1000,0.62625
+-,year,6,tolerant,721,0.59625
+qwen35,year,7,paper,916,0.7584375
+qwen35,year,7,guided,1000,0.76375
+qwen35,year,7,condensed first,1000,0.73125
+qwen35,year,7,tolerant first,988,0.7765625
+-,year,7,no text,0,0.68375
+-,year,7,hub list,1000,0.7759375
+-,year,7,program,1000,0.7359375
+-,year,7,tolerant,749,0.668125
+qwen35,year,8,paper,922,0.7125
+qwen35,year,8,guided,1000,0.76125
+qwen35,year,8,condensed first,1000,0.7290625
+qwen35,year,8,tolerant first,1000,0.6940625
+-,year,8,no text,0,0.67375
+-,year,8,hub list,1000,0.6871875
+-,year,8,program,1000,0.6546875
+-,year,8,tolerant,723,0.6109375
+qwen35,year,9,paper,886,0.8434375
+qwen35,year,9,guided,1000,0.8853125
+qwen35,year,9,condensed first,1000,0.765
+qwen35,year,9,tolerant first,1000,0.8496875
+-,year,9,no text,0,0.80125
+-,year,9,hub list,1000,0.721875
+-,year,9,program,1000,0.7346875
+-,year,9,tolerant,816,0.803125

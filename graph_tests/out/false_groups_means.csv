@@ -1,0 +1,19 @@
+model,prompt,names,briefs,categories,any
+deepseek,guided,aligned,40,5.725,0.975
+deepseek,guided,shuffled,40,3.975,0.975
+deepseek,paper,aligned,40,6.25,1.0
+deepseek,paper,shuffled,40,3.925,0.85
+gemma,guided,aligned,40,1.925,0.75
+gemma,guided,shuffled,40,1.05,0.45
+gemma,paper,aligned,40,1.15,0.5
+gemma,paper,shuffled,40,0.25,0.175
+mistral,guided,aligned,40,4.35,0.975
+mistral,guided,shuffled,40,3.325,0.925
+mistral,paper,aligned,40,4.975,1.0
+mistral,paper,shuffled,40,2.15,0.85
+qwen35,condensed first,aligned,40,5.9,0.975
+qwen35,condensed first,shuffled,40,1.0,0.275
+qwen35,guided,aligned,40,7.4,1.0
+qwen35,guided,shuffled,40,7.225,1.0
+qwen35,paper,aligned,40,7.1,1.0
+qwen35,paper,shuffled,40,6.3,0.975
