@@ -28,3 +28,9 @@ Fixed on 2026-12-30, before any pair of topics was counted. Only the number of t
 **Meaning.** On titles that hold both topics of a detected rise, a free model that does not know the dates says whether the title states a relation between the two topics, or only names both. Reported as a description.
 
 **Limits known in advance.** Titles only, so a link made in the body is missed. Word lists miss synonyms. The two halves cover the same world, so agreement shows that a link is not noise, not that it matters.
+
+## Addition 1, written after the first results and before these runs
+
+First results: neither graph method beat counting corrected for chance. A graph borrows information from neighbours, so it should help most when titles are few. Test: the reading half is cut at random to 5, 10, 25 and 50% of its titles (10 draws each, averaged), the other half stays whole as truth, on the same eligible pairs. Same methods, w chosen again on the first 5 comparisons at each size. Eight contrasts against `chance`, threshold 0.05 / 8. "The graph helps when data are scarce" needs at least one size to pass, with the gain falling as titles grow.
+
+Descriptions, not tests: how many links detected as rising (all sources, Benjamini-Hochberg 5%) are still above their past level 1, 2, 3 and 6 windows later; and the oil and inflation pair over time.

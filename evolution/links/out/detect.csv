@@ -1,0 +1,385 @@
+t,half,method,hit,raw,pairs
+2,0,any pair,0.0442,0.0664,339
+2,0,count,0.175,0.425,339
+2,0,chance,0.2,0.225,339
+2,0,graph,0.025,0.05,339
+2,0,chance + graph 0.25,0.2,0.25,339
+2,0,chance + neighbours 0.25,0.25,0.225,339
+2,0,chance + graph 0.5,0.175,0.2,339
+2,0,chance + neighbours 0.5,0.25,0.225,339
+2,0,chance + graph 1,0.125,0.2,339
+2,0,chance + neighbours 1,0.2,0.175,339
+2,0,chance + graph 2,0.075,0.125,339
+2,0,chance + neighbours 2,0.2,0.175,339
+2,1,any pair,0.0605,0.087,339
+2,1,count,0.325,0.575,339
+2,1,chance,0.3,0.325,339
+2,1,graph,0.2,0.15,339
+2,1,chance + graph 0.25,0.3,0.325,339
+2,1,chance + neighbours 0.25,0.275,0.3,339
+2,1,chance + graph 0.5,0.275,0.275,339
+2,1,chance + neighbours 0.5,0.325,0.35,339
+2,1,chance + graph 1,0.275,0.25,339
+2,1,chance + neighbours 1,0.25,0.275,339
+2,1,chance + graph 2,0.25,0.225,339
+2,1,chance + neighbours 2,0.25,0.225,339
+3,0,any pair,0.0384,0.0507,365
+3,0,count,0.3,0.5,365
+3,0,chance,0.275,0.3,365
+3,0,graph,0.075,0.1,365
+3,0,chance + graph 0.25,0.225,0.275,365
+3,0,chance + neighbours 0.25,0.25,0.25,365
+3,0,chance + graph 0.5,0.2,0.25,365
+3,0,chance + neighbours 0.5,0.225,0.25,365
+3,0,chance + graph 1,0.225,0.275,365
+3,0,chance + neighbours 1,0.2,0.15,365
+3,0,chance + graph 2,0.15,0.2,365
+3,0,chance + neighbours 2,0.175,0.125,365
+3,1,any pair,0.0397,0.0589,365
+3,1,count,0.225,0.475,365
+3,1,chance,0.275,0.35,365
+3,1,graph,0.1,0.15,365
+3,1,chance + graph 0.25,0.225,0.325,365
+3,1,chance + neighbours 0.25,0.225,0.3,365
+3,1,chance + graph 0.5,0.225,0.325,365
+3,1,chance + neighbours 0.5,0.225,0.275,365
+3,1,chance + graph 1,0.175,0.25,365
+3,1,chance + neighbours 1,0.175,0.225,365
+3,1,chance + graph 2,0.2,0.25,365
+3,1,chance + neighbours 2,0.125,0.175,365
+4,0,any pair,0.0312,0.0567,353
+4,0,count,0.2,0.4,353
+4,0,chance,0.15,0.125,353
+4,0,graph,0.075,0.05,353
+4,0,chance + graph 0.25,0.175,0.15,353
+4,0,chance + neighbours 0.25,0.15,0.125,353
+4,0,chance + graph 0.5,0.175,0.15,353
+4,0,chance + neighbours 0.5,0.125,0.1,353
+4,0,chance + graph 1,0.175,0.15,353
+4,0,chance + neighbours 1,0.075,0.05,353
+4,0,chance + graph 2,0.15,0.125,353
+4,0,chance + neighbours 2,0.125,0.1,353
+4,1,any pair,0.051,0.0623,353
+4,1,count,0.175,0.375,353
+4,1,chance,0.2,0.15,353
+4,1,graph,0.15,0.15,353
+4,1,chance + graph 0.25,0.2,0.15,353
+4,1,chance + neighbours 0.25,0.2,0.15,353
+4,1,chance + graph 0.5,0.2,0.15,353
+4,1,chance + neighbours 0.5,0.2,0.15,353
+4,1,chance + graph 1,0.175,0.125,353
+4,1,chance + neighbours 1,0.175,0.1,353
+4,1,chance + graph 2,0.2,0.15,353
+4,1,chance + neighbours 2,0.15,0.075,353
+5,0,any pair,0.0326,0.0575,261
+5,0,count,0.2,0.45,261
+5,0,chance,0.2,0.15,261
+5,0,graph,0.125,0.075,261
+5,0,chance + graph 0.25,0.15,0.125,261
+5,0,chance + neighbours 0.25,0.175,0.1,261
+5,0,chance + graph 0.5,0.15,0.125,261
+5,0,chance + neighbours 0.5,0.175,0.125,261
+5,0,chance + graph 1,0.125,0.15,261
+5,0,chance + neighbours 1,0.175,0.125,261
+5,0,chance + graph 2,0.125,0.125,261
+5,0,chance + neighbours 2,0.175,0.125,261
+5,1,any pair,0.0402,0.0517,261
+5,1,count,0.075,0.375,261
+5,1,chance,0.2,0.175,261
+5,1,graph,0.075,0.075,261
+5,1,chance + graph 0.25,0.2,0.175,261
+5,1,chance + neighbours 0.25,0.175,0.175,261
+5,1,chance + graph 0.5,0.2,0.175,261
+5,1,chance + neighbours 0.5,0.175,0.175,261
+5,1,chance + graph 1,0.2,0.15,261
+5,1,chance + neighbours 1,0.175,0.125,261
+5,1,chance + graph 2,0.125,0.125,261
+5,1,chance + neighbours 2,0.175,0.125,261
+6,0,any pair,0.0404,0.0534,384
+6,0,count,0.325,0.45,384
+6,0,chance,0.325,0.35,384
+6,0,graph,0.175,0.225,384
+6,0,chance + graph 0.25,0.35,0.325,384
+6,0,chance + neighbours 0.25,0.325,0.35,384
+6,0,chance + graph 0.5,0.35,0.3,384
+6,0,chance + neighbours 0.5,0.325,0.325,384
+6,0,chance + graph 1,0.325,0.275,384
+6,0,chance + neighbours 1,0.325,0.3,384
+6,0,chance + graph 2,0.275,0.275,384
+6,0,chance + neighbours 2,0.25,0.225,384
+6,1,any pair,0.0391,0.0651,384
+6,1,count,0.325,0.525,384
+6,1,chance,0.3,0.3,384
+6,1,graph,0.125,0.125,384
+6,1,chance + graph 0.25,0.25,0.275,384
+6,1,chance + neighbours 0.25,0.325,0.3,384
+6,1,chance + graph 0.5,0.275,0.275,384
+6,1,chance + neighbours 0.5,0.35,0.3,384
+6,1,chance + graph 1,0.25,0.25,384
+6,1,chance + neighbours 1,0.35,0.325,384
+6,1,chance + graph 2,0.15,0.175,384
+6,1,chance + neighbours 2,0.3,0.3,384
+7,0,any pair,0.0621,0.1067,314
+7,0,count,0.225,0.675,314
+7,0,chance,0.425,0.375,314
+7,0,graph,0.15,0.15,314
+7,0,chance + graph 0.25,0.375,0.325,314
+7,0,chance + neighbours 0.25,0.425,0.375,314
+7,0,chance + graph 0.5,0.375,0.325,314
+7,0,chance + neighbours 0.5,0.4,0.325,314
+7,0,chance + graph 1,0.35,0.3,314
+7,0,chance + neighbours 1,0.375,0.3,314
+7,0,chance + graph 2,0.175,0.25,314
+7,0,chance + neighbours 2,0.3,0.3,314
+7,1,any pair,0.0685,0.1306,314
+7,1,count,0.3,0.75,314
+7,1,chance,0.45,0.375,314
+7,1,graph,0.25,0.25,314
+7,1,chance + graph 0.25,0.425,0.325,314
+7,1,chance + neighbours 0.25,0.475,0.4,314
+7,1,chance + graph 0.5,0.375,0.325,314
+7,1,chance + neighbours 0.5,0.475,0.4,314
+7,1,chance + graph 1,0.375,0.3,314
+7,1,chance + neighbours 1,0.425,0.375,314
+7,1,chance + graph 2,0.325,0.25,314
+7,1,chance + neighbours 2,0.375,0.35,314
+8,0,any pair,0.0429,0.0929,280
+8,0,count,0.25,0.55,280
+8,0,chance,0.225,0.3,280
+8,0,graph,0.125,0.25,280
+8,0,chance + graph 0.25,0.25,0.3,280
+8,0,chance + neighbours 0.25,0.2,0.375,280
+8,0,chance + graph 0.5,0.25,0.3,280
+8,0,chance + neighbours 0.5,0.175,0.375,280
+8,0,chance + graph 1,0.2,0.3,280
+8,0,chance + neighbours 1,0.2,0.35,280
+8,0,chance + graph 2,0.15,0.275,280
+8,0,chance + neighbours 2,0.2,0.35,280
+8,1,any pair,0.0446,0.1036,280
+8,1,count,0.225,0.6,280
+8,1,chance,0.2,0.325,280
+8,1,graph,0.1,0.15,280
+8,1,chance + graph 0.25,0.2,0.3,280
+8,1,chance + neighbours 0.25,0.2,0.3,280
+8,1,chance + graph 0.5,0.2,0.25,280
+8,1,chance + neighbours 0.5,0.2,0.35,280
+8,1,chance + graph 1,0.175,0.2,280
+8,1,chance + neighbours 1,0.225,0.4,280
+8,1,chance + graph 2,0.175,0.225,280
+8,1,chance + neighbours 2,0.175,0.325,280
+9,0,any pair,0.0451,0.0469,277
+9,0,count,0.3,0.275,277
+9,0,chance,0.35,0.2,277
+9,0,graph,0.1,0.05,277
+9,0,chance + graph 0.25,0.275,0.15,277
+9,0,chance + neighbours 0.25,0.325,0.175,277
+9,0,chance + graph 0.5,0.25,0.15,277
+9,0,chance + neighbours 0.5,0.3,0.175,277
+9,0,chance + graph 1,0.25,0.15,277
+9,0,chance + neighbours 1,0.3,0.175,277
+9,0,chance + graph 2,0.175,0.1,277
+9,0,chance + neighbours 2,0.275,0.175,277
+9,1,any pair,0.0487,0.0668,277
+9,1,count,0.25,0.375,277
+9,1,chance,0.4,0.3,277
+9,1,graph,0.125,0.15,277
+9,1,chance + graph 0.25,0.4,0.325,277
+9,1,chance + neighbours 0.25,0.4,0.3,277
+9,1,chance + graph 0.5,0.35,0.275,277
+9,1,chance + neighbours 0.5,0.4,0.3,277
+9,1,chance + graph 1,0.25,0.2,277
+9,1,chance + neighbours 1,0.4,0.3,277
+9,1,chance + graph 2,0.2,0.2,277
+9,1,chance + neighbours 2,0.25,0.2,277
+10,0,any pair,0.0379,0.0621,290
+10,0,count,0.125,0.45,290
+10,0,chance,0.225,0.05,290
+10,0,graph,0.05,0.075,290
+10,0,chance + graph 0.25,0.225,0.075,290
+10,0,chance + neighbours 0.25,0.225,0.05,290
+10,0,chance + graph 0.5,0.225,0.075,290
+10,0,chance + neighbours 0.5,0.25,0.075,290
+10,0,chance + graph 1,0.175,0.075,290
+10,0,chance + neighbours 1,0.25,0.05,290
+10,0,chance + graph 2,0.075,0.075,290
+10,0,chance + neighbours 2,0.275,0.05,290
+10,1,any pair,0.0466,0.0879,290
+10,1,count,0.1,0.55,290
+10,1,chance,0.25,0.2,290
+10,1,graph,0.125,0.15,290
+10,1,chance + graph 0.25,0.25,0.2,290
+10,1,chance + neighbours 0.25,0.275,0.15,290
+10,1,chance + graph 0.5,0.25,0.2,290
+10,1,chance + neighbours 0.5,0.25,0.125,290
+10,1,chance + graph 1,0.225,0.125,290
+10,1,chance + neighbours 1,0.225,0.05,290
+10,1,chance + graph 2,0.175,0.1,290
+10,1,chance + neighbours 2,0.2,0.05,290
+11,0,any pair,0.0418,0.0563,311
+11,0,count,0.25,0.3,311
+11,0,chance,0.225,0.2,311
+11,0,graph,0.1,0.1,311
+11,0,chance + graph 0.25,0.225,0.2,311
+11,0,chance + neighbours 0.25,0.225,0.2,311
+11,0,chance + graph 0.5,0.175,0.15,311
+11,0,chance + neighbours 0.5,0.25,0.225,311
+11,0,chance + graph 1,0.125,0.125,311
+11,0,chance + neighbours 1,0.225,0.175,311
+11,0,chance + graph 2,0.1,0.125,311
+11,0,chance + neighbours 2,0.175,0.15,311
+11,1,any pair,0.0482,0.0595,311
+11,1,count,0.3,0.25,311
+11,1,chance,0.2,0.2,311
+11,1,graph,0.075,0.075,311
+11,1,chance + graph 0.25,0.2,0.175,311
+11,1,chance + neighbours 0.25,0.225,0.175,311
+11,1,chance + graph 0.5,0.175,0.15,311
+11,1,chance + neighbours 0.5,0.225,0.175,311
+11,1,chance + graph 1,0.175,0.15,311
+11,1,chance + neighbours 1,0.225,0.175,311
+11,1,chance + graph 2,0.15,0.15,311
+11,1,chance + neighbours 2,0.2,0.1,311
+12,0,any pair,0.0347,0.0529,331
+12,0,count,0.275,0.45,331
+12,0,chance,0.3,0.325,331
+12,0,graph,0.05,0.05,331
+12,0,chance + graph 0.25,0.225,0.25,331
+12,0,chance + neighbours 0.25,0.25,0.2,331
+12,0,chance + graph 0.5,0.2,0.175,331
+12,0,chance + neighbours 0.5,0.25,0.2,331
+12,0,chance + graph 1,0.15,0.125,331
+12,0,chance + neighbours 1,0.2,0.15,331
+12,0,chance + graph 2,0.1,0.1,331
+12,0,chance + neighbours 2,0.15,0.125,331
+12,1,any pair,0.0227,0.0514,331
+12,1,count,0.075,0.35,331
+12,1,chance,0.175,0.225,331
+12,1,graph,0.15,0.225,331
+12,1,chance + graph 0.25,0.15,0.225,331
+12,1,chance + neighbours 0.25,0.175,0.25,331
+12,1,chance + graph 0.5,0.125,0.2,331
+12,1,chance + neighbours 0.5,0.15,0.225,331
+12,1,chance + graph 1,0.125,0.2,331
+12,1,chance + neighbours 1,0.125,0.175,331
+12,1,chance + graph 2,0.125,0.2,331
+12,1,chance + neighbours 2,0.125,0.175,331
+13,0,any pair,0.0328,0.0492,305
+13,0,count,0.175,0.425,305
+13,0,chance,0.175,0.2,305
+13,0,graph,0.075,0.125,305
+13,0,chance + graph 0.25,0.175,0.175,305
+13,0,chance + neighbours 0.25,0.2,0.175,305
+13,0,chance + graph 0.5,0.175,0.2,305
+13,0,chance + neighbours 0.5,0.2,0.2,305
+13,0,chance + graph 1,0.15,0.2,305
+13,0,chance + neighbours 1,0.2,0.175,305
+13,0,chance + graph 2,0.15,0.175,305
+13,0,chance + neighbours 2,0.2,0.175,305
+13,1,any pair,0.0393,0.0656,305
+13,1,count,0.175,0.425,305
+13,1,chance,0.325,0.25,305
+13,1,graph,0.075,0.1,305
+13,1,chance + graph 0.25,0.3,0.25,305
+13,1,chance + neighbours 0.25,0.3,0.25,305
+13,1,chance + graph 0.5,0.225,0.2,305
+13,1,chance + neighbours 0.5,0.25,0.2,305
+13,1,chance + graph 1,0.2,0.2,305
+13,1,chance + neighbours 1,0.2,0.175,305
+13,1,chance + graph 2,0.175,0.175,305
+13,1,chance + neighbours 2,0.15,0.125,305
+14,0,any pair,0.0345,0.0517,348
+14,0,count,0.15,0.35,348
+14,0,chance,0.175,0.15,348
+14,0,graph,0.05,0.075,348
+14,0,chance + graph 0.25,0.15,0.125,348
+14,0,chance + neighbours 0.25,0.225,0.15,348
+14,0,chance + graph 0.5,0.15,0.125,348
+14,0,chance + neighbours 0.5,0.225,0.175,348
+14,0,chance + graph 1,0.075,0.1,348
+14,0,chance + neighbours 1,0.225,0.25,348
+14,0,chance + graph 2,0.05,0.075,348
+14,0,chance + neighbours 2,0.175,0.2,348
+14,1,any pair,0.0244,0.0589,348
+14,1,count,0.175,0.35,348
+14,1,chance,0.15,0.2,348
+14,1,graph,0.0,0.05,348
+14,1,chance + graph 0.25,0.125,0.15,348
+14,1,chance + neighbours 0.25,0.125,0.2,348
+14,1,chance + graph 0.5,0.125,0.125,348
+14,1,chance + neighbours 0.5,0.125,0.2,348
+14,1,chance + graph 1,0.075,0.075,348
+14,1,chance + neighbours 1,0.125,0.15,348
+14,1,chance + graph 2,0.05,0.075,348
+14,1,chance + neighbours 2,0.1,0.1,348
+15,0,any pair,0.0372,0.0501,349
+15,0,count,0.175,0.375,349
+15,0,chance,0.15,0.15,349
+15,0,graph,0.05,0.075,349
+15,0,chance + graph 0.25,0.125,0.15,349
+15,0,chance + neighbours 0.25,0.2,0.2,349
+15,0,chance + graph 0.5,0.125,0.15,349
+15,0,chance + neighbours 0.5,0.2,0.2,349
+15,0,chance + graph 1,0.1,0.15,349
+15,0,chance + neighbours 1,0.15,0.175,349
+15,0,chance + graph 2,0.1,0.125,349
+15,0,chance + neighbours 2,0.15,0.125,349
+15,1,any pair,0.0516,0.0616,349
+15,1,count,0.175,0.425,349
+15,1,chance,0.25,0.175,349
+15,1,graph,0.175,0.2,349
+15,1,chance + graph 0.25,0.225,0.175,349
+15,1,chance + neighbours 0.25,0.25,0.2,349
+15,1,chance + graph 0.5,0.2,0.225,349
+15,1,chance + neighbours 0.5,0.225,0.175,349
+15,1,chance + graph 1,0.2,0.225,349
+15,1,chance + neighbours 1,0.25,0.2,349
+15,1,chance + graph 2,0.2,0.25,349
+15,1,chance + neighbours 2,0.225,0.15,349
+16,0,any pair,0.0452,0.0569,299
+16,0,count,0.3,0.425,299
+16,0,chance,0.3,0.25,299
+16,0,graph,0.05,0.075,299
+16,0,chance + graph 0.25,0.3,0.25,299
+16,0,chance + neighbours 0.25,0.3,0.275,299
+16,0,chance + graph 0.5,0.225,0.225,299
+16,0,chance + neighbours 0.5,0.3,0.25,299
+16,0,chance + graph 1,0.2,0.2,299
+16,0,chance + neighbours 1,0.275,0.225,299
+16,0,chance + graph 2,0.15,0.175,299
+16,0,chance + neighbours 2,0.275,0.225,299
+16,1,any pair,0.0518,0.0585,299
+16,1,count,0.25,0.5,299
+16,1,chance,0.4,0.35,299
+16,1,graph,0.2,0.175,299
+16,1,chance + graph 0.25,0.35,0.3,299
+16,1,chance + neighbours 0.25,0.35,0.3,299
+16,1,chance + graph 0.5,0.35,0.275,299
+16,1,chance + neighbours 0.5,0.325,0.3,299
+16,1,chance + graph 1,0.325,0.25,299
+16,1,chance + neighbours 1,0.3,0.2,299
+16,1,chance + graph 2,0.3,0.225,299
+16,1,chance + neighbours 2,0.25,0.175,299
+17,0,any pair,0.0319,0.049,204
+17,0,count,0.15,0.275,204
+17,0,chance,0.15,0.175,204
+17,0,graph,0.075,0.075,204
+17,0,chance + graph 0.25,0.125,0.175,204
+17,0,chance + neighbours 0.25,0.125,0.15,204
+17,0,chance + graph 0.5,0.125,0.15,204
+17,0,chance + neighbours 0.5,0.125,0.15,204
+17,0,chance + graph 1,0.125,0.15,204
+17,0,chance + neighbours 1,0.1,0.125,204
+17,0,chance + graph 2,0.1,0.1,204
+17,0,chance + neighbours 2,0.075,0.1,204
+17,1,any pair,0.0392,0.0564,204
+17,1,count,0.175,0.225,204
+17,1,chance,0.225,0.25,204
+17,1,graph,0.125,0.2,204
+17,1,chance + graph 0.25,0.2,0.25,204
+17,1,chance + neighbours 0.25,0.225,0.275,204
+17,1,chance + graph 0.5,0.175,0.25,204
+17,1,chance + neighbours 0.5,0.175,0.225,204
+17,1,chance + graph 1,0.15,0.225,204
+17,1,chance + neighbours 1,0.15,0.175,204
+17,1,chance + graph 2,0.15,0.225,204
+17,1,chance + neighbours 2,0.1,0.15,204

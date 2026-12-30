@@ -1,0 +1,9 @@
+truth,contrast,diff,low,high,p,n
+hit,chance + graph 0.25 - chance,-0.0205,-0.0307,-0.0091,0.0117,11
+hit,chance + neighbours 0.5 - chance,-0.0114,-0.025,0.0023,0.1894,11
+hit,chance - count,0.0523,0.0136,0.092,0.0347,11
+raw,chance + graph 0.25 - chance,-0.017,-0.0284,-0.0068,0.0212,11
+raw,chance + neighbours 0.5 - chance,-0.0091,-0.025,0.008,0.3991,11
+raw,chance - count,-0.1875,-0.2511,-0.1284,0.0009,11
+forecast,counting + graph - counting,0.009,-0.0033,0.0233,0.2675,11
+forecast,graph only - counting,-0.1172,-0.1596,-0.0801,0.0014,11
