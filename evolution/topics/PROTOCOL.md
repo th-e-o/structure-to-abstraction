@@ -115,3 +115,12 @@ four readers agree on endings (32 to 42 % stated) and disagree on beginnings (35
 
 `deepseek-4-1-flash` writes the briefs of parts 2, 3 and 5, same readers, stored in `out/deepseek/`. Tests to repeat, threshold 0.025, both readers: coded list of 20 minus no list; first subject minus
 the others. The endings gap of part 4 is not repeated with it, to spare the shared service.
+
+## Part 6: the model names the topics, a program dates them, judged by the editors
+
+Written before its calls. `../memory/` finds that this division of work helps, but its events were found by counting names, which favours the method. Here the reference is the editors' categories, as in part 2.
+
+- `named`: the writer first reads the whole review and names 30 topics whose presence changes; a program looks each name up in the same articles, counts it per period, and keeps at most 20 lines, clear entries and
+  exits first. The brief is then written as in part 2 with this list. Nothing is tuned.
+- **Primary test:** `named` minus `articles`, threshold 0.05, both readers, writer `gemma4-26b-moe`. Also reported: `named` minus `coded20` and minus `auto`, and the second writer `deepseek-4-1-flash`.
+- The other conditions are read again because the order of the topics is now fixed; results are stored in `out/part6/`.

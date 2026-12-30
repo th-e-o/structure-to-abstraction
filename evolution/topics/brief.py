@@ -20,8 +20,8 @@ from find_topics import GUARD, W
 import run as E
 from free_api import Free
 
-CONDS = ("articles", "random", "auto", "editors", "names20", "coded20")          # the last two: part 5
-PAIRS = [("auto", o) for o in ("articles", "random", "editors")] + [("coded20", "articles"), ("coded20", "names20"), ("names20", "articles")]
+CONDS = ("articles", "random", "auto", "editors", "names20", "coded20", "named")          # names20 and coded20: part 5; named: part 6
+PAIRS = [("auto", o) for o in ("articles", "random", "editors")] + [("coded20", "articles"), ("coded20", "names20"), ("names20", "articles"), ("named", "articles"), ("named", "coded20"), ("named", "auto")]
 INTRO = ("Below is a press review over 8 periods of {d} days, in order. Each line is the headline and the first words of one article. "
          "Changes over time include topics that enter the news and topics that leave it.")
 TASK = "Using ONLY this press review, write a brief of 280-320 words on how the news evolved over the 8 periods, for a reader who will not see the articles."
@@ -60,6 +60,26 @@ def cases(folder, n):
     return out[:n]
 
 
+NAME = ("List the 30 topics of this press review whose presence changes most over the 8 periods: those that enter the news, leave it, or come and go. Countries, people, organisations, events "
+        "or subjects. Give each one as a short name, written as it is in the articles, so that a program can find it by searching for that name.")
+
+
+def name_topics(api, w, tag):
+    """Part 6: the model names topics after reading the review, a program looks them up and counts. Clear entries and exits first, 20 lines at most."""
+    p = f"{INTRO.format(d=14)}\n\n{NAME}\n\n{write_prompt(w, 'articles').split(chr(10) * 2, 2)[2].rsplit(chr(10) * 2, 1)[0]}" + '\n\nReturn JSON: {"topics": ["name", ...]}'
+    out = []
+    for n in dict.fromkeys(str(x).strip() for x in E.R.parse(api.chat(E.WRITE_SYS, p, "name_" + tag)).get("topics", [])):
+        c = np.zeros(W, int); pat = re.compile(rf"\b{re.escape(n)}\b", re.I)
+        for i, a in w["articles"]:
+            c[i] += bool(pat.search(a))
+        k = None if c.sum() < 5 else "enters" if c[:3].sum() <= 1 and c[-3:].sum() >= 3 else "leaves" if c[-3:].sum() <= 1 and c[:3].sum() >= 3 else "none"
+        if k:
+            on = np.flatnonzero(c) + 1; first = on[1] if c[:3].sum() == 1 else on[0]; last = on[-2] if c[-3:].sum() == 1 else on[-1]
+            out.append((k == "none", -c.sum(), f"{n}: enters the news in period {first} ({c.sum()} articles)" if k == "enters" else
+                        f"{n}: leaves the news after period {last} ({c.sum()} articles)" if k == "leaves" else f"{n}: no clear change ({c.sum()} articles)"))
+    return [x[2] for x in sorted(out)][:20]
+
+
 def write_prompt(w, cond):
     body = "\n\n".join(f"PERIOD {i + 1}\n" + "\n".join("- " + a for p, a in w["articles"] if p == i) for i in range(W))
     extra = "\n\nPRESENCE OF SOME TOPICS, COUNTED BY A PROGRAM IN THE SAME ARTICLES\n" + "\n".join(w["lists"][cond]) if cond != "articles" else ""
@@ -77,12 +97,14 @@ def read_prompt(w, brief):
 
 
 class Mock:
-    KEEP = dict(articles=.2, random=.2, auto=.5, editors=.8, names20=.5, coded20=.7)
+    KEEP = dict(articles=.2, random=.2, auto=.5, editors=.8, names20=.5, coded20=.7, named=.7)
 
     def __init__(self, ws):
         self.w = {w["start"]: w for w in ws}
 
     def chat(self, system, user, tag):
+        if tag.startswith("name_"):
+            return dict(text='{"topics": ["Iraq", "Australia", "China"]}', finish="stop")
         st, cond = re.search(r"w(\d+)_(\w+)$", tag).groups(); w = self.w[int(st)]
         if system == E.WRITE_SYS:
             rng = np.random.default_rng([int(st), len(cond)])
@@ -94,7 +116,10 @@ class Mock:
 
 
 def one(writer, readers, name, w, cond):
-    tag = f"{name}_w{w['start']}_{cond}"; x = writer.chat(E.WRITE_SYS, write_prompt(w, cond), tag); b = E.R.parse(x).get("brief") or x["text"]
+    tag = f"{name}_w{w['start']}_{cond}"
+    if cond == "named":
+        w["lists"]["named"] = name_topics(writer, w, f"{name}_w{w['start']}_named")
+    x = writer.chat(E.WRITE_SYS, write_prompt(w, cond), tag); b = E.R.parse(x).get("brief") or x["text"]
     b = b if isinstance(b, str) else json.dumps(b, ensure_ascii=False); out = []
     for rn, r in readers.items():
         a = E.R.parse(r.chat(E.READ_SYS, read_prompt(w, b), f"read_{rn}_{tag}"))
