@@ -111,7 +111,7 @@ def analyse(out):
     res = json.loads((out / "readings.json").read_text(encoding="utf-8")); print(len(res), "readings,", sum(not x["ok"] for x in res), "incomplete")
     z = pd.DataFrame([dict(c=x["cond"], w=x["words"], m=x["memory"]) for x in res]); print(z.groupby("c").mean().round(0)); f = HERE.parent / "free/out/articles_readings.json"
     if f.exists():
-        ws = {x["writer"] for x in res}; res += [x for x in json.loads(f.read_text(encoding="utf-8")) if x["writer"] in ws]
+        ws = {(x["writer"], x["window"]) for x in res}; res += [x for x in json.loads(f.read_text(encoding="utf-8")) if (x["writer"], x["window"]) in ws]
     d = A.table([x for x in res if x["ok"]], WINS); ev = d[d.kind.isin(list(A.FLIP))]; rng = np.random.default_rng(0); rows = []
     r = ev.groupby(["writer", "reader", "cond", "kind"]).reported.mean().unstack(); r["both"] = ev.groupby(["writer", "reader", "cond"]).reported.mean()
     s = d[d.kind == "stays"]; r["false change"] = s.assign(f=s.said.isin(["enters", "ends", "both"])).groupby(["writer", "reader", "cond"]).f.mean(); r.round(4).to_csv(out / "rates.csv"); print(r.round(3))

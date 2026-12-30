@@ -34,3 +34,5 @@ second writer. Limit: the program needs the archive to count, and our 95 events 
 
 Settled on the tables alone, before any brief: a label such as "Philippines Haiyan disaster" is rarely written as such, so when a label is found in fewer than 3 articles the program looks up the proper names inside it.
 Topics found in fewer than 3 articles are left out.
+
+Decided without looking at any result, because the shared service was slow: the second writer runs on the first 40 windows (53 events), not on all 77.
