@@ -3,7 +3,7 @@
 <li><strong>One graph family.</strong> We tested entity graphs only. The raw concept graphs, the cross-model runs and the graphs behind the LLM-judge table are not published.</li>
 <li><strong>Two changes at once.</strong> The gap between the published run and ours mixes a new model with small prompt differences. We could not test the exhaustive prompt on the original model. The explorer does not store edge directions, so we sent one line per undirected relation.</li>
 <li><strong>Some source relations look artificial.</strong> About 42 of 399 relations at 256 nodes seem to be links added by the original code to join separate pieces. Briefs mostly skip them, which lowers the recall figures on this site. See <a href="omissions.html">what gets left out</a>.</li>
-<li><strong>Few repetitions, one corpus.</strong> The main test has three briefs per graph. All new tests use models from one provider, at one reasoning setting (low).</li>
+<li><strong>Few repetitions, one corpus.</strong> The main test has three briefs per graph. Most new tests use models from one provider, at one reasoning setting (low). The page on <a href="regular.html">what can be condensed</a> and one table of the page on <a href="abstraction.html">abstraction</a> use free models from other providers.</li>
 <li><strong>Full rerun impossible.</strong> The headlines are not redistributed and the original model is retired.</li>
 </ul>
 
