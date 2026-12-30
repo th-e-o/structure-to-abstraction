@@ -1,0 +1,7 @@
+topics,contrast,n,diff,lo,hi,p
+20,grid - names,65,0.1906,0.1204,0.2674,0.0
+20,grid - grid by word,65,0.1471,0.0828,0.2205,0.0
+20,grid+names - names,65,0.1651,0.0917,0.2447,0.0001
+10,grid - names,65,0.1983,0.125,0.2803,0.0
+10,grid - grid by word,65,0.1644,0.0976,0.2405,0.0
+10,grid+names - names,65,0.1653,0.0936,0.2472,0.0
