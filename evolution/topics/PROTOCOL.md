@@ -107,3 +107,11 @@ of the categories depended on the Python process; now fixed). Both readings give
 Written after the rerun of part 4 found the endings gap with both free readers, and before this reading. In `../articles/`, the brief by `gpt-6-luna` showed this gap with one reader and not with the
 other. The same 154 stored briefs (`articles` condition) are now read by `qwen4-35b-moe` and `mistral-5-nano`. If both find leaves minus enters below zero at 0.025, the gap will be described as found by
 three readers of four, with the fourth named; if one or none does, it stays "not established" for that writer.
+
+Result of part 4b: `qwen4-35b-moe` finds the gap (-25 points, p < 0.001), `mistral-5-nano` does not at the threshold (-12, p = 0.08). By the rule above it stays "not established" for `gpt-6-luna`. The
+four readers agree on endings (32 to 42 % stated) and disagree on beginnings (35 to 72 %).
+
+### Repeat with the second writer
+
+`deepseek-4-1-flash` writes the briefs of parts 2, 3 and 5, same readers, stored in `out/deepseek/`. Tests to repeat, threshold 0.025, both readers: coded list of 20 minus no list; first subject minus
+the others. The endings gap of part 4 is not repeated with it, to spare the shared service.

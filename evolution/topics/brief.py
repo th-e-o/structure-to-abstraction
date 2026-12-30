@@ -136,12 +136,13 @@ def analyse(out):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(); ap.add_argument("cmd", choices=["mock", "run", "analyse"]); ap.add_argument("folder", nargs="?"); ap.add_argument("--writer"); ap.add_argument("--readers", nargs="*")
-    ap.add_argument("--windows", type=int, default=99); a = ap.parse_args()
+    ap.add_argument("--windows", type=int, default=99)
+    ap.add_argument("--out", type=Path, default=C.OUT); a = ap.parse_args(); a.out.mkdir(exist_ok=True)
     if a.cmd == "analyse":
-        sys.exit(analyse(C.OUT))
+        sys.exit(analyse(a.out))
     ws = cases(a.folder, a.windows)
     print(len(ws), "windows,", sum(t["kind"] != "no change" for w in ws for t in w["topics"]), "changes; longest prompt", max(len(write_prompt(w, "auto")) for w in ws) // 4, "tokens")
     if a.cmd == "mock":
         m = Mock(ws); run(ws, m, "mock", {"r1": m, "r2": m}, Path(tempfile.mkdtemp()))
     else:
-        cache = C.HERE / "cache"; mk = lambda m: Free(m, cache / re.sub(r"\W+", "_", m)); run(ws, mk(a.writer), a.writer, {r: mk(r) for r in a.readers}, C.OUT)
+        cache = C.HERE / "cache"; mk = lambda m: Free(m, cache / re.sub(r"\W+", "_", m)); run(ws, mk(a.writer), a.writer, {r: mk(r) for r in a.readers}, a.out)
