@@ -109,3 +109,8 @@ Precision of the list among 20 topics +5 points, p = 0.013, secondary. The inter
 Written before its calls. The grid of part 3 is the editors' own, so its gain may only say that the answer key was given. Here `gemma4-26b-moe` writes the grid in one call, from one sentence on the outlet and 400 headlines drawn at random among the articles published before the second of the 24 windows
 of part 6. It never sees the editors' categories. The first grid that parses with at least 100 topics is kept, whatever it is. The same model then files the articles of the 23 later windows under it, from headline and 25 words, with the instruction of part 3 (`grid.py own`).
 **Primary test:** recall among 20 topics, own grid minus `names`, 23 windows, threshold 0.05. Also reported: own grid minus the editors' grid, whose interval says how much is lost, 10 topics, precision, and the share of the editors' 299 topics whose exact name is in the own grid.
+
+## Results of part 7
+
+The first grid was kept: 209 topics, 177 with the exact name of an editors' topic, mostly countries. 23 windows, all articles filed. Recall among 20 topics: own grid .63, `names` .41, editors' grid .67. Own grid minus `names`: +22 points, interval +9 to +37, p = 0.003, **holds**. Own grid minus the editors' grid: −3, interval −16 to +8, p = 0.63.
+Precision: .90, .72 and .79.

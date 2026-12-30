@@ -13,6 +13,9 @@ Run on 2026-12-30 with free models. `PROTOCOL.md` holds each part, committed bef
 
 Copying the past filing from the nearest articles did worse than names on Wikinews. The model finds 35 % of the topics the editors gave to an article, and 84 % of those it gives are theirs: it sees 25 words, they saw the whole article.
 
+**1b. Is the editors' grid needed?** (`grid.py own`, 23 windows) `gemma4-26b-moe` wrote its own grid from 400 old headlines, without the editors' list: 209 topics, mostly countries, 177 with the exact name of an editors' topic. Recall **.63**, against .41 for names (+22 points, p = 0.003, **holds**) and .67 for the editors' grid (−3, interval −16 to +8, p = 0.63).
+Filing from 150 words instead of 25 (`grid.py code_long`, 24 windows): .65 against .64, p = 0.88, **not shown**.
+
 **2. Stating them in the brief** (`brief_groups.py`; share of the editors' changes stated, `qwen4-35b-moe` and `mistral-5-nano` reading `gemma4-26b-moe`)
 
 | Input | Global Voices, 40 windows, 103 changes | Wikinews, 26 windows, 101 changes |
@@ -32,7 +35,7 @@ Copying the past filing from the nearest articles did worse than names on Wikine
 - Errors travel too: stable categories said to enter or leave, 13 and 9 % for the told grid, 6 and 8 % for the articles alone (Global Voices).
 - Much of this is the model copying a counted list. The result is that a count plus an instruction carries the changes into a short text, not that the model finds them.
 
-**Limits.** The 40 windows of the brief served in several parts. Global Voices has few entries (11 of 103), so the result is mostly about exits. The grid is the editors' own: a reader would have to write theirs.
+**Limits.** The 40 windows of the brief served in several parts. Global Voices has few entries (11 of 103), so the result is mostly about exits. The briefs of section 2 used the editors' grid, not the model's. The model may know Global Voices from its training, and both grids are mostly lists of countries, which suits this site.
 
 ```bash
 python evolution/archive/find.py /folder wikinews_en        # needs vectors in /folder/emb: ids.npy and one array per block of 2,048 articles

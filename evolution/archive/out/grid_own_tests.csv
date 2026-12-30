@@ -1,0 +1,9 @@
+topics,value,contrast,n,diff,lo,hi,p
+20,recall,own grid - names,23,0.2243,0.0938,0.371,0.0034
+20,recall,own grid - editors' grid,23,-0.0344,-0.1594,0.0761,0.6246
+20,precision,own grid - names,23,0.1812,0.1253,0.2373,0.0
+20,precision,own grid - editors' grid,23,0.1065,0.0761,0.1348,0.0
+10,recall,own grid - names,23,0.2112,0.0688,0.3725,0.012
+10,recall,own grid - editors' grid,23,-0.0725,-0.1884,0.0109,0.3777
+10,precision,own grid - names,23,0.2391,0.1609,0.3261,0.0
+10,precision,own grid - editors' grid,23,0.1,0.0565,0.1435,0.0005

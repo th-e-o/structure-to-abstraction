@@ -1,0 +1,139 @@
+start,method,n,recall,precision
+28,names,10,0.6667,0.7
+28,names,20,0.6667,0.7
+28,editors' grid,10,0.6667,0.9
+28,editors' grid,20,0.6667,0.8
+28,own grid,10,0.6667,0.9
+28,own grid,20,0.6667,0.85
+52,names,10,0.3333,0.5
+52,names,20,0.3333,0.65
+52,editors' grid,10,0.3333,0.8
+52,editors' grid,20,0.3333,0.8
+52,own grid,10,0.3333,0.9
+52,own grid,20,0.3333,0.85
+68,names,10,0.5,0.7
+68,names,20,0.5,0.7
+68,editors' grid,10,0.5,0.8
+68,editors' grid,20,0.5,0.85
+68,own grid,10,0.5,1.0
+68,own grid,20,1.0,1.0
+100,names,10,0.0,0.5
+100,names,20,0.0,0.7
+100,editors' grid,10,0.0,0.8
+100,editors' grid,20,0.0,0.7
+100,own grid,10,0.0,0.9
+100,own grid,20,0.0,0.9
+124,names,10,0.625,0.8
+124,names,20,0.625,0.65
+124,editors' grid,10,0.75,0.8
+124,editors' grid,20,0.875,0.8
+124,own grid,10,0.75,0.9
+124,own grid,20,0.75,0.9
+148,names,10,1.0,0.5
+148,names,20,1.0,0.55
+148,editors' grid,10,1.0,0.9
+148,editors' grid,20,1.0,0.75
+148,own grid,10,1.0,1.0
+148,own grid,20,1.0,0.9
+172,names,10,0.5,0.5
+172,names,20,0.5,0.5
+172,editors' grid,10,0.5,0.8
+172,editors' grid,20,0.5,0.8
+172,own grid,10,0.5,1.0
+172,own grid,20,0.5,0.9
+196,names,10,0.5,0.8
+196,names,20,0.5,0.85
+196,editors' grid,10,0.5,0.9
+196,editors' grid,20,0.5,0.85
+196,own grid,10,0.25,0.9
+196,own grid,20,0.5,0.9
+228,names,10,1.0,0.8
+228,names,20,1.0,0.85
+228,editors' grid,10,1.0,0.8
+228,editors' grid,20,1.0,0.8
+228,own grid,10,1.0,0.9
+228,own grid,20,1.0,0.95
+252,names,10,1.0,0.7
+252,names,20,1.0,0.8
+252,editors' grid,10,1.0,0.8
+252,editors' grid,20,1.0,0.85
+252,own grid,10,1.0,0.7
+252,own grid,20,1.0,0.8
+276,names,10,0.5,0.9
+276,names,20,0.5,0.9
+276,editors' grid,10,0.5,0.8
+276,editors' grid,20,0.5,0.85
+276,own grid,10,0.5,0.9
+276,own grid,20,0.5,0.95
+292,names,10,0.6667,0.8
+292,names,20,0.6667,0.8
+292,editors' grid,10,0.6667,0.9
+292,editors' grid,20,0.6667,0.9
+292,own grid,10,0.6667,0.9
+292,own grid,20,0.6667,0.85
+316,names,10,0.5,0.9
+316,names,20,0.5,0.75
+316,editors' grid,10,0.5,1.0
+316,editors' grid,20,0.5,0.95
+316,own grid,10,0.5,1.0
+316,own grid,20,0.5,1.0
+348,names,10,0.4,0.9
+348,names,20,0.6,0.85
+348,editors' grid,10,0.8,0.8
+348,editors' grid,20,0.8,0.8
+348,own grid,10,0.8,0.9
+348,own grid,20,0.8,0.95
+372,names,10,0.0,0.6
+372,names,20,0.5,0.75
+372,editors' grid,10,1.0,0.8
+372,editors' grid,20,1.0,0.75
+372,own grid,10,1.0,1.0
+372,own grid,20,1.0,0.95
+396,names,10,0.0,0.3
+396,names,20,0.0,0.6
+396,editors' grid,10,1.0,0.8
+396,editors' grid,20,1.0,0.8
+396,own grid,10,1.0,1.0
+396,own grid,20,1.0,1.0
+420,names,10,0.0,0.5
+420,names,20,0.0,0.7
+420,editors' grid,10,0.5,0.8
+420,editors' grid,20,0.5,0.7
+420,own grid,10,0.75,1.0
+420,own grid,20,1.0,0.9
+444,names,10,0.0,0.4
+444,names,20,0.0,0.5
+444,editors' grid,10,0.3333,0.8
+444,editors' grid,20,0.3333,0.8
+444,own grid,10,0.3333,0.9
+444,own grid,20,0.3333,0.9
+476,names,10,0.0,0.7
+476,names,20,0.0,0.7
+476,editors' grid,10,0.6667,0.6
+476,editors' grid,20,0.6667,0.75
+476,own grid,10,0.0,0.9
+476,own grid,20,0.0,0.85
+516,names,10,0.0,0.7
+516,names,20,0.0,0.6429
+516,editors' grid,10,1.0,0.7
+516,editors' grid,20,1.0,0.75
+516,own grid,10,0.0,0.8
+516,own grid,20,0.0,0.8
+540,names,10,0.0,0.8
+540,names,20,0.0,0.8182
+540,editors' grid,10,1.0,0.9
+540,editors' grid,20,1.0,0.7
+540,own grid,10,1.0,0.9
+540,own grid,20,1.0,0.8
+564,names,10,0.0,0.6
+564,names,20,0.0,0.5714
+564,editors' grid,10,0.0,0.9
+564,editors' grid,20,0.0,0.8
+564,own grid,10,0.0,0.8
+564,own grid,20,0.0,0.9
+596,names,10,0.5,1.0
+596,names,20,0.5,1.0
+596,editors' grid,10,1.0,0.7
+596,editors' grid,20,1.0,0.7
+596,own grid,10,1.0,1.0
+596,own grid,20,1.0,0.9
