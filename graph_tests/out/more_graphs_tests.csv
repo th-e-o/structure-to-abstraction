@@ -1,0 +1,31 @@
+comparison,kind,diff,above,graphs,p
+condensed first - grouped list for condensed first,two,0.0708,6,8,0.07812
+condensed first - list by hub,two,-0.0096,4,8,0.78906
+condensed first - program,two,0.08268,7,8,0.03125
+condensed first - paper,two,0.12972,7,8,0.03125
+paper - grouped list for paper,two,-0.06109,1,8,0.07031
+paper - no text,two,0.14692,8,8,0.00781
+condensed first - grouped list for condensed first,overall,0.03398,6,8,0.22656
+condensed first - list by hub,overall,0.01438,4,8,0.73438
+condensed first - program,overall,0.1112,7,8,0.01562
+condensed first - paper,overall,0.03906,4,8,0.25
+paper - grouped list for paper,overall,-0.00459,3,8,0.8125
+paper - no text,overall,0.21806,8,8,0.00781
+condensed first - grouped list for condensed first,central,-0.03966,3,8,0.21875
+condensed first - list by hub,central,0.06234,4,8,0.53125
+condensed first - program,central,0.16824,8,8,0.00781
+condensed first - paper,central,-0.14225,0,8,0.00781
+paper - grouped list for paper,central,0.1084,8,8,0.00781
+paper - no text,central,0.36035,8,8,0.00781
+condensed first - grouped list for condensed first,alike,0.13086,8,8,0.00781
+condensed first - list by hub,alike,-0.01031,4,8,0.74219
+condensed first - program,alike,0.03776,8,8,0.00781
+condensed first - paper,alike,0.17263,8,8,0.00781
+paper - grouped list for paper,alike,-0.03434,3,8,0.35156
+paper - no text,alike,0.06706,6,8,0.10938
+condensed first - grouped list for condensed first,between,0.01074,3,8,0.84375
+condensed first - list by hub,between,-0.0089,4,8,0.85938
+condensed first - program,between,0.1276,7,8,0.05469
+condensed first - paper,between,0.08681,7,8,0.125
+paper - grouped list for paper,between,-0.08784,1,8,0.0625
+paper - no text,between,0.22678,8,8,0.00781
