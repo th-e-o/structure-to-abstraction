@@ -1,0 +1,861 @@
+kind,t,a,b,answer
+rise,4,oil,Ukraine,Y
+calm,7,nuclear,European Union,Y
+calm,11,Japan,United Kingdom,Y
+calm,6,taxes,crypto,Y
+calm,5,Iran,France,Y
+calm,14,dollar,India,Y
+calm,7,jobs,India,Y
+rise,4,oil,Ukraine,Y
+rise,6,public debt,India,N
+rise,2,defence,Korea,Y
+rise,6,oil,Venezuela,Y
+calm,15,Japan,France,Y
+rise,7,Russia,European Union,Y
+rise,7,stock market,Iran,Y
+rise,8,Japan,Iran,Y
+rise,14,recession and growth,AI,N
+rise,2,oil,China,N
+rise,15,China,European Union,Y
+calm,9,gold and silver,Fed,Y
+rise,15,AI,Gulf states,Y
+calm,2,manufacturing,tariffs,Y
+rise,14,recession and growth,AI,N
+rise,13,sanctions,Iran,Y
+rise,2,tariffs,Canada,Y
+calm,17,shipping,Germany,Y
+calm,9,shipping,Ukraine,Y
+calm,9,oil,jobs,N
+calm,15,sanctions,Gulf states,N
+rise,17,crypto,AI,Y
+calm,14,Venezuela,United Kingdom,Y
+calm,16,gold and silver,Fed,Y
+calm,6,airlines,United Kingdom,N
+rise,16,stock market,AI,Y
+calm,14,defence,European Union,Y
+rise,13,oil,Venezuela,Y
+calm,16,banks,chips,Y
+rise,11,Iran,Israel and Gaza,Y
+rise,8,oil,Fed,Y
+calm,17,sanctions,defence,N
+rise,7,jobs,AI,Y
+rise,14,Israel and Gaza,United Kingdom,Y
+rise,9,oil,gold and silver,Y
+calm,7,AI,Venezuela,Y
+rise,6,India,European Union,Y
+calm,17,nuclear,Russia,Y
+rise,3,shipping,Russia,Y
+calm,2,dollar,shipping,N
+calm,3,manufacturing,defence,Y
+rise,2,stock market,China,Y
+calm,7,inflation,China,Y
+rise,15,immigration,Korea,N
+rise,12,defence,Iran,Y
+calm,13,oil,Gulf states,Y
+rise,15,data centres,defence,Y
+calm,2,inflation,food and crops,Y
+calm,3,banks,elections,Y
+calm,14,airlines,Gulf states,Y
+calm,7,inflation,Canada,Y
+rise,2,Russia,Ukraine,Y
+rise,3,China,Japan,Y
+calm,2,crypto,United Kingdom,Y
+calm,15,Iran,Gulf states,Y
+rise,10,oil,Strait of Hormuz,Y
+rise,2,oil,China,N
+rise,15,immigration,Korea,N
+calm,9,food and crops,European Union,Y
+calm,17,stock market,listings,Y
+calm,17,nuclear,defence,Y
+rise,14,European Union,Canada,Y
+calm,2,Japan,France,N
+rise,4,China,Mexico,Y
+rise,9,oil,Gulf states,Y
+calm,7,banks,crypto,Y
+rise,5,public debt,defence,N
+rise,5,government bonds,housing,N
+calm,3,defence,Israel and Gaza,Y
+calm,5,jobs,immigration,N
+rise,7,oil,government bonds,Y
+calm,15,Fed,Russia,N
+calm,7,Fed,housing,Y
+calm,2,dollar,Canada,Y
+rise,13,Ukraine,United Kingdom,Y
+calm,7,Israel and Gaza,European Union,Y
+calm,7,natural gas,Russia,Y
+rise,3,jobs,chips,N
+rise,7,AI,India,Y
+rise,2,Russia,Ukraine,Y
+rise,15,government bonds,France,Y
+calm,13,Japan,Korea,Y
+calm,13,mergers,India,Y
+rise,5,public debt,defence,N
+calm,7,gold and silver,nuclear,Y
+calm,5,tariffs,France,Y
+rise,15,airlines,Israel and Gaza,N
+rise,6,oil,Venezuela,Y
+calm,2,AI,immigration,N
+rise,5,elections,Japan,Y
+calm,13,stock market,United Kingdom,Y
+rise,6,oil,Iran,Y
+rise,3,shipping,Russia,Y
+calm,9,gold and silver,AI,N
+rise,3,shipping,Ukraine,Y
+rise,2,dollar,China,Y
+rise,16,stock market,AI,Y
+rise,5,chips,tariffs,Y
+rise,9,shipping,Iran,Y
+calm,7,health and drugs,elections,N
+rise,2,defence,Korea,Y
+rise,13,oil,Venezuela,Y
+rise,13,defence,Korea,Y
+calm,8,Fed,AI,Y
+rise,11,Iran,Israel and Gaza,Y
+rise,11,Iran,Israel and Gaza,Y
+rise,2,India,United Kingdom,Y
+rise,9,oil,Iran,Y
+calm,7,defence,Mexico,Y
+rise,16,AI,listings,Y
+rise,7,stock market,Iran,Y
+rise,3,tariffs,Supreme Court,Y
+rise,17,Fed,stock market,N
+calm,9,inflation,India,Y
+rise,9,gold and silver,Iran,Y
+calm,17,dollar,chips,N
+rise,4,China,Mexico,Y
+calm,13,defence,United Kingdom,Y
+calm,14,Fed,chips,Y
+calm,10,Iran,France,N
+rise,7,gold and silver,dollar,Y
+rise,9,oil,gold and silver,Y
+rise,14,Israel and Gaza,United Kingdom,Y
+calm,9,gold and silver,banks,Y
+calm,6,oil,public debt,N
+calm,16,defence,mergers,Y
+calm,4,taxes,chips,Y
+rise,12,defence,Iran,Y
+rise,5,chips,tariffs,Y
+calm,9,shipping,China,Y
+calm,3,housing,United Kingdom,Y
+rise,5,stock market,defence,Y
+calm,9,taxes,airlines,Y
+calm,3,government bonds,public debt,Y
+rise,9,China,Iran,Y
+calm,13,dollar,Strait of Hormuz,Y
+rise,13,Ukraine,United Kingdom,Y
+calm,15,jobs,AI,Y
+calm,10,Japan,India,Y
+rise,7,AI,India,Y
+calm,6,consumers,India,N
+rise,7,stock market,Iran,N
+calm,15,mergers,European Union,Y
+calm,2,food and crops,European Union,Y
+calm,2,crypto,immigration,N
+rise,6,China,United Kingdom,Y
+calm,13,public debt,India,Y
+rise,14,recession and growth,AI,N
+rise,5,China,Canada,Y
+rise,13,Ukraine,United Kingdom,Y
+rise,12,AI,China,Y
+rise,7,nuclear,France,N
+rise,10,oil,Strait of Hormuz,Y
+calm,5,government bonds,Japan,Y
+calm,5,Korea,Russia,Y
+rise,17,crypto,AI,N
+calm,5,euro,defence,Y
+rise,9,Ukraine,Israel and Gaza,Y
+calm,7,defence,Korea,Y
+calm,9,AI,health and drugs,Y
+rise,16,China,Russia,Y
+rise,9,China,Iran,Y
+calm,3,nuclear,China,Y
+calm,6,euro,Japan,Y
+rise,7,inflation,gold and silver,Y
+calm,17,AI,Germany,Y
+calm,2,manufacturing,mergers,Y
+calm,6,oil,Korea,Y
+calm,6,banks,United Kingdom,Y
+calm,3,Fed,stock market,Y
+rise,6,India,European Union,Y
+calm,16,listings,China,Y
+calm,7,Japan,Israel and Gaza,Y
+rise,17,elections,France,Y
+rise,4,chips,China,Y
+calm,7,manufacturing,China,Y
+calm,15,shipping,China,Y
+calm,7,oil,taxes,Y
+calm,17,AI,renewables and climate,Y
+calm,6,Fed,Bank of Japan,N
+rise,15,AI,Gulf states,Y
+calm,13,inflation,dollar,Y
+rise,9,tariffs,European Union,Y
+rise,17,Fed,stock market,Y
+rise,7,oil,stock market,Y
+calm,7,India,Brazil,Y
+rise,6,India,European Union,Y
+calm,7,mergers,Ukraine,N
+calm,14,public debt,India,N
+calm,7,AI,listings,Y
+rise,7,AI,defence,Y
+rise,9,shipping,Iran,Y
+rise,5,chips,tariffs,Y
+rise,9,tariffs,European Union,Y
+rise,17,elections,France,Y
+calm,6,oil,taxes,Y
+rise,2,Russia,Ukraine,Y
+calm,6,oil,electric cars,Y
+calm,3,government bonds,chips,N
+calm,3,crypto,airlines,N
+calm,5,oil,recession and growth,Y
+calm,9,taxes,shipping,N
+calm,14,housing,AI,N
+calm,12,stock market,India,Y
+rise,15,airlines,Israel and Gaza,N
+calm,9,European Union,United Kingdom,Y
+calm,10,chips,United Kingdom,Y
+calm,8,elections,Israel and Gaza,Y
+rise,15,government bonds,France,Y
+rise,9,oil,Gulf states,Y
+rise,15,China,European Union,Y
+rise,13,Strait of Hormuz,Iran,Y
+calm,4,jobs,tariffs,Y
+calm,17,stock market,crypto,N
+rise,10,oil,Iran,Y
+rise,8,oil,Fed,Y
+rise,2,tariffs,China,Y
+rise,9,gold and silver,Iran,Y
+calm,8,AI,Canada,N
+calm,4,Fed,government bonds,Y
+rise,2,India,United Kingdom,Y
+calm,17,mergers,India,Y
+rise,2,tariffs,Canada,Y
+rise,8,Japan,Iran,Y
+rise,15,immigration,Korea,N
+calm,7,consumers,AI,Y
+rise,9,oil,Gulf states,Y
+calm,15,stock market,Korea,Y
+rise,15,defence,Canada,Y
+rise,3,shipping,Russia,N
+calm,5,China,Russia,N
+rise,17,crypto,AI,Y
+calm,2,jobs,electric cars,Y
+rise,9,tariffs,European Union,Y
+rise,7,oil,stock market,N
+rise,6,oil,Iran,Y
+calm,15,housing,jobs,Y
+calm,7,airlines,China,N
+calm,16,inflation,jobs,Y
+rise,16,stock market,AI,Y
+rise,2,India,United Kingdom,Y
+calm,5,airlines,India,Y
+rise,9,Ukraine,Israel and Gaza,Y
+calm,10,mergers,China,Y
+calm,12,Japan,Korea,Y
+calm,13,banks,AI,Y
+calm,9,China,India,Y
+calm,3,AI,elections,Y
+rise,3,shipping,Ukraine,Y
+rise,3,tariffs,Supreme Court,Y
+calm,15,government bonds,Supreme Court,Y
+rise,16,AI,listings,Y
+rise,8,Japan,Iran,Y
+rise,9,oil,Iran,Y
+rise,6,stock market,tariffs,Y
+rise,16,government bonds,elections,Y
+rise,6,oil,Iran,Y
+calm,16,Bank of Japan,AI,Y
+rise,7,AI,defence,Y
+rise,17,elections,China,N
+rise,5,China,Canada,Y
+calm,5,stock market,health and drugs,Y
+calm,3,renewables and climate,Germany,Y
+rise,6,public debt,India,N
+calm,9,chips,Taiwan,Y
+rise,2,tariffs,China,Y
+rise,14,European Union,Canada,Y
+calm,2,consumers,India,Y
+rise,3,jobs,chips,N
+calm,9,AI,listings,Y
+rise,6,elections,Japan,Y
+calm,11,China,Ukraine,Y
+rise,16,stock market,elections,Y
+calm,7,Iran,Brazil,Y
+calm,16,banks,elections,Y
+calm,7,chips,data centres,Y
+calm,6,listings,United Kingdom,Y
+calm,5,gold and silver,crypto,Y
+calm,2,US shutdown,Israel and Gaza,N
+calm,7,government bonds,defence,Y
+rise,6,India,European Union,Y
+calm,17,electric cars,United Kingdom,Y
+rise,7,inflation,gold and silver,N
+rise,7,AI,Canada,Y
+calm,2,US shutdown,China,N
+rise,2,India,United Kingdom,Y
+rise,9,oil,Iran,Y
+calm,7,inflation,government bonds,Y
+calm,12,airlines,Canada,Y
+rise,16,AI,listings,Y
+rise,10,oil,Strait of Hormuz,Y
+calm,12,oil,stock market,Y
+rise,9,oil,gold and silver,N
+calm,15,government bonds,airlines,N
+calm,2,jobs,immigration,Y
+calm,8,airlines,France,N
+calm,16,oil,Ukraine,Y
+calm,15,dollar,chips,N
+rise,2,dollar,China,Y
+rise,7,gold and silver,dollar,Y
+rise,9,dollar,Iran,Y
+calm,5,jobs,airlines,Y
+rise,12,AI,China,Y
+calm,7,immigration,Israel and Gaza,N
+rise,13,stock market,Strait of Hormuz,Y
+calm,12,recession and growth,stock market,Y
+calm,2,electric cars,European Union,Y
+calm,15,natural gas,United Kingdom,Y
+rise,14,Israel and Gaza,United Kingdom,Y
+calm,12,dollar,tariffs,Y
+calm,17,China,Iran,Y
+calm,15,India,Germany,Y
+rise,15,data centres,defence,Y
+calm,13,oil,electric cars,Y
+rise,7,India,Iran,Y
+calm,16,oil,jobs,N
+calm,5,Fed,Supreme Court,Y
+rise,17,elections,China,Y
+rise,3,shipping,Ukraine,Y
+rise,14,European Union,Canada,Y
+rise,2,defence,Korea,Y
+rise,9,oil,Iran,Y
+rise,9,shipping,Iran,Y
+rise,4,oil,Ukraine,Y
+calm,9,elections,Israel and Gaza,Y
+calm,9,inflation,oil,Y
+calm,3,nuclear,France,Y
+calm,17,jobs,crypto,N
+calm,7,jobs,Supreme Court,N
+calm,15,renewables and climate,Iran,Y
+calm,3,euro,chips,N
+calm,3,banks,Japan,Y
+rise,17,elections,China,Y
+rise,16,stock market,elections,Y
+rise,13,stock market,Strait of Hormuz,Y
+calm,6,airlines,Iran,Y
+calm,4,AI,Taiwan,Y
+calm,2,stock market,Taiwan,Y
+calm,15,AI,Canada,Y
+calm,13,oil,United Kingdom,Y
+calm,7,government bonds,airlines,N
+rise,7,gold and silver,dollar,Y
+rise,6,stock market,tariffs,Y
+calm,2,AI,elections,N
+rise,12,AI,China,Y
+calm,9,stock market,chips,Y
+rise,2,defence,Korea,Y
+rise,7,India,Iran,Y
+calm,16,mergers,India,Y
+calm,7,manufacturing,AI,Y
+calm,14,Strait of Hormuz,Iran,Y
+calm,9,stock market,AI,Y
+rise,4,chips,China,Y
+calm,6,dollar,European Union,N
+calm,2,Fed,health and drugs,N
+rise,9,dollar,Iran,N
+calm,7,defence,India,Y
+rise,5,elections,Japan,N
+calm,15,health and drugs,elections,Y
+calm,7,crypto,chips,N
+calm,13,renewables and climate,Iran,Y
+calm,16,defence,Russia,Y
+calm,13,data centres,China,Y
+calm,6,defence,listings,Y
+calm,3,rare earths,Russia,Y
+rise,7,Russia,European Union,Y
+rise,2,tariffs,Canada,Y
+calm,7,manufacturing,Russia,Y
+rise,4,China,Mexico,Y
+calm,17,defence,India,Y
+calm,5,Bank of Japan,Venezuela,N
+rise,14,Israel and Gaza,United Kingdom,Y
+calm,9,crypto,elections,Y
+rise,3,tariffs,Supreme Court,Y
+rise,17,elections,France,Y
+calm,15,government bonds,Germany,N
+rise,2,dollar,China,Y
+calm,2,dollar,crypto,Y
+rise,7,AI,Canada,Y
+calm,3,health and drugs,United Kingdom,N
+rise,7,oil,stock market,N
+rise,7,inflation,gold and silver,Y
+rise,5,government bonds,housing,Y
+calm,6,Russia,Israel and Gaza,Y
+calm,9,Strait of Hormuz,Gulf states,N
+rise,14,European Union,Canada,Y
+rise,7,oil,stock market,Y
+rise,10,oil,Strait of Hormuz,Y
+rise,6,elections,Japan,Y
+rise,5,stock market,defence,Y
+calm,16,China,Mexico,Y
+rise,7,oil,government bonds,Y
+rise,15,AI,Gulf states,Y
+rise,10,oil,Iran,Y
+calm,2,Ukraine,Israel and Gaza,Y
+calm,17,AI,Gulf states,Y
+rise,5,elections,Japan,Y
+rise,9,gold and silver,Iran,Y
+calm,13,dollar,immigration,Y
+calm,9,Fed,banks,Y
+rise,9,dollar,Iran,Y
+rise,4,oil,Venezuela,Y
+rise,16,China,Russia,Y
+calm,17,manufacturing,China,Y
+calm,9,China,Brazil,N
+calm,10,oil,chips,N
+calm,5,electric cars,health and drugs,N
+rise,7,jobs,AI,Y
+calm,2,gold and silver,consumers,N
+calm,2,Iran,Israel and Gaza,Y
+calm,4,recession and growth,Ukraine,Y
+rise,6,public debt,India,N
+rise,15,defence,Canada,Y
+rise,15,defence,Canada,Y
+rise,5,stock market,defence,Y
+calm,16,defence,India,Y
+calm,13,natural gas,Russia,Y
+calm,4,Gulf states,United Kingdom,Y
+rise,13,Strait of Hormuz,Iran,Y
+rise,7,jobs,AI,Y
+calm,9,AI,electric cars,Y
+rise,9,gold and silver,Iran,Y
+calm,2,immigration,Venezuela,Y
+calm,2,taxes,stock market,N
+calm,13,jobs,chips,Y
+calm,9,defence,health and drugs,Y
+rise,15,data centres,defence,Y
+rise,4,chips,China,Y
+calm,7,gold and silver,Supreme Court,Y
+rise,3,shipping,Ukraine,Y
+calm,6,mergers,China,Y
+rise,15,immigration,Korea,N
+calm,13,housing,Iran,Y
+calm,3,immigration,Germany,Y
+rise,15,data centres,defence,Y
+rise,7,nuclear,France,Y
+rise,15,AI,Gulf states,Y
+calm,16,oil,Israel and Gaza,Y
+rise,9,China,Iran,Y
+rise,5,China,Canada,Y
+calm,15,elections,Ukraine,Y
+rise,7,nuclear,France,Y
+rise,13,stock market,Strait of Hormuz,Y
+calm,2,crypto,mergers,Y
+rise,7,AI,Canada,Y
+calm,13,China,Gulf states,Y
+calm,2,crypto,Russia,Y
+rise,7,AI,Canada,Y
+calm,14,nuclear,Russia,Y
+calm,16,dollar,jobs,Y
+calm,16,sanctions,defence,N
+calm,8,crypto,Gulf states,Y
+rise,2,oil,China,Y
+rise,13,sanctions,Iran,Y
+rise,4,chips,China,Y
+calm,9,Strait of Hormuz,India,Y
+calm,13,AI,health and drugs,Y
+calm,13,government bonds,consumers,N
+calm,9,data centres,Strait of Hormuz,N
+rise,17,elections,China,Y
+calm,15,airlines,India,Y
+calm,2,chips,elections,N
+rise,16,China,Russia,Y
+rise,13,defence,Korea,Y
+calm,9,recession and growth,China,Y
+calm,9,stock market,data centres,Y
+rise,2,tariffs,Canada,Y
+calm,13,chips,listings,Y
+calm,15,dollar,United Kingdom,Y
+rise,17,Ukraine,United Kingdom,Y
+rise,8,Japan,Iran,Y
+rise,7,AI,Canada,Y
+calm,15,nuclear,Ukraine,Y
+calm,7,Supreme Court,India,Y
+calm,8,elections,China,N
+calm,3,Germany,France,Y
+rise,15,airlines,Israel and Gaza,Y
+calm,6,inflation,crypto,N
+calm,2,AI,electric cars,Y
+rise,5,China,Canada,Y
+rise,16,stock market,elections,Y
+rise,3,tariffs,Supreme Court,Y
+rise,5,chips,tariffs,Y
+calm,17,banks,stock market,Y
+calm,7,dollar,stock market,N
+calm,15,gold and silver,Ukraine,Y
+rise,9,China,Iran,Y
+rise,13,oil,Venezuela,N
+calm,6,airlines,Venezuela,Y
+rise,17,oil,shipping,Y
+rise,4,oil,Venezuela,Y
+rise,3,tariffs,Supreme Court,Y
+rise,2,oil,sanctions,Y
+rise,15,defence,Canada,Y
+rise,6,public debt,India,N
+rise,7,India,Iran,Y
+calm,14,government bonds,Korea,Y
+calm,2,copper and metals,dollar,N
+calm,7,government bonds,stock market,N
+rise,14,European Union,Canada,Y
+rise,13,sanctions,Iran,Y
+calm,9,sanctions,United Kingdom,Y
+calm,5,dollar,Japan,Y
+calm,4,oil,defence,Y
+calm,8,dollar,China,Y
+rise,13,defence,Korea,Y
+rise,2,stock market,China,Y
+calm,6,copper and metals,tariffs,Y
+rise,2,oil,sanctions,Y
+rise,12,defence,Iran,Y
+rise,9,gold and silver,Iran,Y
+calm,5,data centres,mergers,Y
+calm,5,oil,natural gas,N
+calm,7,Supreme Court,elections,Y
+calm,7,taxes,India,Y
+calm,7,listings,China,Y
+rise,7,inflation,gold and silver,Y
+rise,8,Japan,Iran,N
+rise,7,AI,defence,Y
+calm,7,Korea,Ukraine,Y
+rise,17,Ukraine,United Kingdom,Y
+calm,4,India,Canada,N
+calm,2,consumers,France,Y
+calm,7,inflation,Germany,Y
+rise,9,tariffs,European Union,Y
+calm,9,AI,Iran,Y
+calm,7,nuclear,defence,Y
+calm,7,China,Israel and Gaza,Y
+calm,3,oil,AI,Y
+calm,9,elections,Iran,N
+rise,7,AI,India,Y
+rise,14,recession and growth,AI,Y
+rise,2,dollar,China,N
+rise,6,China,United Kingdom,Y
+calm,16,manufacturing,defence,Y
+rise,5,government bonds,housing,Y
+rise,13,Ukraine,United Kingdom,Y
+rise,13,defence,Korea,Y
+rise,15,defence,Canada,Y
+calm,14,data centres,United Kingdom,Y
+calm,5,AI,Germany,Y
+rise,3,China,Japan,Y
+rise,15,China,European Union,Y
+calm,9,Strait of Hormuz,France,Y
+rise,17,Ukraine,United Kingdom,Y
+rise,10,oil,Iran,Y
+calm,6,inflation,United Kingdom,Y
+calm,11,chips,European Union,Y
+calm,17,inflation,India,Y
+rise,6,stock market,tariffs,Y
+calm,4,jobs,immigration,Y
+rise,5,government bonds,housing,Y
+rise,4,China,Mexico,Y
+rise,7,gold and silver,dollar,Y
+rise,6,China,United Kingdom,Y
+calm,16,mergers,elections,Y
+rise,2,stock market,China,Y
+rise,7,AI,India,Y
+calm,17,AI,European Union,Y
+rise,7,India,Iran,Y
+rise,4,China,Mexico,Y
+rise,7,Russia,European Union,Y
+calm,17,AI,China,Y
+rise,13,defence,Korea,Y
+calm,12,AI,Strait of Hormuz,N
+calm,17,elections,United Kingdom,Y
+rise,8,oil,Fed,N
+calm,7,India,Russia,Y
+calm,4,AI,data centres,Y
+calm,3,tariffs,Russia,N
+rise,6,public debt,India,N
+rise,8,oil,Fed,Y
+rise,17,elections,France,Y
+rise,3,shipping,Russia,Y
+calm,5,copper and metals,stock market,N
+rise,6,stock market,tariffs,Y
+rise,3,jobs,chips,N
+calm,7,inflation,Ukraine,Y
+rise,16,AI,listings,Y
+calm,2,consumers,tariffs,Y
+rise,15,AI,Gulf states,Y
+rise,17,oil,shipping,Y
+rise,6,oil,Venezuela,N
+rise,3,China,Japan,N
+rise,17,elections,China,Y
+calm,14,banks,chips,Y
+rise,5,government bonds,housing,Y
+rise,15,immigration,Korea,N
+rise,17,Fed,stock market,Y
+calm,6,health and drugs,China,Y
+calm,17,data centres,Israel and Gaza,N
+calm,5,AI,Japan,N
+rise,13,stock market,Strait of Hormuz,Y
+rise,13,oil,Venezuela,Y
+rise,2,oil,China,Y
+rise,9,dollar,Iran,Y
+calm,5,oil,Iran,Y
+calm,4,sanctions,China,Y
+rise,7,stock market,Iran,Y
+rise,16,stock market,elections,Y
+calm,17,government bonds,AI,N
+rise,13,Strait of Hormuz,Iran,Y
+calm,2,oil,jobs,Y
+calm,7,immigration,Germany,Y
+calm,6,gold and silver,banks,Y
+calm,12,data centres,France,Y
+rise,2,Russia,Ukraine,Y
+calm,10,oil,consumers,Y
+calm,9,Iran,European Union,Y
+calm,7,government bonds,chips,N
+rise,13,Ukraine,United Kingdom,N
+rise,15,government bonds,France,Y
+calm,15,stock market,shipping,Y
+calm,10,oil,copper and metals,N
+calm,5,rare earths,China,Y
+calm,3,nuclear,airlines,N
+rise,6,stock market,tariffs,Y
+calm,7,oil,European Union,Y
+calm,4,consumers,India,N
+calm,2,stock market,private equity,N
+calm,11,shipping,Ukraine,Y
+rise,11,Iran,Israel and Gaza,Y
+calm,6,shipping,China,Y
+rise,12,defence,Iran,Y
+calm,13,chips,Iran,Y
+calm,9,Japan,India,Y
+calm,4,Bank of Japan,Germany,Y
+rise,5,chips,tariffs,Y
+calm,13,taxes,India,Y
+calm,13,Bank of Japan,jobs,N
+rise,6,oil,Venezuela,Y
+rise,14,recession and growth,AI,N
+rise,7,stock market,Iran,Y
+calm,6,gold and silver,India,Y
+calm,17,AI,export controls,Y
+rise,5,elections,Japan,Y
+rise,6,elections,Japan,Y
+rise,13,oil,Venezuela,Y
+calm,7,immigration,China,N
+calm,10,AI,electricity,Y
+rise,9,shipping,Iran,Y
+rise,17,Ukraine,United Kingdom,Y
+calm,3,Fed,housing,Y
+rise,2,stock market,China,Y
+rise,8,oil,Fed,Y
+rise,6,China,United Kingdom,Y
+rise,16,government bonds,elections,Y
+rise,2,oil,sanctions,Y
+rise,16,China,Russia,Y
+calm,8,manufacturing,Gulf states,N
+calm,10,stock market,France,Y
+rise,15,airlines,Israel and Gaza,Y
+calm,9,oil,tariffs,N
+rise,15,China,European Union,Y
+calm,16,inflation,China,Y
+calm,2,public debt,Ukraine,N
+rise,14,Israel and Gaza,United Kingdom,Y
+calm,7,stock market,Korea,Y
+calm,7,copper and metals,United Kingdom,Y
+calm,10,oil,jobs,N
+calm,6,inflation,tariffs,Y
+rise,7,nuclear,France,Y
+rise,2,India,United Kingdom,Y
+calm,13,government bonds,airlines,N
+rise,7,jobs,AI,Y
+rise,7,AI,defence,Y
+rise,16,stock market,AI,Y
+calm,14,taxes,China,Y
+rise,9,oil,gold and silver,Y
+rise,16,China,Russia,Y
+rise,13,sanctions,Iran,Y
+rise,7,oil,stock market,Y
+calm,7,stock market,airlines,Y
+rise,2,Russia,Ukraine,Y
+calm,6,oil,Russia,Y
+calm,4,gold and silver,electric cars,N
+rise,9,Ukraine,Israel and Gaza,Y
+rise,9,Ukraine,Israel and Gaza,Y
+rise,7,oil,government bonds,Y
+calm,15,inflation,elections,Y
+calm,6,mergers,European Union,Y
+calm,17,sanctions,Russia,Y
+rise,10,oil,Iran,Y
+rise,2,oil,China,Y
+rise,2,defence,Korea,Y
+calm,5,Bank of Japan,Japan,Y
+calm,9,jobs,Iran,Y
+rise,16,government bonds,elections,N
+calm,17,data centres,defence,Y
+rise,5,China,Canada,Y
+calm,6,government bonds,United Kingdom,Y
+calm,2,crypto,health and drugs,Y
+rise,3,China,Japan,N
+calm,2,AI,Korea,Y
+rise,15,government bonds,France,Y
+calm,9,AI,electricity,N
+calm,2,mergers,private equity,Y
+rise,3,shipping,Russia,Y
+calm,16,tariffs,United Kingdom,Y
+calm,2,airlines,immigration,Y
+rise,2,tariffs,China,Y
+rise,5,stock market,defence,Y
+rise,7,jobs,AI,Y
+rise,15,China,European Union,Y
+calm,5,shipping,United Kingdom,Y
+rise,9,Ukraine,Israel and Gaza,Y
+rise,2,stock market,China,N
+rise,13,sanctions,Iran,Y
+rise,10,oil,Strait of Hormuz,Y
+calm,9,renewables and climate,United Kingdom,Y
+rise,3,China,Japan,Y
+calm,9,oil,sanctions,Y
+calm,2,Israel and Gaza,Canada,Y
+rise,17,oil,shipping,Y
+calm,6,housing,stock market,Y
+rise,11,Iran,Israel and Gaza,Y
+calm,6,India,Gulf states,Y
+calm,4,banks,China,Y
+rise,6,oil,Iran,Y
+calm,15,Fed,Ukraine,N
+rise,12,defence,Iran,Y
+rise,5,public debt,defence,N
+rise,12,AI,China,Y
+calm,15,food and crops,Ukraine,Y
+calm,15,stock market,Ukraine,Y
+calm,2,dollar,mergers,N
+calm,3,oil,Gulf states,Y
+calm,7,stock market,electricity,Y
+rise,15,data centres,defence,Y
+rise,7,India,Iran,Y
+rise,7,nuclear,France,Y
+rise,6,oil,Iran,Y
+rise,16,stock market,AI,Y
+rise,17,Fed,stock market,Y
+calm,5,Bank of Japan,defence,Y
+rise,4,oil,Venezuela,Y
+rise,5,public debt,defence,N
+calm,7,nuclear,airlines,N
+calm,6,China,France,Y
+rise,3,shipping,Ukraine,Y
+rise,7,inflation,gold and silver,Y
+calm,17,Korea,France,Y
+calm,2,food and crops,health and drugs,Y
+rise,5,elections,Japan,Y
+calm,5,AI,nuclear,Y
+calm,8,shipping,France,Y
+rise,9,China,Iran,Y
+calm,9,renewables and climate,Iran,Y
+calm,14,stock market,shipping,Y
+rise,9,oil,Gulf states,Y
+rise,2,dollar,China,Y
+calm,15,jobs,Japan,N
+calm,6,gold and silver,listings,Y
+calm,17,gold and silver,government bonds,Y
+calm,2,dollar,health and drugs,N
+rise,7,Russia,European Union,Y
+rise,3,jobs,chips,N
+calm,4,stock market,shipping,N
+calm,16,government bonds,Germany,Y
+rise,15,government bonds,France,Y
+rise,2,tariffs,China,Y
+rise,17,oil,shipping,Y
+calm,17,tariffs,elections,Y
+calm,15,gold and silver,Korea,N
+calm,15,copper and metals,defence,Y
+calm,15,gold and silver,defence,N
+rise,9,dollar,Iran,N
+rise,16,government bonds,elections,Y
+rise,9,tariffs,European Union,Y
+calm,11,defence,Israel and Gaza,Y
+calm,13,Fed,stock market,Y
+calm,7,recession and growth,Iran,Y
+calm,14,Fed,ECB,N
+rise,6,China,United Kingdom,Y
+calm,5,AI,defence,N
+calm,16,sanctions,United Kingdom,Y
+rise,4,oil,Venezuela,N
+rise,17,crypto,AI,Y
+rise,3,jobs,chips,N
+rise,2,oil,sanctions,Y
+calm,13,inflation,Bank of Japan,Y
+calm,9,Fed,Strait of Hormuz,Y
+rise,9,oil,gold and silver,N
+calm,3,Russia,Brazil,Y
+rise,4,oil,Venezuela,Y
+rise,4,oil,Ukraine,Y
+calm,9,Taiwan,United Kingdom,N
+calm,13,crypto,Strait of Hormuz,Y
+rise,16,stock market,elections,Y
+rise,13,Strait of Hormuz,Iran,Y
+calm,3,tariffs,European Union,Y
+rise,9,shipping,Iran,Y
+rise,6,elections,Japan,Y
+rise,2,oil,sanctions,Y
+rise,7,AI,defence,Y
+calm,12,AI,Japan,Y
+calm,16,sanctions,China,Y
+rise,7,oil,government bonds,Y
+calm,4,renewables and climate,United Kingdom,Y
+calm,9,AI,European Union,Y
+calm,4,airlines,United Kingdom,Y
+calm,7,Israel and Gaza,France,N
+calm,8,oil,gold and silver,Y
+rise,10,oil,Iran,Y
+calm,7,defence,mergers,Y
+calm,6,public debt,airlines,N
+calm,7,natural gas,Iran,Y
+calm,7,defence,Germany,Y
+rise,17,elections,France,Y
+calm,15,United Kingdom,Canada,N
+calm,16,Strait of Hormuz,defence,Y
+calm,2,AI,tariffs,Y
+calm,7,defence,Japan,Y
+rise,6,elections,Japan,Y
+rise,7,Russia,European Union,Y
+calm,13,Germany,United Kingdom,N
+calm,5,euro,China,Y
+rise,15,airlines,Israel and Gaza,Y
+calm,5,Venezuela,Brazil,Y
+calm,17,consumers,India,Y
+calm,4,copper and metals,China,Y
+rise,13,stock market,Strait of Hormuz,N
+rise,2,tariffs,China,N
+rise,17,crypto,AI,N
+rise,13,Strait of Hormuz,Iran,Y
+rise,4,chips,China,Y
+calm,16,inflation,chips,N
+rise,2,tariffs,Canada,Y
+rise,5,public debt,defence,N
+calm,4,Bank of England,government bonds,N
+rise,9,oil,Gulf states,Y
+calm,6,AI,chips,Y
+rise,17,oil,shipping,Y
+calm,15,public debt,elections,N
+rise,5,stock market,defence,N
+calm,15,government bonds,European Union,Y
+rise,17,Ukraine,United Kingdom,N
+rise,9,oil,Iran,Y
+rise,7,oil,government bonds,N
+rise,6,oil,Venezuela,Y
+calm,6,banks,housing,Y
+rise,12,AI,China,Y
+calm,2,tariffs,sanctions,N
+rise,7,gold and silver,dollar,N
+rise,4,oil,Ukraine,Y
+rise,16,AI,listings,Y
+rise,6,India,European Union,Y
+calm,9,oil,health and drugs,N
+calm,12,banks,Russia,Y
+rise,7,AI,India,Y
+rise,16,government bonds,elections,Y
+calm,13,airlines,Japan,Y
+rise,17,Fed,stock market,Y
