@@ -1,0 +1,11 @@
+test,model,comparison,diff,sd,n,p
+logic,gemma,synthesis - random list,-0.28759,0.04386,10,0.00215
+logic,gemma,synthesis - program,-0.73467,0.06408,10,0.00215
+logic,qwen35,synthesis - random list,-0.13942,0.21119,10,0.06615
+logic,qwen35,synthesis - program,-0.69854,0.20994,10,0.00215
+news reader,gemma,synthesis - random list,-0.17542,0.05921,9,0.00435
+news reader,gemma,synthesis - no text,-0.0042,0.04517,9,0.77936
+news reader,gemma,synthesis - grouped list,-0.23076,0.0655,9,0.00435
+news reader,qwen35,synthesis - random list,0.01222,0.04443,10,0.39478
+news reader,qwen35,synthesis - no text,0.20812,0.04622,10,0.00215
+news reader,qwen35,synthesis - grouped list,-0.05809,0.0504,10,0.00865

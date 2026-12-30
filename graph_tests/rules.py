@@ -64,19 +64,19 @@ def ask(A, seed):
     return [q[i] for i in rng.permutation(80)]
 
 
-def reading(text, q, L):
+def reading(text, q, L, what="objects with invented names"):
     n = len(L)
-    head = (f"A graph links {n} objects with invented names. The text below describes it and may leave many of its links out. Links have no direction.\n\nTEXT:\n" + text
-            if text else f"A graph links {n} objects with invented names. No description of it is available.")
+    head = (f"A graph links {n} {what}. The text below describes it and may leave many of its links out. Links have no direction.\n\nTEXT:\n" + text
+            if text else f"A graph links {n} {what}. No description of it is available.")
     return (head + "\n\nFor each pair, give the probability (0 to 100) that the graph contains a direct link between the two objects. Use what is stated and what can be inferred from it. Use the whole range.\n\nPAIRS:\n"
             + "\n".join(f"{i+1}. {L[a]} / {L[b]}" for i, (a, b, _) in enumerate(q)) + f'\n\nReturn JSON: {{"p": [{len(q)} numbers, in order]}}')
 
 
-def one(R, api, x, s, texts=TEXTS, A=None):
+def one(R, api, x, s, texts=TEXTS, A=None, L=None, what="objects with invented names"):
     if A is None:
         A = planted(x, s)[0]
     n = len(A); names = NAMES if n == 64 else list(invented(list(range(n))).values())
-    rng = np.random.default_rng([s, 31]); L = [names[i] for i in rng.permutation(n)]; q = ask(A, s); E = [tuple(map(int, e)) for e in rng.permutation(np.argwhere(np.triu(A)))]; V = rng.permutation(n)
+    rng = np.random.default_rng([s, 31]); L0 = [names[i] for i in rng.permutation(n)]; L = L or L0; q = ask(A, s); E = [tuple(map(int, e)) for e in rng.permutation(np.argwhere(np.triu(A)))]; V = rng.permutation(n)
     prog = program(A, L); rows, B = [], []
     for t in texts:
         if t in ("paper", "guided", "condensed first", "told", "tolerant first"):
@@ -93,7 +93,7 @@ def one(R, api, x, s, texts=TEXTS, A=None):
         p = []
         for h in (0, 40):
             for k in range(6):
-                z = R.parse(api.chat(READER, reading(text, q[h:h + 40], L) + AGAIN * k, f"rules_{x}_{s}_{t}_{h}_{k}")).get("p", [])
+                z = R.parse(api.chat(READER, reading(text, q[h:h + 40], L, what) + AGAIN * k, f"rules_{x}_{s}_{t}_{h}_{k}")).get("p", [])
                 if len(z) == 40:
                     break
             else:
