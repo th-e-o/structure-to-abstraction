@@ -1,0 +1,151 @@
+start,method,n,recall,precision
+12,names,10,0.3333,0.4
+12,names,20,0.3333,0.3
+12,own grid,10,0.3333,0.5
+12,own grid,20,0.3333,0.3
+12,own grid+names,10,0.3333,0.4
+12,own grid+names,20,0.3333,0.3
+20,names,10,0.1429,0.8
+20,names,20,0.2857,0.65
+20,own grid,10,0.2857,0.6
+20,own grid,20,0.4286,0.5
+20,own grid+names,10,0.2857,0.6
+20,own grid+names,20,0.2857,0.55
+28,names,10,0.3333,0.6
+28,names,20,0.3333,0.55
+28,own grid,10,0.6667,0.3
+28,own grid,20,0.6667,0.3
+28,own grid+names,10,0.6667,0.6
+28,own grid+names,20,0.6667,0.35
+36,names,10,1.0,0.5
+36,names,20,1.0,0.35
+36,own grid,10,0.0,0.3
+36,own grid,20,0.0,0.35
+36,own grid+names,10,1.0,0.3
+36,own grid+names,20,1.0,0.4
+44,names,10,0.2857,0.5
+44,names,20,0.5714,0.5
+44,own grid,10,0.1429,0.2
+44,own grid,20,0.1429,0.15
+44,own grid+names,10,0.0,0.2
+44,own grid+names,20,0.2857,0.3
+52,names,10,0.0,0.3
+52,names,20,0.0,0.5
+52,own grid,10,0.0,0.3
+52,own grid,20,0.0,0.2
+52,own grid+names,10,0.0,0.3
+52,own grid+names,20,0.0,0.3
+60,names,10,1.0,0.6
+60,names,20,1.0,0.55
+60,own grid,10,1.0,0.2
+60,own grid,20,1.0,0.2
+60,own grid+names,10,1.0,0.4
+60,own grid+names,20,1.0,0.3
+68,names,10,0.5,0.6
+68,names,20,0.5,0.55
+68,own grid,10,0.3333,0.5
+68,own grid,20,0.3333,0.35
+68,own grid+names,10,0.6667,0.5
+68,own grid+names,20,0.6667,0.4
+76,names,10,0.4,0.4
+76,names,20,0.4,0.35
+76,own grid,10,0.6,0.6
+76,own grid,20,0.6,0.4
+76,own grid+names,10,0.6,0.5
+76,own grid+names,20,0.6,0.35
+84,names,10,0.5,0.7
+84,names,20,0.5,0.5
+84,own grid,10,0.25,0.7
+84,own grid,20,0.25,0.5
+84,own grid+names,10,0.5,0.7
+84,own grid+names,20,0.5,0.55
+92,names,10,0.75,0.8
+92,names,20,0.75,0.55
+92,own grid,10,0.75,0.5
+92,own grid,20,0.75,0.4
+92,own grid+names,10,1.0,0.7
+92,own grid+names,20,1.0,0.65
+100,names,10,0.6667,0.4
+100,names,20,0.6667,0.35
+100,own grid,10,0.6667,0.6
+100,own grid,20,0.8333,0.35
+100,own grid+names,10,0.6667,0.6
+100,own grid+names,20,0.6667,0.4
+108,names,10,0.6667,0.7
+108,names,20,0.6667,0.65
+108,own grid,10,0.0,0.6
+108,own grid,20,0.3333,0.5
+108,own grid+names,10,0.6667,0.9
+108,own grid+names,20,0.6667,0.6
+116,names,10,0.4444,0.7
+116,names,20,0.4444,0.65
+116,own grid,10,0.3333,0.4
+116,own grid,20,0.5556,0.35
+116,own grid+names,10,0.3333,0.4
+116,own grid+names,20,0.6667,0.5
+124,names,10,0.3333,0.4
+124,names,20,0.3333,0.35
+124,own grid,10,0.3333,0.3
+124,own grid,20,0.3333,0.2
+124,own grid+names,10,0.3333,0.5
+124,own grid+names,20,0.3333,0.3
+132,names,10,0.0,0.1
+132,names,20,0.0,0.3
+132,own grid,10,0.0,0.1
+132,own grid,20,0.5,0.1
+132,own grid+names,10,0.0,0.2
+132,own grid+names,20,0.5,0.15
+140,names,10,0.6667,0.3
+140,names,20,0.6667,0.2353
+140,own grid,10,0.0,0.1
+140,own grid,20,0.0,0.1
+140,own grid+names,10,0.6667,0.3
+140,own grid+names,20,0.6667,0.2
+156,names,10,0.0,0.7
+156,names,20,0.0,0.5
+156,own grid,10,1.0,0.3
+156,own grid,20,1.0,0.3
+156,own grid+names,10,1.0,0.4
+156,own grid+names,20,1.0,0.35
+164,names,10,0.5,0.5
+164,names,20,0.5,0.35
+164,own grid,10,0.5,0.6
+164,own grid,20,0.5,0.45
+164,own grid+names,10,0.5,0.6
+164,own grid+names,20,0.5,0.45
+172,names,10,0.0,0.5
+172,names,20,0.0,0.4167
+172,own grid,10,1.0,0.3
+172,own grid,20,1.0,0.3
+172,own grid+names,10,1.0,0.3
+172,own grid+names,20,1.0,0.3
+196,names,10,0.5,0.7
+196,names,20,0.5,0.5
+196,own grid,10,0.0,0.5
+196,own grid,20,0.0,0.5
+196,own grid+names,10,0.0,0.5
+196,own grid+names,20,0.5,0.55
+204,names,10,0.0,0.5
+204,names,20,0.0,0.4
+204,own grid,10,1.0,0.4
+204,own grid,20,1.0,0.3
+204,own grid+names,10,1.0,0.4
+204,own grid+names,20,1.0,0.3
+212,names,10,0.7143,0.3
+212,names,20,0.7143,0.3
+212,own grid,10,0.7143,0.3
+212,own grid,20,0.7143,0.25
+212,own grid+names,10,0.7143,0.3
+212,own grid+names,20,0.7143,0.15
+220,names,10,1.0,0.2
+220,names,20,1.0,0.5
+220,own grid,10,0.0,0.3
+220,own grid,20,1.0,0.35
+220,own grid+names,10,1.0,0.4
+220,own grid+names,20,1.0,0.35
+228,names,10,0.0,0.6
+228,names,20,0.0,0.5
+228,own grid,10,0.0,0.4
+228,own grid,20,0.0,0.25
+228,own grid+names,10,0.0,0.6
+228,own grid+names,20,0.0,0.4

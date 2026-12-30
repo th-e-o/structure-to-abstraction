@@ -145,3 +145,8 @@ For each topic, three weekly series: share of headlines filed by the model, shar
 Also reported: a control where the GDELT series of another topic is used, and the median correlation of each method. Writer and filer: `gemma4-26b-moe` if it answers again, else `qwen4-35b-moe`; one model for all.
 
 Amended after reading the grid and before any filing, GDELT request or score: the names of the topics are good, but many phrases are events of August 2025 ("rigged jobs data", "circular deals") and would not measure the topic over 17 months. The names are kept. The phrases are asked again in a second call, as the usual words for the topic at any date, and that answer is kept whatever it is.
+
+## Results of part 9
+
+25 windows, all articles filed. Recall among 20 topics: own grid .49, `names` .45, +4 points, interval −14 to +24, p = 0.65: **the primary test fails**. Own grid and names together: .62, +17 points, p = 0.013, secondary. Precision goes down: .32 for the own grid, .38 for both, .45 for names.
+As expected, a grid of countries and themes suits Global Voices better than a site that files by event. It adds something to names there, but does not replace them. The model that filed was not the same as on Global Voices.

@@ -72,7 +72,7 @@ def gdelt(folder, private, model):
         for k in range(4):
             if S.get(n):
                 break
-            time.sleep(6 * (k + 1))
+            time.sleep(12 if k == 0 else 60 * k)                                # the service refuses quick requests
             try:
                 u = "https://api.gdeltproject.org/api/v2/doc/doc?" + urllib.parse.urlencode(dict(query=q + " sourcelang:english", mode="timelinevol", format="json", startdatetime="20250728000000", enddatetime="20261228000000"))
                 r = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=60).read().decode("utf-8", "replace")
