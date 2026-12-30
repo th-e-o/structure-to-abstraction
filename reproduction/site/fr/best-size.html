@@ -17,7 +17,7 @@
 <p>* Le modèle de l'article, à partir de ses notes publiées.</p>
 <ul>
 <li><strong>La part des relations source qui survivent au texte baisse dans les dix cas</strong> (p = 0,0005 à chaque fois).</li>
-<li><strong>La baisse de la part retrouvée n'est pas générale.</strong> Elle passe notre seuil de 0,01 pour deux modèles sur six avec le corpus de l'article, dont celui de l'article, et pour aucun des quatre avec le second. Nous l'avions prédite pour deux de ces quatre modèles.</li>
+<li><strong>La baisse de la part retrouvée n'est pas générale.</strong> Elle passe notre seuil de 0,01 pour deux modèles sur six avec le corpus de l'article, dont celui de l'article, et pour aucun des quatre avec le second. Nous l'avions prédite pour deux de ces quatre modèles. De 32 à 64 nœuds par thème, une comparaison plus juste avec le corpus de l'article (voir les limites), elle passe pour trois modèles sur six.</li>
 </ul>
 
 <h2>Les noms n'en sont pas la cause</h2>
@@ -37,7 +37,8 @@
 
 <h2>Limites</h2>
 <ul>
-<li><strong>L'appariement des noms avantage les grands graphes.</strong> Plusieurs noms du graphe source peuvent être rattachés à une même entité du texte. Avec une règle plus stricte, la baisse est démontrée pour trois modèles sur six avec le corpus de l'article, et toujours pour aucun des quatre avec les événements de 2014, où <code>gemma4-26b-moe</code> s'en approche (p = 0,016).</li>
+<li><strong>À 16 nœuds par thème, le sujet change aussi.</strong> Dans le corpus de l'article, les graphes de un à trois thèmes commencent par la politique monétaire à cette taille, et par le détroit d'Ormuz à toutes les autres. Le tableau compare 16 et 64, et y mélange donc taille et sujet. De 32 à 64, les sujets sont les mêmes : <code>mistral-5-nano</code> passe alors le seuil (−26 %, p = 0,0015), et la part qui survit baisse toujours pour les six modèles (p = 0,0005). <em>Ajouté le 30 décembre, après les résultats.</em></li>
+<li><strong>L'appariement des noms avantage les grands graphes.</strong> Plusieurs noms du graphe source peuvent être rattachés à une même entité du texte. Avec une règle plus stricte, la baisse est démontrée pour trois modèles sur six avec le corpus de l'article, et toujours pour aucun des quatre avec les événements de 2014, où <code>gemma4-26b-moe</code> s'en approche (p = 0,016). De 32 à 64 avec cette règle, elle est démontrée pour quatre modèles sur six et un sur quatre (<code>gemma4-26b-moe</code>, −40 %, p = 0,004).</li>
 <li><strong>Les nouveaux corpus diffèrent de celui de l'article.</strong> Leurs graphes source sont découpés dans la carte de référence, ce qui laisse plus de marge à la couverture. Une baisse pourrait apparaître au-delà de 256 nœuds.</li>
 <li><strong>Une partie de la prédiction est vraie par construction.</strong> Un texte ne peut pas retrouver plus que ce que son graphe source couvre.</li>
 <li><strong>L'extracteur, <code>qwen4-35b-moe</code>, est aussi l'un des rédacteurs.</strong> Deux ou trois notes par taille dans les comparaisons de modèles, cinq dans le test sur les noms, sans correction pour tests multiples.</li>
