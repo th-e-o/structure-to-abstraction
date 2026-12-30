@@ -4,6 +4,7 @@ Usage: python evolution/free/rerun_free.py graphs|articles /folder --writer MODE
 """
 import argparse
 import json
+import os
 import re
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -53,7 +54,7 @@ def main():
                 res.append(dict(writer=a.writer, reader=rn, cond=c, ok=x["finish"] == "stop" and len(ans) == n, words=len(b.split()), brief=b, answers=ans, **(dict(g=i) if G else dict(window=i, order=o))))
             return res
         res = []
-        with ThreadPoolExecutor(4) as ex:
+        with ThreadPoolExecutor(int(os.environ.get("WORKERS", 4))) as ex:
             for j, f in [(j, ex.submit(one, j)) for j in jobs]:
                 try:
                     res += f.result()

@@ -1,7 +1,11 @@
 writer,reader,cond,ends,enters,both,false change
-gemma4-26b-moe,mistral-5-nano,notes,0.5,0.5,0.5,0.0312
-gemma4-26b-moe,mistral-5-nano,running,0.5,0.0,0.25,0.125
-gemma4-26b-moe,mistral-5-nano,running_log,1.0,0.5,0.75,0.0
-gemma4-26b-moe,qwen4-35b-moe,notes,0.0,0.0,0.0,0.0312
-gemma4-26b-moe,qwen4-35b-moe,running,0.0,0.0,0.0,0.0625
-gemma4-26b-moe,qwen4-35b-moe,running_log,1.0,0.5,0.75,0.0
+gemma4-26b-moe,mistral-5-nano,articles,0.4224,0.6466,0.5345,0.0978
+gemma4-26b-moe,mistral-5-nano,log,0.9402,0.9316,0.9359,0.007
+gemma4-26b-moe,mistral-5-nano,notes,0.3125,0.5,0.4062,0.0823
+gemma4-26b-moe,mistral-5-nano,running,0.3182,0.4821,0.4009,0.0775
+gemma4-26b-moe,mistral-5-nano,running_log,0.9744,0.9487,0.9615,0.011
+gemma4-26b-moe,qwen4-35b-moe,articles,0.3419,0.6983,0.5193,0.0682
+gemma4-26b-moe,qwen4-35b-moe,log,0.9402,0.9744,0.9573,0.007
+gemma4-26b-moe,qwen4-35b-moe,notes,0.2479,0.5812,0.4145,0.05
+gemma4-26b-moe,qwen4-35b-moe,running,0.2308,0.4701,0.3504,0.049
+gemma4-26b-moe,qwen4-35b-moe,running_log,0.9573,0.9402,0.9487,0.007

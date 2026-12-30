@@ -14,3 +14,11 @@ articles at once. Here it sees them one period at a time.
   `running_log` minus `running` (prediction: positive).
 - **Secondary:** `notes` minus `articles`, `notes` minus `running`; entries and exits apart; share of lasting topics wrongly said to enter or leave.
 - The counted list is about topics whose names are given in advance. It is an aid that supposes one knows what to follow.
+
+## Added after the first results: a table instead of a text, and a second writer
+
+First results: both primary tests hold with both readers (`running` minus `articles` -13 and -18 points; `running_log` minus `running` +55 and +61). The two additions below were written before their calls.
+
+- `ledger`: the same memory of at most 250 words, but as a table that the model keeps by itself: topic, first period seen, last period seen, what happened. No topic name is given and no program counts.
+  Question: is it the form of the memory that loses the changes? **Primary test:** `ledger` minus `running`, threshold 0.05, both readers. Prediction: positive, mostly for exits.
+- **Second writer:** `qwen4-35b-moe`, read by `gemma4-26b-moe` and `mistral-5-nano`: `articles` and `log` first, then all the conditions here. The three primary tests are repeated with their thresholds.

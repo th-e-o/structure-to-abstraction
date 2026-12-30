@@ -26,6 +26,10 @@ HEAD = "You follow the news over 8 periods of {d} days, in order. "
 ONE = HEAD + "Below are the articles of period {p}: headline and first words of each. Using ONLY them, write a note of 80-100 words on this period. The 8 notes will later serve to tell how the news evolved."
 UPD = (HEAD + "You keep ONE running note, at most 250 words, that will later serve to tell how the news evolved over the 8 periods; the articles will no longer be available then. "
        "Below are your note after period {q} and the articles of period {p}: headline and first words of each. Using ONLY them, rewrite the note so that it covers periods 1 to {p}.")
+LED = (HEAD + "You keep ONE running table, at most 250 words, that will later serve to tell how the news evolved over the 8 periods; the articles will no longer be available then. "
+       "One line per topic: topic | first period seen | last period seen | what happened, in a few words. Keep a topic that is no longer in the news, with its last period. "
+       "Below are your table after period {q} and the articles of period {p}: headline and first words of each. Using ONLY them, rewrite the table so that it covers periods 1 to {p}. "
+       "If space is short, keep the topics that several articles cover.")
 FINAL = (HEAD + "Below {what}. Changes over time include topics that enter the news and topics that leave it.\n\nUsing ONLY this, write a brief of 280-320 words on how the news evolved over the "
          "8 periods, for a reader who will not see the articles.")
 
@@ -47,14 +51,18 @@ def one(api, readers, w, order, T):
     notes = [say(f"{ONE.format(d=d, p=i + 1)}\n\n{x}", "note", f"note{i}_{tag}") for i, x in enumerate(P)]; run = "(empty)"
     for i, x in enumerate(P):
         run = say(f"{UPD.format(d=d, p=i + 1, q=i)}\n\nYOUR NOTE\n{run}\n\nARTICLES OF PERIOD {i + 1}\n{x}", "note", f"run{i}_{tag}")
+    led = "(empty)"
+    for i, x in enumerate(P):
+        led = say(f"{LED.format(d=d, p=i + 1, q=i)}\n\nYOUR TABLE\n{led}\n\nARTICLES OF PERIOD {i + 1}\n{x}", "note", f"led{i}_{tag}")
     N = "\n\n".join(f"PERIOD {i + 1}\n{x}" for i, x in enumerate(notes)); out = []
     G = f"\n\nPRESENCE OF SOME TOPICS, COUNTED BY A PROGRAM IN THE ARTICLES\n{A.log(w, order)}"
     for c, what, body in (("notes", "are the notes written on each period", N), ("running", "is the running note kept over the 8 periods", run),
+                          ("ledger", "is the running table kept over the 8 periods: topic, first period seen, last period seen, what happened", led),
                           ("running_log", "is the running note kept over the 8 periods, and the presence of some topics", run + G)):
         b = say(f"{FINAL.format(d=d, what=what)}\n\n{body}", "brief", f"{c}_{tag}")
         for rn, r in readers.items():
             a = E.R.parse(r.chat(E.READ_SYS, A.read_prompt(w, b), f"read_{c}_{tag}"))
-            out.append(dict(reader=rn, window=w["id"], cond=c, order=order, ok=len(a) == len(w["topics"]), words=len(b.split()), memory=len(body.split()), brief=b, answers=a, note=run if c == "running" else ""))
+            out.append(dict(reader=rn, window=w["id"], cond=c, order=order, ok=len(a) == len(w["topics"]), words=len(b.split()), memory=len(body.split()), brief=b, answers=a, note=body if c in ("running", "ledger") else ""))
     return out
 
 
@@ -92,7 +100,7 @@ def analyse(out):
         for part, y in (("all", x), ("enters", x[x.kind == "enters"]), ("leaves", x[x.kind == "ends"])):
             k = y.groupby(["event", "cond", "kind"]).reported.mean().groupby(["event", "cond"]).mean().unstack()
             rows += [dict(writer=w, reader=rd, part=part, contrast=f"{a} - {b}", **E.test((k[a] - k[b]).dropna(), rng))
-                     for a, b in (("running", "articles"), ("running_log", "running"), ("notes", "articles"), ("notes", "running")) if a in k and b in k]
+                     for a, b in (("running", "articles"), ("running_log", "running"), ("notes", "articles"), ("notes", "running"), ("ledger", "running"), ("ledger", "articles")) if a in k and b in k]
     t = pd.DataFrame(rows); t.round(4).to_csv(out / "tests.csv", index=False); print(t.round(3).to_string())
 
 
