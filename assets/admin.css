@@ -1,0 +1,17 @@
+#app button{font:inherit;padding:11px 18px;border:1px solid var(--line);border-radius:8px;background:var(--soft);color:var(--ink);cursor:pointer}
+#app button.main{background:var(--link);border-color:var(--link);color:var(--bg);font-weight:600}
+#app button:disabled{opacity:.45;cursor:default}
+#app :is(button,input,textarea,progress):focus-visible{outline:2px solid var(--link);outline-offset:2px}
+#app :is(input[type=password],textarea){font:inherit;width:100%;padding:11px 12px;border:1px solid var(--ink2);border-radius:8px;background:var(--bg);color:var(--ink);margin:6px 0 16px}
+.login{max-width:380px}
+#app fieldset{border:0;padding:0;margin:24px 0}#app legend{font-weight:600;padding:0;margin-bottom:10px}
+.who label{display:inline-block;padding:8px 18px 8px 0}
+.checks{list-style:none;padding:0}.checks li{border-top:1px solid var(--line);padding:22px 0}.checks h2{margin:0 0 4px;font-size:1.2rem}
+#app progress{width:100%;height:8px;accent-color:var(--link)}
+.said{font-size:1.08rem}#app h3+ul{padding-left:20px}#app h3+ul li{margin-bottom:3px}
+.options label{display:flex;gap:12px;align-items:baseline;padding:12px;border:1px solid var(--line);border-radius:8px;margin-bottom:8px;cursor:pointer}
+.options label:has(:checked){border-color:var(--link);background:var(--soft)}.options input{flex:none}
+.row{display:flex;gap:12px;margin:8px 0 16px}.row button{flex:1}.more{margin-top:28px}
+#app .code{font:.8rem/1.4 ui-monospace,monospace;overflow-wrap:anywhere}
+.rule{white-space:pre-line}.checks h3{margin-top:16px}.key-answers{list-style:none;padding:0}.key-answers b{display:inline-block;width:1.4em}
+#app{scroll-margin-top:64px}
