@@ -29,3 +29,16 @@ A method gives candidate topics (sets of articles). The rest is unchanged: count
   at 0.05.
 - Also reported: groups alone, precision, lists of 10.
 - Known limits: these categories are mostly countries, which are often written in the articles; this favours names. Two media, in English.
+
+## Part 2: does the brief gain from it?
+
+Written before any brief, after reading the lists made for three Wikinews windows.
+
+- A small model (`gemma4-26b-moe`) reads up to 12 headlines of each group kept and gives it a short name, or "none" if nothing precise is shared; those groups are dropped. It sees no date. The program writes the direction and the dates.
+- Conditions, same brief of 280-320 words as in `../topics/`: `articles` alone; `names`: + 20 names chosen by counting; `groups`: + the list of groups and names (at most 20 lines); `editors`: + the editors' changes.
+- Weekly windows with at least one change of an editors' category and at most 1,300 articles (size of the prompt), 40 drawn at random if there are more. **Global Voices is the test.** Wikinews weekly windows are run too; their windows served to
+  build the method, so they only show the size of the gain on the earlier question.
+- Writer `gemma4-26b-moe`, readers `qwen4-35b-moe` and `mistral-5-nano`; then writer `deepseek-4-1-flash` on the same windows.
+- **Primary test, Global Voices:** `groups` minus `articles`, share of editors' changes stated, threshold 0.025, both readers. **Second primary:** `groups` minus `names`, threshold 0.025, both readers. Also reported: false changes on stable
+  categories.
+- Runs whatever the result of the list test.

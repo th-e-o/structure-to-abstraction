@@ -91,3 +91,33 @@ def clustered(w, pos, V, least=5, most=.6, how="average", center=True):
             for i in sets[-1]:
                 out[i].add(f"group {k}")
     return out
+
+
+def shuffled(coded, rng):
+    """Control: the same groups, given to other articles."""
+    return [coded[i] for i in rng.permutation(len(coded))]
+
+
+def test(folder, source, out):
+    from run import test as T
+    pos, V = vectors(folder); rows = []
+    for days in (7, 14):
+        for w in windows(folder, source, days):
+            ch = sum(1 for r in w["R"] if r["kind"])
+            if not ch:
+                continue
+            N = list(w["y"].names); G = clustered(w, pos, V); rng = np.random.default_rng([days, w["st"]]); X = shuffled(G, rng)
+            for m, c in (("names", N), ("groups", G), ("groups+names", [a | b for a, b in zip(G, N)]), ("shuffled+names", [a | b for a, b in zip(X, N)])):
+                for n in (10, 20):
+                    r, g, top, _ = scores(w, c, n); rows.append(dict(days=days, start=w["st"], method=m, n=n, recall=r, precision=g, ceiling=top, changes=ch, articles=int((w["q"] >= GUARD).sum())))
+    d = pd.DataFrame(rows); d.round(4).to_csv(out / f"{source}_windows.csv", index=False)
+    print(d.groupby(["days", "n", "method"])[["recall", "precision", "ceiling", "changes"]].mean().round(3).assign(windows=d.groupby(["days", "n", "method"]).size())); rng = np.random.default_rng(0); t = []
+    for days in (7, 14):
+        for n in (20, 10):
+            k = d[(d.days == days) & (d.n == n)].pivot(index="start", columns="method", values="recall")
+            t += [dict(days=days, topics=n, contrast=f"{a} - {b}", **T(k[a] - k[b], rng)) for a, b in (("groups+names", "names"), ("groups+names", "shuffled+names"), ("groups", "names"), ("shuffled+names", "names"))]
+    t = pd.DataFrame(t); t.round(4).to_csv(out / f"{source}_tests.csv", index=False); print(t.round(3).to_string())
+
+
+if __name__ == "__main__":
+    test(sys.argv[1], sys.argv[2], HERE / "out")
