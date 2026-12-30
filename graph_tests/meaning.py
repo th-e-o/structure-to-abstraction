@@ -17,9 +17,9 @@ def names(kind, x, s):
 
 
 def run(who):
-    R, api = client(who); rows, B = [], []
+    R, api = client(who); rows, B = [], []; slow = who in ("mistral", "deepseek"); reader = client("qwen35")[1] if slow else None      # test N1: these two only write
     with ThreadPoolExecutor(6) as ex:
-        for j, f in [((k, x, s, t), ex.submit(one, R, api, x, s, [t], planted(x, s)[0], names(k, x, s), "objects")) for s in range(20, 30) for x in LV for k in KIND for t in TX]:
+        for j, f in [((k, x, s, t), ex.submit(one, R, api, x, s, [t], planted(x, s)[0], names(k, x, s), "objects", reader, "_by_" + who if slow else "")) for s in range(20, 30) for x in LV for k in KIND for t in (TX if not slow else TX[2:])]:
             try:
                 a, b = f.result(); rows += [dict(names=j[0], **v) for v in a]; B += [dict(names=j[0], **v) for v in b]
             except Exception as e:                           # noqa: BLE001
@@ -33,8 +33,11 @@ def analyse():
         who = p.stem[8:]
         if who == "tests":
             continue
-        d = pd.read_csv(p); print(who); print(d.pivot_table(index=["text", "names"], columns="moved", values="auc").round(3).to_string()); w = d.pivot_table(index=["graph", "moved"], columns=["text", "names"], values="auc"); al = {t: w[t, "aligned"] - w[t, "shuffled"] for t in TX}
-        for n, v in [(f"{t}: aligned - shuffled", al[t]) for t in TX] + [("aligned: paper - hub list", w["paper", "aligned"] - w["hub list", "aligned"]), ("aligned: guided - hub list", w["guided", "aligned"] - w["hub list", "aligned"]), ("paper gain - hub list gain", al["paper"] - al["hub list"]), ("guided gain - hub list gain", al["guided"] - al["hub list"])]:
+        d = pd.read_csv(p); print(who); print(d.pivot_table(index=["text", "names"], columns="moved", values="auc").round(3).to_string()); w = d.pivot_table(index=["graph", "moved"], columns=["text", "names"], values="auc"); al = {t: w[t, "aligned"] - w[t, "shuffled"] for t in TX if t in d.text.values}
+        C = [(f"{t}: aligned - shuffled", al[t]) for t in al]
+        if "hub list" in al:
+            C += [(f"aligned: {t} - hub list", w[t, "aligned"] - w["hub list", "aligned"]) for t in ("paper", "guided")] + [(f"{t} gain - hub list gain", al[t] - al["hub list"]) for t in ("paper", "guided")]
+        for n, v in C:
             v = v.dropna().groupby("graph").mean(); res.append(dict(model=who, comparison=n, diff=v.mean(), sd=v.std(), n=len(v), p=flip(v)))
     r = pd.DataFrame(res); r.round(5).to_csv(OUT / "meaning_tests.csv", index=False); print(r.round(4).to_string())
 

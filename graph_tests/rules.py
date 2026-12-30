@@ -72,7 +72,7 @@ def reading(text, q, L, what="objects with invented names"):
             + "\n".join(f"{i+1}. {L[a]} / {L[b]}" for i, (a, b, _) in enumerate(q)) + f'\n\nReturn JSON: {{"p": [{len(q)} numbers, in order]}}')
 
 
-def one(R, api, x, s, texts=TEXTS, A=None, L=None, what="objects with invented names"):
+def one(R, api, x, s, texts=TEXTS, A=None, L=None, what="objects with invented names", reader=None, mark=""):
     if A is None:
         A = planted(x, s)[0]
     n = len(A); names = NAMES if n == 64 else list(invented(list(range(n))).values())
@@ -93,7 +93,7 @@ def one(R, api, x, s, texts=TEXTS, A=None, L=None, what="objects with invented n
         p = []
         for h in (0, 40):
             for k in range(6):
-                z = R.parse(api.chat(READER, reading(text, q[h:h + 40], L, what) + AGAIN * k, f"rules_{x}_{s}_{t}_{h}_{k}")).get("p", [])
+                z = R.parse((reader or api).chat(READER, reading(text, q[h:h + 40], L, what) + AGAIN * k, f"rules_{x}_{s}_{t}{mark}_{h}_{k}")).get("p", [])
                 if len(z) == 40:
                     break
             else:
