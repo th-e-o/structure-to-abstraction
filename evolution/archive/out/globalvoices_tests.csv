@@ -1,0 +1,17 @@
+days,topics,contrast,n,diff,lo,hi,p
+7,20,groups+names - names,65,-0.034,-0.0877,0.0149,0.2187
+7,20,groups+names - shuffled+names,65,0.0012,-0.0365,0.0387,0.9762
+7,20,groups - names,65,-0.1088,-0.2006,-0.0218,0.0185
+7,20,shuffled+names - names,65,-0.0351,-0.0736,-0.0069,0.0621
+7,10,groups+names - names,65,-0.0414,-0.0822,-0.0046,0.0375
+7,10,groups+names - shuffled+names,65,-0.016,-0.0556,0.0214,0.4417
+7,10,groups - names,65,-0.1633,-0.2454,-0.0869,0.0001
+7,10,shuffled+names - names,65,-0.0254,-0.05,-0.0058,0.0309
+14,20,groups+names - names,53,0.0656,-0.0236,0.1619,0.1783
+14,20,groups+names - shuffled+names,53,0.0946,0.0079,0.1858,0.0505
+14,20,groups - names,53,0.0238,-0.0802,0.126,0.672
+14,20,shuffled+names - names,53,-0.0289,-0.061,-0.0038,0.124
+14,10,groups+names - names,53,0.0119,-0.0711,0.1006,0.8094
+14,10,groups+names - shuffled+names,53,0.0676,-0.0047,0.1478,0.0928
+14,10,groups - names,53,-0.0098,-0.1051,0.089,0.8492
+14,10,shuffled+names - names,53,-0.0557,-0.0972,-0.0204,0.0073

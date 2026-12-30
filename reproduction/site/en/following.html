@@ -60,6 +60,38 @@
 <p>We then repeated the test on 26 shorter windows, of 8 weeks each, with 101 changes. The gain holds with both readers: 11 to 18% of the changes stated, against 1 to 2% (p = 0.006 and 0.002). With <code>deepseek-4-1-flash</code> as the writer, the gain is smaller, 4 and 9 points, and is not established (p = 0.22 and 0.07). So the result depends on the model. For the first model it remains small, and it has a cost: the brief also says more often that a lasting topic enters or leaves (13 to 15%, against 7 to 9%).</p>
 <p>Why so little? In the first test, 63% of the editors' changes match no topic on the list that the model and the program made. When a change is on the list, with the right direction, the brief states it about half the time. Otherwise it almost never does. The loss happens mostly when topics are chosen, before the brief is written.</p>
 
+<h2 id="choosing">How to choose the topics before writing</h2>
+<p>The tests above lose most changes when topics are chosen. We compared several ways to choose them, first on Wikinews, then on Global Voices, whose editors also file each article: 65 windows of 8 weeks that we had never scored.</p>
+<div class="scroll"><table><thead><tr><th>Editors' changes found among 20 topics</th><th>Wikinews</th><th>Global Voices</th></tr></thead><tbody>
+<tr><td>Proper names in the articles</td><td>43%</td><td>36%</td></tr>
+<tr><td>Names, plus groups of similar articles</td><td>69%</td><td>32%</td></tr>
+<tr><td>Searching for the words of a grid given beforehand</td><td></td><td>40%</td></tr>
+<tr><td>A small model files each article under that grid</td><td></td><td>55%</td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>Grouping similar articles is not a general answer.</strong> It worked on Wikinews, where we built it. The gain did not appear on Global Voices.</li>
+<li><strong>The right topics depend on the reader.</strong> Wikinews files by event and place, Global Voices by country and theme. When the 299 topics of the grid are given, a small model files the articles one by one, and a program counts. This finds 19 points more than names and 15 more than searching for the words (p &lt; 0.001).</li>
+</ul>
+
+<h3>The model can write the grid itself</h3>
+<p>The grid above is the editors' own, so it could have given the answer away. We asked the same small model to write one, from one sentence about the site and 400 old headlines, without showing it the editors' topics. It wrote 209 topics, mostly countries. On 23 later windows, articles filed under this grid give 63% of the editors' changes, against 41% with names (+22 points, p = 0.003) and 67% with the editors' grid. The gap with the editors' grid is not shown (p = 0.63), but it could reach 16 points.</p>
+<p>Reading the first 150 words of each article, instead of the headline and 25 words, brings no gain that we can show: 65% against 64% on 24 windows (p = 0.88).</p>
+
+<h3>Then the brief must be told to state them</h3>
+<p>We wrote briefs on 40 of these windows, with 103 changes. Both readers agree within 3 points.</p>
+<div class="scroll"><table><thead><tr><th>Editors' changes stated in the brief, <code>gemma4-26b-moe</code></th><th>Stated</th></tr></thead><tbody>
+<tr><td>Articles only</td><td>3%</td></tr>
+<tr><td>20 names counted by program</td><td>23%</td></tr>
+<tr><td>20 topics from the grid</td><td>18 to 19%</td></tr>
+<tr><td>10 topics from the grid</td><td>25%</td></tr>
+<tr><td>10 names, with an instruction to state each line</td><td>39%</td></tr>
+<tr><td>10 topics from the grid, with the same instruction</td><td>49%</td></tr>
+<tr><td>The editors' own changes, without the instruction</td><td>52 to 54%</td></tr>
+</tbody></table></div>
+<p>With 20 lines and no instruction, the model leaves about a third of the lines out, and the better list brings nothing. With 10 lines and one sentence asking to state each of them, it gains 27 to 28 points (p &lt; 0.001 with both readers). This works partly because the model copies the list: the count carries the information, and the model says what it was about. In this last step, the advantage of the grid over names is not shown (9 points, p = 0.18). The brief also passes on errors of the list: it wrongly says that 9 to 13% of the stable topics enter or leave, against 6 to 8% with the articles alone.</p>
+<p>On 26 windows of Wikinews, without any grid, 10 lines made of names and groups of similar articles, with the same instruction, give 36 to 40%, against 1 to 2% with the articles alone. There, the gain from the shorter list and the instruction is not established (5 to 7 points with names).</p>
+<p>A second writer, <code>deepseek-4-1-flash</code>, gives nearly the same shares on Global Voices: 4 to 6% with the articles alone, 38% with 10 names and 53 to 54% with 10 topics from the grid, both with the instruction. With this writer, the advantage of the grid over names is shown (13 and 18 points, p ≤ 0.001 with both readers). So it depends on the writer. We did not test the 20 lines without the instruction on this writer.</p>
+
 <h2 id="order">What comes first survives better, for one model of two</h2>
 <p>We repeated the <a href="order.html">order test</a> on real articles: 24 press reviews of 4 topics with 6 articles each, every topic taking each place in turn, and a brief of about 150 words. With <code>gemma4-26b-moe</code>, 69 to 71% of the articles listed first are reported, against 59 to 67% elsewhere: a gain of 6 to 8 points (p &lt; 0.01 with both readers). With <code>deepseek-4-1-flash</code> there is no difference, but it reports about 96% of the articles, so there was almost nothing to lose.</p>
 
@@ -69,4 +101,4 @@
 <li>The models may have seen Wikinews during training.</li>
 <li>"Leaves the news" means that these two outlets hardly mention the topic any more.</li>
 </ul>
-<p>Protocols, briefs and tables: <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/evolution/topics"><code>evolution/topics/</code></a>, <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/evolution/memory"><code>evolution/memory/</code></a> and <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/evolution/free"><code>evolution/free/</code></a>. Each protocol was committed before the calls it describes.</p>
+<p>Protocols, briefs and tables: <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/evolution/topics"><code>evolution/topics/</code></a>, <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/evolution/memory"><code>evolution/memory/</code></a>, <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/evolution/free"><code>evolution/free/</code></a> and <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/evolution/archive"><code>evolution/archive/</code></a>. Each protocol was committed before the calls it describes.</p>
