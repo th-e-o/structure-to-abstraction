@@ -133,3 +133,6 @@ Written before its calls. Part 6 stated 19 to 22 % of the editors' changes again
   independent sample. Conditions `articles`, `named` and `editors`, writer `gemma4-26b-moe`, same two readers, same prompts with the length of a period changed. **Primary test:** `named` minus `articles`, threshold 0.05, both readers.
 - **Why** (no call, on part 6, descriptive): each change is sorted by whether its category is matched by a topic of the list (article overlap of 0.3 or more), with the right direction, with another one, or not at all, and by
   whether the articles contain the name of the category.
+
+Result of part 7: **holds** for `gemma4-26b-moe` on 26 weekly windows and 101 changes (+8 points, p = 0.006, and +14, p = 0.002). The second writer of part 6, `deepseek-4-1-flash`, is now run on the same weekly windows with
+the same test (`articles`, `named`; same threshold), written before its calls.
