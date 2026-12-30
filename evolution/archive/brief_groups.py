@@ -5,6 +5,7 @@ Usage: python evolution/archive/brief_groups.py run /folder SOURCE --writer MODE
 import argparse
 import json
 import re
+import os
 import sys
 from pathlib import Path
 
@@ -16,11 +17,16 @@ import choose as C
 import run as E
 from free_api import Free
 
-CONDS = {"wikinews_en": ("articles", "names", "groups", "editors"), "globalvoices": ("articles", "names", "grid", "editors")}
-B.PAIRS = [("groups", "names"), ("groups", "articles"), ("names", "articles"), ("editors", "groups"), ("grid", "names"), ("grid", "articles"), ("editors", "grid")]
+CONDS = {"wikinews_en": ("articles", "names", "groups", "editors"), "globalvoices": ("articles", "names", "grid", "editors", "grid10", "names10_told", "grid10_told")}
+B.PAIRS = [("groups", "names"), ("groups", "articles"), ("names", "articles"), ("editors", "groups"), ("grid", "names"), ("grid", "articles"), ("editors", "grid"), ("grid10_told", "grid"), ("grid10_told", "names10_told"), ("grid10", "grid"), ("grid10_told", "grid10"), ("grid10_told", "articles"), ("names10_told", "articles")]
 LABEL = ("Each group below holds the headlines of press articles that a program found similar. Give each group the short name under which a news editor would file it: a country, a person, an organisation, an event or a subject. "
          "Name what most of its articles share, at most 5 words, and be as specific as the articles allow. Give the name only. If its articles have nothing precise in common, answer \"none\".")
 MOST = 1300                                                                 # articles in one prompt
+
+
+TOLD = "\n\nThe brief must state each change of this list, by name, with its direction, and say from the articles what it was about."
+old_prompt = B.write_prompt
+B.write_prompt = lambda w, cond: old_prompt(w, cond) if not cond.endswith("_told") else old_prompt(w, cond).replace("\n\nReturn JSON", TOLD + "\n\nReturn JSON")
 
 
 def cases(folder, source, days, n, api):
@@ -52,14 +58,16 @@ def cases(folder, source, days, n, api):
             if x and not any(g.startswith(x + ": ") for g in got):
                 got.append(line.replace("%s", x, 1))
         w["lists"]["grid" if grid else "groups"] = got
+        if grid:                                                             # part 4: the 10 first lines, and an order to state them
+            L = w["lists"]; L.update(grid10=got[:10], grid10_told=got[:10], names10_told=L["names"][:10])
     return out
 
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(); ap.add_argument("cmd"); ap.add_argument("args", nargs="+"); ap.add_argument("--writer"); ap.add_argument("--readers", nargs="*")
-    ap.add_argument("--windows", type=int, default=40); ap.add_argument("--days", type=int, default=7); a = ap.parse_args(); out = F.HERE / "out" / f"brief_{a.args[-1]}"; out.mkdir(parents=True, exist_ok=True)
+    ap.add_argument("--conds", nargs="*"); ap.add_argument("--windows", type=int, default=40); ap.add_argument("--days", type=int, default=7); a = ap.parse_args(); out = F.HERE / "out" / f"brief_{a.args[-1]}"; out.mkdir(parents=True, exist_ok=True)
     if a.cmd == "analyse":
         sys.exit(B.analyse(out))
     mk = lambda m: Free(m, F.HERE / "cache" / re.sub(r"\W+", "_", m)); ws = cases(a.args[0], a.args[1], a.days, a.windows, mk("gemma4-26b-moe"))
     print(len(ws), "windows,", sum(t["kind"] != "no change" for w in ws for t in w["topics"]), "changes; longest prompt", max(len(B.write_prompt(w, "names")) for w in ws) // 4, "tokens"); print("\n".join(ws[0]["lists"][CONDS[a.args[1]][2]]))
-    B.run(ws, mk(a.writer), a.writer, {r: mk(r) for r in a.readers}, out, CONDS[a.args[1]])
+    B.run(ws, mk(a.writer), a.writer, {r: mk(r) for r in a.readers}, out, a.conds or CONDS[a.args[1]])

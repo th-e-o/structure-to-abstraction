@@ -59,3 +59,19 @@ follow. Here the grid is given: the 299 categories of Global Voices that are nei
 - **Primary tests**, recall of the editors' changes, 20 topics, paired by window, threshold 0.025 each: `grid` minus `names`, and `grid` minus `grid by word` (is the model needed?).
 - If the first holds, the brief is written as planned in part 2 on Global Voices with this list in place of the groups: `grid` minus `articles` and `grid` minus `names`, threshold 0.025, both readers.
 - This measures what a program does for a reader who already knows their grid. It says nothing about topics that no grid contains.
+
+## Results of part 3
+
+- **List:** `grid` finds .55 of the editors' changes, `names` .36, `grid by word` .40. Both primary tests hold (+19 and +15 points, p < 0.001). Precision .80 against .69. With 10 topics: .52.
+- **Brief** (40 windows, 103 changes): `grid` minus `articles` +15 points with both readers (p < 0.001 and p = 0.009), holds. `names` minus `articles` +18 and +19, also. **`grid` minus `names` fails** (-3 and -4). The better list is not
+  passed on.
+- After the fact: the brief names about 13 of the 20 lines. A change that is in the grid list with the right direction is stated in 35 % of cases, against 53 % when the editors' two or three changes are given alone.
+
+## Part 4: a shorter list that the brief must state
+
+Written before its calls, for the same 40 windows. The planned second writer had just been started on part 3; it was stopped before any result, to be used here.
+
+- `grid10`: the first 10 lines only. `grid10_told` and `names10_told`: 10 lines, plus one sentence: "The brief must state each change of this list, by name, with its direction, and say from the articles what it was about."
+- **Primary tests**, threshold 0.025 each, both readers: `grid10_told` minus `grid`, and `grid10_told` minus `names10_told` (does a better choice of topics pay once the brief follows the list?).
+- False changes on stable categories are reported beside: an order to state a list also passes on its errors.
+- Second writer `deepseek-4-1-flash`: `articles`, `names10_told`, `grid10_told`.
