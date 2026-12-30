@@ -150,3 +150,11 @@ Amended after reading the grid and before any filing, GDELT request or score: th
 
 25 windows, all articles filed. Recall among 20 topics: own grid .49, `names` .45, +4 points, interval −14 to +24, p = 0.65: **the primary test fails**. Own grid and names together: .62, +17 points, p = 0.013, secondary. Precision goes down: .32 for the own grid, .38 for both, .45 for names.
 As expected, a grid of countries and themes suits Global Voices better than a site that files by event. It adds something to names there, but does not replace them. The model that filed was not the same as on Global Voices.
+
+## Part 11: are the headlines ahead of the world press?
+
+Written before any score of part 10, while the headlines were being filed. Same topics, weeks and series as part 10.
+**A topic rises** in a series in week t when its share is above the mean plus 2 standard deviations of the 8 weeks before, and it did not already rise in the 4 weeks before. The rule is the same for the headlines (filed by the model) and for GDELT. Series with fewer than 50 filed headlines are left out, as in part 10.
+For each rise in GDELT, we look for the nearest rise of the same topic in the headlines, at most 4 weeks away: **before**, same week, **after**, or none. **Primary test:** share of GDELT rises with the headlines before, minus share with the headlines after, by topic, paired sign-flip, threshold 0.05. If both sources only move together, the two shares are equal.
+**False alarms:** share of rises in the headlines with no rise in GDELT in the same week or the 4 weeks after. The same number is computed with the headline series shifted in a circle by a random number of weeks, 5 or more (1,000 draws): this is what chance gives. Also reported: the same for `word`.
+Limits known beforehand: weeks are coarse, 300 headlines a week make small topics noisy, and GDELT counts full texts while we count headlines.

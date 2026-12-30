@@ -1,5 +1,5 @@
 """Part 10: topics of recent financial headlines, checked against GDELT. Design in PROTOCOL.md.
-Usage: python evolution/archive/recent.py grid|phrases|file|gdelt|score /catalyst/data /private_folder [MODEL]
+Usage: python evolution/archive/recent.py grid|phrases|file|gdelt|score|lead /catalyst/data /private_folder [MODEL]
 Headlines and their filing stay in /private_folder; only the grid and weekly shares go to out/.
 """
 import glob
@@ -72,7 +72,7 @@ def gdelt(folder, private, model):
         for k in range(4):
             if S.get(n):
                 break
-            time.sleep(12 if k == 0 else 60 * k)                                # the service refuses quick requests
+            time.sleep(60 if k == 0 else 600)                                # the service refuses quick requests
             try:
                 u = "https://api.gdeltproject.org/api/v2/doc/doc?" + urllib.parse.urlencode(dict(query=q + " sourcelang:english", mode="timelinevol", format="json", startdatetime="20250728000000", enddatetime="20261228000000"))
                 r = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=60).read().decode("utf-8", "replace")
@@ -102,6 +102,35 @@ def score(folder, private, model):
     r = pd.DataFrame(rows); r.round(4).to_csv(OUT / "topics.csv", index=False); pd.DataFrame(weekly).round(5).to_csv(OUT / "weekly.csv", index=False)
     print(len(w), "weeks,", len(d), "headlines,", len(r), "topics"); print(r.drop(columns="topic").agg(["median", "mean"]).round(3).to_string())
     t = pd.DataFrame([dict(contrast=f"{a} - {b}", **E.test(r[a] - r[b], rng)) for a, b in (("filed", "word"), ("filed_step", "word_step"), ("filed", "other"), ("filed_step", "other_step"))]); t.round(4).to_csv(OUT / "tests.csv", index=False); print(t.round(3).to_string())
+
+
+def rises(a, back=8, quiet=4):
+    out = []
+    for t in range(back, len(a)):
+        if a[t] > a[t - back:t].mean() + 2 * a[t - back:t].std(ddof=1) and not any(t - quiet <= u < t for u in out):
+            out.append(t)
+    return out
+
+
+def match(h, g, far=4):
+    """Counts for one topic: GDELT rises with the headlines before, together, after or none, then headline rises and false ones."""
+    c = np.zeros(6)
+    for t in g:
+        near = [u - t for u in h if abs(u - t) <= far]; k = min(near, key=lambda x: (abs(x), x)) if near else None
+        c[3 if k is None else 0 if k < 0 else 1 if k == 0 else 2] += 1
+    c[4] = len(h); c[5] = sum(not any(0 <= t - u <= far for t in g) for u in h); return c
+
+
+def lead(folder, private, model):
+    """Part 11, from the weekly shares of part 10."""
+    d = pd.read_csv(OUT / "weekly.csv"); rng = np.random.default_rng(0); res, tests = [], []
+    for col in ("filed", "word"):
+        S = [(x[col].values, x.gdelt.values) for _, x in d.sort_values("week").groupby("topic") if x.gdelt.notna().all()]; M = np.array([match(rises(a), rises(b)) for a, b in S]); n = M[:, :4].sum(1); ok = n > 0; t = M.sum(0)
+        fake = np.array([np.sum([match(rises(np.roll(a, rng.integers(5, len(a) - 4))), rises(b)) for a, b in S], axis=0) for _ in range(1000)]); fa = fake[:, 5] / fake[:, 4]; hit = fake[:, :2].sum(1) / fake[:, :4].sum(1)
+        res.append(dict(series=col, topics=len(S), gdelt_rises=t[:4].sum(), before=t[0] / t[:4].sum(), together=t[1] / t[:4].sum(), after=t[2] / t[:4].sum(), none=t[3] / t[:4].sum(), alarms=t[4], false_alarms=t[5] / t[4], false_by_chance=fa.mean(),
+                        p_false=(1 + (fa <= t[5] / t[4]).sum()) / 1001, found_by_chance=hit.mean(), p_found=(1 + (hit >= t[:2].sum() / t[:4].sum()).sum()) / 1001))
+        tests.append(dict(series=col, contrast="before - after", **E.test(pd.Series((M[ok, 0] - M[ok, 2]) / n[ok]), rng)))
+    r, t = pd.DataFrame(res), pd.DataFrame(tests); r.round(4).to_csv(OUT / "lead.csv", index=False); t.round(4).to_csv(OUT / "lead_tests.csv", index=False); print(r.round(3).T.to_string()); print(t.round(3).to_string())
 
 
 if __name__ == "__main__":
