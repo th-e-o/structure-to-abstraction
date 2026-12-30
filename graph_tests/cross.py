@@ -8,7 +8,8 @@ from replicate import *                                    # noqa: E402,F403
 from strict import Stated                                  # noqa: E402
 
 sys.argv = _x
-WHO = ("gemma", "qwen35")
+WHO = ("gemma", "qwen35")                                 # readers
+WRITERS_ = (*WHO, "luna", "mistral", "deepseek")
 
 
 def job(w, rd, r):
@@ -28,7 +29,7 @@ if __name__ == "__main__":
     if sys.argv[1] == "run":
         rows = []
         with ThreadPoolExecutor(6) as ex:
-            for u in [ex.submit(job, w, rd, r) for r in range(10) for w in (*WHO, "luna") for rd in WHO]:
+            for u in [ex.submit(job, w, rd, r) for r in range(10) for w in WRITERS_ for rd in WHO]:
                 try:
                     rows += u.result()
                 except Exception as e:                       # noqa: BLE001

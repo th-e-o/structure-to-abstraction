@@ -1,0 +1,9 @@
+model,comparison,diff,sd,n,p
+gemma,no text: aligned - shuffled,-0.04059,0.03029,10,0.00835
+gemma,hub list: aligned - shuffled,0.00313,0.01626,10,0.57487
+gemma,paper: aligned - shuffled,0.01821,0.03064,10,0.0878
+gemma,guided: aligned - shuffled,0.02034,0.03167,10,0.0705
+gemma,aligned: paper - hub list,-0.04473,0.04207,10,0.02085
+gemma,aligned: guided - hub list,-0.0437,0.04145,10,0.01755
+gemma,paper gain - hub list gain,0.01509,0.03938,10,0.26474
+gemma,guided gain - hub list gain,0.01722,0.03102,10,0.10929

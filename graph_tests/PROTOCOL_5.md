@@ -21,3 +21,8 @@ news graph should show more regularity.
 - Same two measures: names saved by the exact program (test D) and bits saved by the block model (test J1), each minus the mean of 10 rewired graphs.
 - To compare at equal density: relations of the yearly samples drawn at random down to 357, the number in the 256-node news graph.
 - **Prediction:** more than 5 points of excess in bits for the year; close to zero once thinned to 357 relations. If so, what is missing is density, not something about news.
+
+## Added to test F, after its first results
+
+Test F gave opposite results on the news graph for the two first free models, and `cross.py` traced this to the writer: the share of links it states. Two more writers, `mistral-5-nano` and `deepseek-4-1-flash` (low effort), are added to see
+whether the reader's score follows that share across writers. No threshold; descriptive.
