@@ -204,7 +204,7 @@ prompt, so its +0.04 above was a labelling effect. The guided prompt kept +0.07 
 
 # Third round: is there anything to abstract?
 
-Night of 2026-12-29 to 30, free models only, no paid call. Protocols committed before the results of each test: `PROTOCOL_3.md` to `PROTOCOL_22.md`. Models: `gemma4-26b-moe` (no reasoning), `qwen4-35b-moe` (low effort),
+Night of 2026-12-29 to 30, free models only, no paid call. Protocols committed before the results of each test: `PROTOCOL_3.md` to `PROTOCOL_23.md`. Models: `gemma4-26b-moe` (no reasoning), `qwen4-35b-moe` (low effort),
 and for test F `mistral-5-nano` and `deepseek-4-1-flash`. Public graphs come from `huggingface.co/datasets/VLyb` and `linxy/ICEWS14`; they are not copied here.
 
 ```bash
@@ -617,7 +617,23 @@ Same links, same prompt (the paper's), 600 words; only the layout given to the w
 - With the better layout, **the paper's own prompt beats the list by hub overall** (+0.09, 8 of 8, p = 0.008). Against the grouped list the gain is the same size but short of the threshold (7 of 8, p = 0.031).
 - **The advantage comes from central nodes**, which a summary names and a short list hides, and which the questionnaire partly gives away (section 27). On neighbours and sets the summary is level with the list by hub (0.00, p = 0.95).
 - With one link per line, as in the paper, the summary is level with both lists overall. So part of what earlier sections call a weakness of the summary comes from the layout of its input.
-- One writer, one reader, invented names. Not tested: the paper's measure of recovered relations, at the paper's lengths.
+- One writer, one reader, invented names. On the paper's own graph and measure, the layout shows no effect (section 33).
+
+## 33. The layout on the paper's graph and measure (`layout_paper.py`, `layout_extract.py`, test AB)
+
+The paper's news graph, real names, 1,000 words, 10 texts per case. Share of the relations kept, one relation per line / each node with its neighbours:
+
+| Nodes | `qwen4-35b`, named in one sentence | `qwen4-35b`, extracted, names one to one | `deepseek-4-1-flash`, named in one sentence | `deepseek-4-1-flash`, extracted, names one to one |
+|---|---|---|---|---|
+| 32 | 96 / 97 % | 94 / 91 % | 100 / 100 % | 90 / 86 % |
+| 64 | 97 / 95 % | 82 / 85 % | 95 / 99 % | 77 / 85 % (p = 0.006) |
+| 128 | 84 / 87 % | 68 / 73 % | 81 / 82 % | 63 / 67 % |
+| 256 | 63 / 59 % | 45 / 43 % | 56 / 57 % | 36 / 41 % |
+
+- **No main test met.** `qwen4-35b`: +3 points at 128 nodes (p = 0.19), -4 at 256 (p = 0.25). The predicted gain at 256 nodes is not there.
+- **The layout does not reduce the fall with size:** gain at 256 minus gain at 64, -3 points (p = 0.50); -5 with extracted relations (p = 0.27).
+- One secondary comparison of many is below 0.01 (`deepseek-4-1-flash`, 64 nodes, extracted, +8 points), not matched by the first measure.
+- So the gain of section 32 is about overall questions, on graphs denser than this one and with invented names. It does not carry over to the number of relations kept. The paper's result does not depend on this choice of layout, for these two writers. With 10 texts, effects under about 8 points at 256 nodes would be missed.
 
 ## Limits of the third round
 
