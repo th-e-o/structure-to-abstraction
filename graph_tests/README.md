@@ -215,7 +215,11 @@ python graph_tests/which_graphs.py analyse && python graph_tests/meaning.py anal
 
 ## Answer
 
-ANSWER
+1. **The news graph has almost nothing to condense** (tests 10 to 12). It is thin rather than special: WordNet is the same, and another news graph loses its regularity once thinned.
+2. **What a reader learns from a synthesis is what it states** (test 15), across five writers. "Worse than a random list" holds for three of the five.
+3. **When a graph hides rules between unnamed groups, the paper's prompt misses them; a program finds them** (tests 13, 14). The model can write from the program's list, but rewriting can distort it.
+4. **When groups are familiar categories, three of four models state them by themselves, and also when the links say otherwise** (test 19). Apparent abstraction can come from the words, not from the graph.
+5. Null or failed: categories on news, telling the rule, predicting from regularity when condensing helps, our order of hubs and communities, meaning on a real medical graph.
 
 ## 10. How much can a program condense? (`condense.py`, `tolerant.py bits`, test D and J1)
 
@@ -340,4 +344,21 @@ have "one or two edges" to them, while they are linked to nearly all 8. The plan
 
 Same planted graphs, but each hidden group is a familiar category (metals, fruits, sports...). Control: the same names dealt at random.
 
-MEANING
+| Guided prompt, relations moved 0 / 10 / 20 / 40 % | Meaningful groups | Same names at random | Difference, pooled |
+|---|---|---|---|
+| `qwen4-35b` | 0.93 / 0.78 / 0.66 / 0.55 | 0.56 / 0.51 / 0.53 / 0.56 | **+0.19, p = 0.002** |
+| `deepseek-4-1-flash` (writes only, read by `qwen4-35b`) | 0.89 / 0.70 / 0.61 / 0.52 | 0.53 / 0.54 / 0.51 / 0.49 | **+0.16, p = 0.002** |
+| `mistral-5-nano` (same) | 0.89 / 0.70 / 0.57 / 0.51 | 0.55 / 0.49 / 0.52 / 0.51 | **+0.15, p = 0.004** |
+| `gemma4-26b` | 0.55 / 0.53 / 0.51 / 0.51 | 0.52 / 0.50 / 0.48 / 0.52 | +0.02, p = 0.07 |
+
+- **Paper's prompt (main test):** +0.14 (p = 0.002) `qwen4-35b`, +0.05 (0.002) `mistral`, +0.03 (0.04) `deepseek`, +0.02 (0.09) `gemma4-26b`. Met for two of four; we had predicted `deepseek`.
+- Names do not give links away: without text the reader scores below 0.5 on meaningful groups (0.34 to 0.45), because it expects links inside a category. The list by hub gains nothing from meaning (+0.01, p = 0.48), so the gain is the writer's.
+- **The writers follow the names more than the links** (`false_groups.py`, added). Share of briefs that list at least 6 of the 8 members of a category in a row, when names are dealt at random:
+
+| | `qwen4-35b` | `deepseek` | `mistral` | `gemma4-26b` |
+|---|---|---|---|---|
+| Paper's prompt, meaningful / random | 100 / 98 % | 100 / 85 % | 100 / 85 % | 50 / 18 % |
+| Guided prompt, meaningful / random | 100 / 100 % | 98 / 98 % | 98 / 92 % | 75 / 45 % |
+
+  Listing a category in a row is not always a claim about links. Several briefs do claim it ("six recurring clusters explain most links"), and at least one says correctly that links inside a category are rare.
+- **Real medical graph** (`medical.py`): 5 UMLS relations, real names against the same names shuffled, score minus no-text score. Paper's prompt -0.02, guided -0.03, list by hub -0.02. No gain from meaning there. Descriptive, 5 shuffles.

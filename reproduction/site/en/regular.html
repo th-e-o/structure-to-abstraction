@@ -20,7 +20,21 @@
 <h2>Rewriting a rule can distort it</h2>
 <p>A program that tolerates exceptions holds up better when 20% of links were moved: 77%, against 68% for the exact program. But when the model rewrites its rules, the reader loses about 10 points with both models. The model sometimes adds false facts, for example that a group is densely linked inside when it is not. This comparison was not planned in advance.</p>
 
-@@MORE@@
+<h2 id="names">A model groups by name, even wrongly</h2>
+<p>So far, names were invented. We took the same graphs and gave the groups a meaning: metals together, fruits together, countries together. For comparison, we dealt the same names at random, so that categories say nothing about the links. Here too, 10% of links were moved.</p>
+<div class="scroll"><table><thead><tr><th>Reader's score, guided prompt</th><th>Groups have a meaning</th><th>Same names, at random</th></tr></thead><tbody>
+<tr><td>qwen4-35b-moe</td><td>78%</td><td>51%</td></tr>
+<tr><td>deepseek-4-1-flash</td><td>70%</td><td>54%</td></tr>
+<tr><td>mistral-5-nano</td><td>70%</td><td>49%</td></tr>
+<tr><td>gemma4-26b-moe</td><td>53%</td><td>50%</td></tr>
+</tbody></table></div>
+<p>When groups have a meaning, three models out of four state them and their text becomes useful (p from 0.002 to 0.004 for the three). This is the first case where we see a model abstract by itself. With the paper's prompt the effect is weaker and passes our threshold for two models only.</p>
+<p><strong>But these models mostly follow the names.</strong> When names are dealt at random, their summaries still group nodes by category. The model <code>qwen4-35b-moe</code> does so in almost all of its texts, and one of them claims that "six recurring clusters explain most links", which is false. So a summary that looks well organized may describe what the model knows about the words, not what the graph says.</p>
+<p>On a real medical graph, keeping the real names did not make summaries more useful than shuffled names, once we remove what the reader guesses without any text.</p>
+@@PROGRAM@@
+<h2>Communities are easier to spot than other rules</h2>
+<p>With invented names, <code>qwen4-35b-moe</code> spots communities fairly well, that is, groups whose members are linked to each other: the reader reaches 74%, and 88% with the guided prompt. It nearly always misses groups that are linked to other groups, and summarizes hubs well only when there is a single one. We had predicted the opposite for hubs.</p>
+
 <h2>What this suggests</h2>
 <ul>
 <li><strong>Measure first.</strong> A quick calculation tells whether a graph contains anything to abstract. If not, a list sorted by hub conveys its links better.</li>

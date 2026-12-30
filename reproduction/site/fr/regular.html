@@ -20,7 +20,21 @@
 <h2>Réécrire une règle peut la déformer</h2>
 <p>Un programme qui tolère les exceptions résiste mieux quand 20 % des liens ont été déplacés : 77 %, contre 68 % pour le programme exact. Mais quand le modèle réécrit ses règles, le lecteur perd environ 10 points avec les deux modèles. Le modèle ajoute parfois des faits faux, par exemple qu'un groupe est très lié à l'intérieur alors qu'il ne l'est pas. Cette comparaison n'était pas prévue au départ.</p>
 
-@@MORE@@
+<h2 id="names">Un modèle regroupe selon les noms, même à tort</h2>
+<p>Jusqu'ici, les noms étaient inventés. Nous avons repris les mêmes graphes en donnant un sens aux groupes : les métaux ensemble, les fruits ensemble, les pays ensemble. Pour comparer, nous avons redistribué les mêmes noms au hasard, si bien que les catégories ne disent plus rien des liens. Ici aussi, 10 % des liens ont été déplacés.</p>
+<div class="scroll"><table><thead><tr><th>Score du lecteur, consigne guidée</th><th>Les groupes ont un sens</th><th>Mêmes noms, au hasard</th></tr></thead><tbody>
+<tr><td>qwen4-35b-moe</td><td>78 %</td><td>51 %</td></tr>
+<tr><td>deepseek-4-1-flash</td><td>70 %</td><td>54 %</td></tr>
+<tr><td>mistral-5-nano</td><td>70 %</td><td>49 %</td></tr>
+<tr><td>gemma4-26b-moe</td><td>53 %</td><td>50 %</td></tr>
+</tbody></table></div>
+<p>Quand les groupes ont un sens, trois modèles sur quatre les énoncent et leur texte devient utile (p de 0,002 à 0,004 pour les trois). C'est le premier cas où nous voyons un modèle faire abstraction de lui-même. Avec la consigne de l'article, l'effet est plus faible et ne passe notre seuil que pour deux modèles.</p>
+<p><strong>Mais ces modèles suivent surtout les noms.</strong> Quand les noms sont redistribués au hasard, leurs résumés regroupent encore les nœuds par catégorie. Le modèle <code>qwen4-35b-moe</code> le fait dans presque tous ses textes, et l'un d'eux affirme que « six groupes récurrents expliquent la plupart des liens », ce qui est faux. Un résumé qui paraît bien organisé peut donc décrire ce que le modèle sait des mots, et pas ce que dit le graphe.</p>
+<p>Sur un vrai graphe médical, garder les vrais noms n'a pas rendu les résumés plus utiles que des noms mélangés, une fois retiré ce que le lecteur devine sans texte.</p>
+@@PROGRAM@@
+<h2>Les communautés sont mieux repérées que les autres règles</h2>
+<p>Avec des noms inventés, <code>qwen4-35b-moe</code> repère assez bien des communautés, dont les membres sont liés entre eux : le lecteur atteint 74 %, et 88 % avec la consigne guidée. Il manque presque toujours les groupes liés à d'autres groupes, et ne résume bien les carrefours que s'il n'y en a qu'un. Nous avions prédit l'inverse pour les carrefours.</p>
+
 <h2>Ce que cela suggère</h2>
 <ul>
 <li><strong>Mesurer d'abord.</strong> Un calcul rapide dit si un graphe contient de quoi faire abstraction. Sinon, une liste rangée par carrefour transmet mieux ses liens.</li>
