@@ -1,0 +1,73 @@
+kind,comparison,size,diff,above,graphs,p
+overall,selected - neighbours,200,0.00382,5,10,0.63086
+overall,selected - neighbours,400,0.01476,7,10,0.08789
+overall,selected - neighbours,800,-0.00573,3,10,0.60938
+overall,selected - neighbours,1600,0.00631,6,10,0.28125
+overall,selected - neighbours,3200,0.02812,8,10,0.01367
+overall,selected - neighbours,3200 minus 200,0.02431,8,10,0.07422
+overall,selected - summary,200,0.0261,5,10,0.25586
+overall,selected - summary,400,0.0787,10,10,0.00195
+overall,selected - summary,800,0.1272,10,10,0.00195
+overall,selected - summary,1600,0.15828,10,10,0.00195
+overall,selected - summary,3200,0.22894,10,10,0.00195
+overall,selected - summary,3200 minus 200,0.20284,10,10,0.00195
+overall,"selected, with counts - selected",200,-0.01493,3,10,0.14062
+overall,"selected, with counts - selected",400,-0.01458,2,10,0.09961
+overall,"selected, with counts - selected",800,-0.00191,5,10,0.78516
+overall,"selected, with counts - selected",1600,-0.00185,4,10,0.74805
+overall,"selected, with counts - selected",3200,-0.00133,4,10,0.8418
+overall,"selected, with counts - selected",3200 minus 200,0.0136,6,10,0.30664
+central,selected - neighbours,200,0.01024,5,10,0.15625
+central,selected - neighbours,400,-0.00538,4,10,0.32812
+central,selected - neighbours,800,-0.00017,1,10,1.0
+central,selected - neighbours,1600,-0.00069,2,10,0.875
+central,selected - neighbours,3200,-0.00139,2,10,0.9375
+central,selected - neighbours,3200 minus 200,-0.01163,3,10,0.30859
+central,selected - summary,200,0.02674,9,10,0.00391
+central,selected - summary,400,0.00938,5,10,0.28906
+central,selected - summary,800,0.00365,6,10,0.48438
+central,selected - summary,1600,0.00104,5,10,0.76562
+central,selected - summary,3200,0.01389,6,10,0.16406
+central,selected - summary,3200 minus 200,-0.01285,3,10,0.42969
+central,"selected, with counts - selected",200,0.00069,5,10,0.9375
+central,"selected, with counts - selected",400,0.00833,6,10,0.12891
+central,"selected, with counts - selected",800,0.0033,4,10,0.34375
+central,"selected, with counts - selected",1600,-0.00087,4,10,0.8125
+central,"selected, with counts - selected",3200,0.00729,3,10,0.25
+central,"selected, with counts - selected",3200 minus 200,0.0066,3,10,0.5625
+alike,selected - neighbours,200,0.00017,5,10,1.0
+alike,selected - neighbours,400,0.01458,7,10,0.24219
+alike,selected - neighbours,800,-0.01528,5,10,0.67188
+alike,selected - neighbours,1600,0.0099,5,10,0.61523
+alike,selected - neighbours,3200,0.03472,7,10,0.05273
+alike,selected - neighbours,3200 minus 200,0.03455,8,10,0.14258
+alike,selected - summary,200,0.06441,6,10,0.17188
+alike,selected - summary,400,0.13524,10,10,0.00195
+alike,selected - summary,800,0.19549,10,10,0.00195
+alike,selected - summary,1600,0.26424,10,10,0.00195
+alike,selected - summary,3200,0.33767,10,10,0.00195
+alike,selected - summary,3200 minus 200,0.27326,7,10,0.01758
+alike,"selected, with counts - selected",200,-0.03264,2,10,0.17578
+alike,"selected, with counts - selected",400,-0.04219,1,10,0.00781
+alike,"selected, with counts - selected",800,0.01076,6,10,0.53516
+alike,"selected, with counts - selected",1600,-0.00104,4,10,0.95703
+alike,"selected, with counts - selected",3200,-0.00139,5,10,0.93555
+alike,"selected, with counts - selected",3200 minus 200,0.03125,5,10,0.37109
+between,selected - neighbours,200,0.00104,2,10,0.9707
+between,selected - neighbours,400,0.03507,8,10,0.11328
+between,selected - neighbours,800,-0.00174,4,10,0.92188
+between,selected - neighbours,1600,0.00972,5,10,0.64648
+between,selected - neighbours,3200,0.05104,7,10,0.04688
+between,selected - neighbours,3200 minus 200,0.05,8,10,0.05078
+between,selected - summary,200,-0.01285,3,10,0.80664
+between,selected - summary,400,0.09149,8,10,0.01758
+between,selected - summary,800,0.18247,10,10,0.00195
+between,selected - summary,1600,0.20955,9,10,0.00586
+between,selected - summary,3200,0.33524,10,10,0.00195
+between,selected - summary,3200 minus 200,0.34809,10,10,0.00195
+between,"selected, with counts - selected",200,-0.01285,5,10,0.60352
+between,"selected, with counts - selected",400,-0.0099,6,10,0.70703
+between,"selected, with counts - selected",800,-0.01979,4,10,0.375
+between,"selected, with counts - selected",1600,-0.00365,6,10,0.84375
+between,"selected, with counts - selected",3200,-0.0099,4,10,0.64453
+between,"selected, with counts - selected",3200 minus 200,0.00295,6,10,0.91602

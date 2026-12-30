@@ -204,7 +204,7 @@ prompt, so its +0.04 above was a labelling effect. The guided prompt kept +0.07 
 
 # Third round: is there anything to abstract?
 
-Night of 2026-12-29 to 30, free models only, no paid call. Protocols committed before the results of each test: `PROTOCOL_3.md` to `PROTOCOL_24.md`. Models: `gemma4-26b-moe` (no reasoning), `qwen4-35b-moe` (low effort),
+Night of 2026-12-29 to 30, free models only, no paid call. Protocols committed before the results of each test: `PROTOCOL_3.md` to `PROTOCOL_25.md`. Models: `gemma4-26b-moe` (no reasoning), `qwen4-35b-moe` (low effort),
 and for test F `mistral-5-nano` and `deepseek-4-1-flash`. Public graphs come from `huggingface.co/datasets/VLyb` and `linxy/ICEWS14`; they are not copied here.
 
 ```bash
@@ -656,6 +656,25 @@ Score on overall questions (mean of three kinds, chance 50%):
 - The summary is never shown to beat a list cut at its length, at any size.
 
 **Limits.** The summary's length is fixed; a longer one would keep more. One writer and one reader. The questions are built again at each size, so the columns compare within a row better than down a column. The questionnaire partly gives away the central nodes. The largest text has about 16,000 words (35,000 tokens for the reader, about 3 seconds); we do not know what happens near the limit of the reader's window. A person cannot read 16,000 words, so none of this says that summaries are useless to people.
+
+## 35. Only the links that matter to the question (`selected.py`, test AD)
+
+Protocol: `PROTOCOL_25.md`, committed before any call. Same graphs, questions and reader as section 34. A program keeps one line, with all its neighbours, for every node named in the questionnaire.
+
+| Links | Selected | Whole graph, neighbours | Summary | Words: selected / whole |
+|---|---|---|---|---|
+| 200 | 87 | 86 | 84 | 664 / 750 |
+| 400 | 90 | 88 | 82 | 1,084 / 1,405 |
+| 800 | 89 | 89 | 76 | 1,667 / 2,653 |
+| 1,600 | 87 | 86 | 71 | 2,579 / 5,081 |
+| 3,200 | 87 | 84 | 64 | 3,992 / 9,843 |
+
+- **No main test met.** At 3,200 links selection is 3 points above the whole graph (8 graphs of 10, p = 0.014), short of the threshold. The growth of this gap with size is not shown either (+2 points, p = 0.07).
+- No loss is shown at any size, with 41% of the words at 3,200 links.
+- Selection beats the summary from 400 links on (ten graphs of ten each time, p = 0.002), but its texts are longer and it sees which nodes are asked about.
+- Giving the number of links of each node does not help the overall score.
+
+**Limits.** One questionnaire names up to 240 nodes, so half of a large graph is selected. With one question at a time the text would be much shorter; not tested. One reader.
 
 ## Limits of the third round
 

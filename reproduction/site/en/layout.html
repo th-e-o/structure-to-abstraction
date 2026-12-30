@@ -29,6 +29,7 @@
 <li><strong>The summary never beats the sorted graph.</strong> At 200 links the gap is not shown. At 3,200 it reaches 20 points, on all ten graphs (p = 0.002).</li>
 <li><strong>By then it keeps only the central nodes.</strong> On shared neighbours and linked sets, the reader answers at chance.</li>
 <li><strong>Sorting the links helps at every size,</strong> by 6 to 12 points.</li>
+<li><strong>Giving only the useful links also works.</strong> A program keeps the nodes named in the questions, with their neighbours. At 3,200 links, the reader scores 87% with 2.5 times fewer words. The gain over the whole graph is not shown (p = 0.014), but no loss appears.</li>
 </ul>
 <p>A longer summary would keep more. And this test is about a model: a person will not read 16,000 words.</p>
 
@@ -72,4 +73,4 @@
 <p><strong>On eight other graphs, this advantage is not confirmed.</strong> The text by <code>qwen4-35b-moe</code> is above the grouped list on six graphs of eight, but short of our threshold (p = 0.078), and level with the list by hub. So it is a lead, not a rule.</p>
 
 <h2>Limits</h2>
-<p>Three free models read the texts, and the gain on summaries rests on a single writer, <code>qwen4-35b-moe</code>. The graphs have about 40 to 2,400 nodes. The questionnaire partly gives away the central nodes, because their names come back more often. The <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/graph_tests">method and full tables</a> are in the repository (sections 27 to 34).</p>
+<p>Three free models read the texts, and the gain on summaries rests on a single writer, <code>qwen4-35b-moe</code>. The graphs have about 40 to 2,400 nodes. The questionnaire partly gives away the central nodes, because their names come back more often. The <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/graph_tests">method and full tables</a> are in the repository (sections 27 to 35).</p>
