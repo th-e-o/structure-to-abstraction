@@ -21,6 +21,20 @@ The 77 press reviews and 95 events of `../articles/`, shown one period at a time
 | `ledger` minus `running` | +14, +3 | 0.001, 0.58 | not established |
 | `ledger_counted` minus `ledger` | +15, +15 | < 0.001 | holds |
 
+**Second writer**, `qwen4-35b-moe`, first 40 windows, 53 events, read by `gemma4-26b-moe` and `mistral-5-nano`:
+
+| Memory | Stated | Lasting topics wrongly said to change |
+|---|---|---|
+| all the articles at once | 57, 56 % | 7, 6 % |
+| `notes` | 53, 42 % | 5, 6 % |
+| `running` | 26, 25 % | 8, 7 % |
+| `ledger` | 63, 61 % | 13, 19 % |
+| `ledger_counted` | 74, 70 % | 9, 9 % |
+| `running_log` | 94, 94 % | 1, 0 % |
+
+`running` minus all articles -30 and -30, `running_log` minus `running` +69 and +69, `ledger` minus `running` +35 and +36: hold with both readers (p < 0.001). `ledger_counted` minus `ledger` +13 (p = 0.008) and +8 (p = 0.09):
+**does not hold** with both. `ledger_counted` minus `running`, not a planned primary test: +30 and +17 for the first writer, +48 and +44 for the second, p < 0.001 each time.
+
 - **Why the table is not enough** (after the fact, by name): it contains 61 to 67 % of the topics that enter or leave, but the first period given for an entering topic is right to within one in 44 % of cases, and the last
   period for a leaving topic in 62 %.
 - **Limits.** The 95 events were found by counting names, which favours a count of names. `ledger_counted` needs the archive for the program, not for the model. Some readings of `mistral-5-nano` changed slightly between runs,

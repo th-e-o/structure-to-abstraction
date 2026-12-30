@@ -54,6 +54,20 @@
 <h2 id="names">Le modèle nomme les sujets, un programme les date</h2>
 <p>Nous avons ensuite demandé au modèle de tenir un tableau plutôt qu'un texte, avec pour chaque sujet la première et la dernière période où il l'a vu. Le gain n'est net qu'avec un lecteur sur deux : il n'est donc pas établi. Les tableaux montrent pourquoi. Ils contiennent environ deux tiers des sujets qui entrent ou sortent, mais donnent souvent de mauvaises dates. Pour un sujet qui entre dans l'actualité, la première période est juste à une près dans 44 % des cas seulement.</p>
 <p>Nous avons donc partagé le travail. Le modèle écrit le tableau, puis un programme cherche les sujets de ce tableau dans les articles et les compte. <strong>Personne ne donne de nom de sujet.</strong> La note finale énonce 58 à 64 % des entrées et sorties, soit 15 points de plus qu'avec le tableau seul (p &lt; 0,001 avec les deux lecteurs), et au moins autant que quand le modèle lit tout. Elle dit aussi moins souvent qu'un sujet durable entre ou sort (5 à 6 %, contre 8 à 11 % avec le tableau seul).</p>
+<h3>Un second modèle confirme l'essentiel</h3>
+<p>Nous avons fait travailler <code>qwen4-35b-moe</code> sur les 40 premières revues, avec 53 événements. C'est moins que prévu, car le service gratuit était lent ; nous l'avons décidé avant de voir le moindre résultat. Les fourchettes donnent les deux lecteurs.</p>
+<div class="scroll"><table><thead><tr><th>Entrées et sorties énoncées dans la note finale</th><th>Écrite par <code>qwen4-35b-moe</code></th></tr></thead><tbody>
+<tr><td>Tous les articles d'un coup</td><td>56 à 57 %</td></tr>
+<tr><td>Une seule note, mise à jour à chaque période</td><td>25 à 26 %</td></tr>
+<tr><td>Un tableau tenu par le modèle</td><td>61 à 63 %</td></tr>
+<tr><td>Le même tableau, dont un programme compte ensuite les sujets</td><td>70 à 74 %</td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>La note mise à jour perd encore plus,</strong> 30 points (p &lt; 0,001 avec les deux lecteurs).</li>
+<li><strong>Le tableau seul aide beaucoup ce modèle,</strong> 35 à 36 points de plus que la note (p &lt; 0,001). Mais il dit à tort que 13 à 19 % des sujets durables entrent ou sortent. Le comptage ramène cette part à 9 % environ.</li>
+<li><strong>Le passage du tableau au tableau compté apporte moins ici,</strong> 8 à 13 points, et ne passe notre seuil qu'avec un lecteur (p = 0,008 et 0,09).</li>
+<li><strong>Entre la note mise à jour et le tableau compté, le gain est grand pour les deux modèles et tous les lecteurs,</strong> 17 à 48 points (p &lt; 0,001). Nous n'avions pas prévu cette comparaison comme test principal.</li>
+</ul>
 <p>Une réserve : les événements de ce test ont eux-mêmes été trouvés en comptant des noms, ce qui avantage un programme qui compte des noms.</p>
 <p>Nous l'avons donc aussi confronté aux catégories des rédacteurs, qui ne viennent d'aucun comptage. Le modèle lit les articles et nomme 30 sujets, et le programme les date. La note énonce alors 19 à 22 % des changements des rédacteurs, contre 9 % avec les articles seuls. Le résultat passe notre seuil avec un lecteur (p = 0,007) et le manque de peu avec l'autre (p = 0,051) : nous ne le disons donc pas établi. Il ne fait pas mieux que les 20 sujets choisis par programme du tableau ci-dessus.</p>
 

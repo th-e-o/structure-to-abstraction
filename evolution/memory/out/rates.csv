@@ -13,3 +13,17 @@ gemma4-26b-moe,qwen4-35b-moe,log,0.9402,0.9744,0.9573,0.007
 gemma4-26b-moe,qwen4-35b-moe,notes,0.2479,0.5812,0.4145,0.05
 gemma4-26b-moe,qwen4-35b-moe,running,0.2308,0.4701,0.3504,0.049
 gemma4-26b-moe,qwen4-35b-moe,running_log,0.9573,0.9402,0.9487,0.007
+qwen4-35b-moe,gemma4-26b-moe,articles,0.375,0.7679,0.5714,0.0676
+qwen4-35b-moe,gemma4-26b-moe,ledger,0.5714,0.6786,0.625,0.1332
+qwen4-35b-moe,gemma4-26b-moe,ledger_counted,0.6786,0.8036,0.7411,0.0907
+qwen4-35b-moe,gemma4-26b-moe,log,0.8929,0.9286,0.9107,0.0135
+qwen4-35b-moe,gemma4-26b-moe,notes,0.3393,0.7143,0.5268,0.0502
+qwen4-35b-moe,gemma4-26b-moe,running,0.1964,0.3214,0.2589,0.0811
+qwen4-35b-moe,gemma4-26b-moe,running_log,0.9821,0.8929,0.9375,0.0116
+qwen4-35b-moe,mistral-5-nano,articles,0.5,0.6182,0.5596,0.0637
+qwen4-35b-moe,mistral-5-nano,ledger,0.6071,0.6226,0.6147,0.1893
+qwen4-35b-moe,mistral-5-nano,ledger_counted,0.6346,0.7636,0.7009,0.085
+qwen4-35b-moe,mistral-5-nano,log,0.9464,0.8929,0.9196,0.0097
+qwen4-35b-moe,mistral-5-nano,notes,0.4151,0.4151,0.4151,0.0578
+qwen4-35b-moe,mistral-5-nano,running,0.3,0.2,0.25,0.0652
+qwen4-35b-moe,mistral-5-nano,running_log,1.0,0.875,0.9375,0.0039

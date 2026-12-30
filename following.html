@@ -54,6 +54,20 @@
 <h2 id="names">The model names the topics, a program dates them</h2>
 <p>We then asked the model to keep a table instead of a text, with each topic and the first and last period it was seen. The gain is clear with one reader only, so it is not established. The tables show why: they contain about two thirds of the topics that enter or leave, but often give the wrong dates. For a topic that enters the news, the first period is right to within one in only 44% of cases.</p>
 <p>So we split the work. The model writes the table, then a program looks up the topics of that table in the articles and counts them. <strong>Nobody gives any topic name.</strong> The brief states 58 to 64% of the entries and exits, 15 points more than with the table alone (p &lt; 0.001 with both readers), and at least as many as when the model reads everything. It also says less often that a lasting topic enters or leaves (5 to 6%, against 8 to 11% with the table alone).</p>
+<h3>A second model repeats most of this</h3>
+<p>We ran <code>qwen4-35b-moe</code> on the first 40 reviews, with 53 events. Fewer than planned, because the free service was slow; we decided this before seeing any result. Ranges show the two readers.</p>
+<div class="scroll"><table><thead><tr><th>Entries and exits stated in the brief</th><th>Written by <code>qwen4-35b-moe</code></th></tr></thead><tbody>
+<tr><td>All the articles at once</td><td>56 to 57%</td></tr>
+<tr><td>One note, updated each period</td><td>25 to 26%</td></tr>
+<tr><td>One table kept by the model</td><td>61 to 63%</td></tr>
+<tr><td>The same table, its topics then counted by a program</td><td>70 to 74%</td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>The updated note loses even more,</strong> 30 points (p &lt; 0.001 with both readers).</li>
+<li><strong>The table alone helps this model a lot,</strong> 35 to 36 points more than the note (p &lt; 0.001). But it wrongly says that 13 to 19% of the lasting topics enter or leave. The count brings this down to about 9%.</li>
+<li><strong>The step from the table to the counted table is smaller here,</strong> 8 to 13 points, and passes our threshold with one reader only (p = 0.008 and 0.09).</li>
+<li><strong>Counted table against updated note: the gain is large for both models and all readers,</strong> 17 to 48 points (p &lt; 0.001). We had not planned this comparison as a main test.</li>
+</ul>
 <p>One caution: the events of this test were themselves found by counting names, which favours a program that counts names.</p>
 <p>So we also ran it against the editors' categories, which come from no count. The model reads the articles and names 30 topics, and the program dates them. The brief then states 19 to 22% of the editors' changes, against 9% with the articles alone. This passes our threshold with one reader (p = 0.007) and just misses it with the other (p = 0.051), so we do not call it established. It does no better than the 20 topics chosen by program in the table above.</p>
 
