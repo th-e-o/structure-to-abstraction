@@ -120,3 +120,14 @@ Precision: .90, .72 and .79.
 Written before its calls. The grid that the model wrote in part 7 is used to file all the windows of Global Voices that come after the headlines it was written from (`grid.py own_all`), then to write the brief on those of the 40 windows of part 4 that are among them. New condition `own10_told`: the 10 first lines from the model's grid, with the order to state each.
 Nothing then comes from the editors except the reference. Writers `gemma4-26b-moe` and `deepseek-4-1-flash`, same readers. **Primary test:** `own10_told` minus `articles`, threshold 0.025 for each writer, both readers. Also reported: minus `names10_told` and minus `grid10_told`, false changes, and the recall of part 7 on all the later windows.
 As the reference has the editors' names, a reader may miss a change stated under another name; this counts against `own10_told`.
+
+## Results of part 8
+
+Recall on the 62 later windows: own grid .54, `names` .37, editors' grid .56. Own grid minus `names` +16 points, p < 0.001; minus the editors' grid −3, p = 0.40.
+Brief, 39 windows, 100 changes: `own10_told` 45 and 47 % (`gemma4-26b-moe`), 50 and 51 % (`deepseek-4-1-flash`), `articles` 3 to 5 %. The primary test **holds** for both writers and readers (+38 to +45, p < 0.001).
+Minus `names10_told`: +5, +6, +11, +9 points, p between 0.04 and 0.40, **not established**. Minus `grid10_told`: −3 to −6, one p of four under 0.05. False changes: 9 to 12 %, against 5 to 8 % with the articles alone.
+
+## Part 9: the model's grid on Wikinews
+
+Written before its calls. Same method as part 7 on the other source, whose editors file by event, place and person more than by country and theme. `gemma4-26b-moe` writes a grid from one sentence on the site and 400 headlines published before the second window, then files the articles of the 25 later weekly windows under it (`grid.py wikinews`).
+**Primary test:** recall among 20 topics, own grid minus `names`, threshold 0.05. Also reported: both lists of candidates together minus `names`, 10 topics, precision. We expect a smaller gain than on Global Voices, because a grid written beforehand cannot name an event that has not happened yet.

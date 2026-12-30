@@ -1,0 +1,17 @@
+writer,reader,cond,stated,invented,mentioned
+deepseek-4-1-flash,mistral-5-nano,articles,0.03,0.0577,0.34
+deepseek-4-1-flash,mistral-5-nano,grid10_told,0.5455,0.102,0.5758
+deepseek-4-1-flash,mistral-5-nano,names10_told,0.38,0.0641,0.46
+deepseek-4-1-flash,mistral-5-nano,own10_told,0.5054,0.1111,0.5376
+deepseek-4-1-flash,qwen4-35b-moe,articles,0.05,0.0481,0.31
+deepseek-4-1-flash,qwen4-35b-moe,grid10_told,0.56,0.125,0.59
+deepseek-4-1-flash,qwen4-35b-moe,names10_told,0.38,0.0609,0.47
+deepseek-4-1-flash,qwen4-35b-moe,own10_told,0.5,0.1154,0.57
+gemma4-26b-moe,mistral-5-nano,articles,0.03,0.0801,0.2
+gemma4-26b-moe,mistral-5-nano,grid10_told,0.5,0.0897,0.52
+gemma4-26b-moe,mistral-5-nano,names10_told,0.4,0.0769,0.41
+gemma4-26b-moe,mistral-5-nano,own10_told,0.47,0.0929,0.48
+gemma4-26b-moe,qwen4-35b-moe,articles,0.03,0.0609,0.2
+gemma4-26b-moe,qwen4-35b-moe,grid10_told,0.5,0.1218,0.52
+gemma4-26b-moe,qwen4-35b-moe,names10_told,0.4,0.0737,0.42
+gemma4-26b-moe,qwen4-35b-moe,own10_told,0.4536,0.1086,0.4742
