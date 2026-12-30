@@ -204,7 +204,7 @@ prompt, so its +0.04 above was a labelling effect. The guided prompt kept +0.07 
 
 # Third round: is there anything to abstract?
 
-Night of 2026-12-29 to 30, free models only, no paid call. Protocols committed before the results of each test: `PROTOCOL_3.md` to `PROTOCOL_15.md`. Models: `gemma4-26b-moe` (no reasoning), `qwen4-35b-moe` (low effort),
+Night of 2026-12-29 to 30, free models only, no paid call. Protocols committed before the results of each test: `PROTOCOL_3.md` to `PROTOCOL_17.md`. Models: `gemma4-26b-moe` (no reasoning), `qwen4-35b-moe` (low effort),
 and for test F `mistral-5-nano` and `deepseek-4-1-flash`. Public graphs come from `huggingface.co/datasets/VLyb` and `linxy/ICEWS14`; they are not copied here.
 
 ```bash
@@ -495,6 +495,35 @@ Texts of test T (invented names), reader `qwen4-35b`. Central nodes = is it amon
 - By kind (secondary), the list is ahead on groups for `qwen4-35b` and `gemma4-26b`. On links between groups the synthesis has the higher mean for three writers of four, but no difference is shown (p from 0.18 to 0.83).
 - **The synthesis is never shown to be better than either list.** "No difference shown" is not "equal": with 10 repetitions, gaps under about 0.05 to 0.07 would be missed.
 - Limits: central nodes are nearly solved by every text, so they separate little. Links between groups rest on the same 21 pairs in every repetition. Groups are a program's, and each is named by five members. Storyline and readability are not measured.
+
+## 27. Overall questions on real graphs with much to condense (`structured.py`, `structured_check.py`, tests V and V2)
+
+Two public graphs with invented names, 20 repetitions, reader `qwen4-35b`: a sample of FB15k-237 (256 nodes, 1,158 links, 600 words) and one relation of Kinship (104 nodes, 754 links, 400 words). Questions: central nodes, nodes linked to the same others, densely linked sets. None uses the program's groups. Overall score = mean of the three.
+
+| | FB15k-237: paper's prompt / condensed first / list by hub | Kinship: paper's prompt / condensed first / list by hub |
+|---|---|---|
+| `qwen4-35b` | 0.73 / **0.91** / 0.77 | 0.67 / 0.82 / 0.93 |
+| `mistral-5-nano` | 0.71 / 0.84 / 0.79 | 0.68 / 0.74 / 0.90 |
+| `deepseek-4-1-flash` | 0.70 / 0.84 / 0.79 | 0.70 / 0.69 / 0.91 |
+| `gemma4-26b` | 0.67 / 0.74 / 0.76 | 0.62 / 0.79 / 0.92 |
+| Program's text alone, no model | 0.92 | 0.92 |
+| No text | 0.60 | 0.58 |
+
+- **Paper's prompt: below a list of the same length everywhere.** Threshold met in 7 cases of 8 (-0.07 to -0.30); for `qwen4-35b` on FB15k-237 p = 0.042, and p < 0.001 against the fairer list below.
+- **Condensed first: above the list for `qwen4-35b` on FB15k-237 only** (+0.14, p < 0.001). On Kinship it is below for the four writers (-0.11 to -0.22). Prediction (above on both graphs for two writers) not met.
+- **The program's text alone does as well or better.** `qwen4-35b` equals it on FB15k-237 (-0.01, p = 0.74) and every other case is below. What helps comes from the program; no writing by a model improved it.
+
+**Control (V2), written after three writers were read.** The list by hub is a weak opponent on central nodes, and the questionnaire leaks them (no text already gives 0.87 on FB15k-237). New opponent: random links grouped by node, same length, without the central questions.
+
+| FB15k-237, *alike* and *between* only | Condensed first | Grouped list | Difference |
+|---|---|---|---|
+| `qwen4-35b` | 0.87 | 0.79 | **+0.07** (p = 0.0085) |
+| `mistral-5-nano` | 0.78 | 0.79 | -0.01 (p = 0.73) |
+| `deepseek-4-1-flash` | 0.76 | 0.78 | -0.01 (p = 0.71) |
+| `gemma4-26b` | 0.64 | 0.77 | -0.12 (p < 0.001) |
+
+- The advantage remains for `qwen4-35b`, as predicted. It is the first real graph where we show, with a test fixed in advance, that a text written by a model tells a reader more than a list of the same length (planted graphs already showed it, tests E and J). That writer is also the reader, which may help it.
+- Missing: 7 condensed-first texts of 80 on Kinship (2 or 3 of 20 for three writers), and 9 program texts of 20, because the reader gave no valid answer in six tries.
 
 ## Limits of the third round
 

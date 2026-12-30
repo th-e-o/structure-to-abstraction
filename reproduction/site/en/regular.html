@@ -40,6 +40,20 @@
 
 <p>Hiding the names is not enough. When the model writes with codes that are turned back into names afterwards, the false groups disappear, but it does not find the true ones. On news, the two most faithful writers even keep fewer links than with names. Names help when they agree with the graph, and mislead when they contradict it.</p>
 
+<h2>On real structured graphs, only one model beats the list</h2>
+<p>We took two public graphs that the program condenses well, with invented names: a sample of Freebase (general facts) and family relations. The questions are about the whole: which nodes are central, which have the same neighbours, which small sets are strongly linked? Each model wrote twenty texts per graph and per prompt.</p>
+<div class="scroll"><table><thead><tr><th>Reader's score</th><th>Freebase</th><th>Family relations</th></tr></thead><tbody>
+<tr><td>The paper's summary (four models)</td><td>67 to 73%</td><td>62 to 70%</td></tr>
+<tr><td>Program, then model (four models)</td><td>74 to 91%</td><td>69 to 82%</td></tr>
+<tr><td>List by hub, same length</td><td>74 to 81%</td><td>90 to 93%</td></tr>
+<tr><td>Program alone</td><td>92%</td><td>92%</td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>A real advantage, but an isolated one.</strong> On Freebase, <code>qwen4-35b-moe</code>, helped by the program, beats the list. This holds against a fairer list, added along the way (87% against 79%, p = 0.0085, leaving out the questions on central nodes, which the questionnaire gave away). This model is also the reader, which may help it.</li>
+<li><strong>The program alone does as well or better.</strong> No model improves its text by rewriting it.</li>
+<li><strong>On family relations, the list wins</strong> against all four models.</li>
+</ul>
+
 <h2>Communities are easier to spot than other rules</h2>
 <p>With invented names, <code>qwen4-35b-moe</code> spots communities fairly well, that is, groups whose members are linked to each other: the reader reaches 74%, and 88% with the guided prompt. It nearly always misses groups that are linked to other groups, and summarizes hubs well only when there is a single one. We had predicted the opposite for hubs.</p>
 

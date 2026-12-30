@@ -40,6 +40,20 @@
 
 <p>Cacher les noms ne suffit pas. Quand le modèle écrit avec des codes, remis en clair ensuite, les faux groupes disparaissent, mais il ne trouve pas les vrais pour autant. Sur l'actualité, les deux rédacteurs les plus fidèles gardent même moins de liens qu'avec les noms. Les noms aident quand ils s'accordent avec le graphe, et trompent quand ils le contredisent.</p>
 
+<h2>Sur de vrais graphes structurés, un seul modèle bat la liste</h2>
+<p>Nous avons pris deux graphes publics que le programme condense bien, avec des noms inventés : un extrait de Freebase (faits généraux) et des liens de parenté. Les questions portent sur l'ensemble : quels nœuds sont centraux, lesquels ont les mêmes voisins, quels petits ensembles sont très liés ? Chaque modèle a écrit vingt textes par graphe et par consigne.</p>
+<div class="scroll"><table><thead><tr><th>Score du lecteur</th><th>Freebase</th><th>Parenté</th></tr></thead><tbody>
+<tr><td>Résumé de l'article (quatre modèles)</td><td>67 à 73 %</td><td>62 à 70 %</td></tr>
+<tr><td>Programme puis modèle (quatre modèles)</td><td>74 à 91 %</td><td>69 à 82 %</td></tr>
+<tr><td>Liste par carrefour, même longueur</td><td>74 à 81 %</td><td>90 à 93 %</td></tr>
+<tr><td>Programme seul</td><td>92 %</td><td>92 %</td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>Un avantage réel, mais isolé.</strong> Sur Freebase, <code>qwen4-35b-moe</code>, aidé par le programme, bat la liste. Cela tient face à une liste plus juste, ajoutée en cours de route (87 % contre 79 %, p = 0,0085, sans les questions sur les nœuds centraux, que le questionnaire laissait deviner). Ce modèle est aussi le lecteur, ce qui peut l'aider.</li>
+<li><strong>Le programme seul fait aussi bien ou mieux.</strong> Aucun modèle n'améliore son texte en le réécrivant.</li>
+<li><strong>Sur la parenté, la liste gagne</strong> face aux quatre modèles.</li>
+</ul>
+
 <h2>Les communautés sont mieux repérées que les autres règles</h2>
 <p>Avec des noms inventés, <code>qwen4-35b-moe</code> repère assez bien des communautés, dont les membres sont liés entre eux : le lecteur atteint 74 %, et 88 % avec la consigne guidée. Il manque presque toujours les groupes liés à d'autres groupes, et ne résume bien les carrefours que s'il n'y en a qu'un. Nous avions prédit l'inverse pour les carrefours.</p>
 
