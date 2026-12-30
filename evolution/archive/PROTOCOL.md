@@ -133,3 +133,13 @@ Written before its calls. Same method as part 7 on the other source, whose edito
 **Primary test:** recall among 20 topics, own grid minus `names`, threshold 0.05. Also reported: both lists of candidates together minus `names`, 10 topics, precision. We expect a smaller gain than on Global Voices, because a grid written beforehand cannot name an event that has not happened yet.
 
 Amended before any filing was scored: `gemma4-26b-moe` stopped answering on the free service after 25 calls. The grid it had written is kept. All the articles are filed by `qwen4-35b-moe` instead, and the 25 calls are not used.
+
+## Part 10: recent financial news, checked against GDELT
+
+Written before its calls. Source: headlines collected every day from July 2025 to December 2026 by the public repository `dr-macro/catalyst` (Reuters, FT, WSJ and CNBC; the other feeds change size and are left out). Headlines only, and no editor filed them. The headlines are not published here, only counts.
+The outside measure is **GDELT**, the share of the world's online articles that contain given phrases, day by day. It is a word search too, on full texts and thousands of outlets. It is not a human judgement, and it favours a word search.
+
+Weeks: full ISO weeks, 300 headlines drawn at random in each, no repeated headline, published at most 7 days before their collection. The model writes a grid of 60 to 100 topics from 400 headlines of the first four weeks, each with 1 to 3 English phrases that an article on the topic contains. It files the drawn headlines of the later weeks under the names, without seeing the phrases.
+For each topic, three weekly series: share of headlines filed by the model, share of headlines that contain a phrase (`word`), and GDELT for the same phrases. Topics with fewer than 50 filed headlines, or that GDELT rejects, are left out and counted.
+**Primary test:** Spearman correlation with GDELT over the weeks, filed minus `word`, paired by topic, threshold 0.05. A topic whose phrases match no headline has correlation 0 for `word`. **Second test**, same threshold, reported apart: the same on changes from one block of 4 weeks to the next, which slow trends cannot explain.
+Also reported: a control where the GDELT series of another topic is used, and the median correlation of each method. Writer and filer: `gemma4-26b-moe` if it answers again, else `qwen4-35b-moe`; one model for all.
