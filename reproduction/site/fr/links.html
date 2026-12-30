@@ -1,0 +1,37 @@
+<p>Un récit est souvent un lien : un mois, la presse parle du pétrole et de l'inflation ; le mois suivant, elle écrit que l'un entraîne l'autre. Nous avons cherché ces changements dans 218 000 titres financiers différents (Reuters, Investing.com, WSJ, FT, CNBC, MarketWatch), d'août 2025 à décembre 2026, avec 66 sujets fixés d'avance. Le <a href="https://github.com/th-e-o/structure-to-abstraction/blob/main/evolution/links/PROTOCOL.md">protocole</a> (en anglais) a été écrit avant de compter la moindre paire de sujets. Aucun titre n'est reproduit ici, seulement des nombres.</p>
+
+<h2>Deux sujets qui se croisent plus souvent ne sont pas toujours reliés</h2>
+{{LINK_PAIRS}}
+<p>À partir de la mi-février 2026, les titres qui nomment à la fois le pétrole et l'inflation passent de 2 à 24 en quatre semaines. On croirait voir naître un récit. Mais les titres sur le pétrole ont plus que doublé au même moment, et avec un tel nombre, environ 16 croisements étaient attendus par hasard. Pour l'IA et les introductions en bourse, c'est l'inverse : 159 titres à l'automne 2026, là où le hasard en explique 25.</p>
+<p>Un programme doit donc comparer chaque nombre au hasard, calculé semaine par semaine et source par source. Quand on mélange les sujets entre les titres, ce qui détruit tout lien réel, un simple comptage donne encore 176 alertes. Le comptage corrigé en donne 0,1. Sur les vrais titres, il trouve 145 changements : 86 liens qui se renforcent et 59 qui s'affaiblissent.</p>
+
+<h2>Un graphe ne les voit pas mieux</h2>
+<p>Les sujets et leurs liens forment un graphe qui évolue. Nous espérions que sa forme d'ensemble, ou les voisins de chaque sujet, aideraient. Le test : une méthode lit les agences et nomme les 20 liens qui se sont le plus renforcés et les 20 qui se sont le plus affaiblis. Les journaux disent ensuite si c'est vrai, et inversement.</p>
+<div class="scroll"><table><thead><tr><th>Méthode</th><th>Changements confirmés par les autres sources</th></tr></thead><tbody>
+<tr><td>Paires prises au hasard</td><td>4 %</td></tr>
+<tr><td>Forme du graphe seule</td><td>10 %</td></tr>
+<tr><td>Simple comptage</td><td>21 %</td></tr>
+<tr><td>Comptage corrigé du hasard</td><td>26 %</td></tr>
+<tr><td>Comptage corrigé + forme du graphe</td><td>24 %</td></tr>
+<tr><td>Comptage corrigé + voisins dans le graphe</td><td>25 %</td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>Ajouter la forme du graphe fait un peu moins bien</strong> (2 points de moins, p = 0,012). Ajouter les voisins ne change rien de démontrable (p = 0,19).</li>
+<li><strong>Il n'aide pas non plus avec peu de titres.</strong> Nous avons réduit la moitié lue à 5, 10, 25 et 50 % de ses titres, là où un graphe devrait aider le plus. Aucun gain ne passe notre seuil.</li>
+<li><strong>Ni pour prévoir.</strong> Pour deviner quelles paires seront reliées quatre semaines plus tard, le graphe ajoute 1 point au comptage (précision moyenne de 0,33 contre 0,32, p = 0,27).</li>
+<li><strong>L'avantage de la correction sur le simple comptage est probable, pas établi</strong> (5 points, p = 0,035, au-dessus de notre seuil de 0,025). Il dépend aussi de la question : pour confirmer que deux sujets apparaissent simplement plus souvent ensemble, quelle qu'en soit la raison, le simple comptage est meilleur (43 % contre 24 %).</li>
+</ul>
+<p>Même avec la meilleure méthode, la plupart des changements ne sont pas confirmés par les autres sources. Beaucoup de paires sont rares, et l'autre moitié a souvent trop peu de titres pour trancher.</p>
+
+<h2>La plupart des nouveaux liens retombent</h2>
+<p>Sur les 68 liens qui se sont renforcés assez tôt pour être suivis, 35 % gardaient plus de la moitié de leur gain douze semaines plus tard. Une partie de cette baisse est mécanique : on remarque un lien au moment où il est au plus haut.</p>
+__READ__
+__FILED__
+<h2>Limites</h2>
+<ul>
+<li>Nous ne lisons que les titres. Un lien fait dans le corps d'un article nous échappe.</li>
+<li>Agences et journaux couvrent les mêmes événements. Leur accord montre qu'un changement n'est pas du bruit, pas qu'il compte pour un lecteur.</li>
+<li>Seules 11 fenêtres de quatre semaines servent à comparer les méthodes : de petits gains ont pu nous échapper.</li>
+<li>Nous avons testé deux façons simples d'utiliser un graphe, pas toutes.</li>
+</ul>
+<p>Code, comptages et résultats : <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/evolution/links">evolution/links</a>.</p>

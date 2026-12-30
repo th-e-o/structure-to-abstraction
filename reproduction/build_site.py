@@ -44,6 +44,8 @@ PAGES = {
          "When press narratives change over the months, which changes does an LLM brief report, and which does it lose?"),
         ("following", "Following the news", "Keeping track of the news over time",
          "Can a program choose the topics to follow, and what does a model forget when it keeps its own running note?"),
+        ("links", "Links between topics", "When does the press start to link two topics?",
+         "Oil and inflation, AI and listings: can a program see a link appear in the headlines, and does a graph help?"),
         ("reproduction", "Reproducing the paper", "What we could reproduce",
          "The paper's own numbers, checked from its published tables and graphs."),
         ("studies", "Exploratory studies", "Simpler explanations we tested",
@@ -76,6 +78,8 @@ PAGES = {
          "Quand des narratifs de presse changent au fil des mois, quels changements une note de LLM rapporte-t-elle, et lesquels perd-elle ?"),
         ("following", "Suivre l'actualité", "Suivre l'actualité dans la durée",
          "Un programme peut-il choisir les sujets à suivre, et qu'oublie un modèle qui tient sa propre note au fil du temps ?"),
+        ("links", "Liens entre sujets", "Quand la presse se met-elle à relier deux sujets ?",
+         "Pétrole et inflation, IA et introductions en bourse : un programme peut-il voir un lien apparaître dans les titres, et un graphe aide-t-il ?"),
         ("reproduction", "Reproduire l'article", "Ce que nous avons pu reproduire",
          "Les chiffres de l'article, vérifiés à partir de ses tableaux et de ses graphes publiés."),
         ("studies", "Études exploratoires", "Les explications plus simples que nous avons testées",
@@ -268,6 +272,7 @@ def drawings(scores):
     m = pd.read_csv(ROOT / "graph_tests/out/maths_added.csv").groupby(["writer", "prompt"]).derivable.mean() * 100
     D["LOGIC_RULE_BARS"] = bars([("Small, with rule", m["luna", "chain"]), ("Large, summary", m["terra", "paper"]), ("Large, with rule", m["terra", "chain"])], 105)
     D["EVOLVING_BARS"] = evolving_bars()
+    D["LINK_PAIRS"] = link_pairs()
     D["PEAK_BROAD"], D["PEAK_STRONG"] = (predicted_peak(k) for k in ("broad", "strong"))
     c = pd.read_csv(ROOT / "graph_tests/out/condense_summary.csv").set_index("graph"); e = pd.read_csv(ROOT / "graph_tests/out/events.csv").groupby("graph").excess_names.mean() * 100; x = (c.saving - c.saving_control) * 100
     D["REGULAR_BARS"] = bars([("News, this paper", x["news, 256 nodes"]), ("WordNet", x["WN18RR"]), ("Political events", e["events, year"]), ("Freebase", x["FB15k-237"]), ("Family relations", x["Kinship, one relation"]),
@@ -307,6 +312,24 @@ def predicted_peak(ref):
     cap = "Against all 1,960 links: recovery is highest at the largest size." if ref == "broad" else "Against the 235 strongest links, same texts: recovery peaks at 16 or 32 nodes per theme."
     return (f'<div class="legend k2"><span class="o">{tr("Observed")}</span><span class="r">{tr("Computed before any text")}</span></div>'
             f'<figure><div class="grid">{out}</div><figcaption>{tr(cap)}</figcaption></figure>')
+
+
+def link_pairs():
+    """Titles that hold two topics, per window of 4 weeks, against the number expected by chance."""
+    z = np.load(ROOT / "evolution/links/out/counts.npz"); names = list(z["names"]); T = {"en": ("Together in a title", "Expected by chance", "Titles in 4 weeks, from August 2025 to December 2026", ("Oil and inflation", "AI and stock listings")), "fr": ("Ensemble dans un titre", "Attendu par hasard", "Titres en 4 semaines, d'août 2025 à décembre 2026", ("Pétrole et inflation", "IA et introductions en bourse"))}[LANG]
+    w, h, l, r, t, b = 400, 230, 44, 14, 30, 30; out = ""; X = lambda i: l + 6 + i * (w - l - r - 12) / 17
+    for (a, c), name, top, ticks in ((("oil", "inflation"), T[3][0], 30, (0, 10, 20, 30)), (("AI", "listings"), T[3][1], 165, (0, 50, 100, 150))):
+        i, j = names.index(a), names.index(c); Y = lambda v: h - b - v / top * (h - t - b); g = f'<text class="t" x="{l}" y="16">{name}</text>'
+        for v in ticks:
+            g += f'<line x1="{l}" x2="{w-r}" y1="{Y(v):.1f}" y2="{Y(v):.1f}" stroke="var(--line)"/><text x="{l-8}" y="{Y(v)+4:.1f}" text-anchor="end">{v}</text>'
+        for n in range(0, 18, 4):
+            d = pd.Timestamp("2025-08-04") + pd.Timedelta(weeks=4 * n); g += f'<text x="{X(n):.1f}" y="{h-b+20}" text-anchor="middle">{d.month:02d}/{d.year % 100}</text>'
+        for key, col, dash, q in (("expected", "paper", ' stroke-dasharray="6 4"', T[1]), ("together", "published", "", T[0])):
+            y = z[key].sum(1)[:, i, j]; g += f'<polyline fill="none" stroke="var(--{col})" stroke-width="2"{dash} points="{" ".join(f"{X(n):.1f},{Y(v):.1f}" for n, v in enumerate(y))}"/>'
+            for n, v in enumerate(y):
+                d = pd.Timestamp("2025-08-04") + pd.Timedelta(weeks=4 * n); g += f'<circle cx="{X(n):.1f}" cy="{Y(v):.1f}" r="4" fill="var(--{col})" stroke="var(--bg)" stroke-width="2"><title>{d:%d/%m/%Y}, {q}: {v:.0f}</title></circle>'
+        out += f'<div class="chart"><svg viewBox="0 0 {w} {h}" role="img" aria-label="{name}: {T[0]}, {T[1]}">{g}</svg></div>'
+    return f'<div class="legend k2"><span class="o">{T[0]}</span><span class="r">{T[1]}</span></div><figure><div class="grid">{out}</div><figcaption>{T[2]}.</figcaption></figure>'
 
 
 def null_bump():

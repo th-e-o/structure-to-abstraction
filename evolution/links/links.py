@@ -46,9 +46,9 @@ def signed(c1, c0, p):
     n = c1 + c0; return (c1 - n * p) / np.sqrt(np.maximum(n * p * (1 - p), 1e-9)) * (n > 0)
 
 
-def view(O, E, n, N, t, ok=None):
+def view(O, E, n, N, t, ok=None, low_n=20, low_e=1):
     """everything one half says about window t against the two before"""
-    o1, o0, e1, e0 = O[t], O[t - 2:t].sum(0), E[t], E[t - 2:t].sum(0); a = (n[t] >= 20) & (n[t - 2:t].sum(0) >= 20); ok = np.outer(a, a) & (e1 >= 1) & (e0 >= 1) if ok is None else ok
+    o1, o0, e1, e0 = O[t], O[t - 2:t].sum(0), E[t], E[t - 2:t].sum(0); a = (n[t] >= low_n) & (n[t - 2:t].sum(0) >= low_n); ok = np.outer(a, a) & (e1 >= low_e) & (e0 >= low_e) if ok is None else ok
     p = e1 / np.maximum(e1 + e0, 1e-9); q = N[t] / (N[t] + N[t - 2:t].sum()); s1, s0 = strength(o1, e1), strength(o0, e0); z = np.where(ok, signed(o1, o0, p), 0)
     near = np.argsort(-(s1 + s0) + 99 * np.eye(K), 1)[:, :5]; nb = z[:, near].mean(2); nb = (nb + nb.T) / 2
     pv = lambda pr: (binom.sf(o1 - 1, o1 + o0, pr), binom.cdf(o1, o1 + o0, pr))
@@ -66,10 +66,10 @@ def scores(v, ok):
     return s
 
 
-def detect(C, n=20):
+def detect(C, n=20, **kw):
     O, E, m, N = C; rows = []
     for t in range(2, len(O)):
-        V = [view(O[:, h], E[:, h], m[:, h], N[:, h], t) for h in (0, 1)]; ok = V[0]["ok"] & V[1]["ok"]
+        V = [view(O[:, h], E[:, h], m[:, h], N[:, h], t, **kw) for h in (0, 1)]; ok = V[0]["ok"] & V[1]["ok"]
         for h in (0, 1):
             y = {k: V[1 - h][k][ok] for k in ("up", "down", "rup", "rdown")}
             rows.append(dict(t=t, half=h, method="any pair", hit=(y["up"].mean() + y["down"].mean()) / 2, raw=(y["rup"].mean() + y["rdown"].mean()) / 2, pairs=ok.sum()))

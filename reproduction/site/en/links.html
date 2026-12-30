@@ -1,0 +1,37 @@
+<p>A story is often a link: one month the press writes about oil and about inflation, the next month it writes that one drives the other. We looked for such changes in 218,000 distinct financial headlines (Reuters, Investing.com, WSJ, FT, CNBC, MarketWatch), from August 2025 to December 2026, with 66 topics fixed in advance. The <a href="https://github.com/th-e-o/structure-to-abstraction/blob/main/evolution/links/PROTOCOL.md">protocol</a> was written before any pair of topics was counted. No headline is reproduced here, only counts.</p>
+
+<h2>Two topics that meet more often are not always linked</h2>
+{{LINK_PAIRS}}
+<p>From mid-February 2026, headlines that name both oil and inflation went from 2 to 24 in four weeks. It looks like a new story. But headlines on oil more than doubled at the same moment, and with that many, about 16 such meetings were expected by chance. For AI and stock listings the opposite is true: 159 headlines in autumn 2026, where chance explains 25.</p>
+<p>So a program should compare each count with chance, computed week by week and source by source. When we shuffle the topics among headlines, which destroys every real link, a plain count still raises 176 alarms. The corrected count raises 0.1. On the real headlines it finds 145 changes: 86 links that strengthen and 59 that weaken.</p>
+
+<h2>A graph does not see them better</h2>
+<p>Topics and their links form a graph that changes over time. We hoped that its overall shape, or the neighbours of each topic, would help. The test: a method reads the agencies and names the 20 links that strengthened most and the 20 that weakened most. The newspapers then say whether this is true, and the reverse.</p>
+<div class="scroll"><table><thead><tr><th>Method</th><th>Changes confirmed by the other sources</th></tr></thead><tbody>
+<tr><td>Pairs taken at random</td><td>4%</td></tr>
+<tr><td>Shape of the graph alone</td><td>10%</td></tr>
+<tr><td>Plain count</td><td>21%</td></tr>
+<tr><td>Count corrected for chance</td><td>26%</td></tr>
+<tr><td>Corrected count + shape of the graph</td><td>24%</td></tr>
+<tr><td>Corrected count + neighbours in the graph</td><td>25%</td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>Adding the shape of the graph makes it slightly worse</strong> (2 points lower, p = 0.012). Adding neighbours changes nothing that we can show (p = 0.19).</li>
+<li><strong>It does not help with few headlines either.</strong> We cut the reading half to 5, 10, 25 and 50% of its headlines, where a graph should help most. No gain passes our threshold.</li>
+<li><strong>Nor to forecast.</strong> To guess which pairs will be linked four weeks later, the graph adds 1 point to counting (0.33 against 0.32 in average precision, p = 0.27).</li>
+<li><strong>The advantage of the correction over a plain count is likely, not established</strong> (5 points, p = 0.035, above our threshold of 0.025). It also depends on what is asked: to confirm that two topics simply appear together more often, whatever the reason, the plain count is better (43% against 24%).</li>
+</ul>
+<p>Most changes are not confirmed by the other sources, even with the best method. Many pairs are rare, so the other half often has too few headlines to decide.</p>
+
+<h2>Most new links fade</h2>
+<p>Of the 68 links that strengthened early enough to be followed, 35% still had more than half of their gain twelve weeks later. Part of this fall is mechanical: a link is noticed at its highest point.</p>
+__READ__
+__FILED__
+<h2>Limits</h2>
+<ul>
+<li>We read headlines only. A link made in the body of an article is missed.</li>
+<li>Agencies and newspapers cover the same events. Their agreement shows that a change is not noise, not that it matters to a reader.</li>
+<li>Only 11 windows of four weeks serve for the comparison of methods, so small gains could go unseen.</li>
+<li>We tested two simple ways to use a graph, not all of them.</li>
+</ul>
+<p>Code, counts and results: <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/evolution/links">evolution/links</a>.</p>
