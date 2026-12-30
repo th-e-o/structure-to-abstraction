@@ -1,4 +1,10 @@
 writer,reader,cond,stated,invented,mentioned
+deepseek-4-1-flash,mistral-5-nano,articles,0.0421,0.0574,0.3474
+deepseek-4-1-flash,mistral-5-nano,grid10_told,0.5248,0.0987,0.5644
+deepseek-4-1-flash,mistral-5-nano,names10_told,0.38,0.0641,0.46
+deepseek-4-1-flash,qwen4-35b-moe,articles,0.0583,0.0469,0.3301
+deepseek-4-1-flash,qwen4-35b-moe,grid10_told,0.5437,0.1281,0.5825
+deepseek-4-1-flash,qwen4-35b-moe,names10_told,0.38,0.0609,0.47
 gemma4-26b-moe,mistral-5-nano,articles,0.0291,0.0781,0.2136
 gemma4-26b-moe,mistral-5-nano,editors,0.5146,0.0781,0.699
 gemma4-26b-moe,mistral-5-nano,grid,0.1845,0.1219,0.2718

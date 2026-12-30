@@ -81,6 +81,8 @@ Written before its calls, for the same 40 windows. The planned second writer had
 `grid10_told` states **49 %** of the editors' changes, against 3 % with the articles alone, 18 to 19 % with the 20 lines and 52 to 54 % when the editors' own changes are given. `grid10_told` minus `grid`: +28 and +27 points, p < 0.001, **holds**.
 `grid10_told` minus `names10_told` (39 %): +9 points, p = 0.18, **not shown**. The order to state each line does most of the work: `grid10` without it stays at 25 %. False changes: 9 to 13 %, against 6 to 8 % with the articles alone.
 
+Second writer, `deepseek-4-1-flash`: `grid10_told` 54 and 53 %, `names10_told` 38 %, `articles` 6 and 4 %. `grid10_told` minus `names10_told` +18 and +13 points, p ≤ 0.001, **holds** for this writer.
+
 ## Part 5: the same on Wikinews
 
 Written before its calls. The 26 weekly windows of Wikinews of part 2, where a list of 20 lines gave 19 to 28 %. New conditions `names10_told` and `groups10_told`, writer `gemma4-26b-moe`, same readers. **Primary test:** `names10_told` minus
