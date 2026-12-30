@@ -46,6 +46,23 @@ def texts_by_period(w, order, T):
     return ["\n".join(x) or "(no article)" for x in per]
 
 
+def counted(led, P):
+    """Topics the model put in its own table, counted by a program in the articles. No name comes from us."""
+    names = [re.sub(r"[*`]", "", l.split("|")[0]).strip(" -\"") for l in led.replace("\\n", "\n").splitlines() if l.count("|") >= 2]; out = []
+    names = [x for x in names if 2 < len(x) < 80 and not re.match(r"topic\b|table\b", x, flags=re.I)]
+    count = lambda n: [sum(bool(re.search(rf"\b{re.escape(n)}\b", l, flags=re.I)) for l in x.splitlines()) for x in P]
+    look = [n if sum(count(n)) >= 3 else None for n in names]                      # the label itself, or else the proper names inside it ("Haiyan" in "Philippines Haiyan disaster")
+    look = [m for n, l in zip(names, look) for m in ([l] if l else re.findall(r"\b[A-Z][\w'-]{3,}(?: [A-Z][\w'-]+)*", n) + re.findall(r"\b[A-Z][\w'-]{3,}", n))]
+    for n in dict.fromkeys(look):
+        c = count(n); on = [i + 1 for i, v in enumerate(c) if v]
+        if sum(c) >= 3:
+            k = 1 if sum(c[:3]) == 1 else 0                                     # one early article alone is not the entry
+            say = f"enters the news in period {on[k]}" if sum(c[:3]) <= 1 and sum(c[-3:]) >= 3 else f"in the news until period {on[-2] if sum(c[-3:]) == 1 else on[-1]}, then leaves the news" if sum(c[-3:]) <= 1 and sum(c[:3]) >= 3 \
+                else f"in the news in {len(on)} periods of 8"
+            out.append(f"{n}: {say} ({sum(c)} articles; per period: {' '.join(map(str, c))})")
+    return "\n".join(out) or "(none)"
+
+
 def one(api, readers, w, order, T):
     d = w["days"]; P = texts_by_period(w, order, T); tag = f"w{w['id']}_{order}"; say = lambda p, k, t: field(api.chat(E.WRITE_SYS, p + JSON % (k, k), t), k)
     notes = [say(f"{ONE.format(d=d, p=i + 1)}\n\n{x}", "note", f"note{i}_{tag}") for i, x in enumerate(P)]; run = "(empty)"
@@ -58,11 +75,13 @@ def one(api, readers, w, order, T):
     G = f"\n\nPRESENCE OF SOME TOPICS, COUNTED BY A PROGRAM IN THE ARTICLES\n{A.log(w, order)}"
     for c, what, body in (("notes", "are the notes written on each period", N), ("running", "is the running note kept over the 8 periods", run),
                           ("ledger", "is the running table kept over the 8 periods: topic, first period seen, last period seen, what happened", led),
+                          ("ledger_counted", "is the running table kept over the 8 periods, and the presence of its topics",
+                           led + f"\n\nPRESENCE OF THESE TOPICS, COUNTED BY A PROGRAM IN THE ARTICLES\n{counted(led, P)}"),
                           ("running_log", "is the running note kept over the 8 periods, and the presence of some topics", run + G)):
         b = say(f"{FINAL.format(d=d, what=what)}\n\n{body}", "brief", f"{c}_{tag}")
         for rn, r in readers.items():
             a = E.R.parse(r.chat(E.READ_SYS, A.read_prompt(w, b), f"read_{c}_{tag}"))
-            out.append(dict(reader=rn, window=w["id"], cond=c, order=order, ok=len(a) == len(w["topics"]), words=len(b.split()), memory=len(body.split()), brief=b, answers=a, note=body if c in ("running", "ledger") else ""))
+            out.append(dict(reader=rn, window=w["id"], cond=c, order=order, ok=len(a) == len(w["topics"]), words=len(b.split()), memory=len(body.split()), brief=b, answers=a, note=body if c in ("running", "ledger", "ledger_counted") else ""))
     return out
 
 
@@ -100,7 +119,7 @@ def analyse(out):
         for part, y in (("all", x), ("enters", x[x.kind == "enters"]), ("leaves", x[x.kind == "ends"])):
             k = y.groupby(["event", "cond", "kind"]).reported.mean().groupby(["event", "cond"]).mean().unstack()
             rows += [dict(writer=w, reader=rd, part=part, contrast=f"{a} - {b}", **E.test((k[a] - k[b]).dropna(), rng))
-                     for a, b in (("running", "articles"), ("running_log", "running"), ("notes", "articles"), ("notes", "running"), ("ledger", "running"), ("ledger", "articles")) if a in k and b in k]
+                     for a, b in (("running", "articles"), ("running_log", "running"), ("notes", "articles"), ("notes", "running"), ("ledger", "running"), ("ledger", "articles"), ("ledger_counted", "ledger"), ("ledger_counted", "running"), ("ledger_counted", "articles")) if a in k and b in k]
     t = pd.DataFrame(rows); t.round(4).to_csv(out / "tests.csv", index=False); print(t.round(3).to_string())
 
 
