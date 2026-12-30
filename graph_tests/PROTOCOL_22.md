@@ -12,3 +12,10 @@ Written before any call. Test Z showed that a fast reader draws more from a grap
 - **Main test, per writer:** reader's overall score (mean of the three kinds), neighbours minus one per line.
 - Secondary: links stated (both names in one sentence), share of the pairs named in one sentence that are true links, length.
 - **Prediction:** a gain for the two writers that do not reason, not shown for `qwen4-35b`.
+
+## Replication, fixed after the results above were seen
+
+The prediction failed: no gain shown for the two writers that do not reason, and for `qwen4-35b` a gain just short of the threshold (+0.05, 8 graphs of 10, p = 0.014), with more links stated (+11 points, p = 0.0098). To settle it: `qwen4-35b` only, **the eight graphs of test X**, not used here yet, 4 repetitions, everything else unchanged.
+
+- **Main test:** reader's overall score, neighbours minus one per line, n = 8 graphs, threshold 0.01. Second test, same threshold: links stated.
+- **Prediction:** both positive.

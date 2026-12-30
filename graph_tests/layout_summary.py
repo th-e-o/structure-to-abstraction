@@ -1,4 +1,4 @@
-"""Test AA of PROTOCOL_22.md. Usage: python graph_tests/layout_summary.py run KG ICEWS WRITER... | analyse"""
+"""Test AA of PROTOCOL_22.md. Usage: python graph_tests/layout_summary.py run KG ICEWS WRITER... | again KG | analyse"""
 import re
 import sys
 
@@ -29,12 +29,12 @@ def one_(who, g, A, s, lay):
     return {**W.other("deepseek", A, g, s, "lay" + who, lay, b), "writer": who, "full": full, "stated": st, "precision": pr}, dict(writer=who, graph=g, rep=s, text=lay, brief=b)
 
 
-def analyse():
-    d = pd.concat([pd.read_csv(p) for p in sorted(OUT.glob("layout_*.csv")) if "tests" not in p.stem]); d["two"] = d[["alike", "between"]].mean(axis=1); d["overall"] = d[list(KIN)].mean(axis=1); c = ["overall", "two", *KIN, "stated", "precision", "words"]; print(d.groupby(["writer", "text"])[c].mean().round(3).to_string()); res = []
+def analyse(pat="layout_*.csv", out="layout_tests"):
+    d = pd.concat([pd.read_csv(p) for p in sorted(OUT.glob(pat)) if "tests" not in p.stem]); d["two"] = d[["alike", "between"]].mean(axis=1); d["overall"] = d[list(KIN)].mean(axis=1); c = ["overall", "two", *KIN, "stated", "precision", "words"]; print(d.groupby(["writer", "text"])[c].mean().round(3).to_string()); res = []
     for w, x in d.groupby("writer"):
         for k in c:
             q = x.pivot_table(index=["graph", "rep"], columns="text", values=k); v = (q["neighbours"] - q["one per line"]).dropna().groupby("graph").mean(); res.append(dict(writer=w, kind=k, diff=v.mean(), above=int((v > 0).sum()), graphs=len(v), p=flip2(v.values)))
-    r = pd.DataFrame(res); r.round(5).to_csv(OUT / "layout_tests.csv", index=False); print(r.round(4).to_string())
+    r = pd.DataFrame(res); r.round(5).to_csv(OUT / f"{out}.csv", index=False); print(r.round(4).to_string())
 
 
 if __name__ == "__main__":
@@ -49,4 +49,10 @@ if __name__ == "__main__":
                     except Exception as e:                   # noqa: BLE001
                         print("failed", who, j, type(e).__name__, str(e)[:100], flush=True)
             pd.DataFrame(rows).to_csv(OUT / f"layout_{who}.csv", index=False); (OUT / f"layout_{who}_texts.json").write_text(json.dumps(B, ensure_ascii=False), encoding="utf-8")
+    if sys.argv[1] == "again":                              # replication on the eight graphs of test X
+        D = load8(sys.argv[2])
+        with ThreadPoolExecutor(6) as ex:
+            Z = list(ex.map(lambda j: one_("qwen35", j[1], D[j[1]][0], j[0], j[2]), [(s, g, l) for s in range(4) for g in D for l in LAY]))
+        pd.DataFrame([a for a, _ in Z]).to_csv(OUT / "again_layout.csv", index=False); (OUT / "again_layout_texts.json").write_text(json.dumps([b for _, b in Z], ensure_ascii=False), encoding="utf-8")
+        analyse("again_layout.csv", "again_layout_tests"); sys.exit()
     analyse()
