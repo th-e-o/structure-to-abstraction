@@ -1,0 +1,97 @@
+kind,comparison,size,diff,above,graphs,p
+overall,summary - neighbours,200,-0.02228,4,10,0.32422
+overall,summary - neighbours,400,-0.06395,1,10,0.00586
+overall,summary - neighbours,800,-0.13293,0,10,0.00195
+overall,summary - neighbours,1600,-0.15197,0,10,0.00195
+overall,summary - neighbours,3200,-0.20081,0,10,0.00195
+overall,summary - neighbours,3200 minus 200,-0.17853,0,10,0.00195
+overall,neighbours - random order,200,0.06499,10,10,0.00195
+overall,neighbours - random order,400,0.09439,10,10,0.00195
+overall,neighbours - random order,800,0.11516,10,10,0.00195
+overall,neighbours - random order,1600,0.09907,10,10,0.00195
+overall,neighbours - random order,3200,0.0956,10,10,0.00195
+overall,neighbours - random order,3200 minus 200,0.03061,7,10,0.22461
+overall,summary - random order,200,0.04271,7,10,0.08594
+overall,summary - random order,400,0.03044,7,10,0.13281
+overall,summary - random order,800,-0.01777,3,10,0.45508
+overall,summary - random order,1600,-0.05289,2,10,0.02148
+overall,summary - random order,3200,-0.10521,1,10,0.00391
+overall,summary - random order,3200 minus 200,-0.14792,1,10,0.00586
+overall,"summary - neighbours, cut",200,0.00515,5,10,0.83594
+overall,"summary - neighbours, cut",400,0.00312,6,10,0.89453
+overall,"summary - neighbours, cut",800,-0.0162,3,10,0.61328
+overall,"summary - neighbours, cut",1600,-0.01163,4,10,0.68945
+overall,"summary - neighbours, cut",3200,-0.0555,1,10,0.08594
+overall,"summary - neighbours, cut",3200 minus 200,-0.06065,3,10,0.09961
+central,summary - neighbours,200,-0.01649,2,10,0.14062
+central,summary - neighbours,400,-0.01476,2,10,0.0625
+central,summary - neighbours,800,-0.00382,3,10,0.5
+central,summary - neighbours,1600,-0.00174,1,10,0.5625
+central,summary - neighbours,3200,-0.01528,3,10,0.28125
+central,summary - neighbours,3200 minus 200,0.00122,4,10,0.94531
+central,neighbours - random order,200,-0.00365,3,10,0.625
+central,neighbours - random order,400,-0.00174,3,10,0.73438
+central,neighbours - random order,800,-0.00156,2,10,0.6875
+central,neighbours - random order,1600,0.00139,3,10,0.8125
+central,neighbours - random order,3200,-0.00573,1,10,0.25
+central,neighbours - random order,3200 minus 200,-0.00208,4,10,0.8125
+central,summary - random order,200,-0.02014,2,10,0.15625
+central,summary - random order,400,-0.01649,2,10,0.07031
+central,summary - random order,800,-0.00538,2,10,0.25
+central,summary - random order,1600,-0.00035,1,10,1.0
+central,summary - random order,3200,-0.02101,1,10,0.09375
+central,summary - random order,3200 minus 200,-0.00087,5,10,0.97461
+central,"summary - neighbours, cut",200,0.00677,5,10,0.65625
+central,"summary - neighbours, cut",400,0.03628,7,10,0.11328
+central,"summary - neighbours, cut",800,0.0441,6,10,0.03906
+central,"summary - neighbours, cut",1600,0.06076,6,10,0.07031
+central,"summary - neighbours, cut",3200,0.02865,4,10,0.34375
+central,"summary - neighbours, cut",3200 minus 200,0.02188,7,10,0.10352
+alike,summary - neighbours,200,-0.06424,4,10,0.07227
+alike,summary - neighbours,400,-0.12066,1,10,0.00391
+alike,summary - neighbours,800,-0.21076,0,10,0.00195
+alike,summary - neighbours,1600,-0.25434,0,10,0.00195
+alike,summary - neighbours,3200,-0.30295,0,10,0.00195
+alike,summary - neighbours,3200 minus 200,-0.23872,3,10,0.02539
+alike,neighbours - random order,200,0.15833,10,10,0.00195
+alike,neighbours - random order,400,0.14601,10,10,0.00195
+alike,neighbours - random order,800,0.19514,10,10,0.00195
+alike,neighbours - random order,1600,0.20122,10,10,0.00195
+alike,neighbours - random order,3200,0.1967,9,10,0.00391
+alike,neighbours - random order,3200 minus 200,0.03837,8,10,0.43164
+alike,summary - random order,200,0.0941,9,10,0.02539
+alike,summary - random order,400,0.02535,6,10,0.34375
+alike,summary - random order,800,-0.01563,6,10,0.69727
+alike,summary - random order,1600,-0.05312,3,10,0.17773
+alike,summary - random order,3200,-0.10625,1,10,0.00781
+alike,summary - random order,3200 minus 200,-0.20035,1,10,0.01562
+alike,"summary - neighbours, cut",200,-0.03299,4,10,0.41211
+alike,"summary - neighbours, cut",400,-0.01667,5,10,0.42578
+alike,"summary - neighbours, cut",800,-0.05955,3,10,0.21875
+alike,"summary - neighbours, cut",1600,-0.03073,3,10,0.30859
+alike,"summary - neighbours, cut",3200,-0.08698,3,10,0.10352
+alike,"summary - neighbours, cut",3200 minus 200,-0.05399,4,10,0.50781
+between,summary - neighbours,200,0.01389,6,10,0.80664
+between,summary - neighbours,400,-0.05642,3,10,0.22266
+between,summary - neighbours,800,-0.1842,0,10,0.00195
+between,summary - neighbours,1600,-0.19983,2,10,0.00781
+between,summary - neighbours,3200,-0.2842,0,10,0.00195
+between,summary - neighbours,3200 minus 200,-0.29809,0,10,0.00195
+between,neighbours - random order,200,0.04028,6,10,0.29688
+between,neighbours - random order,400,0.13889,9,10,0.00586
+between,neighbours - random order,800,0.15191,9,10,0.00391
+between,neighbours - random order,1600,0.09462,9,10,0.00391
+between,neighbours - random order,3200,0.09583,9,10,0.00781
+between,neighbours - random order,3200 minus 200,0.05556,7,10,0.27344
+between,summary - random order,200,0.05417,8,10,0.2168
+between,summary - random order,400,0.08247,8,10,0.07227
+between,summary - random order,800,-0.03229,5,10,0.48633
+between,summary - random order,1600,-0.10521,2,10,0.02148
+between,summary - random order,3200,-0.18837,1,10,0.00586
+between,summary - random order,3200 minus 200,-0.24253,1,10,0.00391
+between,"summary - neighbours, cut",200,0.04167,8,10,0.42969
+between,"summary - neighbours, cut",400,-0.01024,6,10,0.82422
+between,"summary - neighbours, cut",800,-0.03316,4,10,0.50977
+between,"summary - neighbours, cut",1600,-0.06493,2,10,0.23242
+between,"summary - neighbours, cut",3200,-0.10816,2,10,0.04688
+between,"summary - neighbours, cut",3200 minus 200,-0.14983,2,10,0.0332

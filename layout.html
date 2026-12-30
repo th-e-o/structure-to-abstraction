@@ -11,7 +11,7 @@
 <div class="lang" role="group" aria-label="Language"><a href="fr/layout.html" lang="fr" hreflang="fr" title="Français">FR</a><a href="layout.html" lang="en" hreflang="en" title="English" aria-current="true">EN</a></div></div>
 <main id="main"><h1>How to give a graph to a model</h1>
 <p class="lead">With the same links, the layout changes what a fast model understands, and sometimes the quality of its summary.</p>
-<p>A graph is a set of links. We can give them to a model one by one, sort them, or summarize them. We compared these choices on about twenty graphs, with invented names so that the model cannot guess. The questions are about the whole: which nodes are central, which have the same neighbours, which small sets are strongly linked? Guessing gives 50%.</p>
+<p>A graph is a set of links. We can give them to a model one by one, sort them, or summarize them. We compared these choices on about thirty graphs, with invented names so that the model cannot guess. The questions are about the whole: which nodes are central, which have the same neighbours, which small sets are strongly linked? Guessing gives 50%.</p>
 <p><strong>In practice:</strong> list each node with all its neighbours, rather than one link per line, above all for a model that answers without reasoning. Summarize only if the whole graph does not fit.</p>
 
 <h2>Sorting the links helps more than summarizing them</h2>
@@ -28,6 +28,22 @@
 <tr><td>Each node with all its neighbours</td><td>82%</td><td>99%</td></tr>
 </tbody></table></div>
 <p><strong>The effect is confirmed for the fast reader</strong> (p = 0.004 and 0.002). Listing each node with all its neighbours is the best layout: it also keeps the central nodes visible. For the reader that reasons, the gap is much smaller and is not shown. The effect of order was already known on small graphs (<a href="https://arxiv.org/abs/2310.04560">Fatemi et al.</a>, <a href="https://arxiv.org/abs/2402.07140">Ge et al.</a>).</p>
+
+<h2>Even a large graph is better whole than summarized</h2>
+<p>Does a model get lost in a very long list? We made ten graphs grow from 200 to 3,200 links. The fast reader gets either all the links or a 600-word summary by <code>qwen4-35b-moe</code>.</p>
+<div class="scroll"><table><thead><tr><th>Number of links</th><th>Whole, with neighbours</th><th>Whole, random order</th><th>Summary</th></tr></thead><tbody>
+<tr><td>200</td><td>86%</td><td>80%</td><td>84%</td></tr>
+<tr><td>400</td><td>88%</td><td>79%</td><td>82%</td></tr>
+<tr><td>800</td><td>89%</td><td>77%</td><td>76%</td></tr>
+<tr><td>1,600</td><td>86%</td><td>76%</td><td>71%</td></tr>
+<tr><td>3,200</td><td>84%</td><td>75%</td><td>64%</td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>The summary never beats the sorted graph.</strong> At 200 links the gap is not shown. At 3,200 it reaches 20 points, on all ten graphs (p = 0.002).</li>
+<li><strong>By then it keeps only the central nodes.</strong> On shared neighbours and linked sets, the reader answers at chance.</li>
+<li><strong>Sorting the links helps at every size,</strong> by 6 to 12 points.</li>
+</ul>
+<p>A longer summary would keep more. And this test is about a model: a person will not read 16,000 words.</p>
 
 <h2>With a better layout of the links, the summary improves too</h2>
 <p>The paper gives the model one link per line. We kept its prompt and the same links, but listed each node with all its neighbours. The score is the mean of the three overall questions, on eight graphs, with the fast reader.</p>
@@ -69,7 +85,7 @@
 <p><strong>On eight other graphs, this advantage is not confirmed.</strong> The text by <code>qwen4-35b-moe</code> is above the grouped list on six graphs of eight, but short of our threshold (p = 0.078), and level with the list by hub. So it is a lead, not a rule.</p>
 
 <h2>Limits</h2>
-<p>Three free models read the texts, and the gain on summaries rests on a single writer, <code>qwen4-35b-moe</code>. The graphs have 44 to 256 nodes. The questionnaire partly gives away the central nodes, because their names come back more often. The <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/graph_tests">method and full tables</a> are in the repository (sections 27 to 33).</p>
+<p>Three free models read the texts, and the gain on summaries rests on a single writer, <code>qwen4-35b-moe</code>. The graphs have about 40 to 2,400 nodes. The questionnaire partly gives away the central nodes, because their names come back more often. The <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/graph_tests">method and full tables</a> are in the repository (sections 27 to 34).</p>
 
 <p class="pager"><a href="best-size.html">Next: Is there a best size?</a></p>
 <footer>An independent check of <a href="https://neurips.cc/virtual/2026/164818"><em>From Structure Explicitation to Abstraction in LLM Processing of Knowledge Graphs</em></a> by Max Marian and Subati Abulikemu (<a href="https://github.com/dr-macro/structure-to-abstraction">original code</a>). This site is not by the authors.</footer></main></div></body></html>
