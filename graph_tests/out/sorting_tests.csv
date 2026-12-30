@@ -1,0 +1,41 @@
+reader,comparison,kind,diff,above,graphs,p
+fast,list by hub - random order,two,0.11771,9,10,0.00391
+fast,full neighbour list - random order,two,0.15984,10,10,0.00195
+fast,grouped at random - random order,two,0.10272,10,10,0.00195
+fast,full neighbour list - list by hub,two,0.04213,8,10,0.02539
+fast,list by hub - random order,overall,0.03079,6,10,0.1543
+fast,full neighbour list - random order,overall,0.1023,10,10,0.00195
+fast,grouped at random - random order,overall,0.06611,10,10,0.00195
+fast,full neighbour list - list by hub,overall,0.07151,9,10,0.00391
+fast,list by hub - random order,central,-0.14306,0,10,0.00195
+fast,full neighbour list - random order,central,-0.01279,5,10,0.49805
+fast,grouped at random - random order,central,-0.00712,5,10,0.41602
+fast,full neighbour list - list by hub,central,0.13027,10,10,0.00195
+fast,list by hub - random order,alike,0.15868,9,10,0.00391
+fast,full neighbour list - random order,alike,0.19722,10,10,0.00195
+fast,grouped at random - random order,alike,0.10787,10,10,0.00195
+fast,full neighbour list - list by hub,alike,0.03854,8,10,0.05078
+fast,list by hub - random order,between,0.07674,9,10,0.0332
+fast,full neighbour list - random order,between,0.12245,10,10,0.00195
+fast,grouped at random - random order,between,0.09757,10,10,0.00195
+fast,full neighbour list - list by hub,between,0.04572,7,10,0.03125
+slow,list by hub - random order,two,0.01139,6,8,0.53906
+slow,full neighbour list - random order,two,0.05458,7,8,0.03125
+slow,grouped at random - random order,two,-0.00651,4,8,0.875
+slow,full neighbour list - list by hub,two,0.03464,7,10,0.05469
+slow,list by hub - random order,overall,0.00731,6,8,0.53906
+slow,full neighbour list - random order,overall,0.03639,7,8,0.03125
+slow,grouped at random - random order,overall,-0.00441,4,8,0.85156
+slow,full neighbour list - list by hub,overall,0.02396,8,10,0.03906
+slow,list by hub - random order,central,-0.00087,0,8,0.5
+slow,full neighbour list - random order,central,0.0,0,8,1.0
+slow,grouped at random - random order,central,-0.00022,1,8,1.0
+slow,full neighbour list - list by hub,central,0.0026,4,10,0.125
+slow,list by hub - random order,alike,0.02148,6,8,0.48438
+slow,full neighbour list - random order,alike,0.0931,7,8,0.03906
+slow,grouped at random - random order,alike,-0.00955,3,8,0.75
+slow,full neighbour list - list by hub,alike,0.05747,7,10,0.07031
+slow,list by hub - random order,between,0.0013,2,8,0.96875
+slow,full neighbour list - random order,between,0.01606,6,8,0.51562
+slow,grouped at random - random order,between,-0.00347,4,8,0.82812
+slow,full neighbour list - list by hub,between,0.01181,6,10,0.15625

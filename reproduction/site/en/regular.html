@@ -70,7 +70,13 @@
 <tr><td>All links, in random order</td><td>67%</td><td>95%</td></tr>
 <tr><td>All links, sorted by hub</td><td>86%</td><td>78%</td></tr>
 </tbody></table></div>
-<p>With exactly the same links, sorting them gains 19 points across the eight graphs (p = 0.008), but hides the central nodes. This comparison was added after the results, and only one reader was tested.</p>
+<p>With exactly the same links, sorting them gains 19 points across the eight graphs (p = 0.008), but hides the central nodes. This comparison had been added after the results. So we ran it again, with a protocol fixed in advance, on ten other graphs, including the paper's.</p>
+<div class="scroll"><table><thead><tr><th>All links, ten graphs</th><th>Fast reader</th><th>Reader that reasons</th></tr></thead><tbody>
+<tr><td>In random order</td><td>66%</td><td>93%</td></tr>
+<tr><td>Sorted by hub, each link once</td><td>78%</td><td>95%</td></tr>
+<tr><td>Each node with all its neighbours</td><td>82%</td><td>99%</td></tr>
+</tbody></table></div>
+<p><strong>The effect is confirmed for the fast reader</strong> (p = 0.004 and 0.002). Listing each node with all its neighbours is the best layout: it also keeps the central nodes visible. For the reader that reasons, the gap is much smaller and is not shown. The effect of order was already known on small graphs (<a href="https://arxiv.org/abs/2310.04560">Fatemi et al.</a>, <a href="https://arxiv.org/abs/2402.07140">Ge et al.</a>).</p>
 
 <h2>Communities are easier to spot than other rules</h2>
 <p>With invented names, <code>qwen4-35b-moe</code> spots communities fairly well, that is, groups whose members are linked to each other: the reader reaches 74%, and 88% with the guided prompt. It nearly always misses groups that are linked to other groups, and summarizes hubs well only when there is a single one. We had predicted the opposite for hubs.</p>
@@ -79,7 +85,7 @@
 <ul>
 <li><strong>Measure first.</strong> A quick calculation tells whether a graph contains anything to abstract. It is not enough to predict when condensing will help: over 24 graphs, we did not find the link we expected. For the news graph, a list sorted by hub conveys the links better.</li>
 <li><strong>Keep the program's sentences.</strong> A reader that reasons uses them very well. For a fast reader, a good model can rewrite them, but this is not confirmed on other graphs.</li>
-<li><strong>Sort before you summarize.</strong> If the whole graph fits in the prompt, sorting its links by hub may be enough.</li>
+<li><strong>Sort before you summarize.</strong> If the whole graph fits in the prompt, listing each node with all its neighbours may be enough.</li>
 <li><strong>Test abstraction on regular graphs.</strong> A graph without regularities cannot show whether a model is able to abstract.</li>
 </ul>
 

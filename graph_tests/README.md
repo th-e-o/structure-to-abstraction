@@ -204,7 +204,7 @@ prompt, so its +0.04 above was a labelling effect. The guided prompt kept +0.07 
 
 # Third round: is there anything to abstract?
 
-Night of 2026-12-29 to 30, free models only, no paid call. Protocols committed before the results of each test: `PROTOCOL_3.md` to `PROTOCOL_20.md`. Models: `gemma4-26b-moe` (no reasoning), `qwen4-35b-moe` (low effort),
+Night of 2026-12-29 to 30, free models only, no paid call. Protocols committed before the results of each test: `PROTOCOL_3.md` to `PROTOCOL_21.md`. Models: `gemma4-26b-moe` (no reasoning), `qwen4-35b-moe` (low effort),
 and for test F `mistral-5-nano` and `deepseek-4-1-flash`. Public graphs come from `huggingface.co/datasets/VLyb` and `linxy/ICEWS14`; they are not copied here.
 
 ```bash
@@ -572,6 +572,24 @@ Same eight graphs, questions and fast reader. The whole graph holds every link; 
 - The complete list by hub is above the summary on 8 graphs of 8 (+0.12, p = 0.008).
 - **Sorting the same links changes more than summarizing them** (comparison added after the results): +0.19 on 8 graphs of 8 (p = 0.008) on *alike* and *between*, and -0.17 on central nodes, because a sorted list writes each link once, under one node only, which hides the degree of the others.
 - One fast reader only. A reader that reasons may sort the links by itself.
+
+## 31. Does sorting the links help? (`sorting.py`, test Z)
+
+Planned after test Y, on ten graphs not used there: the paper's news graph, political events (2), FB15k-237 (3), WordNet (2), UMLS and Kinship. Invented names; **every text holds all the links**, only their order and grouping change. Unit: the graph (n = 10).
+
+| All the links, | Words | Fast reader: neighbours and sets | Fast reader: central nodes | Reader that reasons: neighbours and sets |
+|---|---|---|---|---|
+| in random order | 5,195 | 0.66 | 0.98 | 0.93 |
+| random order of nodes, each link once | 1,791 | 0.76 | 0.97 | 0.93 |
+| sorted by hub, each link once | 1,324 | 0.78 | 0.84 | 0.95 |
+| **each node with all its neighbours** | 2,940 | **0.82** | 0.97 | **0.99** |
+
+- **Both main tests met with the fast reader** (`deepseek-4-1-flash` without reasoning). Sorted by hub minus random order: +0.12, 9 graphs of 10, p = 0.004. Each node with all its neighbours minus random order, the three kinds together: +0.10, 10 of 10, p = 0.002.
+- On the paper's graph: 0.62 in random order, 0.70 sorted by hub, 0.77 with full neighbour lists.
+- As predicted, the full neighbour list keeps central nodes readable where the list by hub hides them (+0.13, 10 of 10, p = 0.002).
+- **With a reader that reasons** (`qwen4-35b`, 2 repetitions), the gain of the full neighbour list is small and short of the threshold (+0.05, 7 of 8, p = 0.031). It is already near the maximum, whatever the order. 5 of its 80 readings are missing, all on UMLS and Kinship, so two graphs drop out of this comparison.
+- **Not new in itself.** On graphs of 5 to 20 nodes, [Fatemi et al.](https://arxiv.org/abs/2310.04560) already found that listing each node with its neighbours usually works best, and [Ge et al.](https://arxiv.org/abs/2402.07140) that ordered edges beat random ones. What we add: graphs of 44 to 256 nodes, real knowledge graphs with invented names, overall questions, and the comparison with a summary.
+- For the paper: its prompt gives the edges as a plain list. The order of that list is a choice that can change what a fast model draws from the graph.
 
 ## Limits of the third round
 
