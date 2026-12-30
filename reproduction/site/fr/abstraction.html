@@ -15,6 +15,15 @@
 <tr><td>deepseek-4-1-flash</td><td>68 %</td><td>82 %</td><td>81 %</td></tr>
 </tbody></table></div>
 <p>Un lien est « énoncé » quand ses deux nœuds sont nommés dans une même phrase. Plus un résumé énonce de liens, plus le lecteur en retrouve. Aucun ne fait nettement mieux qu'une liste qui en énonce autant. C'est ce qu'on attend d'une perte, pas d'une abstraction.</p>
+<h3>Avec des noms inventés, la liste groupée gagne avec les quatre modèles</h3>
+<p>Le lecteur connaît l'actualité et peut deviner. Nous avons donc remplacé chaque nom du graphe par un nom inventé, de même nombre de mots. La « liste groupée » range les liens sous leur nœud principal, dans la même longueur que le résumé.</p>
+<div class="scroll"><table><thead><tr><th>Modèle rédacteur</th><th>Lecteur, après le résumé</th><th>Lecteur, après la liste groupée</th></tr></thead><tbody>
+<tr><td>gemma4-26b-moe</td><td>57 %</td><td>78 %</td></tr>
+<tr><td>mistral-5-nano</td><td>62 %</td><td>77 %</td></tr>
+<tr><td>qwen4-35b-moe</td><td>63 %</td><td>84 %</td></tr>
+<tr><td>deepseek-4-1-flash</td><td>70 %</td><td>85 %</td></tr>
+</tbody></table></div>
+<p>Le résumé transmet bien quelque chose du graphe : sans texte, le lecteur reste au niveau du hasard. Mais la liste groupée transmet davantage avec les quatre modèles (p de 0,002 à 0,006, test fixé à l'avance).</p>
 <p>Des questions sur des liens isolés avantagent les listes. Ce test mesure ce qu'un texte transmet du graphe, pas s'il est plus utile à lire.</p>
 
 <h2>Rien n'indique que les liens non énoncés se déduisent</h2>

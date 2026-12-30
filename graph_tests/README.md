@@ -204,7 +204,7 @@ prompt, so its +0.04 above was a labelling effect. The guided prompt kept +0.07 
 
 # Third round: is there anything to abstract?
 
-Night of 2026-12-29 to 30, free models only, no paid call. Protocols committed before the results of each test: `PROTOCOL_3.md` to `PROTOCOL_13.md`. Models: `gemma4-26b-moe` (no reasoning), `qwen4-35b-moe` (low effort),
+Night of 2026-12-29 to 30, free models only, no paid call. Protocols committed before the results of each test: `PROTOCOL_3.md` to `PROTOCOL_14.md`. Models: `gemma4-26b-moe` (no reasoning), `qwen4-35b-moe` (low effort),
 and for test F `mistral-5-nano` and `deepseek-4-1-flash`. Public graphs come from `huggingface.co/datasets/VLyb` and `linxy/ICEWS14`; they are not copied here.
 
 ```bash
@@ -457,7 +457,25 @@ Designed after seeing test R: names alone gave 0.66 to 0.73. Same graphs and que
 - **Condensed first beats the paper's prompt in the four cases**, by +0.10 to +0.16 (p from 0.004 to 0.0099). First prediction met. One text of 80 is missing (`qwen4-35b`, core, wrong format six times).
 - **But it is far below the plain list by hub**: -0.13 to -0.20 (p from 0.002 to 0.012). Part of this is length: the models wrote 690 to 850 words on average, not 1,000. Against a list of 650 words, condensed first is still 0.06 to 0.11 lower (p from 0.002 to 0.07) and the paper's prompt 0.19 to 0.22 lower (p = 0.002 each).
 - The paper's prompt gives 0.02 to 0.05 more than no text at all (p from 0.05 to 0.49). So with real names, most of the 0.67 to 0.79 seen in test R was already in the names.
-- Not checked: whether this also holds on the paper's own news graph, where real names were used.
+- The same control on the paper's own news graph is in section 25, with a milder result.
+
+## 25. The paper's graph with invented names (`paper_invented.py`, test T)
+
+Same graph (256 nodes), orders, questions, prompt and reader (`qwen4-35b`) as test F. Each node gets an invented label with as many words as its real one. Lists are cut to the length of each synthesis. No text: 0.47 (chance is 0.50; 0.64 with real names).
+
+| Writer | Synthesis | Grouped list | Random list | Synthesis, real names (test F) | Links in one sentence, synthesis / grouped list |
+|---|---|---|---|---|---|
+| `deepseek-4-1-flash` | 0.70 | 0.85 | 0.74 | 0.82 | 54 / 78 % |
+| `qwen4-35b` | 0.63 | 0.84 | 0.72 | 0.85 | 39 / 74 % |
+| `mistral-5-nano` | 0.62 | 0.77 | 0.69 | 0.71 | 33 / 63 % |
+| `gemma4-26b` | 0.57 | 0.78 | 0.72 | 0.63 | 20 / 67 % |
+
+- **The synthesis does carry information about the graph**: +0.10 to +0.24 over no text, for the four writers (p from 0.002 to 0.008). We expected it for two only. This differs from test S, where the paper's prompt added almost nothing.
+- **A grouped list of the same length carries more**, for the four writers: +0.15 to +0.22 (p from 0.002 to 0.006). Prediction met.
+- `qwen4-35b`, level with the random list with real names, falls below it with invented ones (-0.09, p = 0.0098). No difference shown for `deepseek-4-1-flash` (-0.04, p = 0.16).
+- "The synthesis loses more than the lists when names are invented" is **not general**: true for `qwen4-35b` (p = 0.0098), not shown for the three others.
+- With invented names the lists also lose 0.07 to 0.13: the reader no longer completes them with what it knows, and synonyms become unrelated words.
+- The questions are about single links, which suits lists. This says nothing about how readable or useful a text is to a person.
 
 ## Limits of the third round
 

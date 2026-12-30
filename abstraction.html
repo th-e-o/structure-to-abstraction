@@ -28,6 +28,15 @@
 <tr><td>deepseek-4-1-flash</td><td>68%</td><td>82%</td><td>81%</td></tr>
 </tbody></table></div>
 <p>A link is "stated" when one sentence names both of its nodes. The more links a summary states, the more the reader recovers. None does clearly better than a list that states as many. This is what loss predicts, not abstraction.</p>
+<h3>With invented names, the grouped list wins with all four models</h3>
+<p>The reader knows the news and can guess. So we replaced every name in the graph with an invented one, with the same number of words. The "grouped list" puts links under their main node, in the same length as the summary.</p>
+<div class="scroll"><table><thead><tr><th>Writing model</th><th>Reader, after the summary</th><th>Reader, after the grouped list</th></tr></thead><tbody>
+<tr><td>gemma4-26b-moe</td><td>57%</td><td>78%</td></tr>
+<tr><td>mistral-5-nano</td><td>62%</td><td>77%</td></tr>
+<tr><td>qwen4-35b-moe</td><td>63%</td><td>84%</td></tr>
+<tr><td>deepseek-4-1-flash</td><td>70%</td><td>85%</td></tr>
+</tbody></table></div>
+<p>The summary does pass on something about the graph: without any text, the reader stays at chance level. But the grouped list passes on more with all four models (p from 0.002 to 0.006, test fixed in advance).</p>
 <p>Questions about single links favour lists. This measures what a text passes on about the graph, not whether it is more useful to read.</p>
 
 <h2>No sign that unstated links can be inferred</h2>
