@@ -62,10 +62,19 @@
 <tr><td>Program alone</td><td>92%</td><td>92%</td></tr>
 </tbody></table></div>
 <ul>
-<li><strong>A real advantage, but an isolated one.</strong> On Freebase, <code>qwen4-35b-moe</code>, helped by the program, beats the list. This holds against a fairer list, added along the way (87% against 79%, p = 0.0085, leaving out the questions on central nodes, which the questionnaire gave away). This model is also the reader, which may help it.</li>
-<li><strong>The program alone does as well or better.</strong> No model improves its text by rewriting it.</li>
+<li><strong>A real advantage, but an isolated one.</strong> On Freebase, <code>qwen4-35b-moe</code>, helped by the program, beats the list. This holds against a fairer list, added along the way (87% against 79%, p = 0.0085, leaving out the questions on central nodes, which the questionnaire gave away). This model is also the reader, so we changed readers, below.</li>
+<li><strong>The program alone does as well or better,</strong> at least for this reader, which reasons before it answers.</li>
 <li><strong>On family relations, the list wins</strong> against all four models.</li>
 </ul>
+<h3>For a hurried reader, a good summary beats the raw rules</h3>
+<p>We had the same texts read by two models that answer without reasoning. The table compares the text by <code>qwen4-35b-moe</code>, written from the program's groups, with three other texts, leaving out the questions on central nodes.</p>
+<div class="scroll"><table><thead><tr><th>Reader and graph</th><th>Text by qwen4</th><th>Grouped list</th><th>List by hub</th><th>Program alone</th></tr></thead><tbody>
+<tr><td>deepseek-4-1-flash, Freebase</td><td>74%</td><td>66%</td><td>69%</td><td>64%</td></tr>
+<tr><td>deepseek-4-1-flash, family relations</td><td>83%</td><td>61%</td><td>77%</td><td>71%</td></tr>
+<tr><td>gemma4-26b-moe, Freebase</td><td>63%</td><td>62%</td><td>66%</td><td>61%</td></tr>
+<tr><td>gemma4-26b-moe, family relations</td><td>71%</td><td>55%</td><td>71%</td><td>59%</td></tr>
+</tbody></table></div>
+<p>So the advantage of <code>qwen4-35b-moe</code> does not come from reading its own text. With <code>deepseek-4-1-flash</code>, its text beats the grouped list and the program's text on both graphs (p &lt; 0.003). Against the list by hub, the gap is shown only on family relations. With <code>gemma4-26b-moe</code>, it is shown against no list by hub. The three other writers never beat both lists.</p>
 
 <h2>Communities are easier to spot than other rules</h2>
 <p>With invented names, <code>qwen4-35b-moe</code> spots communities fairly well, that is, groups whose members are linked to each other: the reader reaches 74%, and 88% with the guided prompt. It nearly always misses groups that are linked to other groups, and summarizes hubs well only when there is a single one. We had predicted the opposite for hubs.</p>
@@ -73,7 +82,7 @@
 <h2>What this suggests</h2>
 <ul>
 <li><strong>Measure first.</strong> A quick calculation tells whether a graph contains anything to abstract. It is not enough to predict when condensing will help: over 24 graphs, we did not find the link we expected. For the news graph, a list sorted by hub conveys the links better.</li>
-<li><strong>Keep the program's sentences.</strong> When there are rules, the model can comment on them, but it is better not to let it rewrite them.</li>
+<li><strong>Keep the program's sentences.</strong> A reader that reasons uses them very well. For a fast reader, a good model can rewrite them, but the others distort them.</li>
 <li><strong>Test abstraction on regular graphs.</strong> A graph without regularities cannot show whether a model is able to abstract.</li>
 </ul>
 

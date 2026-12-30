@@ -49,10 +49,19 @@
 <tr><td>Programme seul</td><td>92 %</td><td>92 %</td></tr>
 </tbody></table></div>
 <ul>
-<li><strong>Un avantage réel, mais isolé.</strong> Sur Freebase, <code>qwen4-35b-moe</code>, aidé par le programme, bat la liste. Cela tient face à une liste plus juste, ajoutée en cours de route (87 % contre 79 %, p = 0,0085, sans les questions sur les nœuds centraux, que le questionnaire laissait deviner). Ce modèle est aussi le lecteur, ce qui peut l'aider.</li>
-<li><strong>Le programme seul fait aussi bien ou mieux.</strong> Aucun modèle n'améliore son texte en le réécrivant.</li>
+<li><strong>Un avantage réel, mais isolé.</strong> Sur Freebase, <code>qwen4-35b-moe</code>, aidé par le programme, bat la liste. Cela tient face à une liste plus juste, ajoutée en cours de route (87 % contre 79 %, p = 0,0085, sans les questions sur les nœuds centraux, que le questionnaire laissait deviner). Ce modèle est aussi le lecteur : nous avons donc changé de lecteur, ci-dessous.</li>
+<li><strong>Le programme seul fait aussi bien ou mieux,</strong> du moins pour ce lecteur, qui raisonne avant de répondre.</li>
 <li><strong>Sur la parenté, la liste gagne</strong> face aux quatre modèles.</li>
 </ul>
+<h3>Pour un lecteur pressé, un bon résumé vaut mieux que les règles brutes</h3>
+<p>Nous avons fait relire les mêmes textes par deux modèles qui répondent sans raisonner. Le tableau compare le texte de <code>qwen4-35b-moe</code>, écrit à partir des groupes du programme, à trois autres textes, sans les questions sur les nœuds centraux.</p>
+<div class="scroll"><table><thead><tr><th>Lecteur et graphe</th><th>Texte de qwen4</th><th>Liste groupée</th><th>Liste par carrefour</th><th>Programme seul</th></tr></thead><tbody>
+<tr><td>deepseek-4-1-flash, Freebase</td><td>74 %</td><td>66 %</td><td>69 %</td><td>64 %</td></tr>
+<tr><td>deepseek-4-1-flash, parenté</td><td>83 %</td><td>61 %</td><td>77 %</td><td>71 %</td></tr>
+<tr><td>gemma4-26b-moe, Freebase</td><td>63 %</td><td>62 %</td><td>66 %</td><td>61 %</td></tr>
+<tr><td>gemma4-26b-moe, parenté</td><td>71 %</td><td>55 %</td><td>71 %</td><td>59 %</td></tr>
+</tbody></table></div>
+<p>L'avantage de <code>qwen4-35b-moe</code> ne vient donc pas du fait de se relire lui-même. Avec <code>deepseek-4-1-flash</code>, son texte bat la liste groupée et le texte du programme sur les deux graphes (p &lt; 0,003). Face à la liste par carrefour, l'écart n'est démontré que sur la parenté. Avec <code>gemma4-26b-moe</code>, il ne l'est face à aucune liste par carrefour. Les trois autres rédacteurs ne battent jamais les deux listes à la fois.</p>
 
 <h2>Les communautés sont mieux repérées que les autres règles</h2>
 <p>Avec des noms inventés, <code>qwen4-35b-moe</code> repère assez bien des communautés, dont les membres sont liés entre eux : le lecteur atteint 74 %, et 88 % avec la consigne guidée. Il manque presque toujours les groupes liés à d'autres groupes, et ne résume bien les carrefours que s'il n'y en a qu'un. Nous avions prédit l'inverse pour les carrefours.</p>
@@ -60,7 +69,7 @@
 <h2>Ce que cela suggère</h2>
 <ul>
 <li><strong>Mesurer d'abord.</strong> Un calcul rapide dit si un graphe contient de quoi faire abstraction. Il ne suffit pas à prédire quand condenser aidera : sur 24 graphes, nous n'avons pas trouvé le lien attendu. Pour le graphe d'actualité, une liste rangée par carrefour transmet mieux les liens.</li>
-<li><strong>Garder les phrases du programme.</strong> Quand il y a des règles, le modèle peut les commenter, mais mieux vaut ne pas le laisser les réécrire.</li>
+<li><strong>Garder les phrases du programme.</strong> Un lecteur qui raisonne s'en sert très bien. Pour un lecteur rapide, un bon modèle peut les réécrire, mais les autres les déforment.</li>
 <li><strong>Tester l'abstraction sur des graphes réguliers.</strong> Un graphe sans régularité ne permet pas de dire si un modèle sait faire abstraction.</li>
 </ul>
 

@@ -204,7 +204,7 @@ prompt, so its +0.04 above was a labelling effect. The guided prompt kept +0.07 
 
 # Third round: is there anything to abstract?
 
-Night of 2026-12-29 to 30, free models only, no paid call. Protocols committed before the results of each test: `PROTOCOL_3.md` to `PROTOCOL_17.md`. Models: `gemma4-26b-moe` (no reasoning), `qwen4-35b-moe` (low effort),
+Night of 2026-12-29 to 30, free models only, no paid call. Protocols committed before the results of each test: `PROTOCOL_3.md` to `PROTOCOL_18.md`. Models: `gemma4-26b-moe` (no reasoning), `qwen4-35b-moe` (low effort),
 and for test F `mistral-5-nano` and `deepseek-4-1-flash`. Public graphs come from `huggingface.co/datasets/VLyb` and `linxy/ICEWS14`; they are not copied here.
 
 ```bash
@@ -511,7 +511,7 @@ Two public graphs with invented names, 20 repetitions, reader `qwen4-35b`: a sam
 
 - **Paper's prompt: below a list of the same length everywhere.** Threshold met in 7 cases of 8 (-0.07 to -0.30); for `qwen4-35b` on FB15k-237 p = 0.042, and p < 0.001 against the fairer list below.
 - **Condensed first: above the list for `qwen4-35b` on FB15k-237 only** (+0.14, p < 0.001). On Kinship it is below for the four writers (-0.11 to -0.22). Prediction (above on both graphs for two writers) not met.
-- **The program's text alone does as well or better.** `qwen4-35b` equals it on FB15k-237 (-0.01, p = 0.74) and every other case is below. What helps comes from the program; no writing by a model improved it.
+- **The program's text alone does as well or better.** `qwen4-35b` equals it on FB15k-237 (-0.01, p = 0.74) and every other case is below. With this reader, no writing by a model improved the program's text. With faster readers it does (section 28).
 
 **Control (V2), written after three writers were read.** The list by hub is a weak opponent on central nodes, and the questionnaire leaks them (no text already gives 0.87 on FB15k-237). New opponent: random links grouped by node, same length, without the central questions.
 
@@ -522,8 +522,27 @@ Two public graphs with invented names, 20 repetitions, reader `qwen4-35b`: a sam
 | `deepseek-4-1-flash` | 0.76 | 0.78 | -0.01 (p = 0.71) |
 | `gemma4-26b` | 0.64 | 0.77 | -0.12 (p < 0.001) |
 
-- The advantage remains for `qwen4-35b`, as predicted. It is the first real graph where we show, with a test fixed in advance, that a text written by a model tells a reader more than a list of the same length (planted graphs already showed it, tests E and J). That writer is also the reader, which may help it.
+- The advantage remains for `qwen4-35b`, as predicted. It is the first real graph where we show, with a test fixed in advance, that a text written by a model tells a reader more than a list of the same length (planted graphs already showed it, tests E and J). That writer is also the reader; section 28 changes the reader.
 - Missing: 7 condensed-first texts of 80 on Kinship (2 or 3 of 20 for three writers), and 9 program texts of 20, because the reader gave no valid answer in six tries.
+
+## 28. Other readers (`other_reader.py`, `other_reader_hub.py`, test W)
+
+Same texts as test V, read by two models that answer at once, without reasoning: `deepseek-4-1-flash` (mean of 3 readings) and `gemma4-26b`. Scores on *alike* and *between* only. All of them are lower than with `qwen4-35b`, which reasons before it answers.
+
+Condensed first **written by `qwen4-35b`**, against:
+
+| Reader | Graph | Text | Grouped list | List by hub (added) | Program's text |
+|---|---|---|---|---|---|
+| `deepseek-4-1-flash` | FB15k-237 | 0.74 | 0.66 (**+0.08**, p = 0.002) | 0.69 (+0.05, p = 0.048) | 0.64 (**+0.10**, p = 0.003) |
+| `deepseek-4-1-flash` | Kinship | 0.83 | 0.61 (**+0.22**, p < 0.001) | 0.77 (**+0.06**, p = 0.002) | 0.71 (**+0.12**, p < 0.001) |
+| `gemma4-26b` | FB15k-237 | 0.63 | 0.62 (+0.01, p = 0.47) | 0.66 (-0.03, p = 0.25) | 0.61 (+0.03, p = 0.28) |
+| `gemma4-26b` | Kinship | 0.71 | 0.55 (**+0.16**, p < 0.001) | 0.71 (0.00, p = 0.86) | 0.59 (**+0.12**, p < 0.001) |
+
+- **The advantage of the text by `qwen4-35b` does not come from reading itself**: it holds with `deepseek-4-1-flash` as reader, the main test. It is not shown with `gemma4-26b` on FB15k-237.
+- **For a reader that does not reason, the model's text is better than the program's** in three cases of four. The program's text gives rules to apply one by one; a reasoning model does so, a fast one does not. So a good writer turns rules into something easier to use.
+- **It depends on the writer.** None of the three others beats both lists on any graph, with any reader. `gemma4-26b` beats the grouped list on Kinship with one reader (+0.09, p = 0.002), but not the list by hub.
+- The paper's prompt never beats the grouped list. It is below in 10 of the 16 cases at the 0.01 threshold, 8 of them on FB15k-237.
+- With central nodes included, `qwen4-35b` stays ahead of the list by hub on FB15k-237, but not on Kinship, where its texts say little about who has most links.
 
 ## Limits of the third round
 
