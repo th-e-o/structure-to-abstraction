@@ -29,6 +29,7 @@
 <li><strong>Le résumé ne passe jamais devant le graphe rangé.</strong> À 200 liens, l'écart n'est pas démontré. À 3 200, il atteint 20 points, sur les dix graphes (p = 0,002).</li>
 <li><strong>Il ne garde alors que les nœuds centraux.</strong> Sur les voisins communs et les ensembles liés, le lecteur répond au hasard.</li>
 <li><strong>Ranger les liens aide à toutes les tailles,</strong> de 6 à 12 points.</li>
+<li><strong>On peut aussi ne donner que les liens utiles.</strong> Un programme garde les nœuds cités dans les questions, avec leurs voisins. À 3 200 liens, le lecteur obtient 87 % avec 2,5 fois moins de mots. Le gain sur le graphe entier n'est pas démontré (p = 0,014), mais aucune perte n'apparaît.</li>
 </ul>
 <p>Un résumé plus long garderait davantage. Et ce test porte sur un modèle : une personne, elle, ne lira pas 16 000 mots.</p>
 
@@ -72,4 +73,4 @@
 <p><strong>Sur huit autres graphes, cet avantage n'est pas confirmé.</strong> Le texte de <code>qwen4-35b-moe</code> dépasse la liste groupée sur six graphes sur huit, mais sous notre seuil (p = 0,078), et fait jeu égal avec la liste par carrefour. C'est donc une piste, pas une règle.</p>
 
 <h2>Limites</h2>
-<p>Trois modèles gratuits ont lu les textes, et le gain sur les résumés ne tient qu'à un seul rédacteur, <code>qwen4-35b-moe</code>. Les graphes ont de 40 à 2 400 nœuds environ. Le questionnaire laisse en partie deviner les nœuds centraux, car leurs noms y reviennent plus souvent. La <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/graph_tests">méthode et les tableaux complets</a> sont dans le dépôt, en anglais (sections 27 à 34).</p>
+<p>Trois modèles gratuits ont lu les textes, et le gain sur les résumés ne tient qu'à un seul rédacteur, <code>qwen4-35b-moe</code>. Les graphes ont de 40 à 2 400 nœuds environ. Le questionnaire laisse en partie deviner les nœuds centraux, car leurs noms y reviennent plus souvent. La <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/graph_tests">méthode et les tableaux complets</a> sont dans le dépôt, en anglais (sections 27 à 35).</p>
