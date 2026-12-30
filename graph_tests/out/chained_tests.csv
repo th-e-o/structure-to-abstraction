@@ -1,0 +1,26 @@
+comparison,diff,above,graphs,p
+"whole graph - summary, two and three steps",0.01523,5,10,0.75391
+"whole graph - summary, 1 step",0.22031,9,10,0.01562
+"whole graph - summary, 2 step",0.03906,6,10,0.50195
+"whole graph - summary, 3 step",-0.00859,5,10,0.88281
+"useful links - whole graph, two and three steps",0.11641,9,10,0.01953
+"useful links - whole graph, 1 step",0.07031,6,10,0.16797
+"useful links - whole graph, 2 step",0.09062,7,10,0.07812
+"useful links - whole graph, 3 step",0.14219,8,10,0.00781
+"useful links - summary, two and three steps",0.13164,8,10,0.02734
+"useful links - summary, 1 step",0.29063,10,10,0.00195
+"useful links - summary, 2 step",0.12969,7,10,0.07031
+"useful links - summary, 3 step",0.13359,9,10,0.05273
+summary: one step - three steps,0.05703,6,10,0.15039
+"summary: above chance, 1 step",0.12344,8,10,0.01953
+"summary: above chance, 2 step",0.10938,8,10,0.03125
+"summary: above chance, 3 step",0.06641,7,10,0.17578
+useful links: one step - three steps,0.21406,8,10,0.01172
+"useful links: above chance, 1 step",0.41406,10,10,0.00195
+"useful links: above chance, 2 step",0.23906,10,10,0.00195
+"useful links: above chance, 3 step",0.2,8,10,0.00977
+whole graph: one step - three steps,0.28594,10,10,0.00195
+"whole graph: above chance, 1 step",0.34375,10,10,0.00195
+"whole graph: above chance, 2 step",0.14844,10,10,0.00195
+"whole graph: above chance, 3 step",0.05781,6,10,0.23047
+"fall from one to three steps, whole graph - useful links",0.07187,5,10,0.37109

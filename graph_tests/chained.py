@@ -74,9 +74,9 @@ def analyse(f="chained"):
 
 
 def slow3(j):
-    A, g, t, text, L, Q = j; R, api = client("qwen35"); F = [(k, i, x, y) for k in STEPS for i, (x, y) in enumerate(Q[k])]; F = [F[i] for i in np.random.default_rng(191).permutation(len(F))]
+    A, g, t, h, text, L, Q = j; R, api = client("qwen35"); api.max_out = 16000; F = [(k, i, x, y) for k in STEPS for i, (x, y) in enumerate(Q[k])]; F = [F[i] for i in np.random.default_rng(191).permutation(len(F))][12 * h:12 * h + 12]
     p = f"A graph links {len(A)} objects with invented names. The text below describes it and may leave many of its links out. Links have no direction.\n\nTEXT:\n{text}\n\nFor each question, give the probability (0 to 100) that the answer is yes. Use the whole range.\n\n" + "\n".join(f"{n+1}. {ask_(k, x, L)}" for n, (k, _, x, _) in enumerate(F)) + f'\n\nReturn JSON: {{"p": [{len(F)} numbers, in order]}}'
-    v = tries(R, api, W.SYS, p, f"chainslow_{g}_{t}", lambda z: isinstance(z.get("p"), list) and len(z["p"]) == len(F), 3)["p"]; return [dict(graph=g, text=t, steps=k, case=i, truth=y, p=float(q), words=len(text.split())) for (k, i, x, y), q in zip(F, v)]
+    v = tries(R, api, W.SYS, p, f"chain12_{g}_{t}_{h}", lambda z: isinstance(z.get("p"), list) and len(z["p"]) == len(F), 4)["p"]; return [dict(graph=g, text=t, steps=k, case=i, truth=y, p=float(q), words=len(text.split())) for (k, i, x, y), q in zip(F, v)]
 
 
 if __name__ == "__main__":
@@ -93,8 +93,8 @@ if __name__ == "__main__":
         analyse()
     elif sys.argv[1] == "slow":
         rows = []
-        with ThreadPoolExecutor(1) as ex:
-            for j, f in [((g, t), ex.submit(slow3, (A, g, t, T[t], L, Q))) for g, A, L, lines, T, Q in material3(D) for t in TEXTS3[:2]]:
+        with ThreadPoolExecutor(2) as ex:
+            for j, f in [((g, t, h), ex.submit(slow3, (A, g, t, h, T[t], L, Q))) for g, A, L, lines, T, Q in material3(D) for t in TEXTS3[:2] for h in range(4)]:
                 try:
                     rows += f.result()
                 except Exception as e:                       # noqa: BLE001

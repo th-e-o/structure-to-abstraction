@@ -18,3 +18,9 @@ Written before any call. So far the questions were about single links or overall
 - **Second part, secondary:** `qwen4-35b` with low effort, a reader that reasons, answers all 48 questions of a graph in one call, from the whole graph or from the summary. Prediction: it follows the chains in the whole graph and not in the summary.
 - A program answers these questions exactly. The test is about what a model gets from a text.
 - At most two calls at once: the free service is shared.
+
+## Change to the second part, made after the first part's results and before any score of the second
+
+With 48 questions in one call, the reasoning reader used all its 12,000 tokens and returned nothing on the first whole graph. Each graph's questions are now asked in four calls of 12, with at most 16,000 tokens, for both texts. The few summary answers already received in the first form are discarded unread.
+
+In the first part, the whole graph was not better than the summary on chained questions. So the question for this second part is: is the chain lost because the reader does not reason? Main comparison of this part, threshold 0.01: whole graph minus summary, mean of two and three steps.
