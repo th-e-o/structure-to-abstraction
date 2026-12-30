@@ -204,7 +204,7 @@ prompt, so its +0.04 above was a labelling effect. The guided prompt kept +0.07 
 
 # Third round: is there anything to abstract?
 
-Night of 2026-12-29 to 30, free models only, no paid call. Protocols committed before the results of each test: `PROTOCOL_3.md` to `PROTOCOL_7.md`. Models: `gemma4-26b-moe` (no reasoning), `qwen4-35b-moe` (low effort),
+Night of 2026-12-29 to 30, free models only, no paid call. Protocols committed before the results of each test: `PROTOCOL_3.md` to `PROTOCOL_10.md`. Models: `gemma4-26b-moe` (no reasoning), `qwen4-35b-moe` (low effort),
 and for test F `mistral-5-nano` and `deepseek-4-1-flash`. Public graphs come from `huggingface.co/datasets/VLyb` and `linxy/ICEWS14`; they are not copied here.
 
 ```bash
@@ -219,7 +219,8 @@ python graph_tests/which_graphs.py analyse && python graph_tests/meaning.py anal
 2. **What a reader learns from a synthesis is what it states** (test 15), across five writers. "Worse than a random list" holds for three of the five.
 3. **When a graph hides rules between unnamed groups, the paper's prompt misses them; a program finds them** (tests 13, 14). The model can write from the program's list, but rewriting can distort it.
 4. **When groups are familiar categories, three of four models state them by themselves, and also when the links say otherwise** (test 19). Apparent abstraction can come from the words, not from the graph.
-5. Null or failed: categories on news, telling the rule, predicting from regularity when condensing helps, our order of hubs and communities, meaning on a real medical graph.
+5. **On news too, briefs bring together names that the given graph does not link** (test 21), for four writers out of four.
+6. Null or failed: categories on news, telling the rule, predicting from regularity when condensing helps, our order of hubs and communities, meaning on a real medical graph.
 
 ## 10. How much can a program condense? (`condense.py`, `tolerant.py bits`, test D and J1)
 
@@ -377,6 +378,21 @@ Writer and reader `qwen4-35b`, same graphs as test 19, relations moved 0 / 10 / 
 - **Main test met:** with names at random, condensed first minus guided, +0.19 (p = 0.004).
 - The pull of names does not vanish: aligned minus shuffled is still +0.08 with the program's list (p = 0.004).
 - Categories listed in a row per brief, names at random: 1.0 with the program's list, 7.2 without.
+
+## 21. On news, does the brief follow the graph or the names? (`names_news.py`, test P)
+
+256-node news graph, labels dealt at random, paper's prompt, 1,000 words, 10 briefs per writer. Share of pairs named in one sentence:
+
+| Writer | Links given to the model | Links of the original graph, never shown | Same, by chance | Leak | Given links, true names |
+|---|---|---|---|---|---|
+| `gemma4-26b` | 7 % | 8 % | 2 % | **+6 points** | 18 % |
+| `mistral-5-nano` | 23 % | 11 % | 3 % | **+8** | 42 % |
+| `qwen4-35b` | 54 % | 18 % | 10 % | **+8** | 66 % |
+| `deepseek-4-1-flash` | 59 % | 18 % | 8 % | **+9** | 68 % |
+
+- Main test met for the four writers (p = 0.002 each). `gemma4-26b` names together as many pairs of the graph it never saw as of the one it was given.
+- Every writer keeps fewer of the given links when names are shuffled: part of the fidelity measured on the true graph comes from what the model already finds natural.
+- Naming two things in one sentence is not always claiming a link. "Chance" = 200 other random deals of the same labels.
 
 ## Limits of the third round
 
