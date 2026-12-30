@@ -35,3 +35,9 @@ Each is a linear regression with five lags of both series as controls (attention
 **Second measure.** The same six themes from the 90-topic grid, titles classified by a small model (a sample of about 20,700 titles), by week. It is a check, reported beside the main result, not a second chance: a link that shows only there is not claimed.
 
 **What will be said.** "Before" is claimed only if it passes in both periods. No result here is investment advice: costs, delays and trading are not studied.
+
+## Added before any price was joined to the counts
+
+- **Prices.** Daily closes from Yahoo Finance (CL=F, GC=F, DX-Y.NYB, ^GSPC) and Treasury yields from FRED (DGS10, DGS2). 30 December 2026 is dropped, the day is not over.
+- **Closing times differ.** Oil and gold futures settle at about 14:30 and 13:30, before the 16:00 used for titles. A title that reports the end of the session could then look as if it came before the next change. Any *Before* that passes is run again with titles cut at 13:00, and is not claimed if it disappears.
+- **Second measure.** Grid topics per theme, a title counts once: *oil* Iran nuclear, Gulf states, Gaza conflict, Israel politics; *inflation* US inflation; *fed* Federal Reserve policy, Fed independence; *war* Ukraine war, Gaza conflict, Iran nuclear, Israel politics, Syria, Venezuela, Asia security, Defense spending; *tariffs* Trump tariffs, US-China trade war, US-EU trade, Canada trade, India trade; *ai* AI capex boom, Semiconductors, Nvidia, OpenAI, Data centers.
