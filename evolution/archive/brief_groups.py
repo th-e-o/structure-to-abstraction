@@ -16,21 +16,21 @@ import choose as C
 import run as E
 from free_api import Free
 
-CONDS = ("articles", "names", "groups", "editors")
-B.PAIRS = [("groups", "names"), ("groups", "articles"), ("names", "articles"), ("editors", "groups")]
+CONDS = {"wikinews_en": ("articles", "names", "groups", "editors"), "globalvoices": ("articles", "names", "grid", "editors")}
+B.PAIRS = [("groups", "names"), ("groups", "articles"), ("names", "articles"), ("editors", "groups"), ("grid", "names"), ("grid", "articles"), ("editors", "grid")]
 LABEL = ("Each group below holds the headlines of press articles that a program found similar. Give each group the short name under which a news editor would file it: a country, a person, an organisation, an event or a subject. "
          "Name what most of its articles share, at most 5 words, and be as specific as the articles allow. Give the name only. If its articles have nothing precise in common, answer \"none\".")
 MOST = 1300                                                                 # articles in one prompt
 
 
 def cases(folder, source, days, n, api):
-    pos, V = F.vectors(folder); out = []
+    pos, V = F.vectors(folder); out = []; f = F.HERE / "out/grid_codes.json"; grid = json.loads(f.read_text(encoding="utf-8")) if source == "globalvoices" and f.exists() else {}
     for w in F.windows(folder, source, days):
         ch = [r for r in w["R"] if r["kind"]]; q = np.asarray(w["q"]); inw = q >= F.GUARD; y = w["y"]
         if not ch or inw.sum() > MOST:
             continue
-        rng = np.random.default_rng([days, w["st"]]); N = list(y.names); G = F.clustered(w, pos, V); cnt = lambda r: np.bincount(q[sorted(r["set"])], minlength=F.GUARD + F.W); C.N = 20
-        pick = lambda coded: C.pick(C.candidates(y.assign(names=coded), q, w["vol"]), "mixed"); a, b = pick(N), pick([g | x for g, x in zip(G, N)]); C.N = 10
+        rng = np.random.default_rng([days, w["st"]]); N = list(y.names); G = [set(grid.get(i, [])) for i in y.id] if grid else F.clustered(w, pos, V); cnt = lambda r: np.bincount(q[sorted(r["set"])], minlength=F.GUARD + F.W); C.N = 20
+        pick = lambda coded: C.pick(C.candidates(y.assign(names=coded), q, w["vol"]), "mixed"); a, b = pick(N), pick(G if grid else [g | x for g, x in zip(G, N)]); C.N = 10
         fmt = lambda x, name: B.line(name, C.direction(x, "mixed"), x["s"], None if x["rule"] else x["span"])
         still = [r for r in w["R"] if not r["kind"] and len(r["set"]) >= 5]; still = [still[i] for i in rng.permutation(len(still))[:8]]
         ed = [ch[i] for i in rng.permutation(len(ch))[:20]]; topics = [dict(name=r["name"], kind=r["kind"] or "no change") for r in ch + still]
@@ -45,13 +45,13 @@ def cases(folder, source, days, n, api):
             p = LABEL + "\n\n" + "\n\n".join(f"GROUP {i + 1}\n" + "\n".join("- " + t for t in g) for i, g in enumerate(w.pop("shown"))) + '\n\nReturn JSON with all groups: {"1": "name", "2": "name", ...}'
             names = E.R.parse(api.chat("You are an archivist in a newsroom.", p, f"label_{source}_{days}_{w['start']}"))
         k = 0; got = []
-        for x, line in w["lists"]["groups"]:
+        for x, line in w["lists"].pop("groups"):
             if x.startswith("group "):
                 k += 1; x = str(names.get(str(k)) or "").strip()
                 x = re.sub(r"^(country|person|organi[sz]ation|event|subject)s?\s*[:,]\s*", "", x, flags=re.I); x = "" if x.lower() == "none" else x
             if x and not any(g.startswith(x + ": ") for g in got):
                 got.append(line.replace("%s", x, 1))
-        w["lists"]["groups"] = got
+        w["lists"]["grid" if grid else "groups"] = got
     return out
 
 
@@ -61,5 +61,5 @@ if __name__ == "__main__":
     if a.cmd == "analyse":
         sys.exit(B.analyse(out))
     mk = lambda m: Free(m, F.HERE / "cache" / re.sub(r"\W+", "_", m)); ws = cases(a.args[0], a.args[1], a.days, a.windows, mk("gemma4-26b-moe"))
-    print(len(ws), "windows,", sum(t["kind"] != "no change" for w in ws for t in w["topics"]), "changes; longest prompt", max(len(B.write_prompt(w, "groups")) for w in ws) // 4, "tokens"); print("\n".join(ws[0]["lists"]["groups"]))
-    B.run(ws, mk(a.writer), a.writer, {r: mk(r) for r in a.readers}, out, CONDS)
+    print(len(ws), "windows,", sum(t["kind"] != "no change" for w in ws for t in w["topics"]), "changes; longest prompt", max(len(B.write_prompt(w, "names")) for w in ws) // 4, "tokens"); print("\n".join(ws[0]["lists"][CONDS[a.args[1]][2]]))
+    B.run(ws, mk(a.writer), a.writer, {r: mk(r) for r in a.readers}, out, CONDS[a.args[1]])
