@@ -204,7 +204,7 @@ prompt, so its +0.04 above was a labelling effect. The guided prompt kept +0.07 
 
 # Third round: is there anything to abstract?
 
-Night of 2026-12-29 to 30, free models only, no paid call. Protocols committed before the results of each test: `PROTOCOL_3.md` to `PROTOCOL_21.md`. Models: `gemma4-26b-moe` (no reasoning), `qwen4-35b-moe` (low effort),
+Night of 2026-12-29 to 30, free models only, no paid call. Protocols committed before the results of each test: `PROTOCOL_3.md` to `PROTOCOL_22.md`. Models: `gemma4-26b-moe` (no reasoning), `qwen4-35b-moe` (low effort),
 and for test F `mistral-5-nano` and `deepseek-4-1-flash`. Public graphs come from `huggingface.co/datasets/VLyb` and `linxy/ICEWS14`; they are not copied here.
 
 ```bash
@@ -590,6 +590,34 @@ Planned after test Y, on ten graphs not used there: the paper's news graph, poli
 - **With a reader that reasons** (`qwen4-35b`, 2 repetitions), the gain of the full neighbour list is small and short of the threshold (+0.05, 7 of 8, p = 0.031). It is already near the maximum, whatever the order. 5 of its 80 readings are missing, all on UMLS and Kinship, so two graphs drop out of this comparison.
 - **Not new in itself.** On graphs of 5 to 20 nodes, [Fatemi et al.](https://arxiv.org/abs/2310.04560) already found that listing each node with its neighbours usually works best, and [Ge et al.](https://arxiv.org/abs/2402.07140) that ordered edges beat random ones. What we add: graphs of 44 to 256 nodes, real knowledge graphs with invented names, overall questions, and the comparison with a summary.
 - For the paper: its prompt gives the edges as a plain list. The order of that list is a choice that can change what a fast model draws from the graph.
+
+## 32. The layout of the links changes the summary (`layout_summary.py`, `layout_lists.py`, test AA)
+
+Same links, same prompt (the paper's), 600 words; only the layout given to the writer changes: one link per line in random order, as in the paper, or each node with all its neighbours. Reader: `deepseek-4-1-flash` without reasoning. Overall score = mean of the three kinds. Unit: the graph.
+
+| Writer | Graphs | One link per line | Each node with its neighbours | Difference |
+|---|---|---|---|---|
+| `deepseek-4-1-flash`, no reasoning | 10 of test Z | 0.66 | 0.67 | +0.01 (p = 0.44) |
+| `gemma4-26b`, no reasoning | 10 of test Z | 0.62 | 0.63 | +0.02 (p = 0.38) |
+| `qwen4-35b`, reasons | 10 of test Z | 0.71 | 0.76 | +0.05 (8 of 10, p = 0.014) |
+| **`qwen4-35b`, replication** | **8 of test X** | 0.73 | **0.83** | **+0.09 (8 of 8, p = 0.008)** |
+
+- **First prediction wrong:** no gain is shown for the two writers that do not reason. For `qwen4-35b`, where we expected none, the gain was just short of the threshold. We fixed a replication on eight other graphs, and it is met.
+- These summaries state 42 % of the links against 32 %, but that second test is not met (6 of 8, p = 0.086).
+
+**Against lists of the same length,** on the eight graphs (fixed after the replication):
+
+| | Overall | Neighbours and sets only | Central nodes only |
+|---|---|---|---|
+| Summary, from each node with its neighbours | **0.83** | 0.77 | 0.95 |
+| Summary, from one link per line | 0.73 | 0.65 | 0.92 |
+| List by hub | 0.74 | 0.77 | 0.68 |
+| Grouped list | 0.74 | 0.71 | 0.80 |
+
+- With the better layout, **the paper's own prompt beats the list by hub overall** (+0.09, 8 of 8, p = 0.008). Against the grouped list the gain is the same size but short of the threshold (7 of 8, p = 0.031).
+- **The advantage comes from central nodes**, which a summary names and a short list hides, and which the questionnaire partly gives away (section 27). On neighbours and sets the summary is level with the list by hub (0.00, p = 0.95).
+- With one link per line, as in the paper, the summary is level with both lists overall. So part of what earlier sections call a weakness of the summary comes from the layout of its input.
+- One writer, one reader, invented names. Not tested: the paper's measure of recovered relations, at the paper's lengths.
 
 ## Limits of the third round
 
