@@ -1,5 +1,6 @@
 """Shared pieces: free models of a public Open WebUI service, cached calls, scores."""
 import hashlib, json, sys, threading, time, urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import numpy as np
 
@@ -44,12 +45,15 @@ if VF.exists():
 
 
 def embed(texts):
-    todo = [t for t in dict.fromkeys(texts) if t not in VEC]
-    for i in range(0, len(todo), 128):
-        c = todo[i:i + 128]; d = post("embeddings", dict(model="qwen3-embedding-8b", input=c), 180)["data"]
-        with LOCK:
-            for t, y in zip(c, sorted(d, key=lambda y: y["index"])):
-                v = np.array(y["embedding"], np.float32); VEC[t] = v / np.linalg.norm(v)
+    todo = [t for t in dict.fromkeys(texts) if t not in VEC]; parts = [todo[i:i + 128] for i in range(0, len(todo), 128)]
+
+    def go(c):
+        for t, y in zip(c, sorted(post("embeddings", dict(model="qwen3-embedding-8b", input=c), 180)["data"], key=lambda y: y["index"])):
+            v = np.array(y["embedding"], np.float32); VEC[t] = v / np.linalg.norm(v)
+    for i in range(0, len(parts), 16):
+        with ThreadPoolExecutor(4) as ex:
+            list(ex.map(go, parts[i:i + 16]))
+        save_vectors(); print("embedded", min(len(todo), (i + 16) * 128), "/", len(todo), flush=True)
     return np.stack([VEC[t] for t in texts])
 
 
