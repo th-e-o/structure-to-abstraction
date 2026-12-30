@@ -17,8 +17,8 @@ import choose as C
 import run as E
 from free_api import Free
 
-CONDS = {"wikinews_en": ("articles", "names", "groups", "editors"), "globalvoices": ("articles", "names", "grid", "editors", "grid10", "names10_told", "grid10_told")}
-B.PAIRS = [("groups", "names"), ("groups", "articles"), ("names", "articles"), ("editors", "groups"), ("grid", "names"), ("grid", "articles"), ("editors", "grid"), ("grid10_told", "grid"), ("grid10_told", "names10_told"), ("grid10", "grid"), ("grid10_told", "grid10"), ("grid10_told", "articles"), ("names10_told", "articles")]
+CONDS = {"wikinews_en": ("articles", "names", "groups", "editors", "names10_told", "groups10_told"), "globalvoices": ("articles", "names", "grid", "editors", "grid10", "names10_told", "grid10_told")}
+B.PAIRS = [("groups", "names"), ("groups", "articles"), ("names", "articles"), ("editors", "groups"), ("grid", "names"), ("grid", "articles"), ("editors", "grid"), ("grid10_told", "grid"), ("grid10_told", "names10_told"), ("groups10_told", "names10_told"), ("groups10_told", "groups"), ("groups10_told", "articles"), ("names10_told", "names"), ("grid10", "grid"), ("grid10_told", "grid10"), ("grid10_told", "articles"), ("names10_told", "articles")]
 LABEL = ("Each group below holds the headlines of press articles that a program found similar. Give each group the short name under which a news editor would file it: a country, a person, an organisation, an event or a subject. "
          "Name what most of its articles share, at most 5 words, and be as specific as the articles allow. Give the name only. If its articles have nothing precise in common, answer \"none\".")
 MOST = 1300                                                                 # articles in one prompt
@@ -58,6 +58,7 @@ def cases(folder, source, days, n, api):
             if x and not any(g.startswith(x + ": ") for g in got):
                 got.append(line.replace("%s", x, 1))
         w["lists"]["grid" if grid else "groups"] = got
+        w["lists"].update(names10_told=w["lists"]["names"][:10], groups10_told=got[:10]) if not grid else None
         if grid:                                                             # part 4: the 10 first lines, and an order to state them
             L = w["lists"]; L.update(grid10=got[:10], grid10_told=got[:10], names10_told=L["names"][:10])
     return out
