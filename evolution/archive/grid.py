@@ -1,5 +1,5 @@
 """Part 3: a small model files each article under a grid given beforehand. Design in PROTOCOL.md.
-Usage: python evolution/archive/grid.py code /folder | code_long /folder | score /folder | score_long /folder
+Usage: python evolution/archive/grid.py code /folder | code_long /folder | score /folder | score_long /folder | own /folder | score_own /folder
 """
 import json
 import os
@@ -40,16 +40,20 @@ def texts(folder, ids):
 
 def code(folder, long=False):
     FILE, PART = (LONG, FEW) if long else (globals()["FILE"], globals()["PART"])
-    ws, names = base(folder); A = {}; ok = set(names); done = json.loads(FILE.read_text(encoding="utf-8")) if FILE.exists() else {}
+    ws, names = base(folder); A = {}
     for w in spaced(ws) if long else ws:
         A.update({i: f"{t} | {l}" for i, t, l in zip(w["y"].id, w["y"].title, w["y"].lead)})
     A = texts(folder, set(A)) if long else A
-    api = Free("gemma4-26b-moe", F.HERE / "cache/gemma4_26b_moe", 6000); print(len(A), "articles,", len(names), "topics", flush=True)
+    file_under(Free("gemma4-26b-moe", F.HERE / "cache/gemma4_26b_moe", 6000), A, names, FILE, PART, "grid" + ("long" if long else ""))
+
+
+def file_under(api, A, names, FILE, PART, tag):
+    ok = set(names); done = json.loads(FILE.read_text(encoding="utf-8")) if FILE.exists() else {}; print(len(A), "articles,", len(names), "topics", flush=True)
     for attempt in range(3):
         ids = sorted(i for i in A if i not in done); ids = [ids[k] for k in np.random.default_rng(attempt).permutation(len(ids))]
         def one(b):
             a = E.R.parse(api.chat(SYS, "TOPICS\n" + "; ".join(names) + "\n\n" + ASK + "\n\nARTICLES\n" + "\n".join(f"{k + 1}. {A[i]}" for k, i in enumerate(b))
-                                   + '\n\nReturn JSON with all numbers: {"1": ["topic", ...], "2": [], ...}', f"grid{'long' if long else ''}{attempt}"))
+                                   + '\n\nReturn JSON with all numbers: {"1": ["topic", ...], "2": [], ...}', f"{tag}{attempt}"))
             return {i: [t for t in a[str(k + 1)] if t in ok] for k, i in enumerate(b) if isinstance(a.get(str(k + 1)), list)} if len(a) == len(b) else {}
         with ThreadPoolExecutor(int(os.environ.get("WORKERS", 4))) as ex:
             for f in [ex.submit(one, ids[k:k + PART]) for k in range(0, len(ids), PART)]:
@@ -66,6 +70,37 @@ def code(folder, long=False):
 def by_word(y, names):
     short = {n: re.compile(r"\b" + re.escape(re.sub(r"\s*\(.*\)", "", n)) + r"\b", re.I) for n in names}
     return [{n for n, p in short.items() if p.search(t)} for t in y.title + " | " + y.lead]
+
+
+def own(folder):
+    """Part 7: the model writes the grid from old headlines, then files the later windows under it."""
+    ws, names = base(folder); ws = spaced(ws)[1:]; old = ws[0]["d"].iloc[ws[0]["old"]].title; api = Free("gemma4-26b-moe", F.HERE / "cache/gemma4_26b_moe", 12000)
+    heads = old.sample(400, random_state=0).tolist(); f = F.HERE / "out/own_grid.json"
+    for k in range(0 if f.exists() else 5):
+        a = E.R.parse(api.chat(SYS, "Global Voices is an international news site that reports what bloggers and citizens of many countries write.\n\nSOME OF ITS HEADLINES\n" + "\n".join(heads)
+                               + "\n\nWrite the fixed list of topics under which all its articles, past and future, will be filed: the countries and regions of the world it may cover, and broad themes. Between 150 and 300 short names, no duplicates."
+                               + '\n\nReturn JSON: {"topics": ["...", ...]}', f"own{k}"))
+        g = sorted({t.strip() for t in a.get("topics", []) if isinstance(t, str) and t.strip()})
+        if len(g) >= 100:
+            f.write_text(json.dumps(g, ensure_ascii=False, indent=0), encoding="utf-8"); break
+    g = json.loads(f.read_text(encoding="utf-8")); print(len(g), "topics,", len(set(g) & set(names)), "with the name of an editors' topic:", "; ".join(g), flush=True)
+    A = {i: f"{t} | {l}" for w in ws for i, t, l in zip(w["y"].id, w["y"].title, w["y"].lead)}; file_under(api, A, g, F.HERE / "out/grid_codes_own.json", PART, "own")
+
+
+def score_own(folder):
+    from run import test as T
+    ws, names = base(folder); S, O = (json.loads(f.read_text(encoding="utf-8")) for f in (FILE, F.HERE / "out/grid_codes_own.json")); rows = []; rng = np.random.default_rng(0); t = []
+    for w in spaced(ws)[1:]:
+        if np.mean([i in O for i in w["y"].id]) < .98:
+            continue
+        for m, c in (("names", list(w["y"].names)), ("editors' grid", [set(S.get(i, [])) for i in w["y"].id]), ("own grid", [set(O.get(i, [])) for i in w["y"].id])):
+            for k in (10, 20):
+                r, g, _, _ = F.scores(w, c, k); rows.append(dict(start=w["st"], method=m, n=k, recall=r, precision=g))
+    d = pd.DataFrame(rows); d.round(4).to_csv(F.HERE / "out/grid_own_windows.csv", index=False); print(d.groupby(["n", "method"])[["recall", "precision"]].mean().round(3))
+    for k in (20, 10):
+        for v in ("recall", "precision"):
+            x = d[d.n == k].pivot(index="start", columns="method", values=v); t += [dict(topics=k, value=v, contrast=f"own grid - {b}", **T(x["own grid"] - x[b], rng)) for b in ("names", "editors' grid")]
+    t = pd.DataFrame(t); t.round(4).to_csv(F.HERE / "out/grid_own_tests.csv", index=False); print(t.round(3).to_string())
 
 
 def score_long(folder):
@@ -107,4 +142,4 @@ def score(folder):
 
 
 if __name__ == "__main__":
-    {"code": code, "code_long": lambda f: code(f, True), "score": score, "score_long": score_long}[sys.argv[1]](sys.argv[2])
+    {"code": code, "code_long": lambda f: code(f, True), "score": score, "own": own, "score_own": score_own, "score_long": score_long}[sys.argv[1]](sys.argv[2])

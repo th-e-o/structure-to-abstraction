@@ -98,3 +98,14 @@ Written before its calls. In part 3 the model saw the headline and about 25 word
 whose articles are at least 98 % filed, and the number of windows is given. The change of batch size and of text come together, so a gain cannot be given to one of them.
 
 Amended after about 200 calls and before any scoring, only because the whole filing would take over two hours of a shared service: 24 windows, evenly spaced among the 65, instead of all.
+
+## Results of part 6
+
+24 windows, all articles filed. Recall among 20 topics: .65 from the text against .64 from headline and 25 words, +1 point, interval −8 to +13, p = 0.88. **Not shown.** With 10 topics −3 points, p = 0.76. The filing itself finds more of the editors' topics (42 % against 35 %) and is a little less exact (77 % of the topics given are theirs, against 83 %).
+Precision of the list among 20 topics +5 points, p = 0.013, secondary. The interval is wide: a gain or loss of some points is not excluded. Counting forgives a partial filing, so headline and 25 words are kept for what follows, at a third of the calls.
+
+## Part 7: a grid that does not come from the editors
+
+Written before its calls. The grid of part 3 is the editors' own, so its gain may only say that the answer key was given. Here `gemma4-26b-moe` writes the grid in one call, from one sentence on the outlet and 400 headlines drawn at random among the articles published before the second of the 24 windows
+of part 6. It never sees the editors' categories. The first grid that parses with at least 100 topics is kept, whatever it is. The same model then files the articles of the 23 later windows under it, from headline and 25 words, with the instruction of part 3 (`grid.py own`).
+**Primary test:** recall among 20 topics, own grid minus `names`, 23 windows, threshold 0.05. Also reported: own grid minus the editors' grid, whose interval says how much is lost, 10 topics, precision, and the share of the editors' 299 topics whose exact name is in the own grid.
