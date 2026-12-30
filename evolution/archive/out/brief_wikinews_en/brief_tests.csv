@@ -1,0 +1,9 @@
+writer,reader,contrast,n,diff,lo,hi,p
+gemma4-26b-moe,mistral-5-nano,groups - names,22,0.0669,-0.0758,0.226,0.4442
+gemma4-26b-moe,mistral-5-nano,groups - articles,22,0.2312,0.1035,0.3727,0.0022
+gemma4-26b-moe,mistral-5-nano,names - articles,26,0.1692,0.0967,0.2488,0.0002
+gemma4-26b-moe,mistral-5-nano,editors - groups,22,0.4475,0.3063,0.5915,0.0
+gemma4-26b-moe,qwen4-35b-moe,groups - names,26,0.0521,-0.0727,0.1952,0.48
+gemma4-26b-moe,qwen4-35b-moe,groups - articles,26,0.2909,0.1746,0.4136,0.0001
+gemma4-26b-moe,qwen4-35b-moe,names - articles,26,0.2388,0.1346,0.3516,0.0004
+gemma4-26b-moe,qwen4-35b-moe,editors - groups,26,0.4769,0.3422,0.6169,0.0

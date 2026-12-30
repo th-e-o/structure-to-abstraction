@@ -42,3 +42,20 @@ Written before any brief, after reading the lists made for three Wikinews window
 - **Primary test, Global Voices:** `groups` minus `articles`, share of editors' changes stated, threshold 0.025, both readers. **Second primary:** `groups` minus `names`, threshold 0.025, both readers. Also reported: false changes on stable
   categories.
 - Runs whatever the result of the list test.
+
+## Result on Global Voices: the gain is not repeated
+
+Groups + names minus names: -3 points weekly (.32 against .36, p = 0.22) and +7 two-weekly (p = 0.18). Not better than shuffled groups weekly (p = 0.98). **The primary test fails.** Articles about one country cover very different matters,
+so similarity does not bring them together, and that is how these editors file.
+
+## Part 3: a grid given beforehand
+
+Written after that result and before any call. The right topics depend on who files: events and places at Wikinews, countries and themes at Global Voices. So nobody can guess them from the articles alone, but a reader can say once what they
+follow. Here the grid is given: the 299 categories of Global Voices that are neither a format nor a language, without any hint of which ones move.
+
+- `grid`: `gemma4-26b-moe` reads the articles in groups of 40 drawn at random over all windows, headline and 25 words, and files each one under the names of the grid that apply. No date is shown. The program counts and ranks as before, 20 topics.
+- `grid by word`: no model; an article is filed under a name of the grid if that name is written in it.
+- Weekly windows of Global Voices (65), already used once for the test above, but with nothing tuned on them here.
+- **Primary tests**, recall of the editors' changes, 20 topics, paired by window, threshold 0.025 each: `grid` minus `names`, and `grid` minus `grid by word` (is the model needed?).
+- If the first holds, the brief is written as planned in part 2 on Global Voices with this list in place of the groups: `grid` minus `articles` and `grid` minus `names`, threshold 0.025, both readers.
+- This measures what a program does for a reader who already knows their grid. It says nothing about topics that no grid contains.
