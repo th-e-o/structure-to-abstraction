@@ -15,7 +15,8 @@
 <p>We then built graphs that hide rules: eight groups, whose members are linked to those of other groups. Names are invented, and 10% of links were moved at random. Each text has 200 words. A reader then says, for pairs of nodes, whether they are linked. Guessing gives 50%.</p>
 {{RULE_BARS}}
 <p>With the paper's prompt, the reader stays close to guessing. If a program finds the groups first and the model then writes, it reaches 84%. The gain holds with two free models, on graphs where 10% to 40% of links were moved (p = 0.002 and 0.004, tests fixed in advance). It shrinks as exceptions become numerous.</p>
-<p>Faced with these graphs, one of the models wrote that some nodes were "synchronizing peripheral actors" and that shifts "rapidly propagate through the entire graph". None of this was in the data.</p>
+<p>On real public graphs, the advantage is less clear. In medicine, the reader reaches 89% with the program and then the model, against 61% with the paper's prompt, but a plain list by hub already gives 84%. This comparison is descriptive.</p>
+<p>Faced with the artificial graphs, one of the models wrote that some nodes were "synchronizing peripheral actors" and that shifts "rapidly propagate through the entire graph". None of this was in the data.</p>
 
 <h2>Rewriting a rule can distort it</h2>
 <p>A program that tolerates exceptions holds up better when 20% of links were moved: 77%, against 68% for the exact program. But when the model rewrites its rules, the reader loses about 10 points with both models. The model sometimes adds false facts, for example that a group is densely linked inside when it is not. This comparison was not planned in advance.</p>
@@ -33,7 +34,7 @@
 <p>On a real medical graph, keeping the real names did not make summaries more useful than shuffled names, once we remove what the reader guesses without any text.</p>
 <p>The same tendency shows on news. We kept the shape of the paper's graph but dealt its names at random. All four models then name together, in one sentence, 8% to 18% of the pairs linked in the true graph, which they did not see and which the given graph does not contain. Chance would give 2% to 10% (p = 0.002 for each). So a news summary mixes the graph with what the model already knows.</p>
 
-<p>On graphs with rules, a program largely protects against this. When <code>qwen4-35b-moe</code> is given the groups computed from the links, the reader goes from 51% to 80% on the shuffled names. A test fixed in advance, over all levels of disorder, confirms the gain (p = 0.004). The texts then list one category in a row on average, against seven without the program.</p>
+<p>On graphs with rules, a program largely protects against this. When <code>qwen4-35b-moe</code> is given the groups computed from the links, the reader goes from 51% to 80% on the shuffled names. A test fixed in advance, over all levels of disorder, confirms the gain (p = 0.004). The texts then list one category in a row on average, against seven without the program. The gain is confirmed with <code>deepseek-4-1-flash</code> and <code>mistral-5-nano</code>, but does not reach our threshold with <code>gemma4-26b-moe</code>.</p>
 
 <p>Hiding the names is not enough. When the model writes with codes that are turned back into names afterwards, the false groups disappear, but it does not find the true ones. On news, the two most faithful writers even keep fewer links than with names. Names help when they agree with the graph, and mislead when they contradict it.</p>
 

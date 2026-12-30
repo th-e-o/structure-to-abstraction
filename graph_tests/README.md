@@ -204,7 +204,7 @@ prompt, so its +0.04 above was a labelling effect. The guided prompt kept +0.07 
 
 # Third round: is there anything to abstract?
 
-Night of 2026-12-29 to 30, free models only, no paid call. Protocols committed before the results of each test: `PROTOCOL_3.md` to `PROTOCOL_10.md`. Models: `gemma4-26b-moe` (no reasoning), `qwen4-35b-moe` (low effort),
+Night of 2026-12-29 to 30, free models only, no paid call. Protocols committed before the results of each test: `PROTOCOL_3.md` to `PROTOCOL_11.md`. Models: `gemma4-26b-moe` (no reasoning), `qwen4-35b-moe` (low effort),
 and for test F `mistral-5-nano` and `deepseek-4-1-flash`. Public graphs come from `huggingface.co/datasets/VLyb` and `linxy/ICEWS14`; they are not copied here.
 
 ```bash
@@ -327,6 +327,8 @@ One more sentence in the guided prompt: there are hidden groups, find them first
 Condensed first minus paper's prompt: 0.33 (p = 0.11) and 0.49 (p = 0.015), below the threshold.
 
 - Even a perfect reader gives 0.19 (p = 0.36): the exact program can need more than 200 words, and saving says nothing about what fits in a given length.
+- **By family, `qwen4-35b`** (paper's prompt / condensed first / list by hub): medicine 0.61 / 0.89 / 0.84, family relations 0.56 / 0.67 / 0.66, news 0.58 / 0.72 / 0.82, WordNet 0.66 / 0.71 / 0.71. Condensed first is above the paper's prompt on 19 of 22 public
+  graphs (18 with `gemma4-26b`), but hardly above a plain list by hub. Descriptive, not a planned test.
 - **Stars are the exception where the paper's prompt wins:** when one node is linked to almost all others, it scores 0.88 to 1.00 with `qwen4-35b` and 0.73 to 1.00 with `gemma4-26b`, and lists do worse because they enumerate.
 
 ## 18. Which regularities does a model state by itself? (`kinds.py`, test M)
@@ -379,6 +381,9 @@ Writer and reader `qwen4-35b`, same graphs as test 19, relations moved 0 / 10 / 
 - **Main test met:** with names at random, condensed first minus guided, +0.19 (p = 0.004).
 - The pull of names does not vanish: aligned minus shuffled is still +0.08 with the program's list (p = 0.004).
 - Categories listed in a row per brief, names at random: 1.0 with the program's list, 7.2 without.
+
+**Other writers (added after test Q, planned before the calls).** Condensed first minus guided prompt, names at random: `deepseek` +0.27 (p = 0.002), `mistral` +0.24 (p = 0.002), both read by `qwen4-35b`; `gemma4-26b`, reading itself, +0.03
+(p = 0.023), not met. So the remedy holds for three writers of four. At 10 % moved: 0.83 and 0.81 for the first two, against 0.54 and 0.49 with the guided prompt.
 
 ## 21. On news, does the brief follow the graph or the names? (`names_news.py`, test P)
 
