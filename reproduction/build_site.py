@@ -347,7 +347,7 @@ def menu(cur, up):
                 out += "<ul>"; op = True
             here = ' aria-current="page"' if f == cur else ""
             out += f'<li><a href="{f}.html"{here}>{label}</a></li>'
-    return out + f'<li><a href="{up}dashboard/graph_linkage_explorer.html">{UI[LANG]["explorer"]}</a></li></ul>'
+    return out + f'<li><a href="{up}dashboard/graph_linkage_explorer.html">{UI[LANG]["explorer"]}</a></li><li><a href="admin.html">Admin</a></li></ul>'
 
 
 def build(scores):
