@@ -124,3 +124,12 @@ Written before its calls. `../memory/` finds that this division of work helps, b
   exits first. The brief is then written as in part 2 with this list. Nothing is tuned.
 - **Primary test:** `named` minus `articles`, threshold 0.05, both readers, writer `gemma4-26b-moe`. Also reported: `named` minus `coded20` and minus `auto`, and the second writer `deepseek-4-1-flash`.
 - The other conditions are read again because the order of the topics is now fixed; results are stored in `out/part6/`.
+
+## Part 7: does the gain of part 6 hold with more data, and why is it small?
+
+Written before its calls. Part 6 stated 19 to 22 % of the editors' changes against 9 % and just missed its rule.
+
+- **More data:** the same test on all the weekly windows (8 x 7 days, before and after 2008) with at least one reference change. They cover partly the same months as the two-weekly windows, so they are other changes, not an
+  independent sample. Conditions `articles`, `named` and `editors`, writer `gemma4-26b-moe`, same two readers, same prompts with the length of a period changed. **Primary test:** `named` minus `articles`, threshold 0.05, both readers.
+- **Why** (no call, on part 6, descriptive): each change is sorted by whether its category is matched by a topic of the list (article overlap of 0.3 or more), with the right direction, with another one, or not at all, and by
+  whether the articles contain the name of the category.

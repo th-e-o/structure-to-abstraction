@@ -39,14 +39,14 @@ def line(name, kind, s, span=None):
     return f"{name}: no clear change ({n} articles)"
 
 
-def cases(folder, n):
+def cases(folder, n, days=14):
     out = []; tags = json.loads((C.OUT / "tags.json").read_text(encoding="utf-8")) if (C.OUT / "tags.json").exists() else {}
     for part in ("dev", "test"):
-        for st, y, q, vol, R, after in C.windows(folder, 14, part):
+        for st, y, q, vol, R, after in C.windows(folder, days, part):
             ch = [r for r in R if r["kind"]]
             if not ch:
                 continue
-            rng = np.random.default_rng([14, st]); c = C.candidates(y, q, vol); w = np.asarray(q) >= GUARD
+            rng = np.random.default_rng([days, st]); c = C.candidates(y, q, vol); w = np.asarray(q) >= GUARD
             fmt = lambda xs, m: [line(x["name"], C.direction(x, m), x["s"], None if x["rule"] and m == "mixed" else x["span"]) for x in xs]
             cnt = lambda r: np.bincount(np.asarray(q)[sorted(r["set"])], minlength=GUARD + W)
             still = [r for r in R if not r["kind"] and len(r["set"]) >= 5]; still = [still[i] for i in rng.permutation(len(still))[:8]]
@@ -54,7 +54,7 @@ def cases(folder, n):
             topics = [dict(name=r["name"], kind=r["kind"] or "no change") for r in ch + still]
             c2 = C.candidates(y.assign(names=[set(n) | set(tags.get(i, [])) for i, n in zip(y.id, y.names)]), q, vol); C.N = 20
             long = dict(names20=fmt(C.pick(c, "mixed"), "mixed"), coded20=fmt(C.pick(c2, "mixed"), "mixed")); C.N = 10
-            out.append(dict(start=st, part=part, topics=[topics[i] for i in rng.permutation(len(topics))],
+            out.append(dict(start=st, part=part, days=days, topics=[topics[i] for i in rng.permutation(len(topics))],
                             articles=[[int(q[i] - GUARD), f"{y.title[i]} | {y.lead[i]}"] for i in rng.permutation(len(y)) if w[i]],
                             lists=dict(random=fmt(C.pick(c, "random", rng), "burst"), auto=fmt(C.pick(c, "mixed"), "mixed"), editors=[line(r["name"], r["kind"], cnt(r)) for r in ed], **long)))
     return out[:n]
@@ -66,7 +66,7 @@ NAME = ("List the 30 topics of this press review whose presence changes most ove
 
 def name_topics(api, w, tag):
     """Part 6: the model names topics after reading the review, a program looks them up and counts. Clear entries and exits first, 20 lines at most."""
-    p = f"{INTRO.format(d=14)}\n\n{NAME}\n\n{write_prompt(w, 'articles').split(chr(10) * 2, 2)[2].rsplit(chr(10) * 2, 1)[0]}" + '\n\nReturn JSON: {"topics": ["name", ...]}'
+    p = f"{INTRO.format(d=w['days'])}\n\n{NAME}\n\n{write_prompt(w, 'articles').split(chr(10) * 2, 2)[2].rsplit(chr(10) * 2, 1)[0]}" + '\n\nReturn JSON: {"topics": ["name", ...]}'
     out = []; big, api.max_out = getattr(api, "max_out", 0), 3000                          # 30 names; a runaway answer is cut
     try:
         x = api.chat(E.WRITE_SYS, p, "name_" + tag)
@@ -88,7 +88,7 @@ def name_topics(api, w, tag):
 def write_prompt(w, cond):
     body = "\n\n".join(f"PERIOD {i + 1}\n" + "\n".join("- " + a for p, a in w["articles"] if p == i) for i in range(W))
     extra = "\n\nPRESENCE OF SOME TOPICS, COUNTED BY A PROGRAM IN THE SAME ARTICLES\n" + "\n".join(w["lists"][cond]) if cond != "articles" else ""
-    return f"{INTRO.format(d=14)}\n\n{TASK}\n\n{body}{extra}\n\n" 'Return JSON: {"brief": "<the brief>"}'
+    return f"{INTRO.format(d=w['days'])}\n\n{TASK}\n\n{body}{extra}\n\n" 'Return JSON: {"brief": "<the brief>"}'
 
 
 def read_prompt(w, brief):
@@ -132,10 +132,10 @@ def one(writer, readers, name, w, cond):
     return out
 
 
-def run(ws, writer, name, readers, out):
+def run(ws, writer, name, readers, out, conds=CONDS):
     res = []
     with ThreadPoolExecutor(int(os.environ.get("WORKERS", 4))) as ex:
-        for k, f in [((w["start"], c), ex.submit(one, writer, readers, name, w, c)) for w in ws for c in CONDS]:
+        for k, f in [((w["start"], c), ex.submit(one, writer, readers, name, w, c)) for w in ws for c in conds]:
             try:
                 res += f.result()
             except Exception as e:
@@ -160,19 +160,20 @@ def analyse(out):
     print(d[d.change].groupby(["writer", "reader", "cond", "kind"]).stated.mean().unstack().round(3))
     for (w, r), x in d[d.change].groupby(["writer", "reader"]):
         k = x.groupby(["start", "cond"]).stated.mean().unstack()
-        rows += [dict(writer=w, reader=r, contrast=f"{a} - {o}", **E.test((k[a] - k[o]).dropna(), rng)) for a, o in PAIRS if a in k]
+        rows += [dict(writer=w, reader=r, contrast=f"{a} - {o}", **E.test((k[a] - k[o]).dropna(), rng)) for a, o in PAIRS if a in k and o in k]
     t = pd.DataFrame(rows); t.round(4).to_csv(out / "brief_tests.csv", index=False); print(t.round(3).to_string())
 
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(); ap.add_argument("cmd", choices=["mock", "run", "analyse"]); ap.add_argument("folder", nargs="?"); ap.add_argument("--writer"); ap.add_argument("--readers", nargs="*")
     ap.add_argument("--windows", type=int, default=99)
+    ap.add_argument("--days", type=int, default=14); ap.add_argument("--conds", nargs="*", default=CONDS)
     ap.add_argument("--out", type=Path, default=C.OUT); a = ap.parse_args(); a.out.mkdir(exist_ok=True)
     if a.cmd == "analyse":
         sys.exit(analyse(a.out))
-    ws = cases(a.folder, a.windows)
+    ws = cases(a.folder, a.windows, a.days)
     print(len(ws), "windows,", sum(t["kind"] != "no change" for w in ws for t in w["topics"]), "changes; longest prompt", max(len(write_prompt(w, "auto")) for w in ws) // 4, "tokens")
     if a.cmd == "mock":
         m = Mock(ws); run(ws, m, "mock", {"r1": m, "r2": m}, Path(tempfile.mkdtemp()))
     else:
-        cache = C.HERE / "cache"; mk = lambda m: Free(m, cache / re.sub(r"\W+", "_", m)); run(ws, mk(a.writer), a.writer, {r: mk(r) for r in a.readers}, a.out)
+        cache = C.HERE / "cache"; mk = lambda m: Free(m, cache / re.sub(r"\W+", "_", m)); run(ws, mk(a.writer), a.writer, {r: mk(r) for r in a.readers}, a.out, a.conds)
