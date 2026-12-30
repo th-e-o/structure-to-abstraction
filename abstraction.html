@@ -6,29 +6,54 @@
 <link rel="stylesheet" href="assets/site.css"></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <div class="shell">
-<nav class="side" aria-label="Pages"><a class="brand" href="index.html">Graphs and LLM summaries</a><ul><li><a href="index.html">Overview</a></li><li><a href="guide.html">Explained simply</a></li></ul><p>Results</p><ul><li><a href="new-model.html">Summarize or list?</a></li><li><a href="order.html">Order in the prompt</a></li><li><a href="omissions.html">What gets left out</a></li><li><a href="abstraction.html" aria-current="page">Abstraction or loss?</a></li><li><a href="evolving.html">When the graph evolves</a></li><li><a href="following.html">Following the news</a></li><li><a href="reproduction.html">Reproducing the paper</a></li><li><a href="studies.html">Exploratory studies</a></li></ul><p>Reference</p><ul><li><a href="method.html">Limits and method</a></li><li><a href="dashboard/graph_linkage_explorer.html">Graph explorer</a></li></ul></nav>
-<div class="bar"><details class="top"><summary>Menu: Abstraction or loss?</summary><nav aria-label="Pages"><ul><li><a href="index.html">Overview</a></li><li><a href="guide.html">Explained simply</a></li></ul><p>Results</p><ul><li><a href="new-model.html">Summarize or list?</a></li><li><a href="order.html">Order in the prompt</a></li><li><a href="omissions.html">What gets left out</a></li><li><a href="abstraction.html" aria-current="page">Abstraction or loss?</a></li><li><a href="evolving.html">When the graph evolves</a></li><li><a href="following.html">Following the news</a></li><li><a href="reproduction.html">Reproducing the paper</a></li><li><a href="studies.html">Exploratory studies</a></li></ul><p>Reference</p><ul><li><a href="method.html">Limits and method</a></li><li><a href="dashboard/graph_linkage_explorer.html">Graph explorer</a></li></ul></nav></details>
+<nav class="side" aria-label="Pages"><a class="brand" href="index.html">Graphs and LLM summaries</a><ul><li><a href="index.html">Overview</a></li><li><a href="guide.html">Explained simply</a></li></ul><p>Results</p><ul><li><a href="new-model.html">Summarize or list?</a></li><li><a href="order.html">Order in the prompt</a></li><li><a href="omissions.html">What gets left out</a></li><li><a href="abstraction.html" aria-current="page">Abstraction or loss?</a></li><li><a href="logic.html">Checked by logic</a></li><li><a href="regular.html">Anything to condense?</a></li><li><a href="evolving.html">When the graph evolves</a></li><li><a href="following.html">Following the news</a></li><li><a href="reproduction.html">Reproducing the paper</a></li><li><a href="studies.html">Exploratory studies</a></li></ul><p>Reference</p><ul><li><a href="method.html">Limits and method</a></li><li><a href="dashboard/graph_linkage_explorer.html">Graph explorer</a></li></ul></nav>
+<div class="bar"><details class="top"><summary>Menu: Abstraction or loss?</summary><nav aria-label="Pages"><ul><li><a href="index.html">Overview</a></li><li><a href="guide.html">Explained simply</a></li></ul><p>Results</p><ul><li><a href="new-model.html">Summarize or list?</a></li><li><a href="order.html">Order in the prompt</a></li><li><a href="omissions.html">What gets left out</a></li><li><a href="abstraction.html" aria-current="page">Abstraction or loss?</a></li><li><a href="logic.html">Checked by logic</a></li><li><a href="regular.html">Anything to condense?</a></li><li><a href="evolving.html">When the graph evolves</a></li><li><a href="following.html">Following the news</a></li><li><a href="reproduction.html">Reproducing the paper</a></li><li><a href="studies.html">Exploratory studies</a></li></ul><p>Reference</p><ul><li><a href="method.html">Limits and method</a></li><li><a href="dashboard/graph_linkage_explorer.html">Graph explorer</a></li></ul></nav></details>
 <div class="lang" role="group" aria-label="Language"><a href="fr/abstraction.html" lang="fr" hreflang="fr" title="Français">FR</a><a href="abstraction.html" lang="en" hreflang="en" title="English" aria-current="true">EN</a></div></div>
 <main id="main"><h1>Do summaries abstract, or just lose relations?</h1>
 <p class="lead">Can a reader work out the relations a summary leaves out? And does the paper's evidence for abstraction hold up?</p>
 <p>The paper suggests that a summary of a large graph does not only lose relations: it may restate them at a higher level. Listing every relation would recreate the graph, but that is not a summary. So we fixed the length and asked what a reader can recover. The main tests were fixed before the results; anything added later is marked. <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/graph_tests">Method and full tables</a> are in the repository.</p>
 
-<h2>A summary tells a reader less about the links than a plain list</h2>
+<h2>A summary tells a reader no more about the links than a random list</h2>
 <p>A model reads a text of about 1,000 words on a 256-node graph, then sees pairs of nodes, half of them truly linked. The bars show how often it ranks a true link above a false one. Guessing gives 50%, and general knowledge without any text already gives 64%.</p>
 <div class="bars"><div><span>No text</span><i style="width:calc((100% - 14.5rem)*0.640)"></i><b>64%</b></div><div><span>Paper's summary</span><i style="width:calc((100% - 14.5rem)*0.719)"></i><b>72%</b></div><div><span>Guided summary</span><i style="width:calc((100% - 14.5rem)*0.803)"></i><b>80%</b></div><div><span>Random list</span><i style="width:calc((100% - 14.5rem)*0.846)"></i><b>85%</b></div><div><span>Grouped list</span><i style="width:calc((100% - 14.5rem)*0.953)"></i><b>95%</b></div></div>
 <p>"Random list" states relations drawn at random, in the same number of words. "Guided summary" comes from a prompt that asks for general statements from which the missing links can be worked out.</p>
 <p>At 1,000 words, the paper's length, the gap with the random list is clear for both writing models (p = 0.002 and 0.004). Our main test, fixed in advance at 300 words, points the same way but misses its threshold (67% against 70%, p = 0.066).</p>
+<h3>With other models, it depends on what is stated</h3>
+<p>We repeated this test at 1,000 words with four free models from other providers, and the same reading model for all. <strong>The result depends on the writer:</strong> two of them draw level with the random list.</p>
+<div class="scroll"><table><thead><tr><th>Writing model</th><th>Links stated</th><th>Reader, after the summary</th><th>Reader, after the random list</th></tr></thead><tbody>
+<tr><td>gemma4-26b-moe</td><td>18%</td><td>63%</td><td>82%</td></tr>
+<tr><td>mistral-5-nano</td><td>42%</td><td>71%</td><td>82%</td></tr>
+<tr><td>gpt-6-luna</td><td>45%</td><td>73%</td><td>85%</td></tr>
+<tr><td>qwen4-35b-moe</td><td>66%</td><td>85%</td><td>83%</td></tr>
+<tr><td>deepseek-4-1-flash</td><td>68%</td><td>82%</td><td>81%</td></tr>
+</tbody></table></div>
+<p>A link is "stated" when one sentence names both of its nodes. The more links a summary states, the more the reader recovers. None does clearly better than a list that states as many. This is what loss predicts, not abstraction.</p>
+<h3>With invented names, the grouped list wins with all four models</h3>
+<p>The reader knows the news and can guess. So we replaced every name in the graph with an invented one, with the same number of words. The "grouped list" puts links under their main node, in the same length as the summary.</p>
+<div class="scroll"><table><thead><tr><th>Writing model</th><th>Reader, after the summary</th><th>Reader, after the grouped list</th></tr></thead><tbody>
+<tr><td>gemma4-26b-moe</td><td>57%</td><td>78%</td></tr>
+<tr><td>mistral-5-nano</td><td>62%</td><td>77%</td></tr>
+<tr><td>qwen4-35b-moe</td><td>63%</td><td>84%</td></tr>
+<tr><td>deepseek-4-1-flash</td><td>70%</td><td>85%</td></tr>
+</tbody></table></div>
+<p>The summary does pass on something about the graph: without any text, the reader stays at chance level. But the grouped list passes on more with all four models (p from 0.002 to 0.006, test fixed in advance).</p>
 <p>Questions about single links favour lists. This measures what a text passes on about the graph, not whether it is more useful to read.</p>
 
-<h2>Missing links seem easier to infer when the prompt asks for it</h2>
+<h2>No sign that unstated links can be inferred</h2>
 <p>Here we keep only the true links that the text does not state. If the summary carried them at a higher level, reading it should help.</p>
-<div class="scroll"><table><thead><tr><th>Unstated links ranked above false ones</th><th>Without the text</th><th>With the text</th><th>p</th></tr></thead><tbody>
-<tr><td>Paper's prompt, small reader</td><td>60%</td><td>60%</td><td>0.96</td></tr>
-<tr><td>Paper's prompt, larger reader (added)</td><td>60%</td><td>64%</td><td>0.039</td></tr>
-<tr><td>Guided prompt, small reader</td><td>59%</td><td>65%</td><td>0.027</td></tr>
-<tr><td>Guided prompt, larger reader (added)</td><td>60%</td><td>69%</td><td>0.006</td></tr>
+<p>In a first test, the guided prompt seemed to help. We repeated it on 20 new summaries, with the rule fixed in advance and synonyms counted as the same node. <strong>The effect did not hold:</strong> the larger reader ranks these links no better with the text than without it (a change of -0.5 points, p = 0.78). The paper's prompt shows no gain either.</p>
+<p>We also gave the writing model the groups and hubs of the graph, computed by a program. The gain over the guided prompt misses our threshold (p = 0.023), and the text states fewer links.</p>
+
+<h2>On overall questions, the summary nearly catches up</h2>
+<p>Lists might only win on details. So we asked two broader questions: do two nodes share a neighbour, and which of two nodes has more links? The guided summary scores 74%, against 80% for a random list of the same length. </p>
+<p>We then asked three other questions about the texts with invented names, written with the paper's prompt: which nodes are central, which belong to the same group, and which groups are strongly linked? The table gives the mean of the three. Guessing gives 50%.</p>
+<div class="scroll"><table><thead><tr><th>Writing model</th><th>Reader, after the summary</th><th>Reader, after the grouped list</th></tr></thead><tbody>
+<tr><td>gemma4-26b-moe</td><td>72%</td><td>82%</td></tr>
+<tr><td>qwen4-35b-moe</td><td>78%</td><td>84%</td></tr>
+<tr><td>mistral-5-nano</td><td>82%</td><td>83%</td></tr>
+<tr><td>deepseek-4-1-flash</td><td>84%</td><td>86%</td></tr>
 </tbody></table></div>
-<p>Our threshold was 0.01. Only the last row passes it, and that check was added later. It is a promising lead: models seem able to write statements that cover unstated links, but the paper's prompt does not clearly bring this out.</p>
+<p><strong>The gap narrows clearly.</strong> It is shown only for gemma4 (p = 0.006). So the summary keeps a good part of the overall shape, but nothing shows that it does better than a list. The groups are those of a program, and the storyline is not measured.</p>
 
 <h2>The "merged" label follows the names, not the relation</h2>
 <p>In the paper, a model classifies relations that match no source link, and calls many of them "merged nodes". It sees only the two names. We gave the same instructions to two current models, with control pairs hidden among the real ones.</p>
@@ -46,20 +71,19 @@
 <h2>Half or more of the arrows lose their direction</h2>
 <p>Source relations have a direction: A influences B. The paper's score ignores it. At 256 nodes, 66% of the relations found in the larger model's summaries no longer say which way they go, and 50% for the smaller one. They become "A is linked to B". Clear reversals are rare, about 1%.</p>
 <p>The original directions are not public, so the arrows we gave the models were arbitrary. This measures whether a summary follows its graph, not whether it is right about the world.</p>
+<p>In a second test with random directions and signs ("strengthens" or "weakens"), a reader gets 77% of directions and 73% of signs right after a summary, against 90% and 95% after a random list. Signs that go against intuition survive as well as the others.</p>
 
 <h2>The overall shape is not clearly better kept</h2>
 <p>A summary could lose links and still keep the main hubs and groups. Compared with a random loss of the same size, groups are slightly easier to find again, but the balance between groups is worse, and main hubs are no better kept. By our rule, a better-kept shape is not shown.</p>
 
 <h2>What to test next</h2>
 <ul>
-<li><strong>Better syntheses.</strong> Improve the guided prompt, using what a reader can infer as the score.</li>
-<li><strong>Direction and sign.</strong> Check whether losing the arrows changes a reader's conclusions.</li>
 <li><strong>When a graph helps to answer.</strong> A <a href="https://proceedings.iclr.cc/paper_files/paper/2026/file/6c9e01d6cefbbf4cdd265032550e767f-Paper-Conference.pdf">2026 benchmark</a> finds a gain on complex questions and none on simple facts.</li>
 <li><strong>A second corpus and human judges,</strong> with the same control pairs.</li>
 </ul>
 
 <h2>Limits</h2>
-<p>One corpus, one graph per size and two models from one provider, which write, read and judge. Ten summaries per case in the reading test.</p>
+<p>One corpus and one graph per size. Except in the two tables of writing models, two models from one provider write, read and judge. Ten to twenty summaries per case in the reading tests.</p>
 
-<p class="pager"><a href="evolving.html">Next: When the graph evolves</a></p>
+<p class="pager"><a href="logic.html">Next: Checked by logic</a></p>
 <footer>An independent check of <a href="https://neurips.cc/virtual/2026/164818"><em>From Structure Explicitation to Abstraction in LLM Processing of Knowledge Graphs</em></a> by Max Marian and Subati Abulikemu (<a href="https://github.com/dr-macro/structure-to-abstraction">original code</a>). This site is not by the authors.</footer></main></div></body></html>

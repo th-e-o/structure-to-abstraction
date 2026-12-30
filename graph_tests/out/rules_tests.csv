@@ -1,0 +1,55 @@
+model,level,comparison,diff,sd,n,p
+gemma,10 to 40 % moved,condensed first - paper,0.07529,0.04984,10,0.00395
+gemma,10 to 40 % moved,condensed first - program,-0.04026,0.04206,10,0.0166
+gemma,10 to 40 % moved,paper - hub list,-0.10767,0.03376,10,0.00215
+gemma,10 to 40 % moved,guided - paper,0.00433,0.03695,10,0.70151
+gemma,10 to 40 % moved,condensed first - guided,0.06791,0.05613,10,0.00215
+gemma,10 to 40 % moved,program - hub list,0.00665,0.02994,10,0.50097
+gemma,10 to 40 % moved,paper - no text,-0.00864,0.04311,10,0.52042
+gemma,10 to 40 % moved,told - guided,-0.00321,0.03867,10,0.79871
+gemma,10 to 40 % moved,told - condensed first,-0.07111,0.04727,10,0.00385
+gemma,10 to 40 % moved,told - paper,0.00255,0.02944,10,0.78806
+gemma,0 %,condensed first - paper,0.17581,0.1563,10,0.0133
+gemma,0 %,condensed first - program,-0.05003,0.17354,10,0.39018
+gemma,0 %,paper - hub list,-0.02416,0.07018,10,0.31103
+gemma,0 %,guided - paper,0.00772,0.08062,10,0.77156
+gemma,0 %,condensed first - guided,0.16809,0.193,10,0.0264
+gemma,0 %,program - hub list,0.20169,0.08733,10,0.00215
+gemma,0 %,paper - no text,0.05097,0.05761,10,0.0257
+gemma,0 %,told - guided,0.00353,0.05295,10,0.82996
+gemma,0 %,told - condensed first,-0.16456,0.20102,10,0.0327
+gemma,0 %,told - paper,0.01125,0.09146,10,0.69552
+gemma,100 %,condensed first - paper,0.00244,0.05541,10,0.89266
+gemma,100 %,condensed first - program,-0.02044,0.04591,10,0.21159
+gemma,100 %,paper - hub list,-0.09028,0.08387,10,0.00425
+gemma,100 %,guided - paper,0.00578,0.04996,10,0.74926
+gemma,100 %,condensed first - guided,-0.00334,0.06671,10,0.88931
+gemma,100 %,program - hub list,-0.06741,0.08915,10,0.04575
+gemma,100 %,paper - no text,0.04116,0.0797,10,0.13724
+qwen35,10 to 40 % moved,condensed first - paper,0.19245,0.07613,10,0.00215
+qwen35,10 to 40 % moved,condensed first - program,0.0078,0.06735,10,0.72826
+qwen35,10 to 40 % moved,paper - hub list,-0.10941,0.02524,10,0.00215
+qwen35,10 to 40 % moved,guided - paper,0.03335,0.02411,10,0.00215
+qwen35,10 to 40 % moved,condensed first - guided,0.15909,0.07492,10,0.0047
+qwen35,10 to 40 % moved,program - hub list,0.07524,0.04473,10,0.00215
+qwen35,10 to 40 % moved,paper - no text,0.01348,0.03718,10,0.27754
+qwen35,10 to 40 % moved,told - guided,0.00654,0.07393,10,0.77666
+qwen35,10 to 40 % moved,told - condensed first,-0.11749,0.13121,10,0.02695
+qwen35,10 to 40 % moved,told - paper,0.03257,0.07378,10,0.19674
+qwen35,0 %,condensed first - paper,0.32269,0.15855,10,0.00215
+qwen35,0 %,condensed first - program,-0.06963,0.12871,10,0.13564
+qwen35,0 %,paper - hub list,-0.01681,0.10273,10,0.61737
+qwen35,0 %,guided - paper,0.05981,0.06121,10,0.00215
+qwen35,0 %,condensed first - guided,0.26288,0.18445,10,0.00615
+qwen35,0 %,program - hub list,0.3755,0.05685,10,0.00215
+qwen35,0 %,paper - no text,0.0825,0.10818,10,0.0484
+qwen35,0 %,told - guided,0.03698,0.16832,3,1.0
+qwen35,0 %,told - condensed first,-0.20604,0.18877,3,0.24699
+qwen35,0 %,told - paper,0.13073,0.1354,3,0.24699
+qwen35,100 %,condensed first - paper,0.03691,0.06401,10,0.07955
+qwen35,100 %,condensed first - program,0.03575,0.0757,10,0.17449
+qwen35,100 %,paper - hub list,-0.10822,0.11869,10,0.02495
+qwen35,100 %,guided - paper,0.01303,0.09012,10,0.63662
+qwen35,100 %,condensed first - guided,0.02387,0.10852,10,0.49303
+qwen35,100 %,program - hub list,-0.10706,0.08581,10,0.00755
+qwen35,100 %,paper - no text,0.01359,0.1007,10,0.67637

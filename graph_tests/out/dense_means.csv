@@ -1,0 +1,25 @@
+graph,writer,text,n,auc,words
+core,-,hub list,10,0.73903,1000.0
+core,-,no text,10,0.65775,0.0
+core,-,program,10,0.72062,998.0
+core,-,tolerant,10,0.60803,353.0
+core,deepseek,condensed first,10,0.73588,926.7
+core,deepseek,guided,10,0.67147,968.8
+core,deepseek,paper,10,0.66519,997.6
+core,deepseek,tolerant first,10,0.62459,905.6
+core,qwen35,condensed first,10,0.70625,998.9
+core,qwen35,guided,10,0.7115,959.4
+core,qwen35,paper,10,0.71256,973.2
+core,qwen35,tolerant first,10,0.66784,957.2
+year,-,hub list,10,0.77172,999.9
+year,-,no text,10,0.72759,0.0
+year,-,program,10,0.73753,999.6
+year,-,tolerant,10,0.71388,768.4
+year,deepseek,condensed first,10,0.74197,980.6
+year,deepseek,guided,10,0.78369,963.8
+year,deepseek,paper,10,0.77631,964.1
+year,deepseek,tolerant first,10,0.72988,951.7
+year,qwen35,condensed first,10,0.79275,1000.0
+year,qwen35,guided,10,0.80619,993.6
+year,qwen35,paper,10,0.78725,960.5
+year,qwen35,tolerant first,10,0.77891,997.4

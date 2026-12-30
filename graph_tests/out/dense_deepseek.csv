@@ -1,0 +1,81 @@
+writer,graph,sample,text,words,auc
+deepseek,core,0,paper,978,0.59125
+deepseek,core,0,guided,895,0.6209375
+deepseek,core,0,condensed first,847,0.7109375
+deepseek,core,0,tolerant first,983,0.6325
+deepseek,core,1,paper,1000,0.6565625
+deepseek,core,1,guided,1000,0.67375
+deepseek,core,1,condensed first,962,0.739375
+deepseek,core,1,tolerant first,727,0.5846875
+deepseek,core,2,paper,998,0.62375
+deepseek,core,2,guided,1000,0.6234375
+deepseek,core,2,condensed first,1000,0.809375
+deepseek,core,2,tolerant first,795,0.6409375
+deepseek,core,3,paper,1000,0.64125
+deepseek,core,3,guided,951,0.6709375
+deepseek,core,3,condensed first,804,0.8025
+deepseek,core,3,tolerant first,907,0.6459375
+deepseek,core,4,paper,1000,0.7171875
+deepseek,core,4,guided,1000,0.685625
+deepseek,core,4,condensed first,1000,0.70875
+deepseek,core,4,tolerant first,992,0.6353125
+deepseek,core,5,paper,1000,0.6159375
+deepseek,core,5,guided,956,0.6696875
+deepseek,core,5,condensed first,1000,0.770625
+deepseek,core,5,tolerant first,867,0.5740625
+deepseek,core,6,paper,1000,0.7290625
+deepseek,core,6,guided,886,0.66875
+deepseek,core,6,condensed first,737,0.693125
+deepseek,core,6,tolerant first,914,0.625
+deepseek,core,7,paper,1000,0.6784375
+deepseek,core,7,guided,1000,0.6571875
+deepseek,core,7,condensed first,917,0.7371875
+deepseek,core,7,tolerant first,931,0.64125
+deepseek,core,8,paper,1000,0.709375
+deepseek,core,8,guided,1000,0.7534375
+deepseek,core,8,condensed first,1000,0.7171875
+deepseek,core,8,tolerant first,989,0.621875
+deepseek,core,9,paper,1000,0.6890625
+deepseek,core,9,guided,1000,0.6909375
+deepseek,core,9,condensed first,1000,0.6696875
+deepseek,core,9,tolerant first,951,0.644375
+deepseek,year,0,paper,1000,0.8728125
+deepseek,year,0,guided,1000,0.913125
+deepseek,year,0,condensed first,970,0.839375
+deepseek,year,0,tolerant first,976,0.848125
+deepseek,year,1,paper,949,0.6803125
+deepseek,year,1,guided,937,0.67875
+deepseek,year,1,condensed first,963,0.674375
+deepseek,year,1,tolerant first,1000,0.6075
+deepseek,year,2,paper,1000,0.8021875
+deepseek,year,2,guided,1000,0.845625
+deepseek,year,2,condensed first,1000,0.825
+deepseek,year,2,tolerant first,968,0.8790625
+deepseek,year,3,paper,773,0.8128125
+deepseek,year,3,guided,1000,0.798125
+deepseek,year,3,condensed first,1000,0.756875
+deepseek,year,3,tolerant first,951,0.808125
+deepseek,year,4,paper,947,0.81
+deepseek,year,4,guided,1000,0.7790625
+deepseek,year,4,condensed first,926,0.681875
+deepseek,year,4,tolerant first,919,0.7128125
+deepseek,year,5,paper,1000,0.8740625
+deepseek,year,5,guided,1000,0.8834375
+deepseek,year,5,condensed first,1000,0.7428125
+deepseek,year,5,tolerant first,1000,0.739375
+deepseek,year,6,paper,1000,0.63375
+deepseek,year,6,guided,904,0.63875
+deepseek,year,6,condensed first,1000,0.5821875
+deepseek,year,6,tolerant first,901,0.5878125
+deepseek,year,7,paper,974,0.751875
+deepseek,year,7,guided,1000,0.7778125
+deepseek,year,7,condensed first,959,0.7428125
+deepseek,year,7,tolerant first,1000,0.6925
+deepseek,year,8,paper,1000,0.7134375
+deepseek,year,8,guided,815,0.6946875
+deepseek,year,8,condensed first,988,0.69375
+deepseek,year,8,tolerant first,909,0.64
+deepseek,year,9,paper,998,0.811875
+deepseek,year,9,guided,982,0.8275
+deepseek,year,9,condensed first,1000,0.880625
+deepseek,year,9,tolerant first,893,0.7834375

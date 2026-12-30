@@ -1,0 +1,23 @@
+measure,comparison,diff,sd,n,p
+"gain on unstated links, luna",structure first - guided,0.07946,0.12312,20,0.00865
+"all links, luna",structure first - guided,-0.02959,0.05038,20,0.01575
+"gain on unstated links, luna",guided - program only,-0.08421,0.10594,20,0.0022
+"all links, luna",guided - program only,0.10896,0.07593,20,5e-05
+"gain on unstated links, luna",structure first - program only,-0.00475,0.07424,20,0.77226
+"all links, luna",structure first - program only,0.07937,0.05728,20,5e-05
+"gain on unstated links, luna",guided - paper,-0.04374,0.09374,20,0.0504
+"all links, luna",guided - paper,0.06141,0.05166,20,0.0001
+"gain on unstated links, terra",structure first - guided,0.04999,0.08873,20,0.0227
+"all links, terra",structure first - guided,-0.02549,0.04021,20,0.0093
+"gain on unstated links, terra",guided - program only,-0.07963,0.08387,20,0.0004
+"all links, terra",guided - program only,0.08255,0.07007,20,0.00025
+"gain on unstated links, terra",structure first - program only,-0.02965,0.06683,20,0.0649
+"all links, terra",structure first - program only,0.05707,0.04929,20,0.0001
+overview,guided - random list,-0.06487,0.0729,20,0.0011
+overview,paper - random list,-0.1262,0.05911,20,5e-05
+overview,structure first - random list,-0.11508,0.0616,20,5e-05
+overview,program only - random list,-0.12694,0.06544,20,5e-05
+overview,structure first - guided,-0.05021,0.04026,20,0.0001
+overview,structure first - program only,0.01186,0.07384,20,0.48328
+overview,guided - no text,0.15171,0.05949,20,5e-05
+overview,paper - no text,0.09038,0.05171,20,5e-05

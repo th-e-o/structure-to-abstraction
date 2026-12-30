@@ -1,0 +1,8 @@
+subset,text,n,direction,sign,sign_expected,sign_surprising,pull
+all,explicit,40.0,0.7962,0.8075,0.8186,0.8008,0.0178
+all,no text,40.0,0.4925,0.5312,1.0,0.0,1.0
+all,paper,40.0,0.7662,0.7312,0.752,0.7468,0.0052
+all,random list,40.0,0.9038,0.9538,0.9606,0.9415,0.0191
+named together,explicit,34.2,0.8321,0.8536,0.8448,0.8737,-0.0289
+named together,paper,29.9,0.8392,0.7923,0.7827,0.824,-0.0413
+named together,random list,40.0,0.9038,0.9538,0.9606,0.9415,0.0191

@@ -1,0 +1,13 @@
+world,prompt,text,words,asserted,stated,derivable,wrong,cover,extractor_recall
+invented,abstract,abstract,195.3,44.3,0.1617,0.1923,0.0,0.1385,
+invented,abstract,program,190.2,63.4,0.2314,0.9434,0.0,0.9754,1.0
+invented,abstract,random list,194.1,64.7,0.2361,0.3909,0.0,0.24,1.0
+invented,paper,paper,202.1,33.1,0.1201,0.1562,0.0051,0.1169,
+invented,paper,program,194.4,64.8,0.2365,0.9927,0.0,0.9969,1.0
+invented,paper,random list,201.0,66.9,0.2442,0.4029,0.0,0.2508,0.9985
+real,abstract,abstract,226.5,35.6,0.1248,0.192,0.0336,0.2277,
+real,abstract,program,224.2,39.3,0.1434,0.3208,0.0,0.6046,1.0
+real,abstract,random list,224.0,39.9,0.1456,0.2139,0.0,0.1615,1.0
+real,paper,paper,217.9,39.0,0.138,0.1825,0.0292,0.1923,
+real,paper,program,215.0,37.7,0.1376,0.2993,0.0,0.58,1.0
+real,paper,random list,216.2,38.4,0.1401,0.2066,0.0,0.1508,1.0

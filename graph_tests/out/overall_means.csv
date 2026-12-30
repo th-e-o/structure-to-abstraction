@@ -1,0 +1,14 @@
+writer,text,between,central,groups,overall
+-,no text,0.48241,0.51812,0.51038,0.50364
+deepseek,grouped list,0.85093,0.99475,0.729,0.85823
+deepseek,random list,0.87083,0.98438,0.57775,0.81099
+deepseek,synthesis,0.91667,0.982,0.634,0.84422
+gemma,grouped list,0.83611,0.9745,0.65888,0.82316
+gemma,random list,0.85787,0.97137,0.54475,0.79133
+gemma,synthesis,0.78426,0.87288,0.501,0.71938
+mistral,grouped list,0.8838,0.978,0.6345,0.8321
+mistral,random list,0.85324,0.97475,0.55875,0.79558
+mistral,synthesis,0.89167,0.96088,0.60075,0.81776
+qwen35,grouped list,0.83426,0.99038,0.69475,0.83979
+qwen35,random list,0.86157,0.97188,0.556,0.79648
+qwen35,synthesis,0.86944,0.91013,0.56638,0.78198

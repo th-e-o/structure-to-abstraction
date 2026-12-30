@@ -1,0 +1,91 @@
+writer,rep,text,kind,words,auc
+gemma,0,synthesis,central,891,0.88125
+gemma,0,synthesis,groups,891,0.55875
+gemma,0,synthesis,between,891,0.8935185185185185
+gemma,0,random list,central,889,0.9725
+gemma,0,random list,groups,889,0.59875
+gemma,0,random list,between,889,0.9259259259259259
+gemma,0,grouped list,central,891,0.96875
+gemma,0,grouped list,groups,891,0.6975
+gemma,0,grouped list,between,891,0.9537037037037037
+gemma,1,synthesis,central,824,0.9475
+gemma,1,synthesis,groups,824,0.41
+gemma,1,synthesis,between,824,0.8564814814814815
+gemma,1,random list,central,823,0.9825
+gemma,1,random list,groups,823,0.52375
+gemma,1,random list,between,823,0.9351851851851852
+gemma,1,grouped list,central,824,0.97625
+gemma,1,grouped list,groups,824,0.70375
+gemma,1,grouped list,between,824,0.9398148148148148
+gemma,2,synthesis,central,817,0.84875
+gemma,2,synthesis,groups,817,0.5
+gemma,2,synthesis,between,817,0.7083333333333334
+gemma,2,random list,central,816,0.9525
+gemma,2,random list,groups,816,0.57875
+gemma,2,random list,between,816,0.7453703703703703
+gemma,2,grouped list,central,814,0.9175
+gemma,2,grouped list,groups,814,0.66875
+gemma,2,grouped list,between,814,0.8425925925925926
+gemma,3,synthesis,central,896,0.89125
+gemma,3,synthesis,groups,896,0.55375
+gemma,3,synthesis,between,896,0.7129629629629629
+gemma,3,random list,central,894,0.9475
+gemma,3,random list,groups,894,0.5825
+gemma,3,random list,between,894,0.7916666666666666
+gemma,3,grouped list,central,892,0.9625
+gemma,3,grouped list,groups,892,0.69875
+gemma,3,grouped list,between,892,0.875
+gemma,4,synthesis,central,843,0.905
+gemma,4,synthesis,groups,843,0.46375
+gemma,4,synthesis,between,843,0.8055555555555556
+gemma,4,random list,central,842,0.97
+gemma,4,random list,groups,842,0.56125
+gemma,4,random list,between,842,0.7824074074074074
+gemma,4,grouped list,central,843,0.9775
+gemma,4,grouped list,groups,843,0.63375
+gemma,4,grouped list,between,843,0.8101851851851852
+gemma,5,synthesis,central,905,0.835
+gemma,5,synthesis,groups,905,0.3775
+gemma,5,synthesis,between,905,0.8287037037037037
+gemma,5,random list,central,900,0.97
+gemma,5,random list,groups,900,0.4425
+gemma,5,random list,between,900,0.8796296296296297
+gemma,5,grouped list,central,903,0.9925
+gemma,5,grouped list,groups,903,0.6525
+gemma,5,grouped list,between,903,0.8379629629629629
+gemma,6,synthesis,central,871,0.90625
+gemma,6,synthesis,groups,871,0.51375
+gemma,6,synthesis,between,871,0.8240740740740741
+gemma,6,random list,central,870,0.955
+gemma,6,random list,groups,870,0.645
+gemma,6,random list,between,870,0.9259259259259259
+gemma,6,grouped list,central,870,0.98
+gemma,6,grouped list,groups,870,0.665
+gemma,6,grouped list,between,870,0.7638888888888888
+gemma,7,synthesis,central,785,0.93375
+gemma,7,synthesis,groups,785,0.62125
+gemma,7,synthesis,between,785,0.9490740740740741
+gemma,7,random list,central,783,0.99125
+gemma,7,random list,groups,783,0.43
+gemma,7,random list,between,783,0.8657407407407407
+gemma,7,grouped list,central,781,0.9725
+gemma,7,grouped list,groups,781,0.61375
+gemma,7,grouped list,between,781,0.7268518518518519
+gemma,8,synthesis,central,902,0.72
+gemma,8,synthesis,groups,902,0.58875
+gemma,8,synthesis,between,902,0.5324074074074074
+gemma,8,random list,central,902,0.98125
+gemma,8,random list,groups,902,0.4775
+gemma,8,random list,between,902,0.9490740740740741
+gemma,8,grouped list,central,900,0.9975
+gemma,8,grouped list,groups,900,0.6575
+gemma,8,grouped list,between,900,0.9074074074074074
+gemma,9,synthesis,central,855,0.86
+gemma,9,synthesis,groups,855,0.4225
+gemma,9,synthesis,between,855,0.7314814814814815
+gemma,9,random list,central,854,0.99125
+gemma,9,random list,groups,854,0.6075
+gemma,9,random list,between,854,0.7777777777777778
+gemma,9,grouped list,central,853,1.0
+gemma,9,grouped list,groups,853,0.5975
+gemma,9,grouped list,between,853,0.7037037037037037
