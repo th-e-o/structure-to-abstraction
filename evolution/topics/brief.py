@@ -67,11 +67,8 @@ NAME = ("List the 30 topics of this press review whose presence changes most ove
 def name_topics(api, w, tag):
     """Part 6: the model names topics after reading the review, a program looks them up and counts. Clear entries and exits first, 20 lines at most."""
     p = f"{INTRO.format(d=w['days'])}\n\n{NAME}\n\n{write_prompt(w, 'articles').split(chr(10) * 2, 2)[2].rsplit(chr(10) * 2, 1)[0]}" + '\n\nReturn JSON: {"topics": ["name", ...]}'
-    out = []; big, api.max_out = getattr(api, "max_out", 0), 3000                          # 30 names; a runaway answer is cut
-    try:
-        x = api.chat(E.WRITE_SYS, p, "name_" + tag)
-    finally:
-        api.max_out = big
+    out = []; own = Free(api.model, api.cache, 12000) if isinstance(api, Free) else api     # a runaway answer is cut, a model that thinks first has room
+    x = own.chat(E.WRITE_SYS, p, "name_" + tag)
     got = E.R.parse(x).get("topics") or re.findall(r'"([^"\n]{2,60})"\s*,', x["text"])[:30]                # names given before the cut
     for n in dict.fromkeys(str(x).strip() for x in got if x != "topics"):
         c = np.zeros(W, int); pat = re.compile(rf"\b{re.escape(n)}\b", re.I)

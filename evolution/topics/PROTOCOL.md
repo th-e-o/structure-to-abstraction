@@ -136,3 +136,5 @@ Written before its calls. Part 6 stated 19 to 22 % of the editors' changes again
 
 Result of part 7: **holds** for `gemma4-26b-moe` on 26 weekly windows and 101 changes (+8 points, p = 0.006, and +14, p = 0.002). The second writer of part 6, `deepseek-4-1-flash`, is now run on the same weekly windows with
 the same test (`articles`, `named`; same threshold), written before its calls.
+
+Result with `deepseek-4-1-flash`: **not established** (+9 points, p = 0.07, and +4, p = 0.22). A first run was discarded because of a fault of ours: the limit on naming answers cut this model, which thinks first, and left its lists empty.

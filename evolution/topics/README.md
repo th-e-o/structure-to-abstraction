@@ -44,6 +44,19 @@ and so has no room to show it.
 **6. The model names 30 topics, a program dates them** (`named` in `brief.py`, `out/part6/`). 19 and 22 % of the editors' changes stated, against 9 %: +9 points (p = 0.051) and +18 (p = 0.007). **Just misses** the rule of 0.05
 with both readers. Not better than the 20 coded topics.
 
+**7. The same on 26 weekly windows, 101 changes** (`out/part7/`, `out/part7_deepseek/`). They cover partly the same months as the two-weekly windows.
+
+| Writer | articles only | `named` | Gap, two readers | Verdict |
+|---|---|---|---|---|
+| `gemma4-26b-moe` | 1-2 % | 11-18 % | +8 (p = 0.006), +14 (p = 0.002) | holds |
+| `deepseek-4-1-flash` | 6-12 % | 17-18 % | +9 (p = 0.07), +4 (p = 0.22) | not established |
+
+With `gemma` the brief also says more often that an unchanged topic changes (13-15 % against 7-9 %). A first `deepseek` run was discarded: its naming answers were cut at 3,000 tokens, so that its lists were empty. The limit is
+now 12,000 and the run was done again.
+
+**Why so few?** (`why.py`, `out/part6/why.csv`, descriptive.) Of the 134 changes of part 6, 63 % match no topic of the list, 7 % match one with another direction, 30 % match one with the right direction. The brief states 50 to 52 %
+of the last group and 0 to 11 % of the others. With the editors' own list it states 53 to 58 % of all.
+
 One naming answer ran on until the server gave up; naming answers were then cut at 3,000 tokens and the names before the cut were kept (one window).
 
 ## Limits

@@ -1,0 +1,5 @@
+writer,reader,cond,stated,invented,mentioned
+deepseek-4-1-flash,mistral-5-nano,articles,0.0652,0.09,0.3804
+deepseek-4-1-flash,mistral-5-nano,named,0.1739,0.11,0.3696
+deepseek-4-1-flash,qwen4-35b-moe,articles,0.1188,0.0865,0.396
+deepseek-4-1-flash,qwen4-35b-moe,named,0.1782,0.1154,0.3861
