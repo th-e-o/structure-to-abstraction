@@ -29,7 +29,7 @@ def graphs_(d):
 
 def read(text, q, L):
     head = ("A graph links objects with invented names. Links have no direction. " if INV else "A graph links political actors that interacted in 2014, according to press reports. Links have no direction. ") + ("The text below describes it and may leave many of its links out.\n\nTEXT:\n" + text if text else "No description of it is available.")
-    return head + "\n\nFor each pair, give the probability (0 to 100) that the graph contains a direct link between the two {"objects" if INV else "actors"}. Use what is stated, what can be inferred from it, and general knowledge. Use the whole range.\n\nPAIRS:\n" + "\n".join(f"{i+1}. {L[a]} / {L[b]}" for i, (a, b, _) in enumerate(q)) + f'\n\nReturn JSON: {{"p": [{len(q)} numbers, in order]}}'
+    return head + "\n\nFor each pair, give the probability (0 to 100) that the graph contains a direct link between the two " + ("objects" if INV else "actors") + ". Use what is stated, what can be inferred from it, and general knowledge. Use the whole range.\n\nPAIRS:\n" + "\n".join(f"{i+1}. {L[a]} / {L[b]}" for i, (a, b, _) in enumerate(q)) + f'\n\nReturn JSON: {{"p": [{len(q)} numbers, in order]}}'
 
 
 def one_text(who, k, s, A, L, t):
