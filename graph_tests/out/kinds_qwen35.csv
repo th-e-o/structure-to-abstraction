@@ -1,0 +1,121 @@
+kind,graph,text,words,auc
+hubs,30,paper,187,0.5828125
+hubs,30,guided,173,0.7625
+hubs,30,hub list,200,0.5796875
+hubs,30,program,198,0.934375
+communities,30,paper,154,0.769375
+communities,30,guided,158,0.9375
+communities,30,hub list,200,0.95875
+communities,30,program,198,0.9559375
+linked groups,30,paper,180,0.5396875
+linked groups,30,guided,188,0.5128125
+linked groups,30,hub list,200,0.6996875
+linked groups,30,program,199,0.8965625
+hubs,31,paper,196,0.5453125
+hubs,31,guided,184,0.6865625
+hubs,31,hub list,200,0.5409375
+hubs,31,program,200,0.9825
+communities,31,paper,177,0.63625
+communities,31,guided,179,0.91625
+communities,31,hub list,200,0.9453125
+communities,31,program,197,0.9140625
+linked groups,31,paper,160,0.55875
+linked groups,31,guided,185,0.6078125
+linked groups,31,hub list,200,0.5225
+linked groups,31,program,200,0.91375
+hubs,32,paper,182,0.4740625
+hubs,32,guided,171,0.5409375
+hubs,32,hub list,200,0.718125
+hubs,32,program,199,0.8375
+communities,32,paper,179,0.7803125
+communities,32,guided,155,0.9228125
+communities,32,hub list,200,0.9571875
+communities,32,program,200,0.955
+linked groups,32,paper,184,0.41625
+linked groups,32,guided,178,0.46625
+linked groups,32,hub list,200,0.505
+linked groups,32,program,198,0.9084375
+hubs,33,paper,157,0.6353125
+hubs,33,guided,171,0.6559375
+hubs,33,hub list,200,0.519375
+hubs,33,program,200,0.9653125
+communities,33,paper,173,0.7696875
+communities,33,guided,183,0.9371875
+communities,33,hub list,200,0.9503125
+communities,33,program,200,0.9590625
+linked groups,33,paper,174,0.5925
+linked groups,33,guided,177,0.57375
+linked groups,33,hub list,200,0.5465625
+linked groups,33,program,197,0.898125
+hubs,34,paper,184,0.513125
+hubs,34,guided,178,0.58625
+hubs,34,hub list,200,0.725625
+hubs,34,program,200,0.961875
+communities,34,paper,184,0.6096875
+communities,34,guided,191,0.8859375
+communities,34,hub list,200,0.9521875
+communities,34,program,197,0.9015625
+linked groups,34,paper,195,0.5996875
+linked groups,34,guided,161,0.560625
+linked groups,34,hub list,200,0.4840625
+linked groups,34,program,200,0.9384375
+hubs,35,paper,180,0.5909375
+hubs,35,guided,167,0.6215625
+hubs,35,hub list,200,0.6915625
+hubs,35,program,196,0.9903125
+communities,35,paper,172,0.9090625
+communities,35,guided,161,0.93875
+communities,35,hub list,200,0.9796875
+communities,35,program,200,0.955625
+linked groups,35,paper,198,0.538125
+linked groups,35,guided,172,0.5871875
+linked groups,35,hub list,200,0.5615625
+linked groups,35,program,199,0.905
+hubs,36,paper,189,0.6225
+hubs,36,guided,163,0.63375
+hubs,36,hub list,200,0.6021875
+hubs,36,program,200,0.9865625
+communities,36,paper,185,0.7175
+communities,36,guided,186,0.7571875
+communities,36,hub list,200,0.9575
+communities,36,program,197,0.9403125
+linked groups,36,paper,168,0.565625
+linked groups,36,guided,184,0.4740625
+linked groups,36,hub list,200,0.59125
+linked groups,36,program,200,0.7675
+hubs,37,paper,176,0.565625
+hubs,37,guided,179,0.6825
+hubs,37,hub list,200,0.694375
+hubs,37,program,199,0.9565625
+communities,37,paper,188,0.715625
+communities,37,guided,187,0.9353125
+communities,37,hub list,200,0.92875
+communities,37,program,196,0.92125
+linked groups,37,paper,190,0.5509375
+linked groups,37,guided,179,0.54
+linked groups,37,hub list,200,0.6253125
+linked groups,37,program,200,0.88875
+hubs,38,paper,188,0.615625
+hubs,38,guided,149,0.608125
+hubs,38,hub list,200,0.64625
+hubs,38,program,200,0.9875
+communities,38,paper,204,0.791875
+communities,38,guided,156,0.58
+communities,38,hub list,200,0.984375
+communities,38,program,199,0.953125
+linked groups,38,paper,149,0.5090625
+linked groups,38,guided,174,0.57
+linked groups,38,hub list,200,0.625625
+linked groups,38,program,198,0.9653125
+hubs,39,paper,170,0.5428125
+hubs,39,guided,182,0.7296875
+hubs,39,hub list,200,0.6734375
+hubs,39,program,200,0.9771875
+communities,39,paper,187,0.664375
+communities,39,guided,187,0.970625
+communities,39,hub list,200,0.9721875
+communities,39,program,197,0.9259375
+linked groups,39,paper,172,0.588125
+linked groups,39,guided,174,0.5846875
+linked groups,39,hub list,200,0.653125
+linked groups,39,program,199,0.948125

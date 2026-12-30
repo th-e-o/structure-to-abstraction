@@ -7,3 +7,11 @@ gemma,aligned: paper - hub list,-0.04473,0.04207,10,0.02085
 gemma,aligned: guided - hub list,-0.0437,0.04145,10,0.01755
 gemma,paper gain - hub list gain,0.01509,0.03938,10,0.26474
 gemma,guided gain - hub list gain,0.01722,0.03102,10,0.10929
+qwen35,no text: aligned - shuffled,-0.09109,0.06034,10,0.00215
+qwen35,hub list: aligned - shuffled,0.00515,0.02215,10,0.47698
+qwen35,paper: aligned - shuffled,0.14361,0.06346,10,0.00215
+qwen35,guided: aligned - shuffled,0.19198,0.04363,10,0.00215
+qwen35,aligned: paper - hub list,0.03521,0.05703,10,0.0876
+qwen35,aligned: guided - hub list,0.10595,0.04428,10,0.00215
+qwen35,paper gain - hub list gain,0.13846,0.06122,10,0.00215
+qwen35,guided gain - hub list gain,0.18683,0.04233,10,0.00215

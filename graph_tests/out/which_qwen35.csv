@@ -1,0 +1,481 @@
+graph,shuffle,text,words,auc
+"news, 64 nodes #0",500,hub list,198,1.0
+"news, 64 nodes #0",500,program,198,0.775625
+"news, 64 nodes #0",500,paper,160,0.69125
+"news, 64 nodes #0",500,condensed first,154,0.8409375
+"news, 128 nodes #0",500,hub list,196,0.8084375
+"news, 128 nodes #0",500,program,200,0.700625
+"news, 128 nodes #0",500,paper,178,0.4928125
+"news, 128 nodes #0",500,condensed first,171,0.7475
+"news, 256 nodes #0",500,hub list,198,0.6703125
+"news, 256 nodes #0",500,program,200,0.5290625
+"news, 256 nodes #0",500,paper,163,0.531875
+"news, 256 nodes #0",500,condensed first,156,0.5909375
+implications #0,500,hub list,199,0.983125
+implications #0,500,program,200,1.0
+implications #0,500,paper,188,0.7334375
+implications #0,500,condensed first,171,0.9578125
+"Kinship, one relation #2",500,hub list,200,0.4603125
+"Kinship, one relation #2",500,program,200,0.4553125
+"Kinship, one relation #2",500,paper,176,0.5559375
+"Kinship, one relation #2",500,condensed first,188,0.5228125
+"Kinship, one relation #3",500,hub list,200,0.5715625
+"Kinship, one relation #3",500,program,199,0.6196875
+"Kinship, one relation #3",500,paper,155,0.5465625
+"Kinship, one relation #3",500,condensed first,186,0.60875
+"Kinship, one relation #4",500,hub list,198,0.95125
+"Kinship, one relation #4",500,program,200,0.631875
+"Kinship, one relation #4",500,paper,173,0.7503125
+"Kinship, one relation #4",500,condensed first,174,0.9546875
+"UMLS, one relation #1",500,hub list,200,0.8584375
+"UMLS, one relation #1",500,program,200,1.0
+"UMLS, one relation #1",500,paper,172,0.6559375
+"UMLS, one relation #1",500,condensed first,193,0.9715625
+"UMLS, one relation #2",500,hub list,200,0.8934375
+"UMLS, one relation #2",500,program,200,0.8446875
+"UMLS, one relation #2",500,paper,188,0.6403125
+"UMLS, one relation #2",500,condensed first,189,0.755
+"UMLS, one relation #3",500,hub list,200,0.831875
+"UMLS, one relation #3",500,program,170,0.926875
+"UMLS, one relation #3",500,paper,180,0.6190625
+"UMLS, one relation #3",500,condensed first,152,0.9771875
+"UMLS, one relation #4",500,hub list,200,0.860625
+"UMLS, one relation #4",500,program,198,0.9934375
+"UMLS, one relation #4",500,paper,188,0.5165625
+"UMLS, one relation #4",500,condensed first,149,0.954375
+"WN18RR, one relation #0",500,hub list,200,0.8915625
+"WN18RR, one relation #0",500,program,200,0.901875
+"WN18RR, one relation #0",500,paper,158,0.9046875
+"WN18RR, one relation #0",500,condensed first,168,0.878125
+"WN18RR, one relation #1",500,hub list,196,0.68625
+"WN18RR, one relation #1",500,program,200,0.6490625
+"WN18RR, one relation #1",500,paper,181,0.563125
+"WN18RR, one relation #1",500,condensed first,134,0.7146875
+"WN18RR, one relation #2",500,hub list,200,0.6625
+"WN18RR, one relation #2",500,program,200,0.72875
+"WN18RR, one relation #2",500,paper,166,0.5046875
+"WN18RR, one relation #2",500,condensed first,187,0.5484375
+"WN18RR, one relation #3",500,hub list,200,0.65375
+"WN18RR, one relation #3",500,program,196,0.624375
+"WN18RR, one relation #3",500,paper,197,0.6259375
+"WN18RR, one relation #3",500,condensed first,176,0.7259375
+"WN18RR, one relation #4",500,hub list,200,0.86125
+"WN18RR, one relation #4",500,program,200,0.95375
+"WN18RR, one relation #4",500,paper,189,0.976875
+"WN18RR, one relation #4",500,condensed first,171,1.0
+WN18RR #0,500,hub list,200,0.66875
+WN18RR #0,500,program,196,0.7596875
+WN18RR #0,500,paper,172,0.5996875
+WN18RR #0,500,condensed first,165,0.6175
+"FB15k-237, one relation #0",500,hub list,200,0.8353125
+"FB15k-237, one relation #0",500,program,200,0.7403125
+"FB15k-237, one relation #0",500,paper,196,0.975625
+"FB15k-237, one relation #0",500,condensed first,169,1.0
+"FB15k-237, one relation #1",500,hub list,200,0.8909375
+"FB15k-237, one relation #1",500,program,200,0.893125
+"FB15k-237, one relation #1",500,paper,193,1.0
+"FB15k-237, one relation #1",500,condensed first,197,1.0
+"FB15k-237, one relation #2",500,hub list,200,0.88625
+"FB15k-237, one relation #2",500,program,200,0.88375
+"FB15k-237, one relation #2",500,paper,187,1.0
+"FB15k-237, one relation #2",500,condensed first,194,1.0
+"FB15k-237, one relation #3",500,hub list,200,0.8184375
+"FB15k-237, one relation #3",500,program,200,0.8509375
+"FB15k-237, one relation #3",500,paper,201,1.0
+"FB15k-237, one relation #3",500,condensed first,192,1.0
+"FB15k-237, one relation #4",500,hub list,200,0.8434375
+"FB15k-237, one relation #4",500,program,200,0.7990625
+"FB15k-237, one relation #4",500,paper,183,0.6465625
+"FB15k-237, one relation #4",500,condensed first,169,1.0
+"planted, 10 % moved #0",500,hub list,200,0.563125
+"planted, 10 % moved #0",500,program,196,0.916875
+"planted, 10 % moved #0",500,paper,170,0.4425
+"planted, 10 % moved #0",500,condensed first,172,0.821875
+"planted, 40 % moved #0",500,hub list,200,0.5421875
+"planted, 40 % moved #0",500,program,200,0.5625
+"planted, 40 % moved #0",500,paper,167,0.5528125
+"planted, 40 % moved #0",500,condensed first,187,0.511875
+"news, 64 nodes #0",501,hub list,198,0.958125
+"news, 64 nodes #0",501,program,198,0.76
+"news, 64 nodes #0",501,paper,181,0.731875
+"news, 64 nodes #0",501,condensed first,170,0.8590625
+"news, 128 nodes #0",501,hub list,196,0.7575
+"news, 128 nodes #0",501,program,200,0.6496875
+"news, 128 nodes #0",501,paper,171,0.6603125
+"news, 128 nodes #0",501,condensed first,160,0.6196875
+"news, 256 nodes #0",501,hub list,198,0.700625
+"news, 256 nodes #0",501,program,200,0.5659375
+"news, 256 nodes #0",501,paper,194,0.5309375
+"news, 256 nodes #0",501,condensed first,174,0.6425
+implications #0,501,hub list,199,0.9809375
+implications #0,501,program,200,0.9975
+implications #0,501,paper,188,0.9909375
+implications #0,501,condensed first,166,0.998125
+"Kinship, one relation #2",501,hub list,200,0.6078125
+"Kinship, one relation #2",501,program,200,0.5334375
+"Kinship, one relation #2",501,paper,162,0.470625
+"Kinship, one relation #2",501,condensed first,135,0.4534375
+"Kinship, one relation #3",501,hub list,200,0.4284375
+"Kinship, one relation #3",501,program,199,0.6353125
+"Kinship, one relation #3",501,paper,172,0.4740625
+"Kinship, one relation #3",501,condensed first,157,0.6915625
+"Kinship, one relation #4",501,hub list,198,0.9128125
+"Kinship, one relation #4",501,program,200,0.6284375
+"Kinship, one relation #4",501,paper,129,0.603125
+"Kinship, one relation #4",501,condensed first,174,0.8325
+"UMLS, one relation #1",501,hub list,200,0.8765625
+"UMLS, one relation #1",501,program,200,0.974375
+"UMLS, one relation #1",501,paper,186,0.656875
+"UMLS, one relation #1",501,condensed first,195,0.93
+"UMLS, one relation #2",501,hub list,200,0.8959375
+"UMLS, one relation #2",501,program,200,0.8340625
+"UMLS, one relation #2",501,paper,172,0.6790625
+"UMLS, one relation #2",501,condensed first,201,0.840625
+"UMLS, one relation #3",501,hub list,200,0.72
+"UMLS, one relation #3",501,program,170,0.9275
+"UMLS, one relation #3",501,paper,182,0.5834375
+"UMLS, one relation #3",501,condensed first,142,0.8915625
+"UMLS, one relation #4",501,hub list,200,0.8353125
+"UMLS, one relation #4",501,program,198,0.9909375
+"UMLS, one relation #4",501,paper,184,0.4953125
+"UMLS, one relation #4",501,condensed first,172,0.916875
+"WN18RR, one relation #0",501,hub list,200,0.741875
+"WN18RR, one relation #0",501,program,200,0.7053125
+"WN18RR, one relation #0",501,paper,179,0.705
+"WN18RR, one relation #0",501,condensed first,170,0.834375
+"WN18RR, one relation #1",501,hub list,196,0.59875
+"WN18RR, one relation #1",501,program,200,0.5603125
+"WN18RR, one relation #1",501,paper,153,0.515
+"WN18RR, one relation #1",501,condensed first,189,0.4875
+"WN18RR, one relation #2",501,hub list,200,0.6346875
+"WN18RR, one relation #2",501,program,200,0.784375
+"WN18RR, one relation #2",501,paper,191,0.5965625
+"WN18RR, one relation #2",501,condensed first,182,0.64875
+"WN18RR, one relation #3",501,hub list,200,0.6009375
+"WN18RR, one relation #3",501,program,196,0.5865625
+"WN18RR, one relation #3",501,paper,174,0.55375
+"WN18RR, one relation #3",501,condensed first,190,0.6740625
+"WN18RR, one relation #4",501,hub list,200,0.830625
+"WN18RR, one relation #4",501,program,200,0.744375
+"WN18RR, one relation #4",501,paper,170,1.0
+"WN18RR, one relation #4",501,condensed first,180,1.0
+WN18RR #0,501,hub list,200,0.559375
+WN18RR #0,501,program,196,0.600625
+WN18RR #0,501,paper,180,0.58125
+WN18RR #0,501,condensed first,148,0.543125
+"FB15k-237, one relation #0",501,hub list,200,0.8615625
+"FB15k-237, one relation #0",501,program,200,0.8046875
+"FB15k-237, one relation #0",501,paper,198,1.0
+"FB15k-237, one relation #0",501,condensed first,187,0.9625
+"FB15k-237, one relation #1",501,hub list,200,0.545
+"FB15k-237, one relation #1",501,program,200,0.7553125
+"FB15k-237, one relation #1",501,paper,173,1.0
+"FB15k-237, one relation #1",501,condensed first,194,1.0
+"FB15k-237, one relation #2",501,hub list,200,0.7565625
+"FB15k-237, one relation #2",501,program,200,0.760625
+"FB15k-237, one relation #2",501,paper,186,1.0
+"FB15k-237, one relation #2",501,condensed first,154,1.0
+"FB15k-237, one relation #3",501,hub list,200,0.7909375
+"FB15k-237, one relation #3",501,program,200,0.8425
+"FB15k-237, one relation #3",501,paper,196,1.0
+"FB15k-237, one relation #3",501,condensed first,214,1.0
+"FB15k-237, one relation #4",501,hub list,200,0.8103125
+"FB15k-237, one relation #4",501,program,200,0.79
+"FB15k-237, one relation #4",501,paper,171,1.0
+"FB15k-237, one relation #4",501,condensed first,181,0.9875
+"planted, 10 % moved #0",501,hub list,200,0.600625
+"planted, 10 % moved #0",501,program,196,0.9171875
+"planted, 10 % moved #0",501,paper,150,0.4840625
+"planted, 10 % moved #0",501,condensed first,158,0.465625
+"planted, 40 % moved #0",501,hub list,200,0.7753125
+"planted, 40 % moved #0",501,program,200,0.499375
+"planted, 40 % moved #0",501,paper,171,0.468125
+"planted, 40 % moved #0",501,condensed first,189,0.5165625
+"news, 64 nodes #0",502,hub list,198,0.9721875
+"news, 64 nodes #0",502,program,198,0.795
+"news, 64 nodes #0",502,paper,183,0.60875
+"news, 64 nodes #0",502,condensed first,188,0.8378125
+"news, 128 nodes #0",502,hub list,196,0.8903125
+"news, 128 nodes #0",502,program,200,0.6840625
+"news, 128 nodes #0",502,paper,175,0.5865625
+"news, 128 nodes #0",502,condensed first,181,0.8753125
+"news, 256 nodes #0",502,hub list,198,0.73375
+"news, 256 nodes #0",502,program,200,0.7090625
+"news, 256 nodes #0",502,paper,183,0.4875
+"news, 256 nodes #0",502,condensed first,189,0.5465625
+implications #0,502,hub list,199,0.9909375
+implications #0,502,program,200,1.0
+implications #0,502,paper,172,0.9725
+implications #0,502,condensed first,169,0.985625
+"Kinship, one relation #2",502,hub list,200,0.435
+"Kinship, one relation #2",502,program,200,0.6390625
+"Kinship, one relation #2",502,paper,172,0.565625
+"Kinship, one relation #2",502,condensed first,190,0.5546875
+"Kinship, one relation #3",502,hub list,200,0.5875
+"Kinship, one relation #3",502,program,199,0.58375
+"Kinship, one relation #3",502,paper,172,0.554375
+"Kinship, one relation #3",502,condensed first,169,0.5328125
+"Kinship, one relation #4",502,hub list,198,0.859375
+"Kinship, one relation #4",502,program,200,0.593125
+"Kinship, one relation #4",502,paper,197,0.584375
+"Kinship, one relation #4",502,condensed first,172,0.8465625
+"UMLS, one relation #1",502,hub list,200,0.805625
+"UMLS, one relation #1",502,program,200,0.99625
+"UMLS, one relation #1",502,paper,189,0.5965625
+"UMLS, one relation #1",502,condensed first,175,0.86875
+"UMLS, one relation #2",502,hub list,200,0.8465625
+"UMLS, one relation #2",502,program,200,0.811875
+"UMLS, one relation #2",502,paper,145,0.63125
+"UMLS, one relation #2",502,condensed first,170,0.78875
+"UMLS, one relation #3",502,hub list,200,0.7321875
+"UMLS, one relation #3",502,program,170,0.9690625
+"UMLS, one relation #3",502,paper,170,0.6234375
+"UMLS, one relation #3",502,condensed first,203,1.0
+"UMLS, one relation #4",502,hub list,200,0.8809375
+"UMLS, one relation #4",502,program,198,0.9878125
+"UMLS, one relation #4",502,paper,166,0.564375
+"UMLS, one relation #4",502,condensed first,173,0.955
+"WN18RR, one relation #0",502,hub list,200,0.71875
+"WN18RR, one relation #0",502,program,200,0.734375
+"WN18RR, one relation #0",502,paper,180,0.6496875
+"WN18RR, one relation #0",502,condensed first,161,0.7128125
+"WN18RR, one relation #1",502,hub list,196,0.7053125
+"WN18RR, one relation #1",502,program,200,0.62125
+"WN18RR, one relation #1",502,paper,177,0.4721875
+"WN18RR, one relation #1",502,condensed first,177,0.629375
+"WN18RR, one relation #2",502,hub list,200,0.74375
+"WN18RR, one relation #2",502,program,200,0.7228125
+"WN18RR, one relation #2",502,paper,164,0.5203125
+"WN18RR, one relation #2",502,condensed first,176,0.4884375
+"WN18RR, one relation #3",502,hub list,200,0.7421875
+"WN18RR, one relation #3",502,program,196,0.686875
+"WN18RR, one relation #3",502,paper,145,0.56625
+"WN18RR, one relation #3",502,condensed first,209,0.65875
+"WN18RR, one relation #4",502,hub list,200,0.790625
+"WN18RR, one relation #4",502,program,200,0.95125
+"WN18RR, one relation #4",502,paper,176,0.97625
+"WN18RR, one relation #4",502,condensed first,174,0.9878125
+WN18RR #0,502,hub list,200,0.729375
+WN18RR #0,502,program,196,0.7459375
+WN18RR #0,502,paper,173,0.5975
+WN18RR #0,502,condensed first,181,0.65
+"FB15k-237, one relation #0",502,hub list,200,0.928125
+"FB15k-237, one relation #0",502,program,200,0.829375
+"FB15k-237, one relation #0",502,paper,181,1.0
+"FB15k-237, one relation #0",502,condensed first,183,1.0
+"FB15k-237, one relation #1",502,hub list,200,0.83625
+"FB15k-237, one relation #1",502,program,200,0.83125
+"FB15k-237, one relation #1",502,paper,192,1.0
+"FB15k-237, one relation #1",502,condensed first,189,1.0
+"FB15k-237, one relation #2",502,hub list,200,0.8896875
+"FB15k-237, one relation #2",502,program,200,0.82
+"FB15k-237, one relation #2",502,paper,199,1.0
+"FB15k-237, one relation #2",502,condensed first,196,1.0
+"FB15k-237, one relation #3",502,hub list,200,0.80125
+"FB15k-237, one relation #3",502,program,200,0.7525
+"FB15k-237, one relation #3",502,paper,184,1.0
+"FB15k-237, one relation #3",502,condensed first,176,1.0
+"FB15k-237, one relation #4",502,hub list,200,0.8259375
+"FB15k-237, one relation #4",502,program,200,0.84125
+"FB15k-237, one relation #4",502,paper,182,1.0
+"FB15k-237, one relation #4",502,condensed first,176,1.0
+"planted, 10 % moved #0",502,hub list,200,0.65
+"planted, 10 % moved #0",502,program,196,0.9209375
+"planted, 10 % moved #0",502,paper,166,0.5190625
+"planted, 10 % moved #0",502,condensed first,198,0.735625
+"planted, 40 % moved #0",502,hub list,200,0.76625
+"planted, 40 % moved #0",502,program,200,0.5196875
+"planted, 40 % moved #0",502,paper,188,0.5471875
+"planted, 40 % moved #0",502,condensed first,165,0.5503125
+"news, 64 nodes #0",503,hub list,198,0.975625
+"news, 64 nodes #0",503,program,198,0.674375
+"news, 64 nodes #0",503,paper,173,0.5878125
+"news, 64 nodes #0",503,condensed first,152,0.6796875
+"news, 128 nodes #0",503,hub list,196,0.7240625
+"news, 128 nodes #0",503,program,200,0.7534375
+"news, 128 nodes #0",503,paper,154,0.6125
+"news, 128 nodes #0",503,condensed first,172,0.7621875
+"news, 256 nodes #0",503,hub list,198,0.7125
+"news, 256 nodes #0",503,program,200,0.6753125
+"news, 256 nodes #0",503,paper,151,0.538125
+"news, 256 nodes #0",503,condensed first,179,0.5509375
+implications #0,503,hub list,199,1.0
+implications #0,503,program,200,0.9996875
+implications #0,503,paper,202,1.0
+implications #0,503,condensed first,192,0.960625
+"Kinship, one relation #2",503,hub list,200,0.535625
+"Kinship, one relation #2",503,program,200,0.510625
+"Kinship, one relation #2",503,paper,197,0.5084375
+"Kinship, one relation #2",503,condensed first,194,0.53
+"Kinship, one relation #3",503,hub list,200,0.7315625
+"Kinship, one relation #3",503,program,199,0.72
+"Kinship, one relation #3",503,paper,161,0.5815625
+"Kinship, one relation #3",503,condensed first,191,0.5025
+"Kinship, one relation #4",503,hub list,198,0.935
+"Kinship, one relation #4",503,program,200,0.5584375
+"Kinship, one relation #4",503,paper,191,0.55625
+"Kinship, one relation #4",503,condensed first,162,0.8940625
+"UMLS, one relation #1",503,hub list,200,0.8778125
+"UMLS, one relation #1",503,program,200,0.98125
+"UMLS, one relation #1",503,paper,174,0.7640625
+"UMLS, one relation #1",503,condensed first,194,0.9009375
+"UMLS, one relation #2",503,hub list,200,0.85375
+"UMLS, one relation #2",503,program,200,0.7771875
+"UMLS, one relation #2",503,paper,194,0.5803125
+"UMLS, one relation #2",503,condensed first,169,0.7703125
+"UMLS, one relation #3",503,hub list,200,0.784375
+"UMLS, one relation #3",503,program,170,1.0
+"UMLS, one relation #3",503,paper,195,0.5140625
+"UMLS, one relation #3",503,condensed first,162,0.9259375
+"UMLS, one relation #4",503,hub list,200,0.8665625
+"UMLS, one relation #4",503,program,198,0.983125
+"UMLS, one relation #4",503,paper,168,0.556875
+"UMLS, one relation #4",503,condensed first,140,0.9578125
+"WN18RR, one relation #0",503,hub list,200,0.80125
+"WN18RR, one relation #0",503,program,200,0.843125
+"WN18RR, one relation #0",503,paper,180,0.785
+"WN18RR, one relation #0",503,condensed first,173,0.8821875
+"WN18RR, one relation #1",503,hub list,196,0.7403125
+"WN18RR, one relation #1",503,program,200,0.6825
+"WN18RR, one relation #1",503,paper,185,0.5209375
+"WN18RR, one relation #1",503,condensed first,188,0.609375
+"WN18RR, one relation #2",503,hub list,200,0.666875
+"WN18RR, one relation #2",503,program,200,0.6721875
+"WN18RR, one relation #2",503,paper,178,0.48
+"WN18RR, one relation #2",503,condensed first,179,0.7034375
+"WN18RR, one relation #3",503,hub list,200,0.5878125
+"WN18RR, one relation #3",503,program,196,0.5671875
+"WN18RR, one relation #3",503,paper,165,0.444375
+"WN18RR, one relation #3",503,condensed first,175,0.4996875
+"WN18RR, one relation #4",503,hub list,200,0.750625
+"WN18RR, one relation #4",503,program,200,0.7775
+"WN18RR, one relation #4",503,paper,180,0.9615625
+"WN18RR, one relation #4",503,condensed first,195,1.0
+WN18RR #0,503,hub list,200,0.723125
+WN18RR #0,503,program,196,0.6790625
+WN18RR #0,503,paper,186,0.5721875
+WN18RR #0,503,condensed first,176,0.6046875
+"FB15k-237, one relation #0",503,hub list,200,0.8415625
+"FB15k-237, one relation #0",503,program,200,0.875
+"FB15k-237, one relation #0",503,paper,191,0.975625
+"FB15k-237, one relation #0",503,condensed first,189,1.0
+"FB15k-237, one relation #1",503,hub list,200,0.8146875
+"FB15k-237, one relation #1",503,program,200,0.75625
+"FB15k-237, one relation #1",503,paper,197,1.0
+"FB15k-237, one relation #1",503,condensed first,190,1.0
+"FB15k-237, one relation #2",503,hub list,200,0.731875
+"FB15k-237, one relation #2",503,program,200,0.740625
+"FB15k-237, one relation #2",503,paper,191,1.0
+"FB15k-237, one relation #2",503,condensed first,184,1.0
+"FB15k-237, one relation #3",503,hub list,200,0.859375
+"FB15k-237, one relation #3",503,program,200,0.7525
+"FB15k-237, one relation #3",503,paper,189,1.0
+"FB15k-237, one relation #3",503,condensed first,160,1.0
+"FB15k-237, one relation #4",503,hub list,200,0.8765625
+"FB15k-237, one relation #4",503,program,200,0.8490625
+"FB15k-237, one relation #4",503,paper,189,0.7525
+"FB15k-237, one relation #4",503,condensed first,186,1.0
+"planted, 10 % moved #0",503,hub list,200,0.6353125
+"planted, 10 % moved #0",503,program,196,0.9246875
+"planted, 10 % moved #0",503,paper,161,0.4740625
+"planted, 10 % moved #0",503,condensed first,199,0.855625
+"planted, 40 % moved #0",503,hub list,200,0.7075
+"planted, 40 % moved #0",503,program,200,0.548125
+"planted, 40 % moved #0",503,paper,183,0.4503125
+"planted, 40 % moved #0",503,condensed first,184,0.5003125
+"news, 64 nodes #0",504,hub list,198,0.95
+"news, 64 nodes #0",504,program,198,0.774375
+"news, 64 nodes #0",504,paper,165,0.61125
+"news, 64 nodes #0",504,condensed first,176,0.8453125
+"news, 128 nodes #0",504,hub list,196,0.7121875
+"news, 128 nodes #0",504,program,200,0.6609375
+"news, 128 nodes #0",504,paper,165,0.5659375
+"news, 128 nodes #0",504,condensed first,187,0.72625
+"news, 256 nodes #0",504,hub list,198,0.7521875
+"news, 256 nodes #0",504,program,200,0.5978125
+"news, 256 nodes #0",504,paper,180,0.535
+"news, 256 nodes #0",504,condensed first,186,0.715
+implications #0,504,hub list,199,1.0
+implications #0,504,program,200,1.0
+implications #0,504,paper,167,0.831875
+implications #0,504,condensed first,180,1.0
+"Kinship, one relation #2",504,hub list,200,0.43
+"Kinship, one relation #2",504,program,200,0.595
+"Kinship, one relation #2",504,paper,184,0.4803125
+"Kinship, one relation #2",504,condensed first,195,0.550625
+"Kinship, one relation #3",504,hub list,200,0.5403125
+"Kinship, one relation #3",504,program,199,0.6778125
+"Kinship, one relation #3",504,paper,170,0.5475
+"Kinship, one relation #3",504,condensed first,152,0.743125
+"Kinship, one relation #4",504,hub list,198,0.885
+"Kinship, one relation #4",504,program,200,0.57375
+"Kinship, one relation #4",504,paper,182,0.55875
+"Kinship, one relation #4",504,condensed first,169,0.8809375
+"UMLS, one relation #1",504,hub list,200,0.75625
+"UMLS, one relation #1",504,program,200,0.9559375
+"UMLS, one relation #1",504,paper,181,0.72875
+"UMLS, one relation #1",504,condensed first,185,0.968125
+"UMLS, one relation #2",504,hub list,200,0.90125
+"UMLS, one relation #2",504,program,200,0.8275
+"UMLS, one relation #2",504,paper,136,0.621875
+"UMLS, one relation #2",504,condensed first,156,0.71375
+"UMLS, one relation #3",504,hub list,200,0.764375
+"UMLS, one relation #3",504,program,170,0.9971875
+"UMLS, one relation #3",504,paper,186,0.71125
+"UMLS, one relation #3",504,condensed first,180,0.8775
+"UMLS, one relation #4",504,hub list,200,0.7134375
+"UMLS, one relation #4",504,program,198,0.9784375
+"UMLS, one relation #4",504,paper,179,0.514375
+"UMLS, one relation #4",504,condensed first,174,0.888125
+"WN18RR, one relation #0",504,hub list,200,0.8596875
+"WN18RR, one relation #0",504,program,200,0.8653125
+"WN18RR, one relation #0",504,paper,188,0.695625
+"WN18RR, one relation #0",504,condensed first,192,1.0
+"WN18RR, one relation #1",504,hub list,196,0.6059375
+"WN18RR, one relation #1",504,program,200,0.6678125
+"WN18RR, one relation #1",504,paper,195,0.6746875
+"WN18RR, one relation #1",504,condensed first,198,0.66
+"WN18RR, one relation #2",504,hub list,200,0.7575
+"WN18RR, one relation #2",504,program,200,0.78875
+"WN18RR, one relation #2",504,paper,155,0.5465625
+"WN18RR, one relation #2",504,condensed first,142,0.5359375
+"WN18RR, one relation #3",504,hub list,200,0.5278125
+"WN18RR, one relation #3",504,program,196,0.4775
+"WN18RR, one relation #3",504,paper,159,0.4690625
+"WN18RR, one relation #3",504,condensed first,186,0.5184375
+"WN18RR, one relation #4",504,hub list,200,0.88875
+"WN18RR, one relation #4",504,program,200,0.925
+"WN18RR, one relation #4",504,paper,176,0.97625
+"WN18RR, one relation #4",504,condensed first,166,0.9825
+WN18RR #0,504,hub list,200,0.51875
+WN18RR #0,504,program,196,0.588125
+WN18RR #0,504,paper,168,0.5465625
+WN18RR #0,504,condensed first,192,0.58375
+"FB15k-237, one relation #0",504,hub list,200,0.841875
+"FB15k-237, one relation #0",504,program,200,0.87875
+"FB15k-237, one relation #0",504,paper,172,0.975
+"FB15k-237, one relation #0",504,condensed first,184,1.0
+"FB15k-237, one relation #1",504,hub list,200,0.79
+"FB15k-237, one relation #1",504,program,200,0.774375
+"FB15k-237, one relation #1",504,paper,190,1.0
+"FB15k-237, one relation #1",504,condensed first,190,1.0
+"FB15k-237, one relation #2",504,hub list,200,0.79375
+"FB15k-237, one relation #2",504,program,200,0.761875
+"FB15k-237, one relation #2",504,paper,205,1.0
+"FB15k-237, one relation #2",504,condensed first,200,1.0
+"FB15k-237, one relation #3",504,hub list,200,0.80625
+"FB15k-237, one relation #3",504,program,200,0.8034375
+"FB15k-237, one relation #3",504,paper,186,1.0
+"FB15k-237, one relation #3",504,condensed first,181,1.0
+"FB15k-237, one relation #4",504,hub list,200,0.8178125
+"FB15k-237, one relation #4",504,program,200,0.78375
+"FB15k-237, one relation #4",504,paper,177,0.9309375
+"FB15k-237, one relation #4",504,condensed first,183,1.0
+"planted, 10 % moved #0",504,hub list,200,0.6728125
+"planted, 10 % moved #0",504,program,196,0.9696875
+"planted, 10 % moved #0",504,paper,187,0.4903125
+"planted, 10 % moved #0",504,condensed first,164,0.551875
+"planted, 40 % moved #0",504,hub list,200,0.7159375
+"planted, 40 % moved #0",504,program,200,0.48625
+"planted, 40 % moved #0",504,paper,172,0.51625
+"planted, 40 % moved #0",504,condensed first,151,0.5478125

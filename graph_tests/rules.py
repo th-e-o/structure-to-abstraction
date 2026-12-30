@@ -82,7 +82,7 @@ def one(R, api, x, s, texts=TEXTS, A=None, L=None, what="objects with invented n
         if t in ("paper", "guided", "condensed first", "told", "tolerant first"):
             p = (f"This knowledge graph links {n} objects. NODES are the objects; EDGES are the links (they have no direction). Using ONLY this graph, {R.TASK['paper'] if t == 'paper' else ABSTRACT + (TOLD if t == 'told' else '')}\n\nNODES:\n{', '.join(L[v] for v in V)}\n\nEDGES:\n"
                  + "\n".join(f"{L[a]} -- {L[b]}" for a, b in E) + (CONDENSED + "\n".join(prog) if t == "condensed first" else CONDENSED.replace("complete and exact", "approximate, exceptions not listed") + "\n".join(program2(A, L)) if t == "tolerant first" else "") + '\n\nReturn JSON: {"brief": "<180-200 word brief>"}')
-            for k in range(5):                             # up to five tries when the format is wrong
+            for k in range(5 if t != "told" else 2):        # up to five tries when the format is wrong; two for test H, whose failures are long
                 brief = str(R.parse(api.chat(R.BRIEF_SYS["paper"].replace("950-1050", "180-200"), p + AGAIN.replace("with all the numbers", "with a brief of 180 to 200 words") * k, f"rules_{x}_{s}_{t}" + (f"_try{k}" if k else ""))).get("brief", ""))
                 if len(brief.split()) >= 80:
                     break
