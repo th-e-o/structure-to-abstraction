@@ -8,7 +8,7 @@ import collections, networkx as nx                         # noqa: E402
 
 HERE2 = Path(__file__).resolve().parent; OUT2 = HERE2 / "out"
 C.MODELS.update(gemma="gemma4-26b-moe", deepseek="deepseek-4-1-flash"); C.GATE = threading.Semaphore(2)
-THEMES = ["China, Japan and Korea", "Nigeria and its neighbours", "United States, Russia and NATO", "India"]
+THEMES = ["East Asia", "Nigeria", "India", "Iran and Europe"]
 
 
 def icews(d):
