@@ -5,3 +5,9 @@ gemma4-26b-moe,mistral-5-nano,"log, leaves - enters",95,0.007,-0.0632,0.0754,0.8
 gemma4-26b-moe,qwen4-35b-moe,"B1 articles, leaves - enters",94,-0.3493,-0.4468,-0.2553,0.0
 gemma4-26b-moe,qwen4-35b-moe,"B2 endings, log - articles",95,0.5982,0.4912,0.693,0.0
 gemma4-26b-moe,qwen4-35b-moe,"log, leaves - enters",95,-0.0351,-0.0842,0.0105,0.2215
+qwen4-35b-moe,gemma4-26b-moe,"B1 articles, leaves - enters",95,-0.3684,-0.4789,-0.2526,0.0
+qwen4-35b-moe,gemma4-26b-moe,"B2 endings, log - articles",95,0.5526,0.4474,0.6526,0.0
+qwen4-35b-moe,gemma4-26b-moe,"log, leaves - enters",95,-0.0316,-0.1053,0.0368,0.4669
+qwen4-35b-moe,mistral-5-nano,"B1 articles, leaves - enters",92,-0.0163,-0.1304,0.0924,0.8525
+qwen4-35b-moe,mistral-5-nano,"B2 endings, log - articles",94,0.3777,0.2713,0.484,0.0
+qwen4-35b-moe,mistral-5-nano,"log, leaves - enters",95,0.0211,-0.0368,0.0789,0.5898
