@@ -1,0 +1,45 @@
+<p>L'article décrit une taille idéale : au-delà, un graphe plus grand donne une note qui retrouve une part plus faible de la carte de référence. Trois tests, sur 1 240 notes, montrent de quoi cela dépend. Chaque protocole a été fixé avant sa première nouvelle note.</p>
+
+<h2>Ce qui baisse toujours : la part qui survit</h2>
+<p>Nous avons comparé six modèles, lus par le même extracteur et notés de la même façon, et ajouté un second corpus : des événements politiques de 2014, relevés dans la presse. Le tableau va de 16 à 64 nœuds par thème.</p>
+<div class="scroll"><table><thead><tr><th>Corpus</th><th>Modèle rédacteur</th><th>Relations source qui survivent</th><th>Évolution de la part retrouvée</th><th>p</th></tr></thead><tbody>
+<tr><td>Celui de l'article</td><td>gemma4-26b-moe</td><td>73 % puis 20 %</td><td>−52 %</td><td>0,0015</td></tr>
+<tr><td>Celui de l'article</td><td>gpt-5-mini*</td><td>82 % puis 29 %</td><td>−46 %</td><td>0,002</td></tr>
+<tr><td>Celui de l'article</td><td>mistral-5-nano</td><td>92 % puis 44 %</td><td>−31 %</td><td>0,015</td></tr>
+<tr><td>Celui de l'article</td><td>gpt-6.1-terra</td><td>95 % puis 56 %</td><td>−4 %</td><td>0,41</td></tr>
+<tr><td>Celui de l'article</td><td>qwen4-35b-moe</td><td>94 % puis 64 %</td><td>0 %</td><td>1,00</td></tr>
+<tr><td>Celui de l'article</td><td>deepseek-4-1-flash</td><td>94 % puis 74 %</td><td>+6 %</td><td>0,17</td></tr>
+<tr><td>Événements politiques, 2014</td><td>gemma4-26b-moe</td><td>61 % puis 15 %</td><td>−8 %</td><td>0,58</td></tr>
+<tr><td>Événements politiques, 2014</td><td>mistral-5-nano</td><td>77 % puis 44 %</td><td>+63 %</td><td>0,0015</td></tr>
+<tr><td>Événements politiques, 2014</td><td>qwen4-35b-moe</td><td>87 % puis 60 %</td><td>+97 %</td><td>0,0005</td></tr>
+<tr><td>Événements politiques, 2014</td><td>deepseek-4-1-flash</td><td>92 % puis 65 %</td><td>+110 %</td><td>0,0005</td></tr>
+</tbody></table></div>
+<p>* Le modèle de l'article, à partir de ses notes publiées.</p>
+<ul>
+<li><strong>La part des relations source qui survivent au texte baisse dans les dix cas</strong> (p = 0,0005 à chaque fois).</li>
+<li><strong>La baisse de la part retrouvée n'est pas générale.</strong> Elle passe notre seuil de 0,01 pour deux modèles sur six avec le corpus de l'article, dont celui de l'article, et pour aucun des quatre avec le second. Nous l'avions prédite pour deux de ces quatre modèles.</li>
+</ul>
+
+<h2>Les noms n'en sont pas la cause</h2>
+<p>Nous avons refait l'expérience sur les graphes de l'article avec deux modèles, avec les vrais noms, les mêmes noms redistribués au hasard, puis des noms inventés. Jusqu'à 16 nœuds par thème, la part retrouvée est presque la même dans les trois cas. Sur les plus grands graphes, des noms qui contredisent les liens la font baisser. Cet effet passe notre seuil pour un modèle (p = 0,007), pas pour l'autre (p = 0,020). Des noms inventés ne la font pas baisser de façon fiable.</p>
+
+<h2 id="predict">Peut-on prédire le maximum ?</h2>
+<p>Un graphe plus grand couvre mieux la carte de référence, mais son texte perd une plus grande part des relations. Un maximum devrait apparaître quand la perte dépasse le gain. Nous l'avons testé sur des données neuves, les événements politiques de 2018, en calculant les courbes avant d'écrire le moindre texte.</p>
+<p>Les mêmes textes ont été notés deux fois : par rapport à tous les liens, puis par rapport aux plus forts seulement, que les petits graphes couvrent déjà bien.</p>
+{{PEAK_BROAD}}
+{{PEAK_STRONG}}
+<ul>
+<li><strong>Les mêmes textes ont un maximum intermédiaire ou non selon la carte qui sert à les noter.</strong> C'est vrai pour les quatre modèles (p = 0,008 chacun).</li>
+<li><strong>Le sens et la meilleure taille sont prédits.</strong> Le sens est juste dans 6 cas sur 7, et la meilleure taille l'est à un facteur 2 près dans 7 cas sur 8.</li>
+<li><strong>L'ampleur ne l'est pas.</strong> L'erreur n'est pas plus faible qu'en supposant que chaque modèle évolue comme sur le corpus de l'article. Un des trois critères fixés à l'avance n'est donc pas rempli, surtout à cause de <code>gemma4-26b-moe</code>.</li>
+</ul>
+<p>La meilleure taille est donc un équilibre entre un corpus, un modèle et une carte de référence. Ce n'est pas une limite fixe des modèles de langage.</p>
+
+<h2>Limites</h2>
+<ul>
+<li><strong>L'appariement des noms avantage les grands graphes.</strong> Plusieurs noms du graphe source peuvent être rattachés à une même entité du texte. Avec une règle plus stricte, la baisse est démontrée pour trois modèles sur six avec le corpus de l'article, et toujours pour aucun des quatre avec les événements de 2014, où <code>gemma4-26b-moe</code> s'en approche (p = 0,016).</li>
+<li><strong>Les nouveaux corpus diffèrent de celui de l'article.</strong> Leurs graphes source sont découpés dans la carte de référence, ce qui laisse plus de marge à la couverture. Une baisse pourrait apparaître au-delà de 256 nœuds.</li>
+<li><strong>Une partie de la prédiction est vraie par construction.</strong> Un texte ne peut pas retrouver plus que ce que son graphe source couvre.</li>
+<li><strong>L'extracteur, <code>qwen4-35b-moe</code>, est aussi l'un des rédacteurs.</strong> Deux ou trois notes par taille dans les comparaisons de modèles, cinq dans le test sur les noms, sans correction pour tests multiples.</li>
+</ul>
+<p>Méthodes et tableaux complets, en anglais : <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/names_control">noms</a>, <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/second_corpus">modèles et second corpus</a>, <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/peak_test">prédiction</a>.</p>
