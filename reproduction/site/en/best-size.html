@@ -1,0 +1,45 @@
+<p>The paper reports a best size: beyond it, a larger graph gives a brief that recovers less of the reference map. Three tests, on 1,240 briefs, show what this depends on. Each protocol was fixed before its first new brief.</p>
+
+<h2>What always falls: the share that survives</h2>
+<p>Six models, read by the same extractor and scored the same way, and a second corpus: political events of 2014, coded from the press. The table goes from 16 to 64 nodes per theme.</p>
+<div class="scroll"><table><thead><tr><th>Corpus</th><th>Writing model</th><th>Source relations that survive</th><th>Change in recovery</th><th>p</th></tr></thead><tbody>
+<tr><td>The paper's</td><td>gemma4-26b-moe</td><td>73%, then 20%</td><td>−52%</td><td>0.0015</td></tr>
+<tr><td>The paper's</td><td>gpt-5-mini*</td><td>82%, then 29%</td><td>−46%</td><td>0.002</td></tr>
+<tr><td>The paper's</td><td>mistral-5-nano</td><td>92%, then 44%</td><td>−31%</td><td>0.015</td></tr>
+<tr><td>The paper's</td><td>gpt-6.1-terra</td><td>95%, then 56%</td><td>−4%</td><td>0.41</td></tr>
+<tr><td>The paper's</td><td>qwen4-35b-moe</td><td>94%, then 64%</td><td>0%</td><td>1.00</td></tr>
+<tr><td>The paper's</td><td>deepseek-4-1-flash</td><td>94%, then 74%</td><td>+6%</td><td>0.17</td></tr>
+<tr><td>Political events, 2014</td><td>gemma4-26b-moe</td><td>61%, then 15%</td><td>−8%</td><td>0.58</td></tr>
+<tr><td>Political events, 2014</td><td>mistral-5-nano</td><td>77%, then 44%</td><td>+63%</td><td>0.0015</td></tr>
+<tr><td>Political events, 2014</td><td>qwen4-35b-moe</td><td>87%, then 60%</td><td>+97%</td><td>0.0005</td></tr>
+<tr><td>Political events, 2014</td><td>deepseek-4-1-flash</td><td>92%, then 65%</td><td>+110%</td><td>0.0005</td></tr>
+</tbody></table></div>
+<p>* The paper's model, from its published briefs.</p>
+<ul>
+<li><strong>The share of source relations that survive the text falls in all ten cases</strong> (p = 0.0005 each).</li>
+<li><strong>The fall in recovery is not general.</strong> It passes our threshold of 0.01 for two models of six on the paper's corpus, including the paper's own, and for none of four on the second. We had predicted it for two of those four.</li>
+</ul>
+
+<h2>Names are not the cause</h2>
+<p>We repeated the experiment on the paper's graphs with two models, with real names, the same names dealt at random, and invented names. Up to 16 nodes per theme, recovery is nearly the same in the three cases. On the largest graphs, names that contradict the links lower it. This passes our threshold for one model (p = 0.007) and not for the other (p = 0.020). Invented names do not lower it reliably.</p>
+
+<h2 id="predict">Can the peak be predicted?</h2>
+<p>A larger graph covers more of the reference map, but its text loses a larger share of relations. A peak should appear when the loss outpaces the gain. We tested this on new data, the political events of 2018, by computing the curves before any text was written.</p>
+<p>The same texts were scored twice: against all links, then against the strongest ones only, which small graphs already cover well.</p>
+{{PEAK_BROAD}}
+{{PEAK_STRONG}}
+<ul>
+<li><strong>The same texts peak or not depending on the map used to score them.</strong> This holds for the four models (p = 0.008 each).</li>
+<li><strong>Direction and best size are predicted.</strong> The direction is right in 6 cases of 7, and the best size is within a factor of 2 in 7 of 8.</li>
+<li><strong>The amount is not.</strong> The error is no smaller than when assuming that each model repeats its change on the paper's corpus. So one of the three criteria fixed in advance is not met, mostly because of <code>gemma4-26b-moe</code>.</li>
+</ul>
+<p>The best size is therefore a balance between a corpus, a model and a reference map. It is not a fixed limit of language models.</p>
+
+<h2>Limits</h2>
+<ul>
+<li><strong>Name matching flatters large graphs.</strong> Several source names can be matched to one entity of the text. With a stricter rule, the fall is shown for three models of six on the paper's corpus, and still for none of four on the events of 2014, where <code>gemma4-26b-moe</code> comes close (p = 0.016).</li>
+<li><strong>The new corpora differ from the paper's.</strong> Their source graphs are cut out of the reference map, so coverage has more room to grow. A fall could appear beyond 256 nodes.</li>
+<li><strong>Part of the prediction holds by construction.</strong> A text cannot recover more than its source graph covers.</li>
+<li><strong>The extractor, <code>qwen4-35b-moe</code>, is also one of the writers.</strong> Two or three briefs per size in the comparisons of models, five in the test on names, without correction for multiple tests.</li>
+</ul>
+<p>Methods and full tables: <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/names_control">names</a>, <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/second_corpus">models and second corpus</a>, <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/peak_test">prediction</a>.</p>

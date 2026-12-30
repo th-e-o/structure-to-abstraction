@@ -1,0 +1,9 @@
+what,fall,relative,n,above,p,peaks
+"gpt-5-mini, published, paper's embeddings",0.05213,0.53767,12,12,0.0005,32/16/24/32
+"gpt-6.1-terra, paper's embeddings",0.02458,0.20598,12,10,0.00894,64/32/24/32
+"mistral, free embeddings, 0.7",0.05397,0.4107,20,19,2e-05,32/32/24/64
+"mistral, free embeddings, 0.75",0.02662,0.27722,20,19,2e-05,32/32/48/64
+"mistral, free embeddings, 0.8",0.00178,0.0304,20,11,0.68075,32/32/96/128
+"qwen35, free embeddings, 0.7",0.01749,0.13081,20,17,0.00026,32/32/96/64
+"qwen35, free embeddings, 0.75",-0.00968,-0.09939,20,6,0.01686,32/32/96/128
+"qwen35, free embeddings, 0.8",-0.03055,-0.51462,20,1,2e-05,64/128/96/256

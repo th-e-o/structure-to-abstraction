@@ -36,6 +36,8 @@ PAGES = {
          "In a graph of implications, a few statements are enough to recover all the others. Does a summary keep those?"),
         ("regular", "Anything to condense?", "News graphs leave little to condense",
          "Abstraction needs regularities. We measured how many a graph contains, then let a program find them before the model writes."),
+        ("best-size", "Is there a best size?", "The best graph size is not a fixed limit",
+         "Recovery rises, then falls, as graphs grow. Does this hold with other names, other models and other corpora, and can it be predicted?"),
         ("evolving", "When the graph evolves", "Endings vanish from summaries of an evolving graph",
          "When press narratives change over the months, which changes does an LLM brief report, and which does it lose?"),
         ("following", "Following the news", "Keeping track of the news over time",
@@ -64,6 +66,8 @@ PAGES = {
          "Dans un graphe d'implications, quelques énoncés suffisent à retrouver tous les autres. Un résumé garde-t-il ceux-là ?"),
         ("regular", "Que peut-on condenser ?", "Un graphe d'actualité laisse peu à condenser",
          "Pour faire abstraction, il faut des régularités. Nous avons mesuré combien un graphe en contient, puis laissé un programme les trouver avant que le modèle écrive."),
+        ("best-size", "Une taille idéale ?", "La meilleure taille de graphe n'est pas une limite fixe",
+         "La part retrouvée monte, puis baisse, quand le graphe grandit. Est-ce encore vrai avec d'autres noms, d'autres modèles et d'autres corpus, et peut-on le prédire ?"),
         ("evolving", "Quand le graphe évolue", "Les résumés d'un graphe qui évolue oublient les fins",
          "Quand des narratifs de presse changent au fil des mois, quels changements une note de LLM rapporte-t-elle, et lesquels perd-elle ?"),
         ("following", "Suivre l'actualité", "Suivre l'actualité dans la durée",
@@ -108,6 +112,10 @@ FR = {"WordNet": "WordNet", "Freebase": "Freebase", "News, this paper": "Actuali
       "Appears": "Apparaît", "Reverses": "S'inverse", "Two-month reversal": "S'inverse deux mois", "Leaves the news": "Quitte l'actualité",
       "From the monthly graphs": "À partir des graphes mensuels", "From the computed list of changes": "À partir de la liste calculée des changements",
       "theme": "thème", "themes": "thèmes", "Published briefs": "Notes publiées", "Random draw of the same size": "Tirage au hasard de même taille",
+      "Observed": "Observé", "Computed before any text": "Calculé avant tout texte", "Observed and computed recovery by graph size": "Part retrouvée, observée et calculée, selon la taille du graphe",
+      "Nodes per theme": "Nœuds par thème",
+      "Against all 1,960 links: recovery is highest at the largest size.": "Par rapport aux 1 960 liens : la part retrouvée est maximale à la plus grande taille.",
+      "Against the 235 strongest links, same texts: recovery peaks at 16 or 32 nodes per theme.": "Par rapport aux 235 liens les plus forts, mêmes textes : le maximum est à 16 ou 32 nœuds par thème.",
       "Observed recovery and random draw by graph size": "Part retrouvée et tirage au hasard selon la taille du graphe",
       "Share of the reference graph recovered, published briefs. The two curves peak at the same graph sizes.":
           "Part de la carte de référence retrouvée, notes publiées. Les deux courbes culminent aux mêmes tailles."}
@@ -256,6 +264,7 @@ def drawings(scores):
     m = pd.read_csv(ROOT / "graph_tests/out/maths_added.csv").groupby(["writer", "prompt"]).derivable.mean() * 100
     D["LOGIC_RULE_BARS"] = bars([("Small, with rule", m["luna", "chain"]), ("Large, summary", m["terra", "paper"]), ("Large, with rule", m["terra", "chain"])], 105)
     D["EVOLVING_BARS"] = evolving_bars()
+    D["PEAK_BROAD"], D["PEAK_STRONG"] = (predicted_peak(k) for k in ("broad", "strong"))
     c = pd.read_csv(ROOT / "graph_tests/out/condense_summary.csv").set_index("graph"); e = pd.read_csv(ROOT / "graph_tests/out/events.csv").groupby("graph").excess_names.mean() * 100; x = (c.saving - c.saving_control) * 100
     D["REGULAR_BARS"] = bars([("News, this paper", x["news, 256 nodes"]), ("WordNet", x["WN18RR"]), ("Political events", e["events, year"]), ("Freebase", x["FB15k-237"]), ("Family relations", x["Kinship, one relation"]),
                               ("Medicine", x["UMLS"]), ("Implications", x["implications"])], 70)
@@ -271,6 +280,29 @@ def evolving_bars():
     names = (("Appears", "appears"), ("Reverses", "reverses"), ("Two-month reversal", "episode"), ("Leaves the news", "vanishes"))
     return "".join(f"<h3>{tr(t)}</h3>" + bars([(n, round(d[c, k])) for n, k in names], 70)
                    for t, c in (("From the monthly graphs", "snapshots"), ("From the computed list of changes", "log")))
+
+
+def predicted_peak(ref):
+    """Recovery on the 2018 events, one panel per writer: observed, and computed before the texts were written."""
+    o, p = (pd.read_csv(ROOT / f"peak_test/out/{f}.csv").groupby(["ref", "writer", "g"]).recovery.mean()[ref] for f in ("scores", "predictions"))
+    w, h, l, r, t, b = 400, 230, 44, 14, 30, 44; ticks = (0, .1, .2) if ref == "broad" else (0, .1, .2, .3); top = .21 if ref == "broad" else .38; xs = [4, 8, 16, 32, 64]; out = ""
+    X = lambda i: l + 6 + i * (w - l - r - 12) / 4
+    Y = lambda v: h - b - v / top * (h - t - b)
+    for k, name in (("deepseek", "deepseek-4-1-flash"), ("qwen35", "qwen4-35b-moe"), ("mistral", "mistral-5-nano"), ("gemma", "gemma4-26b-moe")):
+        g = f'<text class="t" x="{l}" y="16">{name}</text>'
+        for v in ticks:
+            g += f'<line x1="{l}" x2="{w-r}" y1="{Y(v):.1f}" y2="{Y(v):.1f}" stroke="var(--line)"/><text x="{l-8}" y="{Y(v)+4:.1f}" text-anchor="end">{pc(100*v)}</text>'
+        for i, n in enumerate(xs):
+            g += f'<text x="{X(i):.1f}" y="{h-b+20}" text-anchor="middle">{n}</text>'
+        g += f'<text x="{(l+w-r)/2}" y="{h-4}" text-anchor="middle">{tr("Nodes per theme")}</text>'
+        for d, c, dash in ((p, "paper", ' stroke-dasharray="6 4"'), (o, "published", "")):
+            g += f'<polyline fill="none" stroke="var(--{c})" stroke-width="2"{dash} points="{" ".join(f"{X(i):.1f},{Y(d[k, n]):.1f}" for i, n in enumerate(xs))}"/>'
+            for i, n in enumerate(xs):
+                g += f'<circle cx="{X(i):.1f}" cy="{Y(d[k, n]):.1f}" r="4.5" fill="var(--{c})" stroke="var(--bg)" stroke-width="2"><title>{n}: {pc(100*d[k, n], 1)}</title></circle>'
+        out += f'<div class="chart"><svg viewBox="0 0 {w} {h}" role="img" aria-label="{tr("Observed and computed recovery by graph size")}, {name}">{g}</svg></div>'
+    cap = "Against all 1,960 links: recovery is highest at the largest size." if ref == "broad" else "Against the 235 strongest links, same texts: recovery peaks at 16 or 32 nodes per theme."
+    return (f'<div class="legend k2"><span class="o">{tr("Observed")}</span><span class="r">{tr("Computed before any text")}</span></div>'
+            f'<figure><div class="grid">{out}</div><figcaption>{tr(cap)}</figcaption></figure>')
 
 
 def null_bump():
