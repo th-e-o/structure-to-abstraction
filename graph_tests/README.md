@@ -204,7 +204,7 @@ prompt, so its +0.04 above was a labelling effect. The guided prompt kept +0.07 
 
 # Third round: is there anything to abstract?
 
-Night of 2026-12-29 to 30, free models only, no paid call. Protocols committed before the results of each test: `PROTOCOL_3.md` to `PROTOCOL_25.md`. Models: `gemma4-26b-moe` (no reasoning), `qwen4-35b-moe` (low effort),
+Night of 2026-12-29 to 30, free models only, no paid call. Protocols committed before the results of each test: `PROTOCOL_3.md` to `PROTOCOL_26.md`. Models: `gemma4-26b-moe` (no reasoning), `qwen4-35b-moe` (low effort),
 and for test F `mistral-5-nano` and `deepseek-4-1-flash`. Public graphs come from `huggingface.co/datasets/VLyb` and `linxy/ICEWS14`; they are not copied here.
 
 ```bash
@@ -675,6 +675,24 @@ Protocol: `PROTOCOL_25.md`, committed before any call. Same graphs, questions an
 - Giving the number of links of each node does not help the overall score.
 
 **Limits.** One questionnaire names up to 240 nodes, so half of a large graph is selected. With one question at a time the text would be much shorter; not tested. One reader.
+
+## 36. One question at a time, and a second reader (`one_question.py`, test AE)
+
+Protocol: `PROTOCOL_26.md`, committed before any call; the second reader was replaced before its first answer because `gemma4-26b-moe` was down. Same ten graphs at 3,200 links, two repetitions, no missing text. Score: mean of shared neighbours and linked sets, one answer per case. Central nodes are left out.
+
+| Text | Words | `deepseek-4-1-flash` | `qwen3-8-27b`, without reasoning |
+|---|---|---|---|
+| One question at a time, only the links of its nodes | 296 | 82 | 84 |
+| Selection for the whole questionnaire | 3,992 | 76 | 81 |
+| Whole graph, neighbours | 9,843 | 73 | 79 |
+| Whole graph, random order | 16,001 | 59 | 66 |
+| Summary | 521-526 | 48 | 50 |
+
+- **Main test, met for one reader of two:** one question at a time beats the whole graph for `deepseek-4-1-flash` (+9 points, 9 graphs of 10, p = 0.006). For `qwen3-8-27b` the gain is short of the threshold (+5, 8 of 10, p = 0.020).
+- **Both replications hold on the second reader:** whole graph above summary (+29 points, ten of ten, p = 0.002), neighbours above random order (+14, nine of ten, p = 0.004). That reader did not write the summaries.
+- The gain of one question at a time is shown for shared neighbours (both readers, p < 0.01), not for linked sets.
+
+**Limits.** Two things change together: less text, and one question instead of 72. We do not know which one matters. A program could compute these answers exactly from the same links.
 
 ## Limits of the third round
 
