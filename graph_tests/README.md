@@ -204,7 +204,7 @@ prompt, so its +0.04 above was a labelling effect. The guided prompt kept +0.07 
 
 # Third round: is there anything to abstract?
 
-Night of 2026-12-29 to 30, free models only, no paid call. Protocols committed before the results of each test: `PROTOCOL_3.md` to `PROTOCOL_12.md`. Models: `gemma4-26b-moe` (no reasoning), `qwen4-35b-moe` (low effort),
+Night of 2026-12-29 to 30, free models only, no paid call. Protocols committed before the results of each test: `PROTOCOL_3.md` to `PROTOCOL_13.md`. Models: `gemma4-26b-moe` (no reasoning), `qwen4-35b-moe` (low effort),
 and for test F `mistral-5-nano` and `deepseek-4-1-flash`. Public graphs come from `huggingface.co/datasets/VLyb` and `linxy/ICEWS14`; they are not copied here.
 
 ```bash
@@ -436,10 +436,28 @@ Political events of 2014 (ICEWS), real names, 1,000 words, reader `qwen4-35b`. Y
 | `qwen4-35b`: paper's prompt / condensed first | 0.79 / 0.79 | 0.71 / 0.71 |
 | `deepseek-4-1-flash`: paper's prompt / condensed first | 0.78 / 0.74 | 0.67 / 0.74 |
 
-- **Condensed first shows no gain** over the paper's prompt in any of the four cases (p from 0.03 to 0.79) nor over the list by hub (p from 0.14 to 0.87). First prediction not met. The remedy found on planted graphs does not carry over to this news graph.
+- **Condensed first shows no gain** over the paper's prompt in any of the four cases (p from 0.03 to 0.79) nor over the list by hub (p from 0.14 to 0.87). First prediction not met. With real names, the remedy found on planted graphs shows nothing here; section 24 says why.
 - The paper's prompt is below the list by hub in one case of four: `deepseek-4-1-flash` on the core, -0.07 (p = 0.006).
 - The tolerant program is worse than the list by hub on the core (-0.13, p = 0.004), against our prediction: approximate groups mislead when the graph has none that are clean.
 - Names alone already give 0.66 to 0.73, so every text adds little: at most 0.08 here. With 10 samples and a spread of about 0.06, gains under about 0.06 would be missed.
+
+## 24. The same graph with invented names (`dense_news.py ... invented`, `dense_short.py`, test S)
+
+Designed after seeing test R: names alone gave 0.66 to 0.73. Same graphs and questions, one invented word per actor.
+
+| Reader's score, invented names | Year | Core |
+|---|---|---|
+| No text | 0.52 | 0.51 |
+| **List by hub, 1,000 words** | **0.86** | **0.83** |
+| List by hub, 650 words (added after the results) | 0.77 | 0.76 |
+| Exact program | 0.77 | 0.75 |
+| `qwen4-35b`: paper's prompt / condensed first | 0.58 / 0.70 | 0.53 / 0.70 |
+| `deepseek-4-1-flash`: paper's prompt / condensed first | 0.56 / 0.66 | 0.54 / 0.67 |
+
+- **Condensed first beats the paper's prompt in the four cases**, by +0.10 to +0.16 (p from 0.004 to 0.0099). First prediction met. One text of 80 is missing (`qwen4-35b`, core, wrong format six times).
+- **But it is far below the plain list by hub**: -0.13 to -0.20 (p from 0.002 to 0.012). Part of this is length: the models wrote 690 to 850 words on average, not 1,000. Against a list of 650 words, condensed first is still 0.06 to 0.11 lower (p from 0.002 to 0.07) and the paper's prompt 0.19 to 0.22 lower (p = 0.002 each).
+- The paper's prompt gives 0.02 to 0.05 more than no text at all (p from 0.05 to 0.49). So with real names, most of the 0.67 to 0.79 seen in test R was already in the names.
+- Not checked: whether this also holds on the paper's own news graph, where real names were used.
 
 ## Limits of the third round
 
