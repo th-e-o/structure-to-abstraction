@@ -1,10 +1,20 @@
 <p>The paper suggests that a summary of a large graph does not only lose relations: it may restate them at a higher level. Listing every relation would recreate the graph, but that is not a summary. So we fixed the length and asked what a reader can recover. The main tests were fixed before the results; anything added later is marked. <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/graph_tests">Method and full tables</a> are in the repository.</p>
 
-<h2>A summary tells a reader less about the links than a plain list</h2>
+<h2>A summary tells a reader no more about the links than a random list</h2>
 <p>A model reads a text of about 1,000 words on a 256-node graph, then sees pairs of nodes, half of them truly linked. The bars show how often it ranks a true link above a false one. Guessing gives 50%, and general knowledge without any text already gives 64%.</p>
 {{READER_BARS}}
 <p>"Random list" states relations drawn at random, in the same number of words. "Guided summary" comes from a prompt that asks for general statements from which the missing links can be worked out.</p>
 <p>At 1,000 words, the paper's length, the gap with the random list is clear for both writing models (p = 0.002 and 0.004). Our main test, fixed in advance at 300 words, points the same way but misses its threshold (67% against 70%, p = 0.066).</p>
+<h3>With other models, it depends on what is stated</h3>
+<p>We repeated this test at 1,000 words with four free models from other providers, and the same reading model for all. <strong>The result depends on the writer:</strong> two of them draw level with the random list.</p>
+<div class="scroll"><table><thead><tr><th>Writing model</th><th>Links stated</th><th>Reader, after the summary</th><th>Reader, after the random list</th></tr></thead><tbody>
+<tr><td>gemma4-26b-moe</td><td>18%</td><td>63%</td><td>82%</td></tr>
+<tr><td>mistral-5-nano</td><td>42%</td><td>71%</td><td>82%</td></tr>
+<tr><td>gpt-6-luna</td><td>45%</td><td>73%</td><td>85%</td></tr>
+<tr><td>qwen4-35b-moe</td><td>66%</td><td>85%</td><td>83%</td></tr>
+<tr><td>deepseek-4-1-flash</td><td>68%</td><td>82%</td><td>81%</td></tr>
+</tbody></table></div>
+<p>A link is "stated" when one sentence names both of its nodes. The more links a summary states, the more the reader recovers. None does clearly better than a list that states as many. This is what loss predicts, not abstraction.</p>
 <p>Questions about single links favour lists. This measures what a text passes on about the graph, not whether it is more useful to read.</p>
 
 <h2>No sign that unstated links can be inferred</h2>
@@ -38,10 +48,9 @@
 
 <h2>What to test next</h2>
 <ul>
-<li><strong>Program first, model second.</strong> Let a program find what can be compressed in a graph, then let the model write. The <a href="logic.html">logic test</a> shows why.</li>
 <li><strong>When a graph helps to answer.</strong> A <a href="https://proceedings.iclr.cc/paper_files/paper/2026/file/6c9e01d6cefbbf4cdd265032550e767f-Paper-Conference.pdf">2026 benchmark</a> finds a gain on complex questions and none on simple facts.</li>
 <li><strong>A second corpus and human judges,</strong> with the same control pairs.</li>
 </ul>
 
 <h2>Limits</h2>
-<p>One corpus, one graph per size and two models from one provider, which write, read and judge. Ten to twenty summaries per case in the reading tests.</p>
+<p>One corpus and one graph per size. Except in the table of five writers, two models from one provider write, read and judge. Ten to twenty summaries per case in the reading tests.</p>

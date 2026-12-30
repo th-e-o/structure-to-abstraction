@@ -1,0 +1,32 @@
+<p>Saying "European countries buy metals" sums up dozens of links at once, but only if the graph is regular enough. So before asking a model to summarize a graph, we measured how regular it is.</p>
+
+<h2>The paper's graph has almost no regularity</h2>
+<p>A program describes each graph exactly, naming as few nodes as possible. It can group nodes and state rules between groups, with their exceptions. We compare this description with a plain list sorted by hub ("Iran: oil, oil prices, Strait of Hormuz").</p>
+{{REGULAR_BARS}}
+<p>Share of names saved by using groups, after removing what a graph with randomly rewired links would save. The 256-node news graph saves 2.5 points. A second program, which tolerates exceptions, finds no more in it than in a rewired graph.</p>
+<ul>
+<li><strong>This is not specific to news.</strong> A sample of WordNet, a dictionary built as a network, does not condense any better.</li>
+<li><strong>Density matters.</strong> Another graph drawn from the press, the political events of 2014, saves 7 points over the whole year. Cut down to the number of relations in the paper's graph, it saves almost nothing.</li>
+<li><strong>Categories do not help.</strong> Sorting nodes into countries, institutions or commodities reveals nothing that the four themes do not already say.</li>
+</ul>
+<p>So the low abstraction of the summaries comes partly from the graph, not only from the model.</p>
+
+<h2>Even with rules to find, the paper's prompt is not enough</h2>
+<p>We then built graphs that hide rules: eight groups, whose members are linked to those of other groups. Names are invented, and 10% of links were moved at random. Each text has 200 words. A reader then says, for pairs of nodes, whether they are linked. Guessing gives 50%.</p>
+{{RULE_BARS}}
+<p>With the paper's prompt, the reader stays close to guessing. If a program finds the groups first and the model then writes, it reaches 85%. The gain holds with two free models, on graphs where 10% to 40% of links were moved (p = 0.002 and 0.004, tests fixed in advance). It shrinks as exceptions become numerous.</p>
+<p>Faced with these graphs, one of the models wrote that some nodes were "synchronizing peripheral actors" and that shifts "rapidly propagate through the entire graph". None of this was in the data.</p>
+
+<h2>Rewriting a rule can distort it</h2>
+<p>A program that tolerates exceptions holds up better when 20% of links were moved: 77%, against 68% for the exact program. But when the model rewrites its rules, the reader loses about 10 points with both models. The model sometimes adds false facts, for example that a group is densely linked inside when it is not. This comparison was not planned in advance.</p>
+
+@@MORE@@
+<h2>What this suggests</h2>
+<ul>
+<li><strong>Measure first.</strong> A quick calculation tells whether a graph contains anything to abstract. If not, a list sorted by hub conveys its links better.</li>
+<li><strong>Keep the program's sentences.</strong> When there are rules, the model can comment on them, but it is better not to let it rewrite them.</li>
+<li><strong>Test abstraction on regular graphs.</strong> A sparse graph cannot show whether a model is able to abstract.</li>
+</ul>
+
+<h2>Limits</h2>
+<p>These programs look for groups of nodes. They miss other regularities, such as sequences over time. The graphs with rules are artificial, with ten graphs per case. The models, <code>gemma4-26b-moe</code> and <code>qwen4-35b-moe</code>, both write and read the texts. The bars of the second chart come from <code>qwen4-35b-moe</code>, the better reader. The <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/graph_tests">method and full tables</a> are in the repository.</p>

@@ -104,7 +104,7 @@ def one(R, api, x, s, texts=TEXTS, A=None, L=None, what="objects with invented n
 
 
 def run(who, seeds, levels, suffix=""):
-    R, api = client(who); js = [(x, s, t) for s in seeds for x in levels for t in TEXTS]; rows, B, bad = [], [], 0
+    R, api = client(who); api.max_out = 24000 if suffix == "_told" else 12000; js = [(x, s, t) for s in seeds for x in levels for t in TEXTS]; rows, B, bad = [], [], 0
     with ThreadPoolExecutor(6) as ex:
         for j, f in [(j, ex.submit(one, R, api, j[0], j[1], [j[2]])) for j in js]:
             try:

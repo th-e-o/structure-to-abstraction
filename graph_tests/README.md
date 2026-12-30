@@ -291,3 +291,19 @@ The exact program refuses rules with many exceptions. A block model finds the gr
 - **Rewriting costs** 0.10 and 0.09 (p = 0.002 both, not a planned test). `qwen4-35b` adds things that are false, for example groups called "near-cliques" when their members are not linked to each other.
 - On public graphs, a perfect reader of the tolerant text would recover 55 to 88 % of three family relations in 200 words, against 26 or 27 % with the list by hub (added, no model).
 
+## 15. Do earlier results hold outside OpenAI? (`replicate.py`, `cross.py`, test F)
+
+News graph, 256 nodes, 1,000 words, paper's prompt, 10 briefs per writer. "Stated" = both nodes named in one sentence, synonyms merged. Reader: `qwen4-35b` for all (`gemma4-26b` gives the same order).
+
+| Writer | Links stated | Reader, synthesis | Reader, random list | Difference |
+|---|---|---|---|---|
+| gemma4-26b-moe | 18 % | 0.63 | 0.82 | -0.18, p = 0.002 |
+| mistral-5-nano | 42 % | 0.71 | 0.82 | -0.12, p = 0.002 |
+| gpt-6-luna (round 1) | 45 % | 0.73 | 0.85 | -0.13, p = 0.002 |
+| qwen4-35b-moe | 66 % | 0.85 | 0.83 | +0.01, p = 0.39 |
+| deepseek-4-1-flash | 68 % | 0.82 | 0.81 | +0.01, p = 0.21 |
+
+- **"A synthesis tells less than a random list" depends on the writer.** It holds for three of these five, and for `gpt-6.1-terra` in round 1. The random lists state 56 to 68 %.
+- **What a reader learns follows the share of links stated**, whoever writes. No writer scores above a list that states as much. This is what loss predicts, not abstraction. The cross-reading was added after two models gave opposite results.
+- Logic test, invented names, derivable share: 6, 21, 25 and 28 % for the four free models against 34 to 38 % for the random list. Same direction everywhere; the 0.01 threshold is met for `gemma4-26b` (p = 0.002) and `mistral-5-nano` (0.005), not for `deepseek` (0.015) and `qwen4-35b` (0.066).
+

@@ -22,7 +22,7 @@ GATE = threading.Semaphore(FREE_PARALLEL)
 
 
 class FreeApi:
-    spent = 0.0
+    spent, max_out = 0.0, 12000                      # test H uses 24000: its prompt makes one model think longer than 12000 tokens
 
     def __init__(self, short):
         self.model = FREE[short]; self.extra = dict(reasoning_effort="low") if short in LOW else {}; self.cache = HERE / "cache" / short; self.cache.mkdir(parents=True, exist_ok=True)
@@ -31,11 +31,11 @@ class FreeApi:
         p = self.cache / (hashlib.sha256(json.dumps([self.model, system, user, tag] + (["low"] if self.extra else [])).encode()).hexdigest()[:32] + ".json")
         if p.exists():
             return json.loads(p.read_text(encoding="utf-8"))
-        body = json.dumps(dict(**self.extra, model=self.model, stream=False, max_tokens=12000, messages=[dict(role="system", content=system), dict(role="user", content=user)])).encode()
+        body = json.dumps(dict(**self.extra, model=self.model, stream=False, max_tokens=self.max_out, messages=[dict(role="system", content=system), dict(role="user", content=user)])).encode()
         for k in range(5):
             try:
                 with GATE:
-                    t = time.time(); req = urllib.request.Request(FREE_URL, body, {"Content-Type": "application/json", "Authorization": "Bearer added-by-the-proxy"}); x = json.load(urllib.request.urlopen(req, timeout=240))
+                    t = time.time(); req = urllib.request.Request(FREE_URL, body, {"Content-Type": "application/json", "Authorization": "Bearer added-by-the-proxy"}); x = json.load(urllib.request.urlopen(req, timeout=420))
                 c = x["choices"][0]; u = x.get("usage") or {}
                 rec = dict(tag=tag, model=x.get("model"), text=c["message"].get("content") or "", finish=c.get("finish_reason"), tokens_in=u.get("prompt_tokens"), tokens_out=u.get("completion_tokens"), seconds=round(time.time() - t, 1))
                 if rec["text"].strip():

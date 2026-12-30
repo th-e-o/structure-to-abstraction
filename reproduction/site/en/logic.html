@@ -9,6 +9,8 @@
 <p>Share of the 274 implications that can be deduced, with invented names, a small writing model and texts of equal length. "Essential ones" lists the 65 implications, found by a program. The gap between the paper's prompt and the random list is 25 points (p = 0.002, ten summaries, test fixed in advance).</p>
 <p>The summaries describe the graph, with phrases like "a large central web links...", rather than state what implies what. With real mathematical names, summaries and random lists are level, at 18% to 21%.</p>
 
+<p>Four free models from other providers point the same way: 6% to 28% after their summaries, against 34% to 38% after a random list. The gap passes our threshold for two of them.</p>
+
 <h2>Told the rule, the larger model loses nothing</h2>
 <p>We then added a prompt that says implications can be chained, and asks only for those from which the others follow.</p>
 {{LOGIC_RULE_BARS}}
@@ -18,8 +20,8 @@
 <ul>
 <li><strong>The ability exists, the habit does not.</strong> A model can compress a graph without loss, but asking for a summary did not trigger it.</li>
 <li><strong>A program can do this part.</strong> When relations follow a rule, finding the essential ones is a standard calculation. The model can then write from them.</li>
-<li><strong>News is harder.</strong> "Influences" does not chain like "implies", so nothing guarantees that a news graph can be compressed this way.</li>
+<li><strong>News is harder.</strong> "Influences" does not chain like "implies". We then measured <a href="regular.html">how much of a news graph can be condensed</a>: almost nothing.</li>
 </ul>
 
 <h2>Limits</h2>
-<p>One graph, with implications written by hand, and two models from one provider. A model reads the implications out of each text, and it leaves out vague links. On plain lists it finds at least 99.8% of them on average. The <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/graph_tests">method and full tables</a> are in the repository.</p>
+<p>One graph, with implications written by hand, and two models from one provider for most measures. A model reads the implications out of each text, and it leaves out vague links. On plain lists it finds at least 99.8% of them on average. The <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/graph_tests">method and full tables</a> are in the repository.</p>
