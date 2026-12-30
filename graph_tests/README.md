@@ -633,7 +633,7 @@ The paper's news graph, real names, 1,000 words, 10 texts per case. Share of the
 - **No main test met.** `qwen4-35b`: +3 points at 128 nodes (p = 0.19), -4 at 256 (p = 0.25). The predicted gain at 256 nodes is not there.
 - **The layout does not reduce the fall with size:** gain at 256 minus gain at 64, -3 points (p = 0.50); -5 with extracted relations (p = 0.27).
 - One secondary comparison of many is below 0.01 (`deepseek-4-1-flash`, 64 nodes, extracted, +8 points), not matched by the first measure.
-- So the gain of section 32 is about overall questions, on graphs denser than this one and with invented names. It does not carry over to the number of relations kept. The paper's result does not depend on this choice of layout, for these two writers. With 10 texts, effects under about 8 points at 256 nodes would be missed.
+- So the gain of section 32 is about overall questions, on graphs denser than this one and with invented names. It does not carry over to the number of relations kept. We see no sign that the paper's result depends on this choice of layout, for these two writers. With 10 texts, effects under about 8 points at 256 nodes would be missed.
 
 ## Limits of the third round
 
