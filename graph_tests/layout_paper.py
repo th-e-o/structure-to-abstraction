@@ -34,6 +34,8 @@ def analyse():
     for (w, n), x in d.groupby(["writer", "nodes"]):
         for k in c:
             q = x.pivot(index="rep", columns="layout", values=k); v = (q["neighbours"] - q["one per line"]).dropna(); res.append(dict(writer=w, nodes=n, kind=k, diff=v.mean(), sd=v.std(), n=len(v), p=flip(v)))
+    for w, x in d.groupby("writer"):
+        q = x.pivot_table(index=["nodes", "rep"], columns="layout", values="stated"); v = (q["neighbours"] - q["one per line"]).unstack("nodes"); v = (v[256] - v[64]).dropna(); res.append(dict(writer=w, nodes="256 - 64", kind="stated", diff=v.mean(), sd=v.std(), n=len(v), p=flip(v)))
     r = pd.DataFrame(res); r.round(5).to_csv(OUT / "paperlay_tests.csv", index=False); print(r.round(4).to_string())
 
 
