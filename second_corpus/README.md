@@ -35,6 +35,8 @@ The rise from 4 to 16 nodes per theme is present in the ten cases (p <= 0.001).
 
 Coverage of G0 by the source graph grows 1.3 times from 16 to 64 nodes per theme on the paper's corpus, 2.8 times on the second. Multiplied by the change in survival, this orders the ten cases exactly as the change in recovery does. Part of this link is by construction, since recovery cannot exceed coverage.
 
+**Same themes at both sizes** (`same_themes.py`, added after the results): in the paper's TNL graphs, one to three themes at 16 nodes per theme start with monetary policy, and with the Strait of Hormuz at every other size, because the builder swaps a theme that would leave the graph disconnected. For these graphs the table above mixes size and subject. From 32 to 64 nodes per theme the themes are the same: the fall is shown for three writers of six (`mistral-5-nano` is added, -26 %, p = 0.0015), and for four with the stricter matching below (`gpt-6.1-terra` too, -21 %, p = 0.001). Survival still falls for all six (p = 0.0005). The four-theme graphs always hold the same themes, and the second corpus is not affected by the swap. There, from 32 to 64, no fall is shown with the loose matching, and one of four with the stricter one (`gemma4-26b-moe`, -40 %, p = 0.004).
+
 **Stricter name matching** (`strict.py`): when a text entity may stand for one source name only, the fall is shown for three writers of six on the paper's corpus (`mistral-5-nano` is added, p = 0.005) and still none of four on the second, where `gemma4-26b-moe` loses 50 % (p = 0.016) and the growth of `mistral-5-nano` no longer passes the threshold (p = 0.013).
 
 ## Limits

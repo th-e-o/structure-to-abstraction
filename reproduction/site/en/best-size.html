@@ -17,7 +17,7 @@
 <p>* The paper's model, from its published briefs.</p>
 <ul>
 <li><strong>The share of source relations that survive the text falls in all ten cases</strong> (p = 0.0005 each).</li>
-<li><strong>The fall in recovery is not general.</strong> It passes our threshold of 0.01 for two models of six on the paper's corpus, including the paper's own, and for none of four on the second. We had predicted it for two of those four.</li>
+<li><strong>The fall in recovery is not general.</strong> It passes our threshold of 0.01 for two models of six on the paper's corpus, including the paper's own, and for none of four on the second. We had predicted it for two of those four. Between 32 and 64 nodes per theme, a fairer comparison on the paper's corpus (see the limits), it passes for three models of six.</li>
 </ul>
 
 <h2>Names are not the cause</h2>
@@ -37,7 +37,8 @@
 
 <h2>Limits</h2>
 <ul>
-<li><strong>Name matching flatters large graphs.</strong> Several source names can be matched to one entity of the text. With a stricter rule, the fall is shown for three models of six on the paper's corpus, and still for none of four on the events of 2014, where <code>gemma4-26b-moe</code> comes close (p = 0.016).</li>
+<li><strong>At 16 nodes per theme, the subject changes too.</strong> In the paper's corpus, graphs with one to three themes start with monetary policy at this size, and with the Strait of Hormuz at all others. The table compares 16 with 64, so it mixes size and subject there. From 32 to 64 the subjects are the same: <code>mistral-5-nano</code> then passes the threshold (−26%, p = 0.0015), and the share that survives still falls for all six models (p = 0.0005). <em>Added on 30 December, after the results.</em></li>
+<li><strong>Name matching flatters large graphs.</strong> Several source names can be matched to one entity of the text. With a stricter rule, the fall is shown for three models of six on the paper's corpus, and still for none of four on the events of 2014, where <code>gemma4-26b-moe</code> comes close (p = 0.016). From 32 to 64 with this rule, it is shown for four of six and one of four (<code>gemma4-26b-moe</code>, −40%, p = 0.004).</li>
 <li><strong>The new corpora differ from the paper's.</strong> Their source graphs are cut out of the reference map, so coverage has more room to grow. A fall could appear beyond 256 nodes.</li>
 <li><strong>Part of the prediction holds by construction.</strong> A text cannot recover more than its source graph covers.</li>
 <li><strong>The extractor, <code>qwen4-35b-moe</code>, is also one of the writers.</strong> Two or three briefs per size in the comparisons of models, five in the test on names, without correction for multiple tests.</li>
