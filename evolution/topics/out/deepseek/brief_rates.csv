@@ -1,0 +1,13 @@
+writer,reader,cond,stated,invented,mentioned
+deepseek-4-1-flash,mistral-5-nano,articles,0.1045,0.0694,0.3806
+deepseek-4-1-flash,mistral-5-nano,auto,0.2016,0.1029,0.3871
+deepseek-4-1-flash,mistral-5-nano,coded20,0.2604,0.0982,0.4583
+deepseek-4-1-flash,mistral-5-nano,editors,0.8226,0.0221,0.8952
+deepseek-4-1-flash,mistral-5-nano,names20,0.1731,0.0417,0.3846
+deepseek-4-1-flash,mistral-5-nano,random,0.0374,0.025,0.3925
+deepseek-4-1-flash,qwen4-35b-moe,articles,0.1418,0.0833,0.4104
+deepseek-4-1-flash,qwen4-35b-moe,auto,0.2164,0.1389,0.4403
+deepseek-4-1-flash,qwen4-35b-moe,coded20,0.2891,0.1029,0.5234
+deepseek-4-1-flash,qwen4-35b-moe,editors,0.8134,0.0417,0.9104
+deepseek-4-1-flash,qwen4-35b-moe,names20,0.1866,0.0833,0.4403
+deepseek-4-1-flash,qwen4-35b-moe,random,0.0938,0.0515,0.4453
