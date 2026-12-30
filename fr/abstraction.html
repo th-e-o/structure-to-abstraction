@@ -6,18 +6,28 @@
 <link rel="stylesheet" href="../assets/site.css"></head><body>
 <a class="skip" href="#main">Aller au contenu</a>
 <div class="shell">
-<nav class="side" aria-label="Pages"><a class="brand" href="index.html">Graphes et résumés par LLM</a><ul><li><a href="index.html">Vue d'ensemble</a></li><li><a href="guide.html">Expliqué simplement</a></li></ul><p>Résultats</p><ul><li><a href="new-model.html">Résumer ou lister ?</a></li><li><a href="order.html">Ordre dans la consigne</a></li><li><a href="omissions.html">Ce qui est omis</a></li><li><a href="abstraction.html" aria-current="page">Abstraction ou perte ?</a></li><li><a href="logic.html">Vérifié par la logique</a></li><li><a href="evolving.html">Quand le graphe évolue</a></li><li><a href="reproduction.html">Reproduire l'article</a></li><li><a href="studies.html">Études exploratoires</a></li></ul><p>Référence</p><ul><li><a href="method.html">Limites et méthode</a></li><li><a href="../dashboard/graph_linkage_explorer.html">Explorateur de graphes (en anglais)</a></li></ul></nav>
-<div class="bar"><details class="top"><summary>Menu : Abstraction ou perte ?</summary><nav aria-label="Pages"><ul><li><a href="index.html">Vue d'ensemble</a></li><li><a href="guide.html">Expliqué simplement</a></li></ul><p>Résultats</p><ul><li><a href="new-model.html">Résumer ou lister ?</a></li><li><a href="order.html">Ordre dans la consigne</a></li><li><a href="omissions.html">Ce qui est omis</a></li><li><a href="abstraction.html" aria-current="page">Abstraction ou perte ?</a></li><li><a href="logic.html">Vérifié par la logique</a></li><li><a href="evolving.html">Quand le graphe évolue</a></li><li><a href="reproduction.html">Reproduire l'article</a></li><li><a href="studies.html">Études exploratoires</a></li></ul><p>Référence</p><ul><li><a href="method.html">Limites et méthode</a></li><li><a href="../dashboard/graph_linkage_explorer.html">Explorateur de graphes (en anglais)</a></li></ul></nav></details>
+<nav class="side" aria-label="Pages"><a class="brand" href="index.html">Graphes et résumés par LLM</a><ul><li><a href="index.html">Vue d'ensemble</a></li><li><a href="guide.html">Expliqué simplement</a></li></ul><p>Résultats</p><ul><li><a href="new-model.html">Résumer ou lister ?</a></li><li><a href="order.html">Ordre dans la consigne</a></li><li><a href="omissions.html">Ce qui est omis</a></li><li><a href="abstraction.html" aria-current="page">Abstraction ou perte ?</a></li><li><a href="logic.html">Vérifié par la logique</a></li><li><a href="regular.html">Que peut-on condenser ?</a></li><li><a href="evolving.html">Quand le graphe évolue</a></li><li><a href="reproduction.html">Reproduire l'article</a></li><li><a href="studies.html">Études exploratoires</a></li></ul><p>Référence</p><ul><li><a href="method.html">Limites et méthode</a></li><li><a href="../dashboard/graph_linkage_explorer.html">Explorateur de graphes (en anglais)</a></li></ul></nav>
+<div class="bar"><details class="top"><summary>Menu : Abstraction ou perte ?</summary><nav aria-label="Pages"><ul><li><a href="index.html">Vue d'ensemble</a></li><li><a href="guide.html">Expliqué simplement</a></li></ul><p>Résultats</p><ul><li><a href="new-model.html">Résumer ou lister ?</a></li><li><a href="order.html">Ordre dans la consigne</a></li><li><a href="omissions.html">Ce qui est omis</a></li><li><a href="abstraction.html" aria-current="page">Abstraction ou perte ?</a></li><li><a href="logic.html">Vérifié par la logique</a></li><li><a href="regular.html">Que peut-on condenser ?</a></li><li><a href="evolving.html">Quand le graphe évolue</a></li><li><a href="reproduction.html">Reproduire l'article</a></li><li><a href="studies.html">Études exploratoires</a></li></ul><p>Référence</p><ul><li><a href="method.html">Limites et méthode</a></li><li><a href="../dashboard/graph_linkage_explorer.html">Explorateur de graphes (en anglais)</a></li></ul></nav></details>
 <div class="lang" role="group" aria-label="Langue"><a href="abstraction.html" lang="fr" hreflang="fr" title="Français" aria-current="true">FR</a><a href="../abstraction.html" lang="en" hreflang="en" title="English">EN</a></div></div>
 <main id="main"><h1>Les résumés font-ils abstraction, ou perdent-ils des relations ?</h1>
 <p class="lead">Un lecteur peut-il deviner les relations qu'un résumé laisse de côté ? Et les indices d'abstraction de l'article tiennent-ils ?</p>
 <p>L'article suggère que le résumé d'un grand graphe ne fait pas que perdre des relations : il les redirait à un niveau plus général. Lister toutes les relations suffirait à recréer le graphe, mais ce n'est pas un résumé. Nous avons donc fixé la longueur et cherché ce qu'un lecteur peut retrouver. Les tests principaux ont été fixés avant les résultats, et ce qui a été ajouté ensuite est signalé. La <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/graph_tests">méthode et les tableaux complets</a> sont dans le dépôt, en anglais.</p>
 
-<h2>Un résumé renseigne moins sur les liens qu'une simple liste</h2>
+<h2>Un résumé ne renseigne pas mieux sur les liens qu'une liste au hasard</h2>
 <p>Un modèle lit un texte d'environ 1 000 mots sur un graphe de 256 nœuds, puis voit des paires de nœuds, dont la moitié sont vraiment liées. Les barres montrent combien de fois il classe un vrai lien au-dessus d'un faux. Répondre au hasard donne 50 %, et la culture générale, sans aucun texte, donne déjà 64 %.</p>
 <div class="bars"><div><span>Sans texte</span><i style="width:calc((100% - 14.5rem)*0.640)"></i><b>64 %</b></div><div><span>Résumé de l'article</span><i style="width:calc((100% - 14.5rem)*0.719)"></i><b>72 %</b></div><div><span>Résumé guidé</span><i style="width:calc((100% - 14.5rem)*0.803)"></i><b>80 %</b></div><div><span>Liste au hasard</span><i style="width:calc((100% - 14.5rem)*0.846)"></i><b>85 %</b></div><div><span>Liste groupée</span><i style="width:calc((100% - 14.5rem)*0.953)"></i><b>95 %</b></div></div>
 <p>La « liste au hasard » énonce des relations tirées au sort, dans le même nombre de mots. Le « résumé guidé » vient d'une consigne qui demande des énoncés généraux, d'où l'on peut déduire les liens manquants.</p>
 <p>À 1 000 mots, la longueur de l'article, l'écart avec la liste au hasard est net pour les deux modèles rédacteurs (p = 0,002 et 0,004). Notre test principal, fixé à l'avance à 300 mots, va dans le même sens mais n'atteint pas son seuil (67 % contre 70 %, p = 0,066).</p>
+<h3>Avec d'autres modèles, tout dépend de ce qui est énoncé</h3>
+<p>Nous avons refait ce test à 1 000 mots avec quatre modèles gratuits d'autres fournisseurs, et un même modèle lecteur pour tous. <strong>Le résultat dépend du rédacteur :</strong> deux d'entre eux font jeu égal avec la liste au hasard.</p>
+<div class="scroll"><table><thead><tr><th>Modèle rédacteur</th><th>Liens énoncés</th><th>Lecteur, après le résumé</th><th>Lecteur, après la liste au hasard</th></tr></thead><tbody>
+<tr><td>gemma4-26b-moe</td><td>18 %</td><td>63 %</td><td>82 %</td></tr>
+<tr><td>mistral-5-nano</td><td>42 %</td><td>71 %</td><td>82 %</td></tr>
+<tr><td>gpt-6-luna</td><td>45 %</td><td>73 %</td><td>85 %</td></tr>
+<tr><td>qwen4-35b-moe</td><td>66 %</td><td>85 %</td><td>83 %</td></tr>
+<tr><td>deepseek-4-1-flash</td><td>68 %</td><td>82 %</td><td>81 %</td></tr>
+</tbody></table></div>
+<p>Un lien est « énoncé » quand ses deux nœuds sont nommés dans une même phrase. Plus un résumé énonce de liens, plus le lecteur en retrouve. Aucun ne fait nettement mieux qu'une liste qui en énonce autant. C'est ce qu'on attend d'une perte, pas d'une abstraction.</p>
 <p>Des questions sur des liens isolés avantagent les listes. Ce test mesure ce qu'un texte transmet du graphe, pas s'il est plus utile à lire.</p>
 
 <h2>Rien n'indique que les liens non énoncés se déduisent</h2>
@@ -51,13 +61,12 @@
 
 <h2>Ce qu'il reste à tester</h2>
 <ul>
-<li><strong>Le programme d'abord, le modèle ensuite.</strong> Laisser un programme trouver ce qui peut se condenser dans un graphe, puis le modèle rédiger. Le <a href="logic.html">test par la logique</a> montre pourquoi.</li>
 <li><strong>Quand un graphe aide à répondre.</strong> Une <a href="https://proceedings.iclr.cc/paper_files/paper/2026/file/6c9e01d6cefbbf4cdd265032550e767f-Paper-Conference.pdf">évaluation de 2026</a> trouve un gain sur les questions complexes, et aucun sur les faits simples.</li>
 <li><strong>Un second corpus et des juges humains,</strong> avec les mêmes paires témoins.</li>
 </ul>
 
 <h2>Limites</h2>
-<p>Un seul corpus, un graphe par taille et deux modèles d'un même fournisseur, qui écrivent, lisent et jugent. Dix à vingt résumés par cas dans les tests de lecture.</p>
+<p>Un seul corpus et un graphe par taille. Sauf dans le tableau des cinq rédacteurs, deux modèles d'un même fournisseur écrivent, lisent et jugent. Dix à vingt résumés par cas dans les tests de lecture.</p>
 
 <p class="pager"><a href="logic.html">Suite : Vérifié par la logique</a></p>
 <footer>Une vérification indépendante de <a href="https://neurips.cc/virtual/2026/164818"><em>From Structure Explicitation to Abstraction in LLM Processing of Knowledge Graphs</em></a>, de Max Marian et Subati Abulikemu (<a href="https://github.com/dr-macro/structure-to-abstraction">code d'origine</a>). Ce site n'est pas réalisé par les auteurs.</footer></main></div></body></html>

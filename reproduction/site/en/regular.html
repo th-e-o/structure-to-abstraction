@@ -3,7 +3,7 @@
 <h2>The paper's graph has almost no regularity</h2>
 <p>A program describes each graph exactly, naming as few nodes as possible. It can group nodes and state rules between groups, with their exceptions. We compare this description with a plain list sorted by hub ("Iran: oil, oil prices, Strait of Hormuz").</p>
 {{REGULAR_BARS}}
-<p>Share of names saved by using groups, after removing what a graph with randomly rewired links would save. The 256-node news graph saves 2.5 points. A second program, which tolerates exceptions, finds no more in it than in a rewired graph.</p>
+<p>Share of names saved by using groups, after removing what a graph with randomly rewired links would save. The 256-node news graph saves about 2 points. A second program, which tolerates exceptions, finds no more in it than in a rewired graph.</p>
 <ul>
 <li><strong>This is not specific to news.</strong> A sample of WordNet, a dictionary built as a network, does not condense any better.</li>
 <li><strong>Density matters.</strong> Another graph drawn from the press, the political events of 2014, saves 7 points over the whole year. Cut down to the number of relations in the paper's graph, it saves almost nothing.</li>
@@ -14,7 +14,7 @@
 <h2>Even with rules to find, the paper's prompt is not enough</h2>
 <p>We then built graphs that hide rules: eight groups, whose members are linked to those of other groups. Names are invented, and 10% of links were moved at random. Each text has 200 words. A reader then says, for pairs of nodes, whether they are linked. Guessing gives 50%.</p>
 {{RULE_BARS}}
-<p>With the paper's prompt, the reader stays close to guessing. If a program finds the groups first and the model then writes, it reaches 85%. The gain holds with two free models, on graphs where 10% to 40% of links were moved (p = 0.002 and 0.004, tests fixed in advance). It shrinks as exceptions become numerous.</p>
+<p>With the paper's prompt, the reader stays close to guessing. If a program finds the groups first and the model then writes, it reaches 84%. The gain holds with two free models, on graphs where 10% to 40% of links were moved (p = 0.002 and 0.004, tests fixed in advance). It shrinks as exceptions become numerous.</p>
 <p>Faced with these graphs, one of the models wrote that some nodes were "synchronizing peripheral actors" and that shifts "rapidly propagate through the entire graph". None of this was in the data.</p>
 
 <h2>Rewriting a rule can distort it</h2>
@@ -31,16 +31,17 @@
 <p>When groups have a meaning, three models out of four state them and their text becomes useful (p from 0.002 to 0.004 for the three). This is the first case where we see a model abstract by itself. With the paper's prompt the effect is weaker and passes our threshold for two models only.</p>
 <p><strong>But these models mostly follow the names.</strong> When names are dealt at random, their summaries still group nodes by category. The model <code>qwen4-35b-moe</code> does so in almost all of its texts, and one of them claims that "six recurring clusters explain most links", which is false. So a summary that looks well organized may describe what the model knows about the words, not what the graph says.</p>
 <p>On a real medical graph, keeping the real names did not make summaries more useful than shuffled names, once we remove what the reader guesses without any text.</p>
-@@PROGRAM@@
+<p>A program largely protects against this. When <code>qwen4-35b-moe</code> is given the groups computed from the links, the reader goes from 51% to 80% on the shuffled names. A test fixed in advance, over all levels of disorder, confirms the gain (p = 0.004). The texts then list one category in a row on average, against seven without the program.</p>
+
 <h2>Communities are easier to spot than other rules</h2>
 <p>With invented names, <code>qwen4-35b-moe</code> spots communities fairly well, that is, groups whose members are linked to each other: the reader reaches 74%, and 88% with the guided prompt. It nearly always misses groups that are linked to other groups, and summarizes hubs well only when there is a single one. We had predicted the opposite for hubs.</p>
 
 <h2>What this suggests</h2>
 <ul>
-<li><strong>Measure first.</strong> A quick calculation tells whether a graph contains anything to abstract. If not, a list sorted by hub conveys its links better.</li>
+<li><strong>Measure first.</strong> A quick calculation tells whether a graph contains anything to abstract. It is not enough to predict when condensing will help: over 24 graphs, we did not find the link we expected. For the news graph, a list sorted by hub conveys the links better.</li>
 <li><strong>Keep the program's sentences.</strong> When there are rules, the model can comment on them, but it is better not to let it rewrite them.</li>
-<li><strong>Test abstraction on regular graphs.</strong> A sparse graph cannot show whether a model is able to abstract.</li>
+<li><strong>Test abstraction on regular graphs.</strong> A graph without regularities cannot show whether a model is able to abstract.</li>
 </ul>
 
 <h2>Limits</h2>
-<p>These programs look for groups of nodes. They miss other regularities, such as sequences over time. The graphs with rules are artificial, with ten graphs per case. The models, <code>gemma4-26b-moe</code> and <code>qwen4-35b-moe</code>, both write and read the texts. The bars of the second chart come from <code>qwen4-35b-moe</code>, the better reader. The <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/graph_tests">method and full tables</a> are in the repository.</p>
+<p>These programs look for groups of nodes. They miss other regularities, such as sequences over time. The graphs with rules are artificial, with ten graphs per case. The models, <code>gemma4-26b-moe</code> and <code>qwen4-35b-moe</code>, both write and read the texts. The two other models in the table only write. The bars of the second chart come from <code>qwen4-35b-moe</code>, the better reader. The <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/graph_tests">method and full tables</a> are in the repository.</p>

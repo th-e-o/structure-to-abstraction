@@ -267,14 +267,15 @@ regularity found, and they come from how the corpus was built.
 | **qwen4-35b** paper's prompt | 0.59 | 0.54 | 0.51 | 0.51 | 0.53 |
 | guided prompt | 0.65 | 0.53 | 0.56 | 0.57 | 0.54 |
 | list by hub | 0.61 | 0.58 | 0.65 | 0.66 | 0.64 |
-| **condensed first** | **0.91** | **0.85** | **0.64** | **0.62** | 0.57 |
+| **condensed first** | **0.91** | **0.84** | **0.67** | **0.63** | 0.57 |
 | program's text alone | 0.98 | 0.92 | 0.67 | 0.53 | 0.53 |
 | **gemma4-26b** paper's prompt | 0.53 | 0.49 | 0.49 | 0.50 | 0.52 |
 | condensed first | 0.71 | 0.62 | 0.55 | 0.53 | 0.52 |
 | program's text alone | 0.76 | 0.67 | 0.59 | 0.57 | 0.54 |
 
-- **Condensed first beats the paper's prompt**, 10 to 40 % pooled: +0.18 (p = 0.002) and +0.08 (p = 0.004). Main test met with both models.
-- Condensed first minus the program's text alone: -0.00 (p = 0.86) and -0.04 (p = 0.017): no loss shown at the threshold.
+- **Condensed first beats the paper's prompt**, 10 to 40 % pooled: +0.19 (p = 0.002) and +0.08 (p = 0.004). Main test met with both models.
+- Condensed first minus the program's text alone: +0.01 (p = 0.73) and -0.04 (p = 0.017): no loss shown at the threshold.
+- The scripts were run twice to fill gaps, and a few `qwen4-35b` texts were written again. The tables use the second run; the first gave +0.18 for the main test.
 - The paper's prompt is below the list by hub (-0.11, p = 0.002, both models) and not shown better than no text at all.
 - A perfect reader of the program's text (`perfect.py`, added) would get 1.00 / 0.92 / 0.68 / 0.58: `qwen4-35b` reads almost all there is, `gemma4-26b` misses a good part.
 
@@ -316,7 +317,7 @@ News graph, 256 nodes, 1,000 words, paper's prompt, 10 briefs per writer. "State
 One more sentence in the guided prompt: there are hidden groups, find them first. Relations moved 0 / 10 / 20 / 40 %.
 
 - `gemma4-26b`: 0.54 / 0.53 / 0.48 / 0.48. Told minus guided: -0.00 (p = 0.80).
-- `qwen4-35b`: 0.74 / 0.57 / 0.57 / 0.54, on 21 briefs only: 19 of 40 came back empty, the model still reasoning after 24,000 tokens. Too many missing to conclude; far below the program's list in any case.
+- `qwen4-35b`: 0.74 / 0.57 / 0.57 / 0.54, on 21 briefs only: 19 of 40 came back empty, the model still reasoning after 24,000 tokens. Told minus guided on those: +0.01 (p = 0.78). Too many missing to conclude; far below the program's list in any case.
 
 ## 17. Does measured regularity predict when condensing helps? (`which_graphs.py`, test I)
 
@@ -362,3 +363,22 @@ Same planted graphs, but each hidden group is a familiar category (metals, fruit
 
   Listing a category in a row is not always a claim about links. Several briefs do claim it ("six recurring clusters explain most links"), and at least one says correctly that links inside a category are rare.
 - **Real medical graph** (`medical.py`): 5 UMLS relations, real names against the same names shuffled, score minus no-text score. Paper's prompt -0.02, guided -0.03, list by hub -0.02. No gain from meaning there. Descriptive, 5 shuffles.
+
+## 20. A program protects against most false groups (`meaning.py program`, test O)
+
+Writer and reader `qwen4-35b`, same graphs as test 19, relations moved 0 / 10 / 20 / 40 %.
+
+| | Meaningful groups | Same names at random |
+|---|---|---|
+| Guided prompt (test 19) | 0.93 / 0.78 / 0.66 / 0.55 | 0.56 / 0.51 / 0.53 / 0.56 |
+| **Condensed first** | 0.97 / 0.88 / 0.77 / 0.62 | **0.89 / 0.80 / 0.65 / 0.57** |
+| Program's text alone | 0.99 / 0.90 / 0.65 / 0.55 | 0.96 / 0.91 / 0.66 / 0.54 |
+
+- **Main test met:** with names at random, condensed first minus guided, +0.19 (p = 0.004).
+- The pull of names does not vanish: aligned minus shuffled is still +0.08 with the program's list (p = 0.004).
+- Categories listed in a row per brief, names at random: 1.0 with the program's list, 7.2 without.
+
+## Limits of the third round
+
+Groups of nodes are the main regularity tested; sequences, time and conditional rules are not. Planted graphs are artificial. In most tests the same model writes and reads. Two to four free models, whose exact versions are set by the service. Several tests were
+designed after seeing earlier ones the same night, each with its own protocol; no correction across tests.

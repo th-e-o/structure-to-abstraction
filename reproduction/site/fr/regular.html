@@ -3,7 +3,7 @@
 <h2>Le graphe de l'article n'a presque rien de régulier</h2>
 <p>Un programme décrit chaque graphe exactement, en nommant le moins de nœuds possible. Il peut regrouper des nœuds et énoncer des règles entre groupes, avec leurs exceptions. Nous comparons cette description à une simple liste, rangée par carrefour (« Iran : pétrole, prix du pétrole, détroit d'Ormuz »).</p>
 {{REGULAR_BARS}}
-<p>Part des noms économisés grâce aux groupes, une fois retiré ce que donnerait un graphe aux liens redistribués au hasard. Le graphe d'actualité à 256 nœuds économise 2,5 points. Un second programme, qui tolère les exceptions, n'y trouve rien de plus que dans un graphe redistribué.</p>
+<p>Part des noms économisés grâce aux groupes, une fois retiré ce que donnerait un graphe aux liens redistribués au hasard. Le graphe d'actualité à 256 nœuds économise environ 2 points. Un second programme, qui tolère les exceptions, n'y trouve rien de plus que dans un graphe redistribué.</p>
 <ul>
 <li><strong>Ce n'est pas propre à l'actualité.</strong> Un extrait de WordNet, un dictionnaire en réseau, ne se condense pas davantage.</li>
 <li><strong>La densité compte.</strong> Un autre graphe tiré de la presse, celui des événements politiques de 2014, économise 7 points sur l'année entière. Ramené au nombre de relations du graphe de l'article, il n'économise presque plus rien.</li>
@@ -14,7 +14,7 @@
 <h2>Même devant des règles, la consigne de l'article ne suffit pas</h2>
 <p>Nous avons ensuite construit des graphes qui cachent des règles : huit groupes, dont les membres sont liés à ceux d'autres groupes. Les noms sont inventés, et 10 % des liens ont été déplacés au hasard. Chaque texte fait 200 mots. Un lecteur dit ensuite, pour des paires de nœuds, si elles sont liées. Répondre au hasard donne 50 %.</p>
 {{RULE_BARS}}
-<p>Avec la consigne de l'article, le lecteur reste près du hasard. Si un programme trouve d'abord les groupes, puis que le modèle rédige, il passe à 85 %. Ce gain se confirme avec deux modèles gratuits, sur les graphes où 10 % à 40 % des liens ont été déplacés (p = 0,002 et 0,004, tests fixés à l'avance). Il diminue quand les exceptions deviennent nombreuses.</p>
+<p>Avec la consigne de l'article, le lecteur reste près du hasard. Si un programme trouve d'abord les groupes, puis que le modèle rédige, il passe à 84 %. Ce gain se confirme avec deux modèles gratuits, sur les graphes où 10 % à 40 % des liens ont été déplacés (p = 0,002 et 0,004, tests fixés à l'avance). Il diminue quand les exceptions deviennent nombreuses.</p>
 <p>Devant ces graphes, l'un des modèles a écrit que des nœuds « synchronisent les acteurs périphériques » et que des changements « se propagent rapidement dans tout le graphe ». Rien de cela n'était dans les données.</p>
 
 <h2>Réécrire une règle peut la déformer</h2>
@@ -31,16 +31,17 @@
 <p>Quand les groupes ont un sens, trois modèles sur quatre les énoncent et leur texte devient utile (p de 0,002 à 0,004 pour les trois). C'est le premier cas où nous voyons un modèle faire abstraction de lui-même. Avec la consigne de l'article, l'effet est plus faible et ne passe notre seuil que pour deux modèles.</p>
 <p><strong>Mais ces modèles suivent surtout les noms.</strong> Quand les noms sont redistribués au hasard, leurs résumés regroupent encore les nœuds par catégorie. Le modèle <code>qwen4-35b-moe</code> le fait dans presque tous ses textes, et l'un d'eux affirme que « six groupes récurrents expliquent la plupart des liens », ce qui est faux. Un résumé qui paraît bien organisé peut donc décrire ce que le modèle sait des mots, et pas ce que dit le graphe.</p>
 <p>Sur un vrai graphe médical, garder les vrais noms n'a pas rendu les résumés plus utiles que des noms mélangés, une fois retiré ce que le lecteur devine sans texte.</p>
-@@PROGRAM@@
+<p>Un programme en protège en grande partie. Quand on donne à <code>qwen4-35b-moe</code> les groupes calculés à partir des liens, le lecteur passe de 51 % à 80 % sur les noms mélangés. Un test fixé à l'avance, sur tous les niveaux de désordre, confirme ce gain (p = 0,004). Les textes n'alignent plus qu'une catégorie en moyenne, contre sept sans le programme.</p>
+
 <h2>Les communautés sont mieux repérées que les autres règles</h2>
 <p>Avec des noms inventés, <code>qwen4-35b-moe</code> repère assez bien des communautés, dont les membres sont liés entre eux : le lecteur atteint 74 %, et 88 % avec la consigne guidée. Il manque presque toujours les groupes liés à d'autres groupes, et ne résume bien les carrefours que s'il n'y en a qu'un. Nous avions prédit l'inverse pour les carrefours.</p>
 
 <h2>Ce que cela suggère</h2>
 <ul>
-<li><strong>Mesurer d'abord.</strong> Un calcul rapide dit si un graphe contient de quoi faire abstraction. Sinon, une liste rangée par carrefour transmet mieux ses liens.</li>
+<li><strong>Mesurer d'abord.</strong> Un calcul rapide dit si un graphe contient de quoi faire abstraction. Il ne suffit pas à prédire quand condenser aidera : sur 24 graphes, nous n'avons pas trouvé le lien attendu. Pour le graphe d'actualité, une liste rangée par carrefour transmet mieux les liens.</li>
 <li><strong>Garder les phrases du programme.</strong> Quand il y a des règles, le modèle peut les commenter, mais mieux vaut ne pas le laisser les réécrire.</li>
-<li><strong>Tester l'abstraction sur des graphes réguliers.</strong> Un graphe peu dense ne permet pas de dire si un modèle sait faire abstraction.</li>
+<li><strong>Tester l'abstraction sur des graphes réguliers.</strong> Un graphe sans régularité ne permet pas de dire si un modèle sait faire abstraction.</li>
 </ul>
 
 <h2>Limites</h2>
-<p>Ces programmes cherchent des groupes de nœuds. D'autres régularités, comme des enchaînements dans le temps, leur échappent. Les graphes à règles sont artificiels, avec dix graphes par cas. Les modèles, <code>gemma4-26b-moe</code> et <code>qwen4-35b-moe</code>, écrivent et lisent eux-mêmes les textes. Les barres du second graphique viennent de <code>qwen4-35b-moe</code>, qui lit mieux. La <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/graph_tests">méthode et les tableaux complets</a> sont dans le dépôt, en anglais.</p>
+<p>Ces programmes cherchent des groupes de nœuds. D'autres régularités, comme des enchaînements dans le temps, leur échappent. Les graphes à règles sont artificiels, avec dix graphes par cas. Les modèles, <code>gemma4-26b-moe</code> et <code>qwen4-35b-moe</code>, écrivent et lisent eux-mêmes les textes. Les deux autres modèles du tableau ne font qu'écrire. Les barres du second graphique viennent de <code>qwen4-35b-moe</code>, qui lit mieux. La <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/graph_tests">méthode et les tableaux complets</a> sont dans le dépôt, en anglais.</p>

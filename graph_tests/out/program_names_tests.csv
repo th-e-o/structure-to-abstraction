@@ -1,0 +1,5 @@
+model,comparison,diff,sd,n,p
+qwen35,shuffled: condensed first - guided,0.18801,0.1029,10,0.0037
+qwen35,condensed first: aligned - shuffled,0.0828,0.07509,10,0.00405
+qwen35,aligned: condensed first - guided,0.07884,0.06686,10,0.00895
+qwen35,shuffled: condensed first - program,-0.03954,0.09075,10,0.21209

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Un graphe d'actualité laisse peu à condenser | Graphes et résumés par LLM</title>
+<meta name="description" content="Pour faire abstraction, il faut des régularités. Nous avons mesuré combien un graphe en contient, puis laissé un programme les trouver avant que le modèle écrive.">
+<link rel="alternate" hreflang="en" href="../regular.html"><link rel="alternate" hreflang="fr" href="regular.html">
+<link rel="stylesheet" href="../assets/site.css"></head><body>
+<a class="skip" href="#main">Aller au contenu</a>
+<div class="shell">
+<nav class="side" aria-label="Pages"><a class="brand" href="index.html">Graphes et résumés par LLM</a><ul><li><a href="index.html">Vue d'ensemble</a></li><li><a href="guide.html">Expliqué simplement</a></li></ul><p>Résultats</p><ul><li><a href="new-model.html">Résumer ou lister ?</a></li><li><a href="order.html">Ordre dans la consigne</a></li><li><a href="omissions.html">Ce qui est omis</a></li><li><a href="abstraction.html">Abstraction ou perte ?</a></li><li><a href="logic.html">Vérifié par la logique</a></li><li><a href="regular.html" aria-current="page">Que peut-on condenser ?</a></li><li><a href="evolving.html">Quand le graphe évolue</a></li><li><a href="reproduction.html">Reproduire l'article</a></li><li><a href="studies.html">Études exploratoires</a></li></ul><p>Référence</p><ul><li><a href="method.html">Limites et méthode</a></li><li><a href="../dashboard/graph_linkage_explorer.html">Explorateur de graphes (en anglais)</a></li></ul></nav>
+<div class="bar"><details class="top"><summary>Menu : Que peut-on condenser ?</summary><nav aria-label="Pages"><ul><li><a href="index.html">Vue d'ensemble</a></li><li><a href="guide.html">Expliqué simplement</a></li></ul><p>Résultats</p><ul><li><a href="new-model.html">Résumer ou lister ?</a></li><li><a href="order.html">Ordre dans la consigne</a></li><li><a href="omissions.html">Ce qui est omis</a></li><li><a href="abstraction.html">Abstraction ou perte ?</a></li><li><a href="logic.html">Vérifié par la logique</a></li><li><a href="regular.html" aria-current="page">Que peut-on condenser ?</a></li><li><a href="evolving.html">Quand le graphe évolue</a></li><li><a href="reproduction.html">Reproduire l'article</a></li><li><a href="studies.html">Études exploratoires</a></li></ul><p>Référence</p><ul><li><a href="method.html">Limites et méthode</a></li><li><a href="../dashboard/graph_linkage_explorer.html">Explorateur de graphes (en anglais)</a></li></ul></nav></details>
+<div class="lang" role="group" aria-label="Langue"><a href="regular.html" lang="fr" hreflang="fr" title="Français" aria-current="true">FR</a><a href="../regular.html" lang="en" hreflang="en" title="English">EN</a></div></div>
+<main id="main"><h1>Un graphe d'actualité laisse peu à condenser</h1>
+<p class="lead">Pour faire abstraction, il faut des régularités. Nous avons mesuré combien un graphe en contient, puis laissé un programme les trouver avant que le modèle écrive.</p>
+<p>Dire « les pays européens achètent des métaux » résume des dizaines de liens d'un coup, mais seulement si le graphe est assez régulier. Nous avons donc mesuré ce qu'un graphe a de régulier, avant de demander à un modèle de le résumer.</p>
+
+<h2>Le graphe de l'article n'a presque rien de régulier</h2>
+<p>Un programme décrit chaque graphe exactement, en nommant le moins de nœuds possible. Il peut regrouper des nœuds et énoncer des règles entre groupes, avec leurs exceptions. Nous comparons cette description à une simple liste, rangée par carrefour (« Iran : pétrole, prix du pétrole, détroit d'Ormuz »).</p>
+<div class="bars"><div><span>Actualité, cet article</span><i style="width:calc((100% - 14.5rem)*0.035)"></i><b>2 %</b></div><div><span>WordNet</span><i style="width:calc((100% - 14.5rem)*0.040)"></i><b>3 %</b></div><div><span>Événements politiques</span><i style="width:calc((100% - 14.5rem)*0.104)"></i><b>7 %</b></div><div><span>Freebase</span><i style="width:calc((100% - 14.5rem)*0.255)"></i><b>18 %</b></div><div><span>Liens de parenté</span><i style="width:calc((100% - 14.5rem)*0.375)"></i><b>26 %</b></div><div><span>Médecine</span><i style="width:calc((100% - 14.5rem)*0.400)"></i><b>28 %</b></div><div><span>Implications</span><i style="width:calc((100% - 14.5rem)*0.802)"></i><b>56 %</b></div></div>
+<p>Part des noms économisés grâce aux groupes, une fois retiré ce que donnerait un graphe aux liens redistribués au hasard. Le graphe d'actualité à 256 nœuds économise environ 2 points. Un second programme, qui tolère les exceptions, n'y trouve rien de plus que dans un graphe redistribué.</p>
+<ul>
+<li><strong>Ce n'est pas propre à l'actualité.</strong> Un extrait de WordNet, un dictionnaire en réseau, ne se condense pas davantage.</li>
+<li><strong>La densité compte.</strong> Un autre graphe tiré de la presse, celui des événements politiques de 2014, économise 7 points sur l'année entière. Ramené au nombre de relations du graphe de l'article, il n'économise presque plus rien.</li>
+<li><strong>Des catégories n'aident pas.</strong> Classer les nœuds en pays, institutions ou matières premières ne révèle rien que les quatre thèmes ne disent déjà.</li>
+</ul>
+<p>La faible abstraction des résumés tient donc en partie au graphe, et pas seulement au modèle.</p>
+
+<h2>Même devant des règles, la consigne de l'article ne suffit pas</h2>
+<p>Nous avons ensuite construit des graphes qui cachent des règles : huit groupes, dont les membres sont liés à ceux d'autres groupes. Les noms sont inventés, et 10 % des liens ont été déplacés au hasard. Chaque texte fait 200 mots. Un lecteur dit ensuite, pour des paires de nœuds, si elles sont liées. Répondre au hasard donne 50 %.</p>
+<div class="bars"><div><span>Résumé de l'article</span><i style="width:calc((100% - 14.5rem)*0.514)"></i><b>54 %</b></div><div><span>Résumé guidé</span><i style="width:calc((100% - 14.5rem)*0.507)"></i><b>53 %</b></div><div><span>Liste par carrefour</span><i style="width:calc((100% - 14.5rem)*0.555)"></i><b>58 %</b></div><div><span>Programme puis modèle</span><i style="width:calc((100% - 14.5rem)*0.798)"></i><b>84 %</b></div><div><span>Programme seul</span><i style="width:calc((100% - 14.5rem)*0.874)"></i><b>92 %</b></div></div>
+<p>Avec la consigne de l'article, le lecteur reste près du hasard. Si un programme trouve d'abord les groupes, puis que le modèle rédige, il passe à 84 %. Ce gain se confirme avec deux modèles gratuits, sur les graphes où 10 % à 40 % des liens ont été déplacés (p = 0,002 et 0,004, tests fixés à l'avance). Il diminue quand les exceptions deviennent nombreuses.</p>
+<p>Devant ces graphes, l'un des modèles a écrit que des nœuds « synchronisent les acteurs périphériques » et que des changements « se propagent rapidement dans tout le graphe ». Rien de cela n'était dans les données.</p>
+
+<h2>Réécrire une règle peut la déformer</h2>
+<p>Un programme qui tolère les exceptions résiste mieux quand 20 % des liens ont été déplacés : 77 %, contre 68 % pour le programme exact. Mais quand le modèle réécrit ses règles, le lecteur perd environ 10 points avec les deux modèles. Le modèle ajoute parfois des faits faux, par exemple qu'un groupe est très lié à l'intérieur alors qu'il ne l'est pas. Cette comparaison n'était pas prévue au départ.</p>
+
+<h2 id="names">Un modèle regroupe selon les noms, même à tort</h2>
+<p>Jusqu'ici, les noms étaient inventés. Nous avons repris les mêmes graphes en donnant un sens aux groupes : les métaux ensemble, les fruits ensemble, les pays ensemble. Pour comparer, nous avons redistribué les mêmes noms au hasard, si bien que les catégories ne disent plus rien des liens. Ici aussi, 10 % des liens ont été déplacés.</p>
+<div class="scroll"><table><thead><tr><th>Score du lecteur, consigne guidée</th><th>Les groupes ont un sens</th><th>Mêmes noms, au hasard</th></tr></thead><tbody>
+<tr><td>qwen4-35b-moe</td><td>78 %</td><td>51 %</td></tr>
+<tr><td>deepseek-4-1-flash</td><td>70 %</td><td>54 %</td></tr>
+<tr><td>mistral-5-nano</td><td>70 %</td><td>49 %</td></tr>
+<tr><td>gemma4-26b-moe</td><td>53 %</td><td>50 %</td></tr>
+</tbody></table></div>
+<p>Quand les groupes ont un sens, trois modèles sur quatre les énoncent et leur texte devient utile (p de 0,002 à 0,004 pour les trois). C'est le premier cas où nous voyons un modèle faire abstraction de lui-même. Avec la consigne de l'article, l'effet est plus faible et ne passe notre seuil que pour deux modèles.</p>
+<p><strong>Mais ces modèles suivent surtout les noms.</strong> Quand les noms sont redistribués au hasard, leurs résumés regroupent encore les nœuds par catégorie. Le modèle <code>qwen4-35b-moe</code> le fait dans presque tous ses textes, et l'un d'eux affirme que « six groupes récurrents expliquent la plupart des liens », ce qui est faux. Un résumé qui paraît bien organisé peut donc décrire ce que le modèle sait des mots, et pas ce que dit le graphe.</p>
+<p>Sur un vrai graphe médical, garder les vrais noms n'a pas rendu les résumés plus utiles que des noms mélangés, une fois retiré ce que le lecteur devine sans texte.</p>
+<p>Un programme en protège en grande partie. Quand on donne à <code>qwen4-35b-moe</code> les groupes calculés à partir des liens, le lecteur passe de 51 % à 80 % sur les noms mélangés. Un test fixé à l'avance, sur tous les niveaux de désordre, confirme ce gain (p = 0,004). Les textes n'alignent plus qu'une catégorie en moyenne, contre sept sans le programme.</p>
+
+<h2>Les communautés sont mieux repérées que les autres règles</h2>
+<p>Avec des noms inventés, <code>qwen4-35b-moe</code> repère assez bien des communautés, dont les membres sont liés entre eux : le lecteur atteint 74 %, et 88 % avec la consigne guidée. Il manque presque toujours les groupes liés à d'autres groupes, et ne résume bien les carrefours que s'il n'y en a qu'un. Nous avions prédit l'inverse pour les carrefours.</p>
+
+<h2>Ce que cela suggère</h2>
+<ul>
+<li><strong>Mesurer d'abord.</strong> Un calcul rapide dit si un graphe contient de quoi faire abstraction. Il ne suffit pas à prédire quand condenser aidera : sur 24 graphes, nous n'avons pas trouvé le lien attendu. Pour le graphe d'actualité, une liste rangée par carrefour transmet mieux les liens.</li>
+<li><strong>Garder les phrases du programme.</strong> Quand il y a des règles, le modèle peut les commenter, mais mieux vaut ne pas le laisser les réécrire.</li>
+<li><strong>Tester l'abstraction sur des graphes réguliers.</strong> Un graphe sans régularité ne permet pas de dire si un modèle sait faire abstraction.</li>
+</ul>
+
+<h2>Limites</h2>
+<p>Ces programmes cherchent des groupes de nœuds. D'autres régularités, comme des enchaînements dans le temps, leur échappent. Les graphes à règles sont artificiels, avec dix graphes par cas. Les modèles, <code>gemma4-26b-moe</code> et <code>qwen4-35b-moe</code>, écrivent et lisent eux-mêmes les textes. Les deux autres modèles du tableau ne font qu'écrire. Les barres du second graphique viennent de <code>qwen4-35b-moe</code>, qui lit mieux. La <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/graph_tests">méthode et les tableaux complets</a> sont dans le dépôt, en anglais.</p>
+
+<p class="pager"><a href="evolving.html">Suite : Quand le graphe évolue</a></p>
+<footer>Une vérification indépendante de <a href="https://neurips.cc/virtual/2026/164818"><em>From Structure Explicitation to Abstraction in LLM Processing of Knowledge Graphs</em></a>, de Max Marian et Subati Abulikemu (<a href="https://github.com/dr-macro/structure-to-abstraction">code d'origine</a>). Ce site n'est pas réalisé par les auteurs.</footer></main></div></body></html>

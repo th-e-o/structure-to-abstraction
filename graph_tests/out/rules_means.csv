@@ -38,10 +38,10 @@ told,0.0,10,0.54341,168.4,gemma
 told,0.1,10,0.52781,168.3,gemma
 told,0.2,10,0.48131,165.0,gemma
 told,0.4,10,0.4805,165.8,gemma
-condensed first,0.0,10,0.91247,181.6,qwen35
-condensed first,0.1,10,0.85062,181.5,qwen35
-condensed first,0.2,10,0.63675,192.7,qwen35
-condensed first,0.4,10,0.61769,169.3,qwen35
+condensed first,0.0,10,0.91178,181.6,qwen35
+condensed first,0.1,10,0.8375,183.2,qwen35
+condensed first,0.2,10,0.67209,190.4,qwen35
+condensed first,0.4,10,0.62806,169.3,qwen35
 condensed first,1.0,10,0.56616,152.9,qwen35
 guided,0.0,10,0.64891,175.8,qwen35
 guided,0.1,10,0.5325,176.0,qwen35
@@ -49,27 +49,31 @@ guided,0.2,10,0.56316,173.0,qwen35
 guided,0.4,10,0.56472,173.4,qwen35
 guided,1.0,10,0.54228,174.0,qwen35
 hub list,0.0,10,0.60591,198.0,qwen35
-hub list,0.1,10,0.58372,200.0,qwen35
+hub list,0.1,10,0.58259,200.0,qwen35
 hub list,0.2,10,0.64797,200.0,qwen35
-hub list,0.4,10,0.65881,200.0,qwen35
+hub list,0.4,10,0.65797,200.0,qwen35
 hub list,1.0,10,0.63747,199.4,qwen35
 no text,0.0,10,0.50659,0.0,qwen35
 no text,0.1,10,0.52338,0.0,qwen35
 no text,0.2,10,0.5305,0.0,qwen35
 no text,0.4,10,0.466,0.0,qwen35
 no text,1.0,10,0.51566,0.0,qwen35
-paper,0.0,10,0.59109,181.9,qwen35
+paper,0.0,10,0.58909,181.9,qwen35
 paper,0.1,10,0.54022,176.8,qwen35
 paper,0.2,10,0.512,179.4,qwen35
 paper,0.4,10,0.50809,176.2,qwen35
 paper,1.0,10,0.52925,171.2,qwen35
 program,0.0,10,0.98141,109.6,qwen35
-program,0.1,10,0.91687,197.9,qwen35
+program,0.1,10,0.91725,197.9,qwen35
 program,0.2,10,0.66962,198.2,qwen35
 program,0.4,10,0.52737,198.6,qwen35
 program,1.0,10,0.53041,198.7,qwen35
 random list,0.0,10,0.5335,200.0,qwen35
-random list,0.1,10,0.53228,200.0,qwen35
+random list,0.1,10,0.53241,200.0,qwen35
 random list,0.2,10,0.56628,200.0,qwen35
-random list,0.4,10,0.54809,200.0,qwen35
+random list,0.4,10,0.54706,200.0,qwen35
 random list,1.0,10,0.53738,200.0,qwen35
+told,0.0,3,0.74333,182.33333,qwen35
+told,0.1,5,0.57444,184.0,qwen35
+told,0.2,8,0.56512,173.125,qwen35
+told,0.4,5,0.53944,174.0,qwen35

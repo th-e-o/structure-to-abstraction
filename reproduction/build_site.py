@@ -81,7 +81,7 @@ UI = {
                desc="Reproduction indépendante d'un article sur ce que les résumés par LLM gardent d'un graphe de connaissances, avec de nouveaux tests sur un modèle actuel.",
                source=f'Une vérification indépendante de {PAPER}, de Max Marian et Subati Abulikemu (<a href="{CODE}">code d\'origine</a>). Ce site n\'est pas réalisé par les auteurs.')}
 # every word drawn inside a figure, English -> French
-FR = {"News, this paper": "Actualité, cet article", "Political events": "Événements politiques", "Family relations": "Liens de parenté", "Medicine": "Médecine", "Implications": "Implications", "List by hub": "Liste par carrefour",
+FR = {"WordNet": "WordNet", "Freebase": "Freebase", "News, this paper": "Actualité, cet article", "Political events": "Événements politiques", "Family relations": "Liens de parenté", "Medicine": "Médecine", "Implications": "Implications", "List by hub": "Liste par carrefour",
       "Program, then model": "Programme puis modèle", "Program alone": "Programme seul",
       "Drought": "Sécheresse", "Harvest": "Récolte", "Fuel prices": "Prix du carburant", "Transport costs": "Coût du transport",
       "Food prices": "Prix des aliments", "Family budgets": "Budget des familles",
