@@ -17,3 +17,8 @@ Texts: guided prompt with names, guided prompt with codes, condensed first with 
 
 - **Main per writer:** share of given links stated, codes minus names. **Second:** reader's score, same difference.
 - **Prediction:** fewer links stated with codes, as with shuffled names in test P: names help fidelity when they agree with the graph. If so, codes are a check for a doubtful graph, not a default.
+
+## Added after test Q: test O with other writers
+
+Codes did not help, so the program is the remedy left. Test O used one writer. `deepseek-4-1-flash`, `mistral-5-nano` and `gemma4-26b-moe` now write from the program's list on the same graphs (test L, names at random and meaningful), read by `qwen4-35b`
+(`gemma4-26b` reads itself, as in test L). **Main per writer, threshold 0.01:** names at random, condensed first minus guided prompt. **Prediction:** positive for the three.

@@ -19,7 +19,7 @@ def names(kind, x, s):
 def run(who, TX=TX, suffix=""):
     R, api = client(who); rows, B = [], []; slow = who in ("mistral", "deepseek"); reader = client("qwen35")[1] if slow else None      # test N1: these two only write
     with ThreadPoolExecutor(6) as ex:
-        for j, f in [((k, x, s, t), ex.submit(one, R, api, x, s, [t], planted(x, s)[0], names(k, x, s), "objects", reader, "_by_" + who if slow else "")) for s in range(20, 30) for x in LV for k in KIND for t in (TX if not slow else TX[2:])]:
+        for j, f in [((k, x, s, t), ex.submit(one, R, api, x, s, [t], planted(x, s)[0], names(k, x, s), "objects", reader, "_by_" + who if slow else "")) for s in range(20, 30) for x in LV for k in KIND for t in (TX if not slow else [t for t in TX if t in ("paper", "guided", "condensed first")])]:
             try:
                 a, b = f.result(); rows += [dict(names=j[0], **v) for v in a]; B += [dict(names=j[0], **v) for v in b]
             except Exception as e:                           # noqa: BLE001
@@ -49,9 +49,12 @@ if __name__ == "__main__":
         run(sys.argv[2], ("condensed first", "program"), "_program")
     else:
         analyse()
+        res = []
         for p in sorted(OUT.glob("meaning_*_program.csv")):
-            who = p.stem[8:-8]; d = pd.concat([pd.read_csv(p), pd.read_csv(OUT / f"meaning_{who}.csv")]); w = d.pivot_table(index=["graph", "moved"], columns=["text", "names"], values="auc"); print("test O,", who); print(d.pivot_table(index=["text", "names"], columns="moved", values="auc").round(3).to_string()); res = []
+            who = p.stem[8:-8]; d = pd.concat([pd.read_csv(p), pd.read_csv(OUT / f"meaning_{who}.csv")]); w = d.pivot_table(index=["graph", "moved"], columns=["text", "names"], values="auc"); print("test O,", who); print(d.pivot_table(index=["text", "names"], columns="moved", values="auc").round(3).to_string())
             for n, v in (("shuffled: condensed first - guided", w["condensed first", "shuffled"] - w["guided", "shuffled"]), ("condensed first: aligned - shuffled", w["condensed first", "aligned"] - w["condensed first", "shuffled"]), ("aligned: condensed first - guided", w["condensed first", "aligned"] - w["guided", "aligned"]),
-                         ("shuffled: condensed first - program", w["condensed first", "shuffled"] - w["program", "shuffled"])):
+                         ("shuffled: condensed first - program", w["condensed first", "shuffled"] - w["program", "shuffled"] if "program" in w else None)):
+                if v is None:
+                    continue
                 v = v.dropna().groupby("graph").mean(); res.append(dict(model=who, comparison=n, diff=v.mean(), sd=v.std(), n=len(v), p=flip(v)))
-            r = pd.DataFrame(res); r.round(5).to_csv(OUT / "program_names_tests.csv", index=False); print(r.round(4).to_string())
+        r = pd.DataFrame(res); r.round(5).to_csv(OUT / "program_names_tests.csv", index=False); print(r.round(4).to_string())

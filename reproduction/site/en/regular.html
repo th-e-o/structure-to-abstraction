@@ -35,6 +35,8 @@
 
 <p>On graphs with rules, a program largely protects against this. When <code>qwen4-35b-moe</code> is given the groups computed from the links, the reader goes from 51% to 80% on the shuffled names. A test fixed in advance, over all levels of disorder, confirms the gain (p = 0.004). The texts then list one category in a row on average, against seven without the program.</p>
 
+<p>Hiding the names is not enough. When the model writes with codes that are turned back into names afterwards, the false groups disappear, but it does not find the true ones. On news, the two most faithful writers even keep fewer links than with names. Names help when they agree with the graph, and mislead when they contradict it.</p>
+
 <h2>Communities are easier to spot than other rules</h2>
 <p>With invented names, <code>qwen4-35b-moe</code> spots communities fairly well, that is, groups whose members are linked to each other: the reader reaches 74%, and 88% with the guided prompt. It nearly always misses groups that are linked to other groups, and summarizes hubs well only when there is a single one. We had predicted the opposite for hubs.</p>
 

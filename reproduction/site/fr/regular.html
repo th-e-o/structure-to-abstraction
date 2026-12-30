@@ -35,6 +35,8 @@
 
 <p>Sur les graphes à règles, un programme en protège en grande partie. Quand on donne à <code>qwen4-35b-moe</code> les groupes calculés à partir des liens, le lecteur passe de 51 % à 80 % sur les noms mélangés. Un test fixé à l'avance, sur tous les niveaux de désordre, confirme ce gain (p = 0,004). Les textes n'alignent plus qu'une catégorie en moyenne, contre sept sans le programme.</p>
 
+<p>Cacher les noms ne suffit pas. Quand le modèle écrit avec des codes, remis en clair ensuite, les faux groupes disparaissent, mais il ne trouve pas les vrais pour autant. Sur l'actualité, les deux rédacteurs les plus fidèles gardent même moins de liens qu'avec les noms. Les noms aident quand ils s'accordent avec le graphe, et trompent quand ils le contredisent.</p>
+
 <h2>Les communautés sont mieux repérées que les autres règles</h2>
 <p>Avec des noms inventés, <code>qwen4-35b-moe</code> repère assez bien des communautés, dont les membres sont liés entre eux : le lecteur atteint 74 %, et 88 % avec la consigne guidée. Il manque presque toujours les groupes liés à d'autres groupes, et ne résume bien les carrefours que s'il n'y en a qu'un. Nous avions prédit l'inverse pour les carrefours.</p>
 

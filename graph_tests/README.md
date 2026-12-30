@@ -220,7 +220,8 @@ python graph_tests/which_graphs.py analyse && python graph_tests/meaning.py anal
 3. **When a graph hides rules between unnamed groups, the paper's prompt misses them; a program finds them** (tests 13, 14). The model can write from the program's list, but rewriting can distort it.
 4. **When groups are familiar categories, three of four models state them by themselves, and also when the links say otherwise** (test 19). Apparent abstraction can come from the words, not from the graph.
 5. **On news too, briefs bring together names that the given graph does not link** (test 21), for four writers out of four.
-6. Null or failed: categories on news, telling the rule, predicting from regularity when condensing helps, our order of hubs and communities, meaning on a real medical graph.
+6. **Hiding names behind codes is not a remedy** (test 22): false groups go, the text is no more useful, and faithful writers lose links. The program is.
+7. Null or failed: categories on news, telling the rule, predicting from regularity when condensing helps, our order of hubs and communities, meaning on a real medical graph.
 
 ## 10. How much can a program condense? (`condense.py`, `tolerant.py bits`, test D and J1)
 
@@ -393,6 +394,30 @@ Writer and reader `qwen4-35b`, same graphs as test 19, relations moved 0 / 10 / 
 - Main test met for the four writers (p = 0.002 each). `gemma4-26b` names together as many pairs of the graph it never saw as of the one it was given.
 - Every writer keeps fewer of the given links when names are shuffled: part of the fidelity measured on the true graph comes from what the model already finds natural.
 - Naming two things in one sentence is not always claiming a link. "Chance" = 200 other random deals of the same labels.
+
+## 22. Hiding the names while the model writes (`codes.py`, test Q)
+
+The writer sees a meaningless word for each name; a program puts the names back; the reader sees names. Planted graphs, new seeds, writer and reader `qwen4-35b`, moved 0 / 10 / 20 / 40 %.
+
+| | Meaningful, names | Meaningful, codes | Random, names | Random, codes |
+|---|---|---|---|---|
+| Guided prompt | 0.89 / 0.78 / 0.68 / 0.57 | 0.64 / 0.58 / 0.53 / 0.53 | 0.61 / 0.51 / 0.52 / 0.50 | 0.67 / 0.56 / 0.54 / 0.52 |
+| Condensed first | 0.98 / 0.92 / 0.79 / 0.63 | 0.93 / 0.85 / 0.70 / 0.59 | 0.89 / 0.84 / 0.73 / 0.60 | 0.93 / 0.83 / 0.69 / 0.59 |
+
+- Codes remove the false groups (6.6 categories in a row per brief with names, 0 with codes) **but do not make the text more useful**: +0.04 (p = 0.045) with the guided prompt, -0.01 (p = 0.51) with the program's list. Main tests not met.
+- When names agree with the graph, codes cost 0.16 (p = 0.002), and 0.06 with the program's list (p = 0.008).
+- The names columns repeat tests L and O on new graphs, with the same result.
+
+News graph, true names, 1,000 words, reader `qwen4-35b`:
+
+| Writer | Links stated, names / codes | Reader, names / codes |
+|---|---|---|
+| `qwen4-35b` | 66 / 50 % (p = 0.006) | 0.85 / 0.69 (p = 0.002) |
+| `deepseek-4-1-flash` | 68 / 59 % (p = 0.005) | 0.81 / 0.77 (p = 0.002) |
+| `mistral-5-nano` | 42 / 39 % (p = 0.41) | 0.70 / 0.71 (p = 0.40) |
+| `gemma4-26b` | 18 / 31 % (p = 0.021) | 0.64 / 0.67 (p = 0.026) |
+
+As predicted for the two most faithful writers, names help when they agree with the graph. Texts with codes are longer once names are back (up to 1,199 words against 988), which should favour codes.
 
 ## Limits of the third round
 
