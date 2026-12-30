@@ -12,6 +12,6 @@ out = {"n": pd.Series(1, index=d.index)}
 mv = d.title.str.contains(MV)
 for k, (a, b) in RX.items():
     hit = d.title.str.contains(a); own = hit & mv & d.title.str.contains(b)
-    out[k] = (hit & ~own).astype(int); out[k + "_all"] = hit.astype(int)
+    out[k] = (hit & ~own).astype(int); out[k + "_all"] = hit.astype(int); out[k + "_own"] = (mv & d.title.str.contains(b)).astype(int)
 c = pd.DataFrame(out).groupby(d.day).sum(); c.index.name = "day"
 c.to_csv(pathlib.Path(__file__).parent / "out/counts.csv"); print(c.describe().T.round(1)); print(c.n.nsmallest(12))

@@ -41,3 +41,8 @@ Each is a linear regression with five lags of both series as controls (attention
 - **Prices.** Daily closes from Yahoo Finance (CL=F, GC=F, DX-Y.NYB, ^GSPC) and Treasury yields from FRED (DGS10, DGS2). 30 December 2026 is dropped, the day is not over.
 - **Closing times differ.** Oil and gold futures settle at about 14:30 and 13:30, before the 16:00 used for titles. A title that reports the end of the session could then look as if it came before the next change. Any *Before* that passes is run again with titles cut at 13:00, and is not claimed if it disappears.
 - **Second measure.** Grid topics per theme, a title counts once: *oil* Iran nuclear, Gulf states, Gaza conflict, Israel politics; *inflation* US inflation; *fed* Federal Reserve policy, Fed independence; *war* Ukraine war, Gaza conflict, Iran nuclear, Israel politics, Syria, Venezuela, Asia security, Defense spending; *tariffs* Trump tariffs, US-China trade war, US-EU trade, Canada trade, India trade; *ai* AI capex boom, Semiconductors, Nvidia, OpenAI, Data centers.
+- **Second measure, details** (written before the filed titles were opened). Weeks run Monday to Sunday, the price change is the sum over the week. Attention is the logit of the share among the week's filed titles, minus the mean of the 4 previous weeks. Two lags of each series as controls, circular shifts of at least 5 weeks, first period only. With about 50 weeks it can only see strong links.
+
+## Added after the main result
+
+- `power.py` also runs the 18 "size" tests on titles that do report the asset's own move ("oil jumps"), to check that days line up. These are not among the 36 tests.

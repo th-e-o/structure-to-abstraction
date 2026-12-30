@@ -1,0 +1,7 @@
+planted r 0.10  found: with 3%  before 4%  after 5%
+planted r 0.15  found: with 13%  before 16%  after 20%
+planted r 0.20  found: with 42%  before 42%  after 44%
+planted r 0.25  found: with 73%  before 73%  after 77%
+planted r 0.30  found: with 93%  before 92%  after 95%
+planted r 0.35  found: with 99%  before 100%  after 100%
+planted r 0.40  found: with 100%  before 100%  after 100%
