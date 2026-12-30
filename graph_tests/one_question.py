@@ -12,7 +12,7 @@ ASK1 = dict(alike="Are these two objects linked to mostly the same other objects
 
 def api_(who):
     a = FreeApi(who); a.max_out = 2000
-    if who == "deepseek":
+    if who in ("deepseek", "qwen27"):
         a.extra = dict(reasoning_effort="none")
     return a
 
@@ -40,7 +40,7 @@ def listed(who, A, g, s):
     """The four texts, scored one answer at a time (deepseek: the three cached answers of tests AC and AD)."""
     Q, L = cases(A, s), names(len(A), s); R, _ = client("gemma"); a = api_(who); out = []; ok = lambda x: all(isinstance(x.get(c), list) and len(x[c]) == len(Q[k]) for c, k in zip("abc", KIN))
     for t, x in texts_(A, g, s).items():
-        Y = [tries(R, a, W.SYS, question(x, Q, L), f"oth2_{g}_{Z}_grow_{s}_{t}_{i}", ok) for i in range(W.READS[who])]
+        Y = [tries(R, a, W.SYS, question(x, Q, L), f"oth2_{g}_{Z}_grow_{s}_{t}_{i}", ok) for i in range(W.READS.get(who, 1))]
         out.append(dict(reader=who, graph=g, rep=s, text=t, words=len(x.split()), **{k: np.mean([auc([float(v) for v in y[c]], [z for _, z in Q[k]]) for y in Y]) for c, k in zip("abc", KIN)}))
     return out
 

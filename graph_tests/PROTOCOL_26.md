@@ -14,3 +14,7 @@ Written before any call. Test AD kept the links of all the nodes named in a ques
 - Secondary: one at a time minus selection for the questionnaire; each kind.
 - **Prediction:** one question at a time wins for both readers; both replications hold.
 - The answers can be computed exactly by a program from the same links. The test is about what a model gets from a text, not about the best way to answer these questions.
+
+## Change made before any answer of the second reader
+
+`gemma4-26b-moe` did not answer on the service that day, not even a one-word request. The second reader is `qwen3-8-27b` without reasoning, one answer per text. It did not write the summaries. The tests and the threshold do not change.
