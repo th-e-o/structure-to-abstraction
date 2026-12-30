@@ -46,9 +46,9 @@ def signed(c1, c0, p):
     n = c1 + c0; return (c1 - n * p) / np.sqrt(np.maximum(n * p * (1 - p), 1e-9)) * (n > 0)
 
 
-def view(O, E, n, N, t):
+def view(O, E, n, N, t, ok=None):
     """everything one half says about window t against the two before"""
-    o1, o0, e1, e0 = O[t], O[t - 2:t].sum(0), E[t], E[t - 2:t].sum(0); a = (n[t] >= 20) & (n[t - 2:t].sum(0) >= 20); ok = np.outer(a, a) & (e1 >= 1) & (e0 >= 1)
+    o1, o0, e1, e0 = O[t], O[t - 2:t].sum(0), E[t], E[t - 2:t].sum(0); a = (n[t] >= 20) & (n[t - 2:t].sum(0) >= 20); ok = np.outer(a, a) & (e1 >= 1) & (e0 >= 1) if ok is None else ok
     p = e1 / np.maximum(e1 + e0, 1e-9); q = N[t] / (N[t] + N[t - 2:t].sum()); s1, s0 = strength(o1, e1), strength(o0, e0); z = np.where(ok, signed(o1, o0, p), 0)
     near = np.argsort(-(s1 + s0) + 99 * np.eye(K), 1)[:, :5]; nb = z[:, near].mean(2); nb = (nb + nb.T) / 2
     pv = lambda pr: (binom.sf(o1 - 1, o1 + o0, pr), binom.cdf(o1, o1 + o0, pr))
