@@ -13,8 +13,8 @@ def analyse():
     print(d[d.text.isin(["condensed first", "whole graph, random order", "whole list by hub", "list by hub", "program"])].pivot_table(index="graph", columns="text", values="two").round(3).to_string())
     for k in ("two", "overall", *KIN):
         w = d.pivot_table(index=["graph", "rep"], columns="text", values=k)
-        for b in ("whole graph, random order", "whole list by hub"):
-            v = (w["condensed first"] - w[b]).dropna().groupby("graph").mean(); res.append(dict(comparison="condensed first - " + b, kind=k, summary=w["condensed first"].mean(), whole=w[b].mean(), diff=v.mean(), above=int((v > 0).sum()), graphs=len(v), p=M.flip2(v.values)))
+        for a, b in (("condensed first", "whole graph, random order"), ("condensed first", "whole list by hub"), ("whole list by hub", "whole graph, random order")):    # the last one added after the results
+            v = (w[a] - w[b]).dropna().groupby("graph").mean(); res.append(dict(comparison=f"{a} - {b}", kind=k, first=w[a].mean(), second=w[b].mean(), diff=v.mean(), above=int((v > 0).sum()), graphs=len(v), p=M.flip2(v.values)))
     r = pd.DataFrame(res); r.round(5).to_csv(OUT / "whole_graph_tests.csv", index=False); print(r.round(4).to_string())
 
 

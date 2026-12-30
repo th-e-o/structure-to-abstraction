@@ -204,7 +204,7 @@ prompt, so its +0.04 above was a labelling effect. The guided prompt kept +0.07 
 
 # Third round: is there anything to abstract?
 
-Night of 2026-12-29 to 30, free models only, no paid call. Protocols committed before the results of each test: `PROTOCOL_3.md` to `PROTOCOL_18.md`. Models: `gemma4-26b-moe` (no reasoning), `qwen4-35b-moe` (low effort),
+Night of 2026-12-29 to 30, free models only, no paid call. Protocols committed before the results of each test: `PROTOCOL_3.md` to `PROTOCOL_20.md`. Models: `gemma4-26b-moe` (no reasoning), `qwen4-35b-moe` (low effort),
 and for test F `mistral-5-nano` and `deepseek-4-1-flash`. Public graphs come from `huggingface.co/datasets/VLyb` and `linxy/ICEWS14`; they are not copied here.
 
 ```bash
@@ -543,6 +543,35 @@ Condensed first **written by `qwen4-35b`**, against:
 - **It depends on the writer.** None of the three others beats both lists on any graph, with any reader. `gemma4-26b` beats the grouped list on Kinship with one reader (+0.09, p = 0.002), but not the list by hub.
 - The paper's prompt never beats the grouped list. It is below in 10 of the 16 cases at the 0.01 threshold, 8 of them on FB15k-237.
 - With central nodes included, `qwen4-35b` stays ahead of the list by hub on FB15k-237, but not on Kinship, where its texts say little about who has most links.
+
+## 29. Eight other graphs (`more_graphs.py`, test X)
+
+Four other Kinship relations, two other samples of FB15k-237, two UMLS relations; none used before for this. Texts written by `qwen4-35b`, read by `deepseek-4-1-flash` without reasoning, 8 repetitions. *Alike* and *between* questions. The unit is the graph (n = 8), so p cannot go below 0.008.
+
+| Condensed first (0.74) against | Mean difference | Graphs above | p |
+|---|---|---|---|
+| Grouped list, same length | +0.07 | 6 of 8 | 0.078 |
+| List by hub, same length | -0.01 | 4 of 8 | 0.79 |
+| Program's text, same length | +0.08 | 7 of 8 | 0.031 |
+| Paper's prompt | +0.13 | 7 of 8 | 0.031 |
+
+- **The advantage found on two graphs is not confirmed as a general rule.** The direction is the same against the grouped list and the program's text, but no main test meets the threshold. Against the list by hub there is no advantage. UMLS relation 0, where the written text is the worst of all, is the clearest exception.
+- By kind (secondary), nodes that are linked to the same others are better conveyed than by a grouped list on 8 graphs of 8 (+0.13, p = 0.008). Links between sets are not (+0.01).
+
+## 30. A summary, or the whole graph? (`whole_graph.py`, test Y)
+
+Same eight graphs, questions and fast reader. The whole graph holds every link; the summary is 42 % as long as the sorted list.
+
+| Text | *Alike* and *between* | Central nodes |
+|---|---|---|
+| Summary, condensed first | 0.74 | 0.76 |
+| Whole graph, links in random order | 0.67 | 0.95 |
+| Whole graph, list by hub | **0.86** | 0.78 |
+
+- Main test not met: the summary is above the links in random order on 7 graphs of 8 (+0.07, p = 0.031), as predicted, but short of our threshold.
+- The complete list by hub is above the summary on 8 graphs of 8 (+0.12, p = 0.008).
+- **Sorting the same links changes more than summarizing them** (comparison added after the results): +0.19 on 8 graphs of 8 (p = 0.008) on *alike* and *between*, and -0.17 on central nodes, because a sorted list writes each link once, under one node only, which hides the degree of the others.
+- One fast reader only. A reader that reasons may sort the links by itself.
 
 ## Limits of the third round
 

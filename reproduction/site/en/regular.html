@@ -62,6 +62,15 @@
 <tr><td>gemma4-26b-moe, family relations</td><td>71%</td><td>55%</td><td>71%</td><td>59%</td></tr>
 </tbody></table></div>
 <p>So the advantage of <code>qwen4-35b-moe</code> does not come from reading its own text. With <code>deepseek-4-1-flash</code>, its text beats the grouped list and the program's text on both graphs (p &lt; 0.003). Against the list by hub, the gap is shown only on family relations. With <code>gemma4-26b-moe</code>, it is shown against no list by hub. The three other writers never beat both lists.</p>
+<p><strong>On eight other graphs, this advantage is not confirmed.</strong> The text by <code>qwen4-35b-moe</code> is above the grouped list on six graphs of eight, but short of our threshold (p = 0.078), and level with the list by hub. So it is a lead, not a rule.</p>
+<h3>Sorting the links helps more than summarizing them</h3>
+<p>Should we summarize, or give the whole graph? On these eight graphs, we gave all the links to the same fast reader, first in random order, then sorted by hub.</p>
+<div class="scroll"><table><thead><tr><th>Text given to the reader</th><th>Shared neighbours and linked sets</th><th>Central nodes</th></tr></thead><tbody>
+<tr><td>Summary, 42% of the length</td><td>74%</td><td>76%</td></tr>
+<tr><td>All links, in random order</td><td>67%</td><td>95%</td></tr>
+<tr><td>All links, sorted by hub</td><td>86%</td><td>78%</td></tr>
+</tbody></table></div>
+<p>With exactly the same links, sorting them gains 19 points across the eight graphs (p = 0.008), but hides the central nodes. This comparison was added after the results, and only one reader was tested.</p>
 
 <h2>Communities are easier to spot than other rules</h2>
 <p>With invented names, <code>qwen4-35b-moe</code> spots communities fairly well, that is, groups whose members are linked to each other: the reader reaches 74%, and 88% with the guided prompt. It nearly always misses groups that are linked to other groups, and summarizes hubs well only when there is a single one. We had predicted the opposite for hubs.</p>
@@ -69,7 +78,8 @@
 <h2>What this suggests</h2>
 <ul>
 <li><strong>Measure first.</strong> A quick calculation tells whether a graph contains anything to abstract. It is not enough to predict when condensing will help: over 24 graphs, we did not find the link we expected. For the news graph, a list sorted by hub conveys the links better.</li>
-<li><strong>Keep the program's sentences.</strong> A reader that reasons uses them very well. For a fast reader, a good model can rewrite them, but the others distort them.</li>
+<li><strong>Keep the program's sentences.</strong> A reader that reasons uses them very well. For a fast reader, a good model can rewrite them, but this is not confirmed on other graphs.</li>
+<li><strong>Sort before you summarize.</strong> If the whole graph fits in the prompt, sorting its links by hub may be enough.</li>
 <li><strong>Test abstraction on regular graphs.</strong> A graph without regularities cannot show whether a model is able to abstract.</li>
 </ul>
 

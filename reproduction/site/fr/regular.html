@@ -62,6 +62,15 @@
 <tr><td>gemma4-26b-moe, parenté</td><td>71 %</td><td>55 %</td><td>71 %</td><td>59 %</td></tr>
 </tbody></table></div>
 <p>L'avantage de <code>qwen4-35b-moe</code> ne vient donc pas du fait de se relire lui-même. Avec <code>deepseek-4-1-flash</code>, son texte bat la liste groupée et le texte du programme sur les deux graphes (p &lt; 0,003). Face à la liste par carrefour, l'écart n'est démontré que sur la parenté. Avec <code>gemma4-26b-moe</code>, il ne l'est face à aucune liste par carrefour. Les trois autres rédacteurs ne battent jamais les deux listes à la fois.</p>
+<p><strong>Sur huit autres graphes, cet avantage n'est pas confirmé.</strong> Le texte de <code>qwen4-35b-moe</code> dépasse la liste groupée sur six graphes sur huit, mais sous notre seuil (p = 0,078), et fait jeu égal avec la liste par carrefour. C'est donc une piste, pas une règle.</p>
+<h3>Trier les liens aide plus que les résumer</h3>
+<p>Faut-il résumer, ou donner le graphe entier ? Sur ces huit graphes, nous avons donné tous les liens au même lecteur rapide, dans le désordre puis rangés par carrefour.</p>
+<div class="scroll"><table><thead><tr><th>Texte donné au lecteur</th><th>Voisins communs et ensembles liés</th><th>Nœuds centraux</th></tr></thead><tbody>
+<tr><td>Résumé, 42 % de la longueur</td><td>74 %</td><td>76 %</td></tr>
+<tr><td>Tous les liens, dans le désordre</td><td>67 %</td><td>95 %</td></tr>
+<tr><td>Tous les liens, rangés par carrefour</td><td>86 %</td><td>78 %</td></tr>
+</tbody></table></div>
+<p>Avec exactement les mêmes liens, les ranger fait gagner 19 points sur les huit graphes (p = 0,008), mais masque les nœuds centraux. Cette comparaison a été ajoutée après les résultats, et un seul lecteur a été testé.</p>
 
 <h2>Les communautés sont mieux repérées que les autres règles</h2>
 <p>Avec des noms inventés, <code>qwen4-35b-moe</code> repère assez bien des communautés, dont les membres sont liés entre eux : le lecteur atteint 74 %, et 88 % avec la consigne guidée. Il manque presque toujours les groupes liés à d'autres groupes, et ne résume bien les carrefours que s'il n'y en a qu'un. Nous avions prédit l'inverse pour les carrefours.</p>
@@ -69,7 +78,8 @@
 <h2>Ce que cela suggère</h2>
 <ul>
 <li><strong>Mesurer d'abord.</strong> Un calcul rapide dit si un graphe contient de quoi faire abstraction. Il ne suffit pas à prédire quand condenser aidera : sur 24 graphes, nous n'avons pas trouvé le lien attendu. Pour le graphe d'actualité, une liste rangée par carrefour transmet mieux les liens.</li>
-<li><strong>Garder les phrases du programme.</strong> Un lecteur qui raisonne s'en sert très bien. Pour un lecteur rapide, un bon modèle peut les réécrire, mais les autres les déforment.</li>
+<li><strong>Garder les phrases du programme.</strong> Un lecteur qui raisonne s'en sert très bien. Pour un lecteur rapide, un bon modèle peut les réécrire, mais ce n'est pas confirmé sur d'autres graphes.</li>
+<li><strong>Trier avant de résumer.</strong> Si le graphe entier tient dans la consigne, ranger ses liens par carrefour peut suffire.</li>
 <li><strong>Tester l'abstraction sur des graphes réguliers.</strong> Un graphe sans régularité ne permet pas de dire si un modèle sait faire abstraction.</li>
 </ul>
 
