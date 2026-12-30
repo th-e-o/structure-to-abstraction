@@ -114,3 +114,9 @@ of part 6. It never sees the editors' categories. The first grid that parses wit
 
 The first grid was kept: 209 topics, 177 with the exact name of an editors' topic, mostly countries. 23 windows, all articles filed. Recall among 20 topics: own grid .63, `names` .41, editors' grid .67. Own grid minus `names`: +22 points, interval +9 to +37, p = 0.003, **holds**. Own grid minus the editors' grid: −3, interval −16 to +8, p = 0.63.
 Precision: .90, .72 and .79.
+
+## Part 8: the whole chain without the editors
+
+Written before its calls. The grid that the model wrote in part 7 is used to file all the windows of Global Voices that come after the headlines it was written from (`grid.py own_all`), then to write the brief on those of the 40 windows of part 4 that are among them. New condition `own10_told`: the 10 first lines from the model's grid, with the order to state each.
+Nothing then comes from the editors except the reference. Writers `gemma4-26b-moe` and `deepseek-4-1-flash`, same readers. **Primary test:** `own10_told` minus `articles`, threshold 0.025 for each writer, both readers. Also reported: minus `names10_told` and minus `grid10_told`, false changes, and the recall of part 7 on all the later windows.
+As the reference has the editors' names, a reader may miss a change stated under another name; this counts against `own10_told`.

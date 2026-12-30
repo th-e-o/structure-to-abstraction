@@ -1,5 +1,5 @@
 """Part 3: a small model files each article under a grid given beforehand. Design in PROTOCOL.md.
-Usage: python evolution/archive/grid.py code /folder | code_long /folder | score /folder | score_long /folder | own /folder | score_own /folder
+Usage: python evolution/archive/grid.py code /folder | code_long /folder | score /folder | score_long /folder | own /folder | own_all /folder | score_own /folder
 """
 import json
 import os
@@ -72,9 +72,9 @@ def by_word(y, names):
     return [{n for n, p in short.items() if p.search(t)} for t in y.title + " | " + y.lead]
 
 
-def own(folder):
+def own(folder, every=False):
     """Part 7: the model writes the grid from old headlines, then files the later windows under it."""
-    ws, names = base(folder); ws = spaced(ws)[1:]; old = ws[0]["d"].iloc[ws[0]["old"]].title; api = Free("gemma4-26b-moe", F.HERE / "cache/gemma4_26b_moe", 12000)
+    ws, names = base(folder); full = ws; ws = spaced(ws)[1:]; old = ws[0]["d"].iloc[ws[0]["old"]].title; api = Free("gemma4-26b-moe", F.HERE / "cache/gemma4_26b_moe", 12000)
     heads = old.sample(400, random_state=0).tolist(); f = F.HERE / "out/own_grid.json"
     for k in range(0 if f.exists() else 5):
         a = E.R.parse(api.chat(SYS, "Global Voices is an international news site that reports what bloggers and citizens of many countries write.\n\nSOME OF ITS HEADLINES\n" + "\n".join(heads)
@@ -84,14 +84,16 @@ def own(folder):
         if len(g) >= 100:
             f.write_text(json.dumps(g, ensure_ascii=False, indent=0), encoding="utf-8"); break
     g = json.loads(f.read_text(encoding="utf-8")); print(len(g), "topics,", len(set(g) & set(names)), "with the name of an editors' topic:", "; ".join(g), flush=True)
+    ws = [w for w in full if w["st"] >= ws[0]["st"]] if every else ws
     A = {i: f"{t} | {l}" for w in ws for i, t, l in zip(w["y"].id, w["y"].title, w["y"].lead)}; file_under(api, A, g, F.HERE / "out/grid_codes_own.json", PART, "own")
 
 
 def score_own(folder):
     from run import test as T
     ws, names = base(folder); S, O = (json.loads(f.read_text(encoding="utf-8")) for f in (FILE, F.HERE / "out/grid_codes_own.json")); rows = []; rng = np.random.default_rng(0); t = []
-    for w in spaced(ws)[1:]:
-        if np.mean([i in O for i in w["y"].id]) < .98:
+    first = spaced(ws)[1]["st"]
+    for w in ws:
+        if w["st"] < first or np.mean([i in O for i in w["y"].id]) < .98:
             continue
         for m, c in (("names", list(w["y"].names)), ("editors' grid", [set(S.get(i, [])) for i in w["y"].id]), ("own grid", [set(O.get(i, [])) for i in w["y"].id])):
             for k in (10, 20):
@@ -142,4 +144,4 @@ def score(folder):
 
 
 if __name__ == "__main__":
-    {"code": code, "code_long": lambda f: code(f, True), "score": score, "own": own, "score_own": score_own, "score_long": score_long}[sys.argv[1]](sys.argv[2])
+    {"code": code, "code_long": lambda f: code(f, True), "score": score, "own": own, "own_all": lambda f: own(f, True), "score_own": score_own, "score_long": score_long}[sys.argv[1]](sys.argv[2])
