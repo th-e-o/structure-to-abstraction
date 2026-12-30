@@ -1,5 +1,5 @@
 """Part 3: a small model files each article under a grid given beforehand. Design in PROTOCOL.md.
-Usage: python evolution/archive/grid.py code /folder | code_long /folder | score /folder | score_long /folder | own /folder | own_all /folder | score_own /folder
+Usage: python evolution/archive/grid.py code /folder | code_long /folder | score /folder | score_long /folder | own /folder | own_all /folder | wikinews /folder | score_own /folder
 """
 import json
 import os
@@ -72,20 +72,46 @@ def by_word(y, names):
     return [{n for n, p in short.items() if p.search(t)} for t in y.title + " | " + y.lead]
 
 
+def write_grid(api, heads, site, f, tag):
+    for k in range(5):
+        a = E.R.parse(api.chat(SYS, site + "\n\nSOME OF ITS HEADLINES\n" + "\n".join(heads)
+                               + "\n\nWrite the fixed list of topics under which all its articles, past and future, will be filed: the countries and regions of the world it may cover, and broad themes. Between 150 and 300 short names, no duplicates."
+                               + '\n\nReturn JSON: {"topics": ["...", ...]}', f"{tag}{k}"))
+        g = sorted({t.strip() for t in a.get("topics", []) if isinstance(t, str) and t.strip()})
+        if len(g) >= 100:
+            f.write_text(json.dumps(g, ensure_ascii=False, indent=0), encoding="utf-8"); break
+
+
 def own(folder, every=False):
     """Part 7: the model writes the grid from old headlines, then files the later windows under it."""
     ws, names = base(folder); full = ws; ws = spaced(ws)[1:]; old = ws[0]["d"].iloc[ws[0]["old"]].title; api = Free("gemma4-26b-moe", F.HERE / "cache/gemma4_26b_moe", 12000)
     heads = old.sample(400, random_state=0).tolist(); f = F.HERE / "out/own_grid.json"
-    for k in range(0 if f.exists() else 5):
-        a = E.R.parse(api.chat(SYS, "Global Voices is an international news site that reports what bloggers and citizens of many countries write.\n\nSOME OF ITS HEADLINES\n" + "\n".join(heads)
-                               + "\n\nWrite the fixed list of topics under which all its articles, past and future, will be filed: the countries and regions of the world it may cover, and broad themes. Between 150 and 300 short names, no duplicates."
-                               + '\n\nReturn JSON: {"topics": ["...", ...]}', f"own{k}"))
-        g = sorted({t.strip() for t in a.get("topics", []) if isinstance(t, str) and t.strip()})
-        if len(g) >= 100:
-            f.write_text(json.dumps(g, ensure_ascii=False, indent=0), encoding="utf-8"); break
+    if not f.exists():
+        write_grid(api, heads, "Global Voices is an international news site that reports what bloggers and citizens of many countries write.", f, "own")
     g = json.loads(f.read_text(encoding="utf-8")); print(len(g), "topics,", len(set(g) & set(names)), "with the name of an editors' topic:", "; ".join(g), flush=True)
     ws = [w for w in full if w["st"] >= ws[0]["st"]] if every else ws
     A = {i: f"{t} | {l}" for w in ws for i, t, l in zip(w["y"].id, w["y"].title, w["y"].lead)}; file_under(api, A, g, F.HERE / "out/grid_codes_own.json", PART, "own")
+
+
+def wikinews(folder):
+    """Part 9: the model's own grid on the other source, filed then scored."""
+    from run import test as T
+    ws = [w for w in F.windows(folder, "wikinews_en", DAYS) if any(r["kind"] for r in w["R"])][1:]; api = Free("gemma4-26b-moe", F.HERE / "cache/gemma4_26b_moe", 12000)
+    f, codes = F.HERE / "out/own_grid_wikinews.json", F.HERE / "out/grid_codes_own_wikinews.json"
+    if not f.exists():
+        write_grid(api, ws[0]["d"].iloc[ws[0]["old"]].title.sample(400, random_state=0).tolist(), "Wikinews is a news site written by volunteers, which covers the news of the world.", f, "own_wikinews")
+    g = json.loads(f.read_text(encoding="utf-8")); print(len(g), "topics:", "; ".join(g), flush=True)
+    file_under(api, {i: f"{t} | {l}" for w in ws for i, t, l in zip(w["y"].id, w["y"].title, w["y"].lead)}, g, codes, PART, "own_wikinews"); O = json.loads(codes.read_text(encoding="utf-8")); rows = []
+    for w in ws:
+        N, G = list(w["y"].names), [set(O.get(i, [])) for i in w["y"].id]
+        for m, c in (("names", N), ("own grid", G), ("own grid+names", [a | set(b) for a, b in zip(G, N)])):
+            for k in (10, 20):
+                r, q, _, _ = F.scores(w, c, k); rows.append(dict(start=w["st"], method=m, n=k, recall=r, precision=q))
+    d = pd.DataFrame(rows); d.round(4).to_csv(F.HERE / "out/grid_wikinews_windows.csv", index=False); print(d.groupby(["n", "method"])[["recall", "precision"]].mean().round(3)); rng = np.random.default_rng(0); t = []
+    for k in (20, 10):
+        for v in ("recall", "precision"):
+            x = d[d.n == k].pivot(index="start", columns="method", values=v); t += [dict(topics=k, value=v, contrast=f"{a} - names", **T(x[a] - x["names"], rng)) for a in ("own grid", "own grid+names")]
+    t = pd.DataFrame(t); t.round(4).to_csv(F.HERE / "out/grid_wikinews_tests.csv", index=False); print(t.round(3).to_string())
 
 
 def score_own(folder):
@@ -144,4 +170,4 @@ def score(folder):
 
 
 if __name__ == "__main__":
-    {"code": code, "code_long": lambda f: code(f, True), "score": score, "own": own, "own_all": lambda f: own(f, True), "score_own": score_own, "score_long": score_long}[sys.argv[1]](sys.argv[2])
+    {"code": code, "code_long": lambda f: code(f, True), "score": score, "own": own, "wikinews": wikinews, "own_all": lambda f: own(f, True), "score_own": score_own, "score_long": score_long}[sys.argv[1]](sys.argv[2])

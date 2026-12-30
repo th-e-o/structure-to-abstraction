@@ -71,5 +71,6 @@ if __name__ == "__main__":
         sys.exit(B.analyse(out))
     mk = lambda m: Free(m, F.HERE / "cache" / re.sub(r"\W+", "_", m)); ws = cases(a.args[0], a.args[1], a.days, a.windows, mk("gemma4-26b-moe"))
     ws = [w for w in ws if w["lists"]["own10_told"]] if "own10_told" in (a.conds or []) else ws
+    out = out.with_name(out.name + "_own") if "own10_told" in (a.conds or []) else out; out.mkdir(exist_ok=True)      # part 8 has fewer windows
     print(len(ws), "windows,", sum(t["kind"] != "no change" for w in ws for t in w["topics"]), "changes; longest prompt", max(len(B.write_prompt(w, "names")) for w in ws) // 4, "tokens"); print("\n".join(ws[0]["lists"][CONDS[a.args[1]][2]]))
     B.run(ws, mk(a.writer), a.writer, {r: mk(r) for r in a.readers}, out, a.conds or CONDS[a.args[1]])
