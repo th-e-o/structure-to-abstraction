@@ -43,6 +43,8 @@
 <li><strong>By then it keeps only the central nodes.</strong> On shared neighbours and linked sets, the reader answers at chance.</li>
 <li><strong>Sorting the links helps at every size,</strong> by 6 to 12 points.</li>
 <li><strong>Giving only the useful links also works.</strong> A program keeps the nodes named in the questions, with their neighbours. At 3,200 links, the reader scores 87% with 2.5 times fewer words. The gain over the whole graph is not shown (p = 0.014), but no loss appears.</li>
+<li><strong>One question at a time is better still for this reader.</strong> With about 300 words instead of 9,800, it gains 9 points on shared neighbours and linked sets (p = 0.006). For a second reader, <code>qwen3-8-27b</code>, the gain is 5 points, short of our threshold (p = 0.020).</li>
+<li><strong>The second reader confirms the rest.</strong> At 3,200 links, the sorted graph beats the summary and the random order for it too (p &lt; 0.005).</li>
 </ul>
 <p>A longer summary would keep more. And this test is about a model: a person will not read 16,000 words.</p>
 
@@ -86,7 +88,7 @@
 <p><strong>On eight other graphs, this advantage is not confirmed.</strong> The text by <code>qwen4-35b-moe</code> is above the grouped list on six graphs of eight, but short of our threshold (p = 0.078), and level with the list by hub. So it is a lead, not a rule.</p>
 
 <h2>Limits</h2>
-<p>Three free models read the texts, and the gain on summaries rests on a single writer, <code>qwen4-35b-moe</code>. The graphs have about 40 to 2,400 nodes. The questionnaire partly gives away the central nodes, because their names come back more often. The <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/graph_tests">method and full tables</a> are in the repository (sections 27 to 35).</p>
+<p>Four free models read the texts, and the gain on summaries rests on a single writer, <code>qwen4-35b-moe</code>. The graphs have about 40 to 2,400 nodes. The questionnaire partly gives away the central nodes, because their names come back more often. The <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/graph_tests">method and full tables</a> are in the repository (sections 27 to 36).</p>
 
 <p class="pager"><a href="best-size.html">Next: Is there a best size?</a></p>
 <footer>An independent check of <a href="https://neurips.cc/virtual/2026/164818"><em>From Structure Explicitation to Abstraction in LLM Processing of Knowledge Graphs</em></a> by Max Marian and Subati Abulikemu (<a href="https://github.com/dr-macro/structure-to-abstraction">original code</a>). This site is not by the authors.</footer></main></div></body></html>

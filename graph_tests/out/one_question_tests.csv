@@ -1,0 +1,31 @@
+reader,kind,comparison,diff,above,graphs,p
+deepseek,two,one question at a time - neighbours,0.09259,9,10,0.00586
+deepseek,two,one question at a time - selected,0.06545,9,10,0.00586
+deepseek,two,neighbours - summary,0.24916,10,10,0.00195
+deepseek,two,neighbours - random order,0.14453,10,10,0.00195
+deepseek,two,selected - neighbours,0.02714,8,10,0.0625
+deepseek,alike,one question at a time - neighbours,0.13744,10,10,0.00195
+deepseek,alike,one question at a time - selected,0.11713,8,10,0.00781
+deepseek,alike,neighbours - summary,0.24172,10,10,0.00195
+deepseek,alike,neighbours - random order,0.18698,10,10,0.00195
+deepseek,alike,selected - neighbours,0.02031,6,10,0.3125
+deepseek,between,one question at a time - neighbours,0.04774,7,10,0.26367
+deepseek,between,one question at a time - selected,0.01377,6,10,0.69727
+deepseek,between,neighbours - summary,0.2566,10,10,0.00195
+deepseek,between,neighbours - random order,0.10208,10,10,0.00391
+deepseek,between,selected - neighbours,0.03397,6,10,0.12695
+qwen27,two,one question at a time - neighbours,0.0487,8,10,0.01953
+qwen27,two,one question at a time - selected,0.02995,5,10,0.12891
+qwen27,two,neighbours - summary,0.29201,10,10,0.00195
+qwen27,two,neighbours - random order,0.13559,9,10,0.00391
+qwen27,two,selected - neighbours,0.01875,6,10,0.10547
+qwen27,alike,one question at a time - neighbours,0.05365,8,10,0.00781
+qwen27,alike,one question at a time - selected,0.02083,5,10,0.37695
+qwen27,alike,neighbours - summary,0.25903,10,10,0.00195
+qwen27,alike,neighbours - random order,0.17951,9,10,0.00391
+qwen27,alike,selected - neighbours,0.03281,8,10,0.08203
+qwen27,between,one question at a time - neighbours,0.04375,7,10,0.30469
+qwen27,between,one question at a time - selected,0.03906,6,10,0.32812
+qwen27,between,neighbours - summary,0.325,10,10,0.00195
+qwen27,between,neighbours - random order,0.09167,10,10,0.00195
+qwen27,between,selected - neighbours,0.00469,5,10,0.66016
