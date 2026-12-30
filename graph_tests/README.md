@@ -204,7 +204,7 @@ prompt, so its +0.04 above was a labelling effect. The guided prompt kept +0.07 
 
 # Third round: is there anything to abstract?
 
-Night of 2026-12-29 to 30, free models only, no paid call. Protocols committed before the results of each test: `PROTOCOL_3.md` to `PROTOCOL_14.md`. Models: `gemma4-26b-moe` (no reasoning), `qwen4-35b-moe` (low effort),
+Night of 2026-12-29 to 30, free models only, no paid call. Protocols committed before the results of each test: `PROTOCOL_3.md` to `PROTOCOL_15.md`. Models: `gemma4-26b-moe` (no reasoning), `qwen4-35b-moe` (low effort),
 and for test F `mistral-5-nano` and `deepseek-4-1-flash`. Public graphs come from `huggingface.co/datasets/VLyb` and `linxy/ICEWS14`; they are not copied here.
 
 ```bash
@@ -475,7 +475,26 @@ Same graph (256 nodes), orders, questions, prompt and reader (`qwen4-35b`) as te
 - `qwen4-35b`, level with the random list with real names, falls below it with invented ones (-0.09, p = 0.0098). No difference shown for `deepseek-4-1-flash` (-0.04, p = 0.16).
 - "The synthesis loses more than the lists when names are invented" is **not general**: true for `qwen4-35b` (p = 0.0098), not shown for the three others.
 - With invented names the lists also lose 0.07 to 0.13: the reader no longer completes them with what it knows, and synonyms become unrelated words.
-- The questions are about single links, which suits lists. This says nothing about how readable or useful a text is to a person.
+- The questions are about single links, which suits lists; section 26 asks overall questions. This says nothing about how readable or useful a text is to a person.
+
+## 26. Overall questions on the paper's graph (`overall.py`, test U)
+
+Texts of test T (invented names), reader `qwen4-35b`. Central nodes = is it among the 20 most linked? Groups = are two unlinked nodes in the same group found by a program? Between = do two groups have more links than most pairs of groups? Overall = mean of the three.
+
+| Writer | Overall: synthesis / grouped list / random list | Central nodes | Groups | Between groups |
+|---|---|---|---|---|
+| `deepseek-4-1-flash` | 0.84 / 0.86 / 0.81 | 0.98 / 1.00 / 0.98 | 0.63 / 0.73 / 0.58 | 0.92 / 0.85 / 0.87 |
+| `mistral-5-nano` | 0.82 / 0.83 / 0.80 | 0.96 / 0.98 / 0.98 | 0.60 / 0.63 / 0.56 | 0.89 / 0.88 / 0.85 |
+| `qwen4-35b` | 0.78 / 0.84 / 0.80 | 0.91 / 0.99 / 0.97 | 0.57 / 0.70 / 0.56 | 0.87 / 0.83 / 0.86 |
+| `gemma4-26b` | 0.72 / 0.82 / 0.79 | 0.87 / 0.98 / 0.97 | 0.50 / 0.66 / 0.55 | 0.78 / 0.84 / 0.86 |
+| No text | 0.50 | 0.52 | 0.51 | 0.48 |
+
+- **On overall questions the synthesis nearly catches up with the grouped list.** The gap falls from 0.15-0.22 on single links to 0.01-0.10. It is shown for `gemma4-26b` only (p = 0.006), not for `qwen4-35b` (-0.06, p = 0.018), `mistral-5-nano` (p = 0.35) or `deepseek-4-1-flash` (p = 0.55).
+  Prediction half met: the gap is smaller, but the list is not ahead for the four writers.
+- All four syntheses tell far more than no text (+0.22 to +0.34, p = 0.002 each).
+- By kind (secondary), the list is ahead on groups for `qwen4-35b` and `gemma4-26b`. On links between groups the synthesis has the higher mean for three writers of four, but no difference is shown (p from 0.18 to 0.83).
+- **The synthesis is never shown to be better than either list.** "No difference shown" is not "equal": with 10 repetitions, gaps under about 0.05 to 0.07 would be missed.
+- Limits: central nodes are nearly solved by every text, so they separate little. Links between groups rest on the same 21 pairs in every repetition. Groups are a program's, and each is named by five members. Storyline and readability are not measured.
 
 ## Limits of the third round
 

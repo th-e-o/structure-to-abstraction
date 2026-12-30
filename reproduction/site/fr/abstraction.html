@@ -31,8 +31,16 @@
 <p>Dans un premier test, la consigne guidée semblait aider. Nous l'avons refait sur 20 nouveaux résumés, avec une règle fixée à l'avance et les synonymes comptés comme un même nœud. <strong>L'effet n'a pas tenu :</strong> le grand lecteur ne classe pas mieux ces liens avec le texte que sans lui (un écart de -0,5 point, p = 0,78). La consigne de l'article n'apporte pas de gain non plus.</p>
 <p>Nous avons aussi donné au modèle rédacteur les groupes et les carrefours du graphe, calculés par un programme. Le gain par rapport à la consigne guidée n'atteint pas notre seuil (p = 0,023), et le texte énonce moins de liens.</p>
 
-<h2>Une liste au hasard gagne aussi sur les questions d'ensemble</h2>
-<p>Les listes pourraient ne gagner que sur les détails. Nous avons donc posé deux questions plus larges : deux nœuds ont-ils un voisin commun, et lequel des deux a le plus de liens ? Le résumé guidé obtient 74 %, contre 80 % pour une liste au hasard de même longueur. Les questions sur les thèmes ou le récit ne sont pas couvertes.</p>
+<h2>Sur les questions d'ensemble, le résumé rattrape presque la liste</h2>
+<p>Les listes pourraient ne gagner que sur les détails. Nous avons donc posé deux questions plus larges : deux nœuds ont-ils un voisin commun, et lequel des deux a le plus de liens ? Le résumé guidé obtient 74 %, contre 80 % pour une liste au hasard de même longueur. </p>
+<p>Nous avons ensuite posé trois autres questions sur les textes aux noms inventés, écrits avec la consigne de l'article : quels nœuds sont centraux, lesquels appartiennent au même groupe, et quels groupes sont très liés entre eux ? Le tableau donne la moyenne des trois. Répondre au hasard donne 50 %.</p>
+<div class="scroll"><table><thead><tr><th>Modèle rédacteur</th><th>Lecteur, après le résumé</th><th>Lecteur, après la liste groupée</th></tr></thead><tbody>
+<tr><td>gemma4-26b-moe</td><td>72 %</td><td>82 %</td></tr>
+<tr><td>qwen4-35b-moe</td><td>78 %</td><td>84 %</td></tr>
+<tr><td>mistral-5-nano</td><td>82 %</td><td>83 %</td></tr>
+<tr><td>deepseek-4-1-flash</td><td>84 %</td><td>86 %</td></tr>
+</tbody></table></div>
+<p><strong>L'écart se réduit nettement.</strong> Il n'est démontré que pour gemma4 (p = 0,006). Le résumé garde donc une bonne part de la forme d'ensemble, mais rien ne montre qu'il fasse mieux qu'une liste. Les groupes sont ceux d'un programme, et le récit n'est pas mesuré.</p>
 
 <h2>L'étiquette « fusionné » suit les noms, pas la relation</h2>
 <p>Dans l'article, un modèle classe les relations qui ne correspondent à aucun lien source, et en range beaucoup dans « nœuds fusionnés ». Il ne voit que les deux noms. Nous avons donné les mêmes instructions à deux modèles actuels, avec des paires témoins cachées parmi les vraies.</p>

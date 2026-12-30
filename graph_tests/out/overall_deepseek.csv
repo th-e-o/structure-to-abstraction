@@ -1,0 +1,91 @@
+writer,rep,text,kind,words,auc
+deepseek,0,synthesis,central,1052,0.96375
+deepseek,0,synthesis,groups,1052,0.68375
+deepseek,0,synthesis,between,1052,0.8611111111111112
+deepseek,0,random list,central,1048,0.9675
+deepseek,0,random list,groups,1048,0.57
+deepseek,0,random list,between,1048,0.9629629629629629
+deepseek,0,grouped list,central,1052,0.995
+deepseek,0,grouped list,groups,1052,0.72875
+deepseek,0,grouped list,between,1052,0.875
+deepseek,1,synthesis,central,778,0.9975
+deepseek,1,synthesis,groups,778,0.575
+deepseek,1,synthesis,between,778,0.8888888888888888
+deepseek,1,random list,central,775,0.97875
+deepseek,1,random list,groups,775,0.535
+deepseek,1,random list,between,775,0.8888888888888888
+deepseek,1,grouped list,central,775,0.97625
+deepseek,1,grouped list,groups,775,0.6225
+deepseek,1,grouped list,between,775,0.6342592592592593
+deepseek,2,synthesis,central,1102,0.9775
+deepseek,2,synthesis,groups,1102,0.6525
+deepseek,2,synthesis,between,1102,0.9953703703703703
+deepseek,2,random list,central,1101,1.0
+deepseek,2,random list,groups,1101,0.5425
+deepseek,2,random list,between,1101,0.8333333333333334
+deepseek,2,grouped list,central,1102,0.9925
+deepseek,2,grouped list,groups,1102,0.66
+deepseek,2,grouped list,between,1102,0.9675925925925926
+deepseek,3,synthesis,central,1027,0.9725
+deepseek,3,synthesis,groups,1027,0.8025
+deepseek,3,synthesis,between,1027,0.8935185185185185
+deepseek,3,random list,central,1026,0.97625
+deepseek,3,random list,groups,1026,0.71625
+deepseek,3,random list,between,1026,0.9305555555555556
+deepseek,3,grouped list,central,1027,0.9975
+deepseek,3,grouped list,groups,1027,0.96375
+deepseek,3,grouped list,between,1027,1.0
+deepseek,4,synthesis,central,926,0.9975
+deepseek,4,synthesis,groups,926,0.61625
+deepseek,4,synthesis,between,926,0.9907407407407407
+deepseek,4,random list,central,925,0.97
+deepseek,4,random list,groups,925,0.55875
+deepseek,4,random list,between,925,0.7453703703703703
+deepseek,4,grouped list,central,926,0.99125
+deepseek,4,grouped list,groups,926,0.6625
+deepseek,4,grouped list,between,926,0.6990740740740741
+deepseek,5,synthesis,central,1081,0.9975
+deepseek,5,synthesis,groups,1081,0.8525
+deepseek,5,synthesis,between,1081,0.9305555555555556
+deepseek,5,random list,central,1078,0.99125
+deepseek,5,random list,groups,1078,0.61125
+deepseek,5,random list,between,1078,0.8148148148148148
+deepseek,5,grouped list,central,1081,1.0
+deepseek,5,grouped list,groups,1081,0.82
+deepseek,5,grouped list,between,1081,0.9351851851851852
+deepseek,6,synthesis,central,1013,0.9675
+deepseek,6,synthesis,groups,1013,0.42375
+deepseek,6,synthesis,between,1013,0.8564814814814815
+deepseek,6,random list,central,1010,0.97875
+deepseek,6,random list,groups,1010,0.65875
+deepseek,6,random list,between,1010,0.9074074074074074
+deepseek,6,grouped list,central,1012,1.0
+deepseek,6,grouped list,groups,1012,0.765
+deepseek,6,grouped list,between,1012,0.9305555555555556
+deepseek,7,synthesis,central,866,1.0
+deepseek,7,synthesis,groups,866,0.63375
+deepseek,7,synthesis,between,866,0.8796296296296297
+deepseek,7,random list,central,862,1.0
+deepseek,7,random list,groups,862,0.4875
+deepseek,7,random list,between,862,0.8703703703703703
+deepseek,7,grouped list,central,863,0.99625
+deepseek,7,grouped list,groups,863,0.57875
+deepseek,7,grouped list,between,863,0.8981481481481481
+deepseek,8,synthesis,central,1067,0.955
+deepseek,8,synthesis,groups,1067,0.48875
+deepseek,8,synthesis,between,1067,0.9074074074074074
+deepseek,8,random list,central,1067,0.98125
+deepseek,8,random list,groups,1067,0.495
+deepseek,8,random list,between,1067,0.9398148148148148
+deepseek,8,grouped list,central,1066,1.0
+deepseek,8,grouped list,groups,1066,0.7325
+deepseek,8,grouped list,between,1066,0.7268518518518519
+deepseek,9,synthesis,central,991,0.99125
+deepseek,9,synthesis,groups,991,0.61125
+deepseek,9,synthesis,between,991,0.9629629629629629
+deepseek,9,random list,central,989,1.0
+deepseek,9,random list,groups,989,0.6025
+deepseek,9,random list,between,989,0.8148148148148148
+deepseek,9,grouped list,central,991,0.99875
+deepseek,9,grouped list,groups,991,0.75625
+deepseek,9,grouped list,between,991,0.8425925925925926

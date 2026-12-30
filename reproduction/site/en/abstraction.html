@@ -31,8 +31,16 @@
 <p>In a first test, the guided prompt seemed to help. We repeated it on 20 new summaries, with the rule fixed in advance and synonyms counted as the same node. <strong>The effect did not hold:</strong> the larger reader ranks these links no better with the text than without it (a change of -0.5 points, p = 0.78). The paper's prompt shows no gain either.</p>
 <p>We also gave the writing model the groups and hubs of the graph, computed by a program. The gain over the guided prompt misses our threshold (p = 0.023), and the text states fewer links.</p>
 
-<h2>A random list also wins on overview questions</h2>
-<p>Lists might only win on details. So we asked two broader questions: do two nodes share a neighbour, and which of two nodes has more links? The guided summary scores 74%, against 80% for a random list of the same length. Questions about themes or storylines are not covered.</p>
+<h2>On overall questions, the summary nearly catches up</h2>
+<p>Lists might only win on details. So we asked two broader questions: do two nodes share a neighbour, and which of two nodes has more links? The guided summary scores 74%, against 80% for a random list of the same length. </p>
+<p>We then asked three other questions about the texts with invented names, written with the paper's prompt: which nodes are central, which belong to the same group, and which groups are strongly linked? The table gives the mean of the three. Guessing gives 50%.</p>
+<div class="scroll"><table><thead><tr><th>Writing model</th><th>Reader, after the summary</th><th>Reader, after the grouped list</th></tr></thead><tbody>
+<tr><td>gemma4-26b-moe</td><td>72%</td><td>82%</td></tr>
+<tr><td>qwen4-35b-moe</td><td>78%</td><td>84%</td></tr>
+<tr><td>mistral-5-nano</td><td>82%</td><td>83%</td></tr>
+<tr><td>deepseek-4-1-flash</td><td>84%</td><td>86%</td></tr>
+</tbody></table></div>
+<p><strong>The gap narrows clearly.</strong> It is shown only for gemma4 (p = 0.006). So the summary keeps a good part of the overall shape, but nothing shows that it does better than a list. The groups are those of a program, and the storyline is not measured.</p>
 
 <h2>The "merged" label follows the names, not the relation</h2>
 <p>In the paper, a model classifies relations that match no source link, and calls many of them "merged nodes". It sees only the two names. We gave the same instructions to two current models, with control pairs hidden among the real ones.</p>
