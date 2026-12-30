@@ -131,3 +131,5 @@ Minus `names10_told`: +5, +6, +11, +9 points, p between 0.04 and 0.40, **not est
 
 Written before its calls. Same method as part 7 on the other source, whose editors file by event, place and person more than by country and theme. `gemma4-26b-moe` writes a grid from one sentence on the site and 400 headlines published before the second window, then files the articles of the 25 later weekly windows under it (`grid.py wikinews`).
 **Primary test:** recall among 20 topics, own grid minus `names`, threshold 0.05. Also reported: both lists of candidates together minus `names`, 10 topics, precision. We expect a smaller gain than on Global Voices, because a grid written beforehand cannot name an event that has not happened yet.
+
+Amended before any filing was scored: `gemma4-26b-moe` stopped answering on the free service after 25 calls. The grid it had written is kept. All the articles are filed by `qwen4-35b-moe` instead, and the 25 calls are not used.

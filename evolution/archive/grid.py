@@ -101,6 +101,7 @@ def wikinews(folder):
     if not f.exists():
         write_grid(api, ws[0]["d"].iloc[ws[0]["old"]].title.sample(400, random_state=0).tolist(), "Wikinews is a news site written by volunteers, which covers the news of the world.", f, "own_wikinews")
     g = json.loads(f.read_text(encoding="utf-8")); print(len(g), "topics:", "; ".join(g), flush=True)
+    api = Free("qwen4-35b-moe", F.HERE / "cache/qwen4_35b_moe", 20000)                                     # gemma stopped answering
     file_under(api, {i: f"{t} | {l}" for w in ws for i, t, l in zip(w["y"].id, w["y"].title, w["y"].lead)}, g, codes, PART, "own_wikinews"); O = json.loads(codes.read_text(encoding="utf-8")); rows = []
     for w in ws:
         N, G = list(w["y"].names), [set(O.get(i, [])) for i in w["y"].id]
