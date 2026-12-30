@@ -15,3 +15,7 @@ With low effort, `deepseek-4-1-flash` used its 12,000 tokens to reason and gave 
 - **Readers:** `deepseek-4-1-flash` without reasoning, mean of 3 readings; `gemma4-26b`, 1 reading (it repeats itself).
 - **Texts, now cheap enough:** both graphs, the four writers: paper's prompt, condensed first, and for each a grouped list of the same length. Also the program and no text.
 - **Main tests, per reader, graph and writer, threshold 0.01:** condensed first minus grouped list, mean of *alike* and *between*. Prediction for `qwen4-35b` on FB15k-237 unchanged. For the paper's prompt we expect to be below the list everywhere.
+
+## Check added after the results (`other_reader_hub.py`)
+
+Test W used the grouped list only. In test V, on Kinship, the list by hub was the stronger opponent. The same two readers read the list by hub, cut to the length of each condensed-first text. Threshold 0.01, *alike* and *between*, as above.
