@@ -199,3 +199,95 @@ prompt, so its +0.04 above was a labelling effect. The guided prompt kept +0.07 
 1. Look for the compressible part of a graph with a program (implications, inheritance, repeated patterns), then let the model write. Test 8 shows the gap between the two.
 2. The guided prompt alone is no longer a priority.
 3. Hierarchies and maths are a good test bed, because logic replaces the judge. A graph with approximate rules would be the next step towards news.
+
+---
+
+# Third round: is there anything to abstract?
+
+Night of 2026-12-29 to 30, free models only, no paid call. Protocols committed before the results of each test: `PROTOCOL_3.md` to `PROTOCOL_7.md`. Models: `gemma4-26b-moe` (no reasoning), `qwen4-35b-moe` (low effort),
+and for test F `mistral-5-nano` and `deepseek-4-1-flash`. Public graphs come from `huggingface.co/datasets/VLyb` and `linxy/ICEWS14`; they are not copied here.
+
+```bash
+python graph_tests/condense.py DATA_DIR && python graph_tests/tolerant.py bits DATA_DIR && python graph_tests/events.py DATA_DIR/icews && python graph_tests/perfect.py        # no model
+python graph_tests/rules.py analyse && python graph_tests/tolerant.py analyse && python graph_tests/replicate.py analyse && python graph_tests/categories.py analyse             # from saved answers
+python graph_tests/which_graphs.py analyse && python graph_tests/meaning.py analyse && python graph_tests/kinds.py analyse
+```
+
+## Answer
+
+ANSWER
+
+## 10. How much can a program condense? (`condense.py`, `tolerant.py bits`, test D and J1)
+
+Names saved by an exact text that may use groups and exceptions, against a list by hub. "Excess" removes what rewired graphs with the same degrees save.
+
+| Graph | Relations | Saving | Rewired | Excess | Excess in bits, block model |
+|---|---|---|---|---|---|
+| **News, 256 nodes** | 357 | 3 % | 1 % | **2.5 points** | -0.6 points |
+| News, 977 nodes | 1,095 | 1.5 % | 0.5 % | 1.0 | not run |
+| WordNet, 5 samples | 360 | 4 % | 1 % | 2.8 | 2.5 |
+| Freebase, 5 samples | 1,722 | 33 % | 15 % | 18 | 19 |
+| Family relations, one relation at a time | 721 | 32 % | 6 % | 26 | 58 |
+| Medicine (UMLS) | 3,105 | 58 % | 30 % | 28 | 21 |
+| Implications of test 8 | 274 | 61 % | 5 % | 56 | 59 |
+| Planted groups, 10 / 20 / 40 % of relations moved | 512 | 56 / 33 / 13 % | 13 / 13 / 10 % | 43 / 20 / 3 | 47 / 23 / 3 |
+
+- Prediction held for names (below 5 points). In bits we expected a small gain on news and found none.
+- **News is not the only thin graph.** WordNet, and single relations of WordNet or Freebase, save almost nothing either. All relations together make the family graph complete, so single relations were added after the check run.
+- The bits column uses sample 0 only.
+- **Guessing hidden relations** from shared neighbours works on news (AUC 0.69, rewired 0.50): local regularity exists, but it is too scattered to be stated in fewer words.
+
+## 11. Another news graph (`events.py`, test K)
+
+ICEWS 2014: events between political actors, coded from news. 5 samples of 256 actors.
+
+| | Relations | Excess, names | Excess, bits |
+|---|---|---|---|
+| Whole year | 1,228 | 7.2 points | 4.8 points |
+| One month (January / July) | 539 / 587 | 2.7 / 2.6 | 0.8 / 1.4 |
+| Whole year, thinned to 357 relations | 357 | 0.2 | 2.3 |
+
+We predicted more than 5 points in bits for the year: 4.8, just missed. Density matters: thinned to the size of the paper's graph, most of the regularity goes.
+
+## 12. Categories do not help (`categories.py`, test G)
+
+Two models put each label of the news graph in one of 12 categories (they agree on 82 %). Guessing hidden relations: themes 0.86, theme x category 0.82, with either model. No gain over shuffled categories (p = 0.07 and 0.29). The four themes are the only
+regularity found, and they come from how the corpus was built.
+
+## 13. A program condenses, then the model writes (`rules.py`, test E)
+
+64 nodes with invented names, hidden groups, 512 relations of which a share is moved at random. 200 words. AUC of a reader on 80 pairs, 10 graphs per cell.
+
+| Relations moved | 0 % | 10 % | 20 % | 40 % | 100 % |
+|---|---|---|---|---|---|
+| **qwen4-35b** paper's prompt | 0.59 | 0.54 | 0.51 | 0.51 | 0.53 |
+| guided prompt | 0.65 | 0.53 | 0.56 | 0.57 | 0.54 |
+| list by hub | 0.61 | 0.58 | 0.65 | 0.66 | 0.64 |
+| **condensed first** | **0.91** | **0.85** | **0.64** | **0.62** | 0.57 |
+| program's text alone | 0.98 | 0.92 | 0.67 | 0.53 | 0.53 |
+| **gemma4-26b** paper's prompt | 0.53 | 0.49 | 0.49 | 0.50 | 0.52 |
+| condensed first | 0.71 | 0.62 | 0.55 | 0.53 | 0.52 |
+| program's text alone | 0.76 | 0.67 | 0.59 | 0.57 | 0.54 |
+
+- **Condensed first beats the paper's prompt**, 10 to 40 % pooled: +0.18 (p = 0.002) and +0.08 (p = 0.004). Main test met with both models.
+- Condensed first minus the program's text alone: -0.00 (p = 0.86) and -0.04 (p = 0.017): no loss shown at the threshold.
+- The paper's prompt is below the list by hub (-0.11, p = 0.002, both models) and not shown better than no text at all.
+- A perfect reader of the program's text (`perfect.py`, added) would get 1.00 / 0.92 / 0.68 / 0.58: `qwen4-35b` reads almost all there is, `gemma4-26b` misses a good part.
+
+## 14. Rules that tolerate exceptions (`tolerant.py`, test J)
+
+The exact program refuses rules with many exceptions. A block model finds the groups, then says "most members of group 1 are linked to most members of group 2".
+
+| 10 new graphs per cell, relations moved | 10 % | 20 % | 40 % | 60 % |
+|---|---|---|---|---|
+| **qwen4-35b** exact program | 0.90 | 0.68 | 0.54 | 0.53 |
+| **tolerant program** | 0.85 | **0.77** | 0.64 | 0.67 |
+| list by hub | 0.63 | 0.62 | 0.70 | 0.66 |
+| tolerant list, then the model writes | 0.60 | 0.64 | 0.59 | 0.54 |
+| paper's prompt | 0.53 | 0.53 | 0.50 | 0.49 |
+
+- Main tests, 20 to 60 % pooled: tolerant minus exact +0.11 (p = 0.002), and +0.05 (p = 0.004) with `gemma4-26b`: met. Tolerant first minus paper's prompt: +0.08 (p = 0.004) and +0.02 (p = 0.12): only with one model.
+  Tolerant minus list by hub: +0.03 (p = 0.04) and -0.01 (p = 0.29): not shown. At 60 % no group is found and the program falls back to the list by hub.
+- **Rewriting costs** 0.10 and 0.09 (p = 0.002 both, not a planned test). `qwen4-35b` adds things that are false, for example groups called "near-cliques" when their members are not linked to each other.
+- On public graphs, a perfect reader of the tolerant text would recover 55 to 88 % of three family relations in 200 words, against 26 or 27 % with the list by hub (added, no model).
+
