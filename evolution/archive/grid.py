@@ -1,10 +1,11 @@
 """Part 3: a small model files each article under a grid given beforehand. Design in PROTOCOL.md.
-Usage: python evolution/archive/grid.py code /folder | score /folder
+Usage: python evolution/archive/grid.py code /folder | code_long /folder | score /folder | score_long /folder
 """
 import json
 import os
 import re
 import sys
+from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 
 import numpy as np
@@ -15,6 +16,7 @@ import run as E
 from free_api import Free
 
 SOURCE, DAYS, FILE, PART = "globalvoices", 7, F.HERE / "out/grid_codes.json", 40
+LONG, WORDS, FEW = F.HERE / "out/grid_codes_long.json", 150, 12
 SYS = "You are an archivist in a newsroom. You file press articles under a fixed list of topics."
 ASK = "For each numbered article, give every topic of the list that applies: the countries it is about, and its main themes. Use only names of the list, copied exactly. Give an empty list if none applies."
 
@@ -23,16 +25,27 @@ def base(folder):
     ws = [w for w in F.windows(folder, SOURCE, DAYS) if any(r["kind"] for r in w["R"])]; return ws, sorted({c for z in ws[0]["cats"] for c in z})
 
 
-def code(folder):
+def texts(folder, ids):
+    """First words of the body of each article, read again from the corpus."""
+    out = {}
+    for f in sorted(Path(folder).glob("by-*.csv.gz")):
+        d = pd.read_csv(f, usecols=["id", "source_id", "title", "text"]); d = d[(d.source_id == SOURCE) & d.id.isin(ids)]
+        out.update({i: f"{t} | {' '.join(str(x).split()[:WORDS])}" for i, t, x in zip(d.id, d.title, d.text)})
+    return out
+
+
+def code(folder, long=False):
+    FILE, PART = (LONG, FEW) if long else (globals()["FILE"], globals()["PART"])
     ws, names = base(folder); A = {}; ok = set(names); done = json.loads(FILE.read_text(encoding="utf-8")) if FILE.exists() else {}
     for w in ws:
         A.update({i: f"{t} | {l}" for i, t, l in zip(w["y"].id, w["y"].title, w["y"].lead)})
+    A = texts(folder, set(A)) if long else A
     api = Free("gemma4-26b-moe", F.HERE / "cache/gemma4_26b_moe", 6000); print(len(A), "articles,", len(names), "topics", flush=True)
     for attempt in range(3):
         ids = sorted(i for i in A if i not in done); ids = [ids[k] for k in np.random.default_rng(attempt).permutation(len(ids))]
         def one(b):
             a = E.R.parse(api.chat(SYS, "TOPICS\n" + "; ".join(names) + "\n\n" + ASK + "\n\nARTICLES\n" + "\n".join(f"{k + 1}. {A[i]}" for k, i in enumerate(b))
-                                   + '\n\nReturn JSON with all numbers: {"1": ["topic", ...], "2": [], ...}', f"grid{attempt}"))
+                                   + '\n\nReturn JSON with all numbers: {"1": ["topic", ...], "2": [], ...}', f"grid{'long' if long else ''}{attempt}"))
             return {i: [t for t in a[str(k + 1)] if t in ok] for k, i in enumerate(b) if isinstance(a.get(str(k + 1)), list)} if len(a) == len(b) else {}
         with ThreadPoolExecutor(int(os.environ.get("WORKERS", 4))) as ex:
             for f in [ex.submit(one, ids[k:k + PART]) for k in range(0, len(ids), PART)]:
@@ -40,12 +53,37 @@ def code(folder):
                     done.update(f.result())
                 except Exception as e:
                     print("failed", type(e).__name__, str(e)[:120], flush=True)
+                n = locals().get("n", 0) + 1
+                if n % 100 == 0:
+                    FILE.write_text(json.dumps(done, sort_keys=True), encoding="utf-8"); print(n, len(done), flush=True)
         FILE.write_text(json.dumps(done, sort_keys=True), encoding="utf-8"); print("attempt", attempt, "left", sum(i not in done for i in A), flush=True)
 
 
 def by_word(y, names):
     short = {n: re.compile(r"\b" + re.escape(re.sub(r"\s*\(.*\)", "", n)) + r"\b", re.I) for n in names}
     return [{n for n, p in short.items() if p.search(t)} for t in y.title + " | " + y.lead]
+
+
+def score_long(folder):
+    from run import test as T
+    ws, names = base(folder); S, L = (json.loads(f.read_text(encoding="utf-8")) for f in (FILE, LONG)); rows = []; n = {k: np.zeros(3) for k in ("short", "long")}
+    for w in ws:
+        ids = list(w["y"].id)
+        if np.mean([i in L for i in ids]) < .98:
+            continue
+        true = [z & set(names) for z in w["y"].id.map(dict(zip(w["d"].id, w["cats"])))]
+        for m, C in (("short", S), ("long", L)):
+            G = [set(C.get(i, [])) for i in ids]; n[m] += [sum(len(a & b) for a, b in zip(G, true)), sum(map(len, true)), sum(map(len, G))]
+            for k in (10, 20):
+                r, g, _, _ = F.scores(w, G, k); rows.append(dict(start=w["st"], method=m, n=k, recall=r, precision=g))
+    d = pd.DataFrame(rows); d.round(4).to_csv(F.HERE / "out/grid_long_windows.csv", index=False); rng = np.random.default_rng(0)
+    for m, (h, t, g) in n.items():
+        print(f"{m}: {h / t:.2f} of the editors' topics found, {h / g:.2f} of the topics given are theirs")
+    print(d.groupby(["n", "method"])[["recall", "precision"]].mean().round(3)); t = []
+    for k in (20, 10):
+        for v in ("recall", "precision"):
+            x = d[d.n == k].pivot(index="start", columns="method", values=v); t.append(dict(topics=k, value=v, **T(x["long"] - x["short"], rng)))
+    t = pd.DataFrame(t); t.round(4).to_csv(F.HERE / "out/grid_long_tests.csv", index=False); print(t.round(3).to_string())
 
 
 def score(folder):
@@ -65,4 +103,4 @@ def score(folder):
 
 
 if __name__ == "__main__":
-    {"code": code, "score": score}[sys.argv[1]](sys.argv[2])
+    {"code": code, "code_long": lambda f: code(f, True), "score": score, "score_long": score_long}[sys.argv[1]](sys.argv[2])

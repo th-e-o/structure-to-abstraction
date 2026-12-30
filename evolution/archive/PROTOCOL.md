@@ -90,3 +90,9 @@ Written before its calls. The 26 weekly windows of Wikinews of part 2, where a l
 
 Result: **the primary test of part 5 fails** (`names10_told` minus `names` +7 points, p = 0.14, and +5, p = 0.41). `groups10_told` states 36 and 40 % of the changes, against 1 to 2 % with the articles alone; minus `names10_told` +12 (p = 0.055)
 and +14 (p = 0.04), not established.
+
+## Part 6: filing from the text of the article
+
+Written before its calls. In part 3 the model saw the headline and about 25 words, and found 35 % of the editors' topics. Here it sees the headline and the first **150 words**, 12 articles per call instead of 40, with the same 299 topics, model and instruction. Every article of the 65 windows of Global Voices is filed again
+(`grid.py code_long`). **Primary test:** recall of the editors' changes among 20 topics, long minus short filing, paired by window, threshold 0.05. Also reported: 10 topics, precision, share of the editors' topics found, share of the topics given that are theirs. An unfinished filing is scored only on windows
+whose articles are at least 98 % filed, and the number of windows is given. The change of batch size and of text come together, so a gain cannot be given to one of them.
