@@ -1,5 +1,5 @@
 """Part 10: topics of recent financial headlines, checked against GDELT. Design in PROTOCOL.md.
-Usage: python evolution/archive/recent.py grid|file|gdelt|score /catalyst/data /private_folder [MODEL]
+Usage: python evolution/archive/recent.py grid|phrases|file|gdelt|score /catalyst/data /private_folder [MODEL]
 Headlines and their filing stay in /private_folder; only the grid and weekly shares go to out/.
 """
 import glob
@@ -46,6 +46,17 @@ def grid(folder, private, model):
         if 60 <= len(g) <= 100:
             OUT.mkdir(parents=True, exist_ok=True); (OUT / "grid.json").write_text(json.dumps(g, ensure_ascii=False, indent=1), encoding="utf-8"); print(len(g), g); return
         print("rejected", len(g))
+
+
+def phrases(folder, private, model):
+    f = OUT / "grid.json"; g = json.loads(f.read_text(encoding="utf-8")); api = Free(model, F.HERE / "cache" / re.sub(r"\W+", "_", model), 20000)
+    for k in range(5):
+        a = E.R.parse(api.chat(G.SYS, "TOPICS\n" + "\n".join(g) + "\n\nFor each topic, give 1 to 3 English phrases of 1 to 3 words that journalists use for this topic at any date, so that counting the articles that contain one of them measures how much the press talks about it. "
+                               "Take the most usual words, never a detail of one event or one date, and avoid words that mostly mean something else."
+                               '\n\nReturn JSON with every topic: {"topic": ["...", "..."], ...}', f"phrases{k}"))
+        new = {n: [re.sub(r"[^\w &'.-]", "", str(p)).strip() for p in a[n]][:3] for n in g if isinstance(a.get(n), list) and a[n]}
+        if len(new) >= .95 * len(g):
+            f.write_text(json.dumps(new, ensure_ascii=False, indent=1), encoding="utf-8"); print(len(new), new); return
 
 
 def file(folder, private, model):

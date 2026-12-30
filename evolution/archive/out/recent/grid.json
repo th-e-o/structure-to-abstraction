@@ -1,0 +1,450 @@
+{
+ "Trump tariffs": [
+  "tariffs",
+  "Trump tariffs",
+  "import taxes"
+ ],
+ "US-China trade war": [
+  "trade war",
+  "China tariffs",
+  "US China trade"
+ ],
+ "US-EU trade": [
+  "EU tariffs",
+  "transatlantic trade",
+  "Brussels tariffs"
+ ],
+ "Canada trade": [
+  "Canada tariffs",
+  "US Canada trade",
+  "Canadian trade"
+ ],
+ "India trade": [
+  "India tariffs",
+  "US India trade",
+  "Indian tariffs"
+ ],
+ "Federal Reserve policy": [
+  "Fed rate decision",
+  "interest rates",
+  "monetary policy"
+ ],
+ "Fed independence": [
+  "Fed independence",
+  "central bank independence",
+  "Powell"
+ ],
+ "US inflation": [
+  "inflation",
+  "CPI report",
+  "consumer prices"
+ ],
+ "US jobs data": [
+  "jobs report",
+  "payrolls",
+  "unemployment rate"
+ ],
+ "US fiscal policy": [
+  "fiscal policy",
+  "budget deficit",
+  "government spending"
+ ],
+ "Deregulation": [
+  "deregulation",
+  "regulation cuts",
+  "red tape"
+ ],
+ "Immigration policy": [
+  "immigration",
+  "border policy",
+  "illegal immigration"
+ ],
+ "Election politics": [
+  "election",
+  "campaign trail",
+  "midterm elections"
+ ],
+ "Washington takeover": [
+  "federal takeover",
+  "government takeover",
+  "Washington control"
+ ],
+ "Equity markets": [
+  "stocks",
+  "stock market",
+  "equities"
+ ],
+ "Bond markets": [
+  "Treasury yields",
+  "bond yields",
+  "bond market"
+ ],
+ "Currencies": [
+  "dollar",
+  "currency markets",
+  "forex"
+ ],
+ "Gold": [
+  "gold",
+  "gold price",
+  "bullion"
+ ],
+ "Oil markets": [
+  "oil prices",
+  "crude oil",
+  "oil market"
+ ],
+ "Natural gas and power": [
+  "natural gas",
+  "power prices",
+  "electricity demand"
+ ],
+ "Nuclear power": [
+  "nuclear power",
+  "nuclear energy",
+  "nuclear plants"
+ ],
+ "AI capex boom": [
+  "AI capex",
+  "AI spending",
+  "AI investment"
+ ],
+ "Semiconductors": [
+  "chips",
+  "semiconductors",
+  "chip industry"
+ ],
+ "Nvidia": [
+  "Nvidia",
+  "Jensen Huang",
+  "GPUs"
+ ],
+ "Apple": [
+  "Apple",
+  "iPhone",
+  "Tim Cook"
+ ],
+ "Tesla": [
+  "Tesla",
+  "Elon Musk",
+  "Musk"
+ ],
+ "Intel": [
+  "Intel",
+  "Intel chips",
+  "Intel CEO"
+ ],
+ "Meta": [
+  "Meta",
+  "Facebook",
+  "Zuckerberg"
+ ],
+ "OpenAI": [
+  "OpenAI",
+  "ChatGPT",
+  "Sam Altman"
+ ],
+ "SoftBank": [
+  "SoftBank",
+  "Masayoshi Son"
+ ],
+ "Amazon": [
+  "Amazon",
+  "AWS",
+  "Jeff Bezos"
+ ],
+ "Big Tech earnings": [
+  "Big Tech",
+  "tech earnings",
+  "earnings season"
+ ],
+ "IPO market": [
+  "IPO",
+  "IPOs",
+  "initial public offering"
+ ],
+ "SPACs": [
+  "SPAC",
+  "SPAC merger",
+  "special purpose acquisition"
+ ],
+ "Mergers and acquisitions": [
+  "M&A",
+  "merger",
+  "acquisition"
+ ],
+ "Private credit": [
+  "private credit",
+  "private debt",
+  "private equity"
+ ],
+ "ETFs and indexing": [
+  "ETF",
+  "exchange traded funds",
+  "index funds"
+ ],
+ "Hedge funds": [
+  "hedge funds",
+  "hedge fund manager"
+ ],
+ "Activist investors": [
+  "activist investor",
+  "activist campaign",
+  "proxy fight"
+ ],
+ "Sovereign wealth funds": [
+  "sovereign wealth fund",
+  "sovereign fund",
+  "sovereign wealth"
+ ],
+ "Emerging markets": [
+  "emerging markets",
+  "frontier markets",
+  "developing markets"
+ ],
+ "Japan": [
+  "Japan",
+  "Japanese economy",
+  "Japanese companies"
+ ],
+ "China economy": [
+  "Chinese economy",
+  "China growth",
+  "China GDP"
+ ],
+ "South Korea": [
+  "South Korea",
+  "Korean economy",
+  "Seoul"
+ ],
+ "Europe economy": [
+  "eurozone",
+  "European economy",
+  "EU economy"
+ ],
+ "UK economy": [
+  "UK economy",
+  "British economy",
+  "UK growth"
+ ],
+ "Russia economy": [
+  "Russian economy",
+  "Russia",
+  "Russian markets"
+ ],
+ "Brazil": [
+  "Brazil",
+  "Brazilian economy",
+  "Lula"
+ ],
+ "Gulf states": [
+  "Gulf states",
+  "Saudi Arabia",
+  "Abu Dhabi"
+ ],
+ "Ukraine war": [
+  "Ukraine",
+  "Ukraine war",
+  "Kyiv"
+ ],
+ "Gaza conflict": [
+  "Gaza",
+  "Gaza war",
+  "Hamas"
+ ],
+ "Israel politics": [
+  "Netanyahu",
+  "Israeli politics",
+  "Israeli government"
+ ],
+ "Iran nuclear": [
+  "Iran nuclear",
+  "nuclear deal",
+  "uranium enrichment"
+ ],
+ "Syria": [
+  "Syria",
+  "Syrian government",
+  "Damascus"
+ ],
+ "Venezuela": [
+  "Venezuela",
+  "Maduro",
+  "Venezuelan oil"
+ ],
+ "Asia security": [
+  "Asia security",
+  "North Korea",
+  "China military"
+ ],
+ "Defense spending": [
+  "defense spending",
+  "military spending",
+  "defense budget"
+ ],
+ "Drug pricing": [
+  "drug prices",
+  "drug pricing",
+  "prescription drugs"
+ ],
+ "Pharma earnings": [
+  "pharma earnings",
+  "drugmaker earnings",
+  "pharmaceutical earnings"
+ ],
+ "Biotech": [
+  "biotech",
+  "biotechnology",
+  "biotech stocks"
+ ],
+ "Banks": [
+  "banks",
+  "bank stocks",
+  "banking industry"
+ ],
+ "Insurance": [
+  "insurance",
+  "insurers",
+  "insurance industry"
+ ],
+ "Consumer spending": [
+  "consumer spending",
+  "consumer demand",
+  "retail sales"
+ ],
+ "Housing": [
+  "housing market",
+  "housing",
+  "mortgage rates"
+ ],
+ "Autos": [
+  "auto industry",
+  "automakers",
+  "car sales"
+ ],
+ "Airlines": [
+  "airlines",
+  "airline industry",
+  "air travel"
+ ],
+ "Shipping and ports": [
+  "shipping",
+  "container shipping",
+  "ports"
+ ],
+ "Metals and mining": [
+  "mining",
+  "metals",
+  "miners"
+ ],
+ "Energy majors": [
+  "oil majors",
+  "Exxon",
+  "Chevron"
+ ],
+ "Climate policy": [
+  "climate policy",
+  "climate change",
+  "clean energy"
+ ],
+ "Crypto": [
+  "crypto",
+  "bitcoin",
+  "cryptocurrency"
+ ],
+ "Media and streaming": [
+  "streaming",
+  "media industry",
+  "Hollywood"
+ ],
+ "Advertising": [
+  "advertising",
+  "ad spending",
+  "ad industry"
+ ],
+ "Robotics": [
+  "robotics",
+  "robots",
+  "humanoid robots"
+ ],
+ "Space economy": [
+  "space industry",
+  "rocket launch",
+  "satellites"
+ ],
+ "Cybersecurity": [
+  "cybersecurity",
+  "cyberattack",
+  "data breach"
+ ],
+ "Antitrust": [
+  "antitrust",
+  "anti-trust",
+  "monopoly"
+ ],
+ "Data centers": [
+  "data center",
+  "data centers",
+  "datacenter"
+ ],
+ "Batteries and EV supply": [
+  "batteries",
+  "EV battery",
+  "battery plants"
+ ],
+ "Critical minerals": [
+  "critical minerals",
+  "rare earths",
+  "mineral supply"
+ ],
+ "Labor relations": [
+  "labor union",
+  "strikes",
+  "labor disputes"
+ ],
+ "Retirement savings": [
+  "retirement savings",
+  "401k",
+  "pensions"
+ ],
+ "Family offices and wealth": [
+  "family office",
+  "family offices",
+  "wealth management"
+ ],
+ "Travel and tourism": [
+  "travel industry",
+  "tourism",
+  "travel demand"
+ ],
+ "Food and agriculture": [
+  "agriculture",
+  "farmers",
+  "food prices"
+ ],
+ "Global growth outlook": [
+  "global growth",
+  "economic outlook",
+  "global economy"
+ ],
+ "Volatility and sentiment": [
+  "volatility",
+  "investor sentiment",
+  "market sentiment"
+ ],
+ "Courts and rulings": [
+  "court ruling",
+  "ruling",
+  "lawsuit"
+ ],
+ "Fraud and governance": [
+  "fraud",
+  "accounting fraud",
+  "corporate governance"
+ ],
+ "Commercial real estate": [
+  "commercial real estate",
+  "office buildings",
+  "commercial property"
+ ]
+}
