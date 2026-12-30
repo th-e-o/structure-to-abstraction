@@ -1,0 +1,81 @@
+writer,comparison,kind,diff,sd,n,p
+deepseek,condensed first - grouped list,two,-0.01033,0.12194,20,0.70556
+deepseek,condensed first - grouped list,overall,-0.00729,0.08106,20,0.68567
+deepseek,condensed first - grouped list,central,-0.00122,0.02994,20,0.87496
+deepseek,condensed first - grouped list,alike,0.10434,0.13599,20,0.00215
+deepseek,condensed first - grouped list,between,-0.125,0.16343,20,0.00375
+deepseek,paper - grouped list,two,-0.21545,0.11212,20,5e-05
+deepseek,paper - grouped list,overall,-0.14647,0.0794,20,5e-05
+deepseek,paper - grouped list,central,-0.00851,0.03181,20,0.27164
+deepseek,paper - grouped list,alike,-0.11042,0.11149,20,0.00045
+deepseek,paper - grouped list,between,-0.32049,0.17799,20,5e-05
+deepseek,condensed first - list by hub,two,-0.05599,0.17431,20,0.16619
+deepseek,condensed first - list by hub,overall,0.05168,0.12524,20,0.0799
+deepseek,condensed first - list by hub,central,0.26701,0.1336,20,5e-05
+deepseek,condensed first - list by hub,alike,-0.12656,0.16339,20,0.00305
+deepseek,condensed first - list by hub,between,0.01458,0.20728,20,0.76376
+deepseek,condensed first - program,two,-0.12335,0.11216,20,0.00025
+deepseek,condensed first - program,overall,-0.07587,0.07921,20,0.0008
+deepseek,condensed first - program,central,0.0191,0.06035,20,0.18734
+deepseek,condensed first - program,alike,-0.08733,0.1459,20,0.0138
+deepseek,condensed first - program,between,-0.15937,0.14243,20,0.00015
+gemma,condensed first - grouped list,two,-0.12387,0.13682,20,0.00045
+gemma,condensed first - grouped list,overall,-0.09687,0.09286,20,0.0002
+gemma,condensed first - grouped list,central,-0.04288,0.11365,20,0.11149
+gemma,condensed first - grouped list,alike,0.00851,0.16288,20,0.82141
+gemma,condensed first - grouped list,between,-0.25625,0.17398,20,5e-05
+gemma,paper - grouped list,two,-0.2546,0.07938,20,5e-05
+gemma,paper - grouped list,overall,-0.17124,0.06106,20,5e-05
+gemma,paper - grouped list,central,-0.00451,0.0475,20,0.75351
+gemma,paper - grouped list,alike,-0.10833,0.12478,20,0.0014
+gemma,paper - grouped list,between,-0.40087,0.10601,20,5e-05
+gemma,condensed first - list by hub,two,-0.17847,0.12532,20,0.00015
+gemma,condensed first - list by hub,overall,-0.01435,0.07456,20,0.40743
+gemma,condensed first - list by hub,central,0.31389,0.1326,20,5e-05
+gemma,condensed first - list by hub,alike,-0.21198,0.17326,20,0.0001
+gemma,condensed first - list by hub,between,-0.14497,0.16905,20,0.00155
+gemma,condensed first - program,two,-0.24366,0.14679,20,5e-05
+gemma,condensed first - program,overall,-0.17112,0.09725,20,5e-05
+gemma,condensed first - program,central,-0.02604,0.10657,20,0.30613
+gemma,condensed first - program,alike,-0.17622,0.20956,20,0.00115
+gemma,condensed first - program,between,-0.31111,0.15318,20,5e-05
+mistral,condensed first - grouped list,two,-0.01085,0.1333,20,0.72591
+mistral,condensed first - grouped list,overall,-0.01406,0.09073,20,0.50232
+mistral,condensed first - grouped list,central,-0.02049,0.04162,20,0.01555
+mistral,condensed first - grouped list,alike,0.0849,0.17158,20,0.03855
+mistral,condensed first - grouped list,between,-0.1066,0.15802,20,0.0068
+mistral,paper - grouped list,two,-0.22205,0.09317,20,5e-05
+mistral,paper - grouped list,overall,-0.15139,0.06091,20,5e-05
+mistral,paper - grouped list,central,-0.01007,0.01433,20,0.0041
+mistral,paper - grouped list,alike,-0.12726,0.13621,20,0.0001
+mistral,paper - grouped list,between,-0.31684,0.13309,20,5e-05
+mistral,condensed first - list by hub,two,-0.04227,0.14746,20,0.21654
+mistral,condensed first - list by hub,overall,0.05075,0.09774,20,0.03135
+mistral,condensed first - list by hub,central,0.23681,0.08861,20,5e-05
+mistral,condensed first - list by hub,alike,-0.11615,0.18631,20,0.0036
+mistral,condensed first - list by hub,between,0.0316,0.20618,20,0.50347
+mistral,condensed first - program,two,-0.10972,0.11257,20,5e-05
+mistral,condensed first - program,overall,-0.07037,0.08461,20,0.0015
+mistral,condensed first - program,central,0.00833,0.07134,20,0.61882
+mistral,condensed first - program,alike,-0.08524,0.15851,20,0.01235
+mistral,condensed first - program,between,-0.1342,0.14034,20,0.0002
+qwen35,condensed first - grouped list,two,0.07222,0.10884,20,0.00855
+qwen35,condensed first - grouped list,overall,0.04821,0.072,20,0.00795
+qwen35,condensed first - grouped list,central,0.00017,0.01699,20,1.0
+qwen35,condensed first - grouped list,alike,0.19462,0.16021,20,0.0001
+qwen35,condensed first - grouped list,between,-0.05017,0.11472,20,0.0299
+qwen35,paper - grouped list,two,-0.18516,0.14394,20,5e-05
+qwen35,paper - grouped list,overall,-0.12627,0.09432,20,5e-05
+qwen35,paper - grouped list,central,-0.00851,0.03431,20,0.33228
+qwen35,paper - grouped list,alike,-0.07361,0.20227,20,0.12124
+qwen35,paper - grouped list,between,-0.2967,0.15646,20,5e-05
+qwen35,condensed first - list by hub,two,0.05417,0.13982,20,0.10029
+qwen35,condensed first - list by hub,overall,0.13715,0.10431,20,5e-05
+qwen35,condensed first - list by hub,central,0.30312,0.09636,20,5e-05
+qwen35,condensed first - list by hub,alike,-0.02014,0.15908,20,0.57642
+qwen35,condensed first - list by hub,between,0.12847,0.2009,20,0.00975
+qwen35,condensed first - program,two,-0.02135,0.102,20,0.36303
+qwen35,condensed first - program,overall,-0.00567,0.07684,20,0.74361
+qwen35,condensed first - program,central,0.02569,0.05828,20,0.0656
+qwen35,condensed first - program,alike,0.01562,0.15712,20,0.66242
+qwen35,condensed first - program,between,-0.05833,0.10958,20,0.0024

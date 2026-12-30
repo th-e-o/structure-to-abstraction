@@ -1,0 +1,37 @@
+graph,writer,text,n,words,central,alike,between,overall
+freebase,-,no text,20,0.0,0.8684,0.47396,0.46615,0.60284
+freebase,-,program,20,600.0,0.96875,0.80451,0.97066,0.91464
+freebase,deepseek,condensed first,20,555.15,0.98785,0.71719,0.81128,0.83877
+freebase,deepseek,list as long as condensed first,20,554.95,0.72083,0.84375,0.7967,0.78709
+freebase,deepseek,list as long as paper,20,566.7,0.7559,0.84653,0.81389,0.80544
+freebase,deepseek,paper,20,567.2,0.98056,0.50243,0.6158,0.69959
+freebase,gemma,condensed first,20,492.65,0.94271,0.6283,0.65955,0.74352
+freebase,gemma,list as long as condensed first,20,492.0,0.62882,0.84028,0.80451,0.75787
+freebase,gemma,list as long as paper,20,473.75,0.61302,0.83646,0.77674,0.74207
+freebase,gemma,paper,20,473.95,0.98108,0.51146,0.51493,0.66916
+freebase,mistral,condensed first,20,582.45,0.97708,0.71927,0.83646,0.84427
+freebase,mistral,list as long as condensed first,20,582.2,0.74028,0.83542,0.80486,0.79352
+freebase,mistral,list as long as paper,20,588.7,0.7316,0.85069,0.79271,0.79167
+freebase,mistral,paper,20,589.15,0.9875,0.50712,0.62622,0.70694
+freebase,qwen35,condensed first,20,539.55,0.99444,0.82014,0.91233,0.90897
+freebase,qwen35,list as long as condensed first,20,539.45,0.69132,0.84028,0.78385,0.77182
+freebase,qwen35,list as long as paper,20,540.7,0.72344,0.85434,0.79288,0.79022
+freebase,qwen35,paper,20,541.1,0.98576,0.55191,0.6658,0.73449
+kinship,-,no text,20,0.0,0.625,0.54514,0.56024,0.57679
+kinship,-,program,11,399.0,0.83996,0.9315,0.99937,0.92361
+kinship,deepseek,condensed first,18,377.94444,0.67477,0.69406,0.70004,0.68962
+kinship,deepseek,list as long as condensed first,18,377.55556,0.87365,0.91165,0.94599,0.91043
+kinship,deepseek,list as long as paper,20,373.75,0.86319,0.88958,0.95069,0.90116
+kinship,deepseek,paper,20,373.85,0.79323,0.58976,0.72257,0.70185
+kinship,gemma,condensed first,20,340.95,0.74427,0.75087,0.87812,0.79109
+kinship,gemma,list as long as condensed first,20,340.45,0.8941,0.87726,0.97587,0.91574
+kinship,gemma,list as long as paper,20,324.25,0.92222,0.86997,0.95365,0.91528
+kinship,gemma,paper,20,324.85,0.77344,0.56997,0.50226,0.61522
+kinship,mistral,condensed first,17,381.17647,0.65135,0.74122,0.81373,0.73543
+kinship,mistral,list as long as condensed first,17,380.88235,0.87316,0.88971,0.94587,0.90291
+kinship,mistral,list as long as paper,20,385.75,0.87917,0.89913,0.95938,0.91256
+kinship,mistral,paper,20,385.9,0.78177,0.55799,0.69167,0.67714
+kinship,qwen35,condensed first,18,351.33333,0.66744,0.86323,0.91512,0.81526
+kinship,qwen35,list as long as condensed first,18,350.61111,0.92573,0.90066,0.94965,0.92535
+kinship,qwen35,list as long as paper,20,349.65,0.89896,0.90573,0.96233,0.92234
+kinship,qwen35,paper,20,349.95,0.79219,0.58698,0.62691,0.66869

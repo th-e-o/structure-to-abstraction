@@ -204,7 +204,7 @@ prompt, so its +0.04 above was a labelling effect. The guided prompt kept +0.07 
 
 # Third round: is there anything to abstract?
 
-Night of 2026-12-29 to 30, free models only, no paid call. Protocols committed before the results of each test: `PROTOCOL_3.md` to `PROTOCOL_15.md`. Models: `gemma4-26b-moe` (no reasoning), `qwen4-35b-moe` (low effort),
+Night of 2026-12-29 to 30, free models only, no paid call. Protocols committed before the results of each test: `PROTOCOL_3.md` to `PROTOCOL_21.md`. Models: `gemma4-26b-moe` (no reasoning), `qwen4-35b-moe` (low effort),
 and for test F `mistral-5-nano` and `deepseek-4-1-flash`. Public graphs come from `huggingface.co/datasets/VLyb` and `linxy/ICEWS14`; they are not copied here.
 
 ```bash
@@ -495,6 +495,101 @@ Texts of test T (invented names), reader `qwen4-35b`. Central nodes = is it amon
 - By kind (secondary), the list is ahead on groups for `qwen4-35b` and `gemma4-26b`. On links between groups the synthesis has the higher mean for three writers of four, but no difference is shown (p from 0.18 to 0.83).
 - **The synthesis is never shown to be better than either list.** "No difference shown" is not "equal": with 10 repetitions, gaps under about 0.05 to 0.07 would be missed.
 - Limits: central nodes are nearly solved by every text, so they separate little. Links between groups rest on the same 21 pairs in every repetition. Groups are a program's, and each is named by five members. Storyline and readability are not measured.
+
+## 27. Overall questions on real graphs with much to condense (`structured.py`, `structured_check.py`, tests V and V2)
+
+Two public graphs with invented names, 20 repetitions, reader `qwen4-35b`: a sample of FB15k-237 (256 nodes, 1,158 links, 600 words) and one relation of Kinship (104 nodes, 754 links, 400 words). Questions: central nodes, nodes linked to the same others, densely linked sets. None uses the program's groups. Overall score = mean of the three.
+
+| | FB15k-237: paper's prompt / condensed first / list by hub | Kinship: paper's prompt / condensed first / list by hub |
+|---|---|---|
+| `qwen4-35b` | 0.73 / **0.91** / 0.77 | 0.67 / 0.82 / 0.93 |
+| `mistral-5-nano` | 0.71 / 0.84 / 0.79 | 0.68 / 0.74 / 0.90 |
+| `deepseek-4-1-flash` | 0.70 / 0.84 / 0.79 | 0.70 / 0.69 / 0.91 |
+| `gemma4-26b` | 0.67 / 0.74 / 0.76 | 0.62 / 0.79 / 0.92 |
+| Program's text alone, no model | 0.92 | 0.92 |
+| No text | 0.60 | 0.58 |
+
+- **Paper's prompt: below a list of the same length everywhere.** Threshold met in 7 cases of 8 (-0.07 to -0.30); for `qwen4-35b` on FB15k-237 p = 0.042, and p < 0.001 against the fairer list below.
+- **Condensed first: above the list for `qwen4-35b` on FB15k-237 only** (+0.14, p < 0.001). On Kinship it is below for the four writers (-0.11 to -0.22). Prediction (above on both graphs for two writers) not met.
+- **The program's text alone does as well or better.** `qwen4-35b` equals it on FB15k-237 (-0.01, p = 0.74) and every other case is below. With this reader, no writing by a model improved the program's text. With faster readers it does (section 28).
+
+**Control (V2), written after three writers were read.** The list by hub is a weak opponent on central nodes, and the questionnaire leaks them (no text already gives 0.87 on FB15k-237). New opponent: random links grouped by node, same length, without the central questions.
+
+| FB15k-237, *alike* and *between* only | Condensed first | Grouped list | Difference |
+|---|---|---|---|
+| `qwen4-35b` | 0.87 | 0.79 | **+0.07** (p = 0.0085) |
+| `mistral-5-nano` | 0.78 | 0.79 | -0.01 (p = 0.73) |
+| `deepseek-4-1-flash` | 0.76 | 0.78 | -0.01 (p = 0.71) |
+| `gemma4-26b` | 0.64 | 0.77 | -0.12 (p < 0.001) |
+
+- The advantage remains for `qwen4-35b`, as predicted. It is the first real graph where we show, with a test fixed in advance, that a text written by a model tells a reader more than a list of the same length (planted graphs already showed it, tests E and J). That writer is also the reader; section 28 changes the reader.
+- Missing: 7 condensed-first texts of 80 on Kinship (2 or 3 of 20 for three writers), and 9 program texts of 20, because the reader gave no valid answer in six tries.
+
+## 28. Other readers (`other_reader.py`, `other_reader_hub.py`, test W)
+
+Same texts as test V, read by two models that answer at once, without reasoning: `deepseek-4-1-flash` (mean of 3 readings) and `gemma4-26b`. Scores on *alike* and *between* only. All of them are lower than with `qwen4-35b`, which reasons before it answers.
+
+Condensed first **written by `qwen4-35b`**, against:
+
+| Reader | Graph | Text | Grouped list | List by hub (added) | Program's text |
+|---|---|---|---|---|---|
+| `deepseek-4-1-flash` | FB15k-237 | 0.74 | 0.66 (**+0.08**, p = 0.002) | 0.69 (+0.05, p = 0.048) | 0.64 (**+0.10**, p = 0.003) |
+| `deepseek-4-1-flash` | Kinship | 0.83 | 0.61 (**+0.22**, p < 0.001) | 0.77 (**+0.06**, p = 0.002) | 0.71 (**+0.12**, p < 0.001) |
+| `gemma4-26b` | FB15k-237 | 0.63 | 0.62 (+0.01, p = 0.47) | 0.66 (-0.03, p = 0.25) | 0.61 (+0.03, p = 0.28) |
+| `gemma4-26b` | Kinship | 0.71 | 0.55 (**+0.16**, p < 0.001) | 0.71 (0.00, p = 0.86) | 0.59 (**+0.12**, p < 0.001) |
+
+- **The advantage of the text by `qwen4-35b` does not come from reading itself**: it holds with `deepseek-4-1-flash` as reader, the main test. It is not shown with `gemma4-26b` on FB15k-237.
+- **For a reader that does not reason, the model's text is better than the program's** in three cases of four. The program's text gives rules to apply one by one; a reasoning model does so, a fast one does not. So a good writer turns rules into something easier to use.
+- **It depends on the writer.** None of the three others beats both lists on any graph, with any reader. `gemma4-26b` beats the grouped list on Kinship with one reader (+0.09, p = 0.002), but not the list by hub.
+- The paper's prompt never beats the grouped list. It is below in 10 of the 16 cases at the 0.01 threshold, 8 of them on FB15k-237.
+- With central nodes included, `qwen4-35b` stays ahead of the list by hub on FB15k-237, but not on Kinship, where its texts say little about who has most links.
+
+## 29. Eight other graphs (`more_graphs.py`, test X)
+
+Four other Kinship relations, two other samples of FB15k-237, two UMLS relations; none used before for this. Texts written by `qwen4-35b`, read by `deepseek-4-1-flash` without reasoning, 8 repetitions. *Alike* and *between* questions. The unit is the graph (n = 8), so p cannot go below 0.008.
+
+| Condensed first (0.74) against | Mean difference | Graphs above | p |
+|---|---|---|---|
+| Grouped list, same length | +0.07 | 6 of 8 | 0.078 |
+| List by hub, same length | -0.01 | 4 of 8 | 0.79 |
+| Program's text, same length | +0.08 | 7 of 8 | 0.031 |
+| Paper's prompt | +0.13 | 7 of 8 | 0.031 |
+
+- **The advantage found on two graphs is not confirmed as a general rule.** The direction is the same against the grouped list and the program's text, but no main test meets the threshold. Against the list by hub there is no advantage. UMLS relation 0, where the written text is the worst of all, is the clearest exception.
+- By kind (secondary), nodes that are linked to the same others are better conveyed than by a grouped list on 8 graphs of 8 (+0.13, p = 0.008). Links between sets are not (+0.01).
+
+## 30. A summary, or the whole graph? (`whole_graph.py`, test Y)
+
+Same eight graphs, questions and fast reader. The whole graph holds every link; the summary is 42 % as long as the sorted list.
+
+| Text | *Alike* and *between* | Central nodes |
+|---|---|---|
+| Summary, condensed first | 0.74 | 0.76 |
+| Whole graph, links in random order | 0.67 | 0.95 |
+| Whole graph, list by hub | **0.86** | 0.78 |
+
+- Main test not met: the summary is above the links in random order on 7 graphs of 8 (+0.07, p = 0.031), as predicted, but short of our threshold.
+- The complete list by hub is above the summary on 8 graphs of 8 (+0.12, p = 0.008).
+- **Sorting the same links changes more than summarizing them** (comparison added after the results): +0.19 on 8 graphs of 8 (p = 0.008) on *alike* and *between*, and -0.17 on central nodes, because a sorted list writes each link once, under one node only, which hides the degree of the others.
+- One fast reader only. A reader that reasons may sort the links by itself.
+
+## 31. Does sorting the links help? (`sorting.py`, test Z)
+
+Planned after test Y, on ten graphs not used there: the paper's news graph, political events (2), FB15k-237 (3), WordNet (2), UMLS and Kinship. Invented names; **every text holds all the links**, only their order and grouping change. Unit: the graph (n = 10).
+
+| All the links, | Words | Fast reader: neighbours and sets | Fast reader: central nodes | Reader that reasons: neighbours and sets |
+|---|---|---|---|---|
+| in random order | 5,195 | 0.66 | 0.98 | 0.93 |
+| random order of nodes, each link once | 1,791 | 0.76 | 0.97 | 0.93 |
+| sorted by hub, each link once | 1,324 | 0.78 | 0.84 | 0.95 |
+| **each node with all its neighbours** | 2,940 | **0.82** | 0.97 | **0.99** |
+
+- **Both main tests met with the fast reader** (`deepseek-4-1-flash` without reasoning). Sorted by hub minus random order: +0.12, 9 graphs of 10, p = 0.004. Each node with all its neighbours minus random order, the three kinds together: +0.10, 10 of 10, p = 0.002.
+- On the paper's graph: 0.62 in random order, 0.70 sorted by hub, 0.77 with full neighbour lists.
+- As predicted, the full neighbour list keeps central nodes readable where the list by hub hides them (+0.13, 10 of 10, p = 0.002).
+- **With a reader that reasons** (`qwen4-35b`, 2 repetitions), the gain of the full neighbour list is small and short of the threshold (+0.05, 7 of 8, p = 0.031). It is already near the maximum, whatever the order. 5 of its 80 readings are missing, all on UMLS and Kinship, so two graphs drop out of this comparison.
+- **Not new in itself.** On graphs of 5 to 20 nodes, [Fatemi et al.](https://arxiv.org/abs/2310.04560) already found that listing each node with its neighbours usually works best, and [Ge et al.](https://arxiv.org/abs/2402.07140) that ordered edges beat random ones. What we add: graphs of 44 to 256 nodes, real knowledge graphs with invented names, overall questions, and the comparison with a summary.
+- For the paper: its prompt gives the edges as a plain list. The order of that list is a choice that can change what a fast model draws from the graph.
 
 ## Limits of the third round
 
