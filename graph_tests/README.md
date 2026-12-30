@@ -204,7 +204,7 @@ prompt, so its +0.04 above was a labelling effect. The guided prompt kept +0.07 
 
 # Third round: is there anything to abstract?
 
-Night of 2026-12-29 to 30, free models only, no paid call. Protocols committed before the results of each test: `PROTOCOL_3.md` to `PROTOCOL_11.md`. Models: `gemma4-26b-moe` (no reasoning), `qwen4-35b-moe` (low effort),
+Night of 2026-12-29 to 30, free models only, no paid call. Protocols committed before the results of each test: `PROTOCOL_3.md` to `PROTOCOL_12.md`. Models: `gemma4-26b-moe` (no reasoning), `qwen4-35b-moe` (low effort),
 and for test F `mistral-5-nano` and `deepseek-4-1-flash`. Public graphs come from `huggingface.co/datasets/VLyb` and `linxy/ICEWS14`; they are not copied here.
 
 ```bash
@@ -423,6 +423,23 @@ News graph, true names, 1,000 words, reader `qwen4-35b`:
 | `gemma4-26b` | 18 / 31 % (p = 0.021) | 0.64 / 0.67 (p = 0.026) |
 
 As predicted for the two most faithful writers, names help when they agree with the graph. Texts with codes are longer once names are back (up to 1,199 words against 988), which should favour codes.
+
+## 23. A denser news graph (`dense_news.py`, test R)
+
+Political events of 2014 (ICEWS), real names, 1,000 words, reader `qwen4-35b`. Year: 10 samples of 256 actors, about 1,300 links. Core: the 100 most linked actors, 1,345 links, one graph with 10 orders and question sets.
+
+| Reader's score | Year | Core |
+|---|---|---|
+| No text, names only | 0.73 | 0.66 |
+| List by hub | 0.77 | 0.74 |
+| Exact program / tolerant program | 0.74 / 0.71 | 0.72 / 0.61 |
+| `qwen4-35b`: paper's prompt / condensed first | 0.79 / 0.79 | 0.71 / 0.71 |
+| `deepseek-4-1-flash`: paper's prompt / condensed first | 0.78 / 0.74 | 0.67 / 0.74 |
+
+- **Condensed first shows no gain** over the paper's prompt in any of the four cases (p from 0.03 to 0.79) nor over the list by hub (p from 0.14 to 0.87). First prediction not met. The remedy found on planted graphs does not carry over to this news graph.
+- The paper's prompt is below the list by hub in one case of four: `deepseek-4-1-flash` on the core, -0.07 (p = 0.006).
+- The tolerant program is worse than the list by hub on the core (-0.13, p = 0.004), against our prediction: approximate groups mislead when the graph has none that are clean.
+- Names alone already give 0.66 to 0.73, so every text adds little: at most 0.08 here. With 10 samples and a spread of about 0.06, gains under about 0.06 would be missed.
 
 ## Limits of the third round
 
