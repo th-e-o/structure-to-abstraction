@@ -1,0 +1,1523 @@
+days,start,topic,silence,articles,back
+7,4,Danish,4,18,1
+7,4,Sudan,1,14,1
+7,4,Kenyan,1,13,8
+7,4,Brazil,1,12,5
+7,4,Vietnam,2,11,2
+7,4,Palestine,1,10,4
+7,4,Moscow,1,9,1
+7,4,Taiwan,1,9,6
+7,4,Barbados,1,8,4
+7,4,Sri Lanka,1,8,8
+7,4,Zimbabwean Pundit,1,8,0
+7,4,Armenia,1,7,5
+7,4,South African,2,7,3
+7,4,Bermuda,1,6,1
+7,4,Korean,1,6,0
+7,4,Kenyans,5,5,0
+7,4,Michael Turton,4,5,1
+7,12,Persian,1,15,4
+7,12,UDPS,1,14,1
+7,12,English,2,12,5
+7,12,AIDS,1,9,3
+7,12,Cambodia,1,8,10
+7,12,Cuba,1,8,4
+7,12,Moroccan,1,8,0
+7,12,Shedd of The Accidental Russophile,2,7,0
+7,12,Bahrain,2,6,3
+7,12,Saudi,3,6,0
+7,20,Serbia,1,20,2
+7,20,Haiti,1,17,6
+7,20,Beijing,1,15,1
+7,20,Iranian,1,14,10
+7,20,Ethiopia,1,13,6
+7,20,Peru,2,13,7
+7,20,Martinique,1,12,4
+7,20,Montenegro,4,11,0
+7,20,Russian,1,11,7
+7,20,Chile,2,10,4
+7,20,Latin America,1,10,3
+7,20,East Timor,2,8,1
+7,20,TOL's Belarus,2,8,3
+7,20,Colombia,2,7,4
+7,20,English,1,7,4
+7,20,France,2,7,4
+7,20,Limey,2,7,3
+7,20,Barbados Labour Party,2,6,0
+7,20,Czech Republic,3,6,2
+7,20,Georgia,3,6,3
+7,20,Haitian,3,6,0
+7,20,Maoists,1,6,4
+7,20,Vilhelm Konnander,1,6,1
+7,20,Chilean,3,5,1
+7,20,Danwei,3,5,2
+7,20,EastSouthWestNorth,5,5,0
+7,20,Eduardo Arcos,4,5,0
+7,20,Senegal,5,5,1
+7,20,Zimbabwean,2,5,1
+7,28,Chinese,1,16,12
+7,28,Nigeria,1,12,6
+7,28,Sri Lanka,1,12,13
+7,28,Ethiopia,1,10,5
+7,28,Indonesia,4,9,3
+7,28,Russian,1,9,5
+7,28,Barbados,1,8,7
+7,28,Belarus,1,8,3
+7,28,ESWN,1,8,6
+7,28,Indian,1,8,1
+7,28,Congolese,2,7,3
+7,28,Ukrainian,2,7,1
+7,28,Bahrain,4,6,5
+7,28,Fidel,4,5,0
+7,28,Hezbollah,4,5,1
+7,28,Somalia,1,5,0
+7,36,France,1,12,7
+7,36,Israel,2,12,3
+7,36,Barbados,1,11,9
+7,36,Palestine,2,11,5
+7,36,Sudan,1,11,5
+7,36,Hungary,1,10,5
+7,36,Taiwan,1,10,2
+7,36,Ukraine,1,10,5
+7,36,Ramadan,1,9,0
+7,36,Muslim,2,8,2
+7,36,American,2,7,4
+7,36,Bahamas,2,7,4
+7,36,Islam,1,7,2
+7,36,Poland,3,7,2
+7,36,United States,2,7,0
+7,36,Iraq,3,6,4
+7,36,Syria,1,6,1
+7,44,Pakistan,1,30,8
+7,44,Mexico,1,18,7
+7,44,Barbados,1,17,8
+7,44,English,1,16,5
+7,44,Cambodia,1,13,7
+7,44,France,1,11,2
+7,44,Madagascar,1,11,3
+7,44,South Asia,1,10,2
+7,44,United,1,10,5
+7,44,Bahrain,4,9,4
+7,44,Japan,1,9,9
+7,44,ESWN,3,8,3
+7,44,Maoists,1,8,3
+7,44,Manicou,3,6,0
+7,44,Maoist,1,6,2
+7,44,Thailand,4,6,4
+7,52,Trinidad,1,17,10
+7,52,Malaysia,1,15,3
+7,52,South Korea,1,13,2
+7,52,Chile,1,11,9
+7,52,Guadeloupe,1,11,2
+7,52,Onnik Krikorian,2,10,1
+7,52,Romania,3,10,1
+7,52,Indian,1,9,5
+7,52,Cochabamba,1,8,1
+7,52,Muslim,1,8,0
+7,52,Myanmar,1,7,3
+7,52,Saddam Hussein,4,7,1
+7,52,Spanish,3,7,1
+7,52,Jim Shultz,4,6,1
+7,52,Saddam,3,6,3
+7,52,Christmas,4,5,0
+7,52,Nigerian,4,5,2
+7,60,South Africa,1,19,4
+7,60,Palestine,2,16,6
+7,60,Bolivia,1,14,12
+7,60,Chile,1,14,9
+7,60,Iranian,1,12,10
+7,60,Senegal,1,12,0
+7,60,South Asia,1,12,2
+7,60,Tunisia,1,12,4
+7,60,Arab,1,11,6
+7,60,Saudi,1,11,7
+7,60,South African,1,11,2
+7,60,Guatemala,2,10,5
+7,60,Peru,1,10,12
+7,60,El Salvador,2,9,3
+7,60,Tunisian,2,9,3
+7,60,Brazil,3,8,8
+7,60,Balkans,3,7,2
+7,60,Haitham Sabbah,3,7,3
+7,60,Islam,1,7,2
+7,60,Islamic,2,7,3
+7,60,Bahrain-based,1,6,2
+7,60,Muslims,1,6,3
+7,68,Lebanese,1,29,2
+7,68,African,1,21,6
+7,68,Nepal,1,21,0
+7,68,Japanese,2,19,5
+7,68,Palestinian,1,18,4
+7,68,Jordanian,2,16,2
+7,68,Chile,1,15,2
+7,68,French,1,15,2
+7,68,Estonia,1,12,2
+7,68,Nigeria,2,12,6
+7,68,Google,1,11,0
+7,68,Uganda,1,11,1
+7,68,France,1,10,2
+7,68,Nora Younis,3,10,0
+7,68,Guatemala,1,9,3
+7,68,Taiwan,3,9,5
+7,68,DANWEI,1,8,5
+7,68,Ethiopia,1,8,1
+7,68,Kenyan,1,8,4
+7,68,Saudi,2,8,1
+7,68,Turkey,1,8,2
+7,68,Arab,3,7,1
+7,68,Kuwaiti,1,7,1
+7,68,Cameroon,3,6,1
+7,68,Mali,3,6,1
+7,68,Qatar,3,6,3
+7,68,Kenya Airways,4,5,0
+7,76,Caribbean,1,14,7
+7,76,Egypt,1,14,9
+7,76,Palestine,2,14,4
+7,76,Peru,1,11,10
+7,76,Lebanon,1,9,8
+7,76,Poland,1,9,0
+7,76,Kuwait,2,8,6
+7,76,Palestinian,2,8,2
+7,76,DANWEI,2,7,3
+7,76,Jordan,2,7,3
+7,76,Japanese,1,6,3
+7,76,Beijing,1,5,3
+7,76,Guyana,3,5,5
+7,84,Brazil,2,12,3
+7,84,Taiwan,1,12,6
+7,84,Kuwait,1,11,4
+7,84,Russian,2,11,9
+7,84,Kenya,1,10,4
+7,84,Sierra Leone,2,8,0
+7,84,American,2,7,2
+7,84,Barbados Free Press,4,7,1
+7,84,Kazakhstan,1,7,10
+7,84,Barbados Underground,2,6,0
+7,84,Lebanese,3,6,6
+7,84,Moroccan,3,6,2
+7,84,Ukrainian,1,6,1
+7,84,Zimbabwe,1,6,3
+7,84,Moscow,3,5,4
+7,84,South Korea,2,5,1
+7,92,Lebanon,1,28,3
+7,92,Chinese,1,17,6
+7,92,Tobago,1,17,10
+7,92,Bangladesh,1,10,3
+7,92,Bahrain,1,9,8
+7,92,India,1,9,3
+7,92,Lebanese,1,9,0
+7,92,Muslim,1,6,2
+7,92,Tunisia,3,6,0
+7,92,Kenyan,2,5,5
+7,92,Mahmoud Ahmadinejad,1,5,1
+7,100,Georgia,1,33,6
+7,100,Russian,1,13,7
+7,100,Christmas,1,11,0
+7,100,Georgian,2,9,4
+7,100,Yerevan,1,9,2
+7,100,Arab,1,8,2
+7,100,Putin,2,8,0
+7,100,Vladimir Putin,5,8,1
+7,100,Japanese,1,7,5
+7,100,Yulia Tymoshenko,3,7,1
+7,108,Serbia,1,24,1
+7,108,South Africa,1,23,6
+7,108,Levon Ter-Petrossian,1,19,1
+7,108,Hong Kong,1,18,4
+7,108,Mozambique,4,14,6
+7,108,Ghana,1,13,1
+7,108,East Timor,1,12,2
+7,108,Nazarian,2,10,1
+7,108,Zimbabwe,1,8,42
+7,108,Carlos Serra,5,5,2
+7,108,Costa Rica,5,5,3
+7,108,Georgian,1,5,2
+7,108,Latvia,1,5,1
+7,108,Moroccan,4,5,3
+7,116,Afghanistan,2,20,3
+7,116,South Africa,1,17,12
+7,116,Armenian,2,14,7
+7,116,Olympic,1,14,2
+7,116,Brazilian,1,12,3
+7,116,Jordan,2,12,5
+7,116,Tibet,3,12,1
+7,116,Yerevan,1,12,5
+7,116,Olympic Torch,1,10,0
+7,116,Taiwan,1,10,3
+7,116,Arab,2,9,0
+7,116,English,1,9,3
+7,116,Peru,1,9,7
+7,116,Bolivia,2,8,5
+7,116,Mugabe,1,8,0
+7,116,Robert Mugabe,1,7,0
+7,116,Bahraini,2,6,3
+7,116,Cuban,1,6,2
+7,116,Israeli,1,6,4
+7,116,Europe,5,5,4
+7,116,Kubatana,4,5,0
+7,116,Yemen,3,5,1
+7,124,Israel,1,23,23
+7,124,Georgia,3,15,32
+7,124,Kenya,3,14,5
+7,124,Lebanon,3,14,23
+7,124,Azerbaijan,1,12,7
+7,124,Caucasus,1,12,4
+7,124,South Africa,4,12,4
+7,124,Bahamas,3,10,5
+7,124,Korea,2,9,8
+7,124,Egyptian,4,8,4
+7,124,Paraguay,1,8,3
+7,124,American,1,7,7
+7,124,Armenian Observer,1,7,4
+7,124,Cape Verde,4,7,4
+7,124,Guyana,2,7,6
+7,124,Lebanese,1,7,4
+7,124,Uganda,4,7,3
+7,124,Macedonia,3,6,4
+7,124,Yerevan,1,6,3
+7,124,Saudi Arabia,4,5,12
+7,124,Uzbekistan,2,5,0
+7,132,Olympics,1,43,1
+7,132,Israel,2,25,2
+7,132,Japan,1,22,53
+7,132,Beijing,1,20,1
+7,132,Serbia,1,16,2
+7,132,Afghanistan,1,11,2
+7,132,India,2,11,11
+7,132,Zimbabwe,1,11,1
+7,132,Israeli,1,10,1
+7,132,Latvia,3,10,1
+7,132,African,1,9,3
+7,132,Unzipped,1,9,10
+7,132,Bangladesh,2,8,14
+7,132,French,3,8,0
+7,132,Syria,2,8,2
+7,132,Azerbaijan,4,7,7
+7,132,Bosnia,3,7,2
+7,132,Sudan,1,7,2
+7,132,Belgrade,5,6,0
+7,132,Hungary,1,6,0
+7,132,Palestinian,3,6,1
+7,132,Arabs,1,5,0
+7,132,Mozambique,3,5,2
+7,140,Kuwait,1,11,2
+7,140,Belarus,4,8,0
+7,140,Bolivia,1,8,4
+7,140,Colombia,1,8,3
+7,140,Madagascar,2,8,4
+7,140,Caucasus,1,7,3
+7,140,Google,1,7,2
+7,140,Haiti,1,7,6
+7,140,Nigeria,1,7,3
+7,140,Ramadan,4,7,0
+7,140,Hatena,4,6,0
+7,148,Barack Obama,3,13,8
+7,148,Guyana,1,10,5
+7,148,Bermuda,1,9,5
+7,148,United States,1,9,6
+7,148,Indian,1,8,2
+7,148,Mexico,1,8,6
+7,148,Nagorno Karabakh,4,8,1
+7,148,Peru,2,8,5
+7,148,Poland,1,8,3
+7,148,Egyptians,2,7,0
+7,148,America,4,6,1
+7,148,Brazilian,2,6,5
+7,148,Chinese,2,6,4
+7,148,Syrian,4,5,4
+7,156,Egyptian,1,22,13
+7,156,Bolivia,1,14,4
+7,156,Palestinians,1,10,3
+7,156,Baku,1,9,0
+7,156,Haiti,1,9,6
+7,156,Brazilian,2,8,3
+7,156,Morocco,1,8,8
+7,156,Christmas,5,7,0
+7,156,Gaza Strip,2,6,0
+7,156,Hamas,2,6,1
+7,156,Sheki,4,6,3
+7,164,Gaza,1,19,0
+7,164,Jordan,1,14,3
+7,164,Colombia,1,13,3
+7,164,Nepal,2,9,6
+7,164,Saudi Arabia,1,9,9
+7,164,Lahore,2,8,0
+7,164,Liberia,1,8,3
+7,164,Barbados Underground,1,7,1
+7,164,Ukrainian,4,6,1
+7,164,Czech Republic,3,5,1
+7,164,Eurasia,5,5,1
+7,164,Muslim,3,5,1
+7,172,Jamaica,1,22,6
+7,172,Armenia,2,19,6
+7,172,Cuba,1,17,6
+7,172,Saudi Arabia,1,15,3
+7,172,Fiji,1,14,3
+7,172,Kenya,1,13,8
+7,172,Morocco,2,12,8
+7,172,Caribbean,1,11,3
+7,172,Kazakhstan,1,11,6
+7,172,Ukraine,1,11,2
+7,172,Caucasus,2,10,3
+7,172,H1N1,2,10,3
+7,172,Ecuador,1,9,4
+7,172,Egyptian,1,9,3
+7,172,Indian Elections,4,9,0
+7,172,Nepal,1,9,1
+7,172,Haiti,1,8,3
+7,172,Japanese,1,8,11
+7,172,Kenyan,1,7,3
+7,172,Kuwait,3,7,1
+7,172,Lebanon,2,7,1
+7,172,Arabic,4,6,2
+7,172,United States,1,6,4
+7,172,Israeli,3,5,8
+7,180,Bahrain,2,25,4
+7,180,Azerbaijan,1,23,12
+7,180,Morocco,1,16,7
+7,180,Michael Jackson,4,14,0
+7,180,Iranians,2,11,0
+7,180,Israeli,2,11,1
+7,180,English,1,10,4
+7,180,Bahraini,3,9,0
+7,180,Gaza,1,9,4
+7,180,Belarus,1,6,1
+7,180,Paraguay,1,6,0
+7,180,South Africa,4,6,6
+7,180,Iraq,3,5,1
+7,188,Ramadan,1,20,0
+7,188,Barbados,1,17,6
+7,188,Azerbaijan,2,16,6
+7,188,Iran,1,15,2
+7,188,Palestine,1,14,1
+7,188,Taiwan,1,13,3
+7,188,Afghanistan,1,12,2
+7,188,Africa,1,11,3
+7,188,Bahamas,1,11,4
+7,188,Caribbean,1,10,4
+7,188,Ecuador,1,10,1
+7,188,Peru,1,9,3
+7,188,Hong Kong,2,8,1
+7,188,South Africa,2,8,0
+7,188,Barbados Free Press,2,7,1
+7,188,Bahrain,3,6,0
+7,188,Bolivia,1,6,2
+7,188,Emin Milli,4,6,3
+7,188,Haiti,5,6,3
+7,188,Jamaican,4,6,2
+7,188,Ghana,5,5,2
+7,188,Pakistani,4,5,0
+7,196,Barbados,1,16,8
+7,196,Japanese,1,14,2
+7,196,Israel,1,13,8
+7,196,Morocco,1,13,4
+7,196,Georgia,2,6,0
+7,204,Bangladesh,1,20,5
+7,204,Copenhagen,3,13,0
+7,204,Jamaica,1,13,7
+7,204,Uganda,1,13,1
+7,204,Pakistan,1,12,8
+7,204,Cuba,1,8,4
+7,204,Indian,1,6,2
+7,204,Kenya,1,5,4
+7,212,Sri Lanka,1,15,7
+7,212,Bangladesh,1,11,11
+7,212,Port-au-Prince,5,11,0
+7,212,Jamaica,1,9,7
+7,212,Nepal,1,8,3
+7,212,Caribbean,1,7,0
+7,212,Syria,2,7,0
+7,212,Taiwan,1,7,5
+7,212,Cusco,2,5,0
+7,212,Hungary,3,5,1
+7,212,Philippines,4,5,8
+7,220,Tobago,1,25,18
+7,220,Japan,1,18,21
+7,220,Bangladesh,2,14,6
+7,220,Poland,3,8,1
+7,220,Peru,3,7,8
+7,220,Arabic,1,6,0
+7,220,France,2,6,11
+7,220,Google,1,6,1
+7,220,Taiwan,3,6,9
+7,228,Egypt,1,20,8
+7,228,Iran,2,19,6
+7,228,Israeli,3,16,0
+7,228,Bangladesh,1,11,8
+7,228,Eurovision Song Contest,4,11,0
+7,228,Turkey,4,11,1
+7,228,Caucasus,1,10,3
+7,228,Iranian,2,8,4
+7,228,Moscow,1,8,2
+7,228,American,1,7,2
+7,228,Egyptian,1,7,3
+7,228,Guatemala,1,7,4
+7,228,Thailand,1,6,6
+7,228,Bulgaria,4,5,1
+7,236,North Korea,1,13,4
+7,236,Lebanon,1,12,11
+7,236,Morocco,1,12,2
+7,236,France,1,11,0
+7,236,Spanish,1,9,1
+7,236,African,2,8,3
+7,236,Chinese,1,8,2
+7,236,Singapore,1,8,5
+7,236,French,2,7,1
+7,236,FIFA World Cup,4,6,0
+7,236,Thailand,4,6,1
+7,244,Japan,1,22,10
+7,244,Nigeria,1,21,8
+7,244,Venezuela,1,14,3
+7,244,Colombia,1,12,6
+7,244,El Salvador,1,10,5
+7,244,Ghana,1,9,2
+7,244,Armenian,1,8,2
+7,244,Cameroon,1,8,1
+7,244,Vietnam,1,7,0
+7,244,Singapore,1,6,3
+7,244,Australia,5,5,3
+7,244,East Timor,5,5,3
+7,252,Chile,1,13,3
+7,252,Tanzania,1,13,0
+7,252,Taiwan,1,12,6
+7,252,Uganda,2,12,8
+7,252,Bangladesh,1,10,5
+7,252,Barbados,1,10,2
+7,252,Costa Rica,1,9,2
+7,252,Ecuador,2,9,1
+7,252,Jamaica,1,9,3
+7,252,Adnan Hajizade,1,6,0
+7,252,Oleg Kashin,1,6,0
+7,252,Dilma Rousseff,5,5,1
+7,252,Nicaragua,2,5,1
+7,252,Panama,3,5,1
+7,260,Sudan,1,22,1
+7,260,Tunisian,1,18,2
+7,260,Lebanon,2,15,9
+7,260,Nigeria,1,13,6
+7,260,South Sudan Referendum,1,12,0
+7,260,Congo,1,11,0
+7,260,Ivoire,1,11,17
+7,260,African,1,10,11
+7,260,Wikileaks,2,10,3
+7,260,Zimbabwe,1,10,3
+7,260,North Korean,4,8,0
+7,260,Hungary,3,5,1
+7,268,Bahrain,1,31,0
+7,268,South Korea,1,23,7
+7,268,Africa,1,21,7
+7,268,Tobago,1,20,9
+7,268,African,1,15,4
+7,268,Yemen,1,15,3
+7,268,Libyan,3,12,0
+7,268,Lebanon,2,11,3
+7,268,Taiwan,1,11,2
+7,268,Egypt Protests,3,9,0
+7,268,Cameroon,3,8,0
+7,268,Cote,2,8,3
+7,268,Gaddafi,2,8,0
+7,268,Jordan,3,8,2
+7,268,Myanmar,3,7,2
+7,268,Saudi Arabia,4,6,0
+7,268,South Korean,1,6,0
+7,268,Arab World,3,5,7
+7,268,Colonel Muammar Al Gaddafi,4,5,0
+7,268,North Africa,2,5,0
+7,268,Panama,2,5,0
+7,268,University of Puerto Rico,2,5,0
+7,276,Russian,1,25,10
+7,276,Japan,1,13,5
+7,276,Puerto Rico,1,13,8
+7,276,Argentina,1,10,10
+7,276,Greece,1,10,3
+7,276,Ivoire,1,9,0
+7,276,Arab World,2,8,0
+7,276,Zambia,3,5,6
+7,284,Macedonia,3,18,2
+7,284,Argentina,1,14,2
+7,284,Malaysia,1,12,4
+7,284,El Salvador,1,10,1
+7,284,Malawi,1,10,1
+7,284,North Korea,3,10,7
+7,284,Nigeria,1,7,3
+7,284,Honduras,3,6,3
+7,284,Macedonia Protests,4,6,1
+7,292,Ukraine,1,18,9
+7,292,Lebanon,2,14,1
+7,292,Libya,3,13,6
+7,292,Pakistan,1,12,5
+7,292,Egypt,2,11,10
+7,292,Iranian,2,9,4
+7,292,Peru,1,9,4
+7,292,Barbados,2,8,0
+7,292,Haiti,1,8,2
+7,292,Madagascar,2,8,3
+7,292,Armenia,1,6,7
+7,292,Ethiopia,4,6,5
+7,292,Libyan,3,5,2
+7,300,China,1,27,16
+7,300,Brazilian,1,15,17
+7,300,Cameroon,1,15,0
+7,300,France,1,15,3
+7,300,Ukraine,1,15,3
+7,300,French,1,12,4
+7,300,Jamaica,1,11,9
+7,300,Macedonia,1,10,6
+7,300,African,4,9,3
+7,300,Armenia,1,9,7
+7,300,Azerbaijan,1,9,6
+7,300,Bangladesh,1,9,5
+7,300,Israel,1,9,3
+7,300,Egyptian,1,8,1
+7,300,Poland,2,8,2
+7,300,Tunisian,1,8,0
+7,300,Bolivia,2,7,3
+7,300,Cameroon Elections,5,7,0
+7,300,Libya,3,7,2
+7,300,Arab Spring,2,6,1
+7,308,Egypt,1,21,3
+7,308,Philippines,1,16,2
+7,308,India,1,13,3
+7,308,Syria,1,12,6
+7,308,Egypt Revolution,2,10,0
+7,308,Barbados,3,9,5
+7,308,Mozambique,2,8,2
+7,308,Spanish,2,8,3
+7,308,Azerbaijan,2,7,3
+7,308,Bangladesh,2,7,2
+7,308,El Salvador,1,7,2
+7,308,Japan,4,7,1
+7,308,Bahrain,2,6,2
+7,308,Guyana,3,6,2
+7,308,Tanzania,4,6,0
+7,308,Syrian,2,5,2
+7,316,Russia,1,44,14
+7,316,Puerto Rico,1,12,3
+7,316,Portuguese,1,9,3
+7,316,Russian,1,9,3
+7,316,Venezuela,1,8,0
+7,316,Africa Cup of Nations,3,7,0
+7,316,Panama,1,6,4
+7,316,Ukraine,1,6,4
+7,324,Pakistan,1,12,4
+7,324,Spanish,1,12,3
+7,324,Bulgaria,2,11,4
+7,324,Pope Benedict XVI,3,9,0
+7,324,Myanmar,3,8,5
+7,324,Azerbaijan,4,7,9
+7,324,Senegal,3,6,0
+7,332,Iran,2,15,10
+7,332,Azerbaijan,2,12,3
+7,332,Brazilian,1,12,1
+7,332,Bangladesh,1,9,7
+7,332,India,3,9,5
+7,332,Egypt Elections,1,8,1
+7,332,Ethiopia,2,8,6
+7,332,Kazakhstan,3,8,4
+7,332,Yerevan,1,8,0
+7,332,Germany,1,7,0
+7,332,Mozambique,2,7,4
+7,332,French,2,6,5
+7,332,Portuguese,3,6,2
+7,332,Argentina,5,5,9
+7,332,Baku,4,5,1
+7,340,London Olympics,2,20,0
+7,340,Mauritania,1,16,3
+7,340,Argentina,1,14,5
+7,340,Spain,1,11,10
+7,340,Bangladesh,3,10,5
+7,340,Ethiopia,1,10,1
+7,340,Peru,1,10,7
+7,340,Indonesia,2,7,0
+7,340,Afghanistan,2,6,0
+7,340,Kenya,3,6,5
+7,340,South Africa,1,6,1
+7,340,Yemen,2,5,4
+7,348,Chinese,1,15,5
+7,348,India,1,15,7
+7,348,Spanish,1,13,5
+7,348,Trinidad,2,13,4
+7,348,Bangladesh,1,12,5
+7,348,Japanese,2,11,2
+7,348,Saudi Arabia,1,11,2
+7,348,French,2,10,4
+7,348,Hong Kong,1,10,5
+7,348,Armenia,4,7,0
+7,348,Yemen,1,7,2
+7,348,Argentina,1,6,4
+7,348,Bahrain,4,6,2
+7,348,Kenya,2,6,1
+7,348,Syria Protests,1,6,1
+7,348,Tunisia,2,6,1
+7,348,Azerbaijan,4,5,0
+7,348,Malaysia,5,5,1
+7,348,Muslim,3,5,0
+7,356,Spain,2,14,4
+7,356,Israel,1,13,0
+7,356,Spanish,1,12,6
+7,356,Tajikistan,3,9,2
+7,356,Africa,2,8,3
+7,356,Iranian,1,8,3
+7,356,Madagascar,1,8,2
+7,356,Barack Obama,4,7,2
+7,356,Israeli,5,7,0
+7,356,Myanmar,3,7,2
+7,356,Puerto Rico,2,7,2
+7,356,Thailand,1,7,0
+7,356,African,3,5,1
+7,356,Greece,3,5,1
+7,356,Guinea-Bissau,1,5,0
+7,364,Chinese,1,21,7
+7,364,Syria Deeply,3,17,0
+7,364,Syria,2,11,3
+7,364,India,1,8,3
+7,364,Pakistan,1,8,4
+7,364,Delhi,3,6,0
+7,372,Myanmar,1,14,2
+7,372,Brazil,1,11,4
+7,372,Brazilian,1,11,4
+7,372,Portuguese,2,11,4
+7,372,Africa,3,6,2
+7,372,Mexico,1,6,3
+7,372,Saudi Arabia,2,6,3
+7,380,China,1,19,12
+7,380,Brazilian,1,10,1
+7,380,Spain,2,8,1
+7,380,Special Coverage Pakistan Votes,4,7,0
+7,380,Bangladesh,1,6,3
+7,380,Indonesia,1,6,5
+7,380,United States,2,6,4
+7,388,Peru,1,11,3
+7,388,Indonesia,2,9,2
+7,388,Iran,2,6,4
+7,388,Hong Kong,4,5,3
+7,388,United States,3,5,0
+7,396,Egypt,1,12,4
+7,396,Russian,1,9,5
+7,396,Spanish,2,9,6
+7,396,Alexey Navalny,2,6,1
+7,404,Saudi,2,14,2
+7,404,Russian,1,11,4
+7,404,Tajikistan,1,11,5
+7,404,Trinidad,2,8,1
+7,404,Portuguese-language,1,7,3
+7,412,Ukraine,1,14,5
+7,412,Nelson Mandela,2,12,0
+7,412,Ukrainian,4,9,5
+7,412,Latin America,1,8,3
+7,412,South Korea,1,8,8
+7,412,Spanish,1,7,5
+7,412,Australia,1,6,0
+7,412,Brazil,4,6,2
+7,412,South Africa,3,6,0
+7,420,South Korea,1,15,4
+7,420,Euromaidan Protests,2,12,0
+7,420,Sochi,3,10,0
+7,420,African,3,8,2
+7,420,Central African Republic,3,8,0
+7,420,Ukrainian,1,8,0
+7,420,Egypt,2,7,1
+7,420,Euromaidan,1,7,0
+7,420,French,1,6,2
+7,420,Uzbekistan,4,6,0
+7,428,Russian,1,15,6
+7,428,Syria,1,9,1
+7,428,RuNet,2,8,1
+7,428,Vybz Kartel,5,7,0
+7,428,Crimea,1,6,1
+7,428,Jamaican,1,6,1
+7,436,Colombia,2,15,2
+7,436,Spain,2,11,0
+7,436,Caribbean,3,8,2
+7,436,Chinese,1,8,3
+7,436,El Salvador,3,8,2
+7,436,Thailand,1,8,0
+7,436,French,2,6,1
+7,436,European,3,5,2
+7,436,Narendra Modi,2,5,1
+7,444,Israeli,1,12,2
+7,444,World Cup,2,11,0
+7,444,Brazil,2,10,1
+7,444,Spanish,1,9,0
+7,444,Bahrain,1,8,1
+7,444,Palestinians,4,8,0
+7,444,Argentina,5,5,0
+7,452,Russia,2,11,6
+7,452,China,1,10,4
+7,452,Eastern Ukraine,1,7,2
+7,452,American,4,6,0
+7,452,United States,2,6,1
+7,460,Mexican,1,9,1
+7,476,Bangladesh,1,8,4
+7,476,Ukraine,3,6,2
+7,484,Yemen,1,12,2
+7,484,Bangladesh,1,10,1
+7,484,Colombia,1,6,2
+7,492,Saudi Arabia,4,6,1
+7,500,Iran,1,7,0
+7,500,Nepal,2,5,2
+7,516,Trinidad,1,11,10
+7,516,Moscow,3,5,2
+7,524,Russia,1,10,1
+7,524,Brazilian,3,7,0
+7,548,China,3,10,2
+7,580,Hong Kong,2,7,2
+7,580,Trinidad,4,5,1
+7,596,Trinidad,1,12,4
+7,596,Chinese,1,9,2
+7,604,China,1,7,3
+7,604,Japanese,3,7,3
+14,4,South Africa,1,31,7
+14,4,Minsk,1,20,1
+14,4,Colombia,1,18,7
+14,4,Congo,1,17,5
+14,4,Zimbabwean,1,17,2
+14,4,Sudan,2,15,4
+14,4,Moscow,1,14,7
+14,4,Ethiopian,1,13,5
+14,4,Moroccan,2,12,1
+14,4,Darfur,1,10,1
+14,4,Europe,1,10,2
+14,4,Malaysian,1,10,6
+14,4,Filipino,2,9,3
+14,4,Saudi,3,9,0
+14,4,Shedd of The Accidental Russophile,3,9,1
+14,4,Andrei Khrapavitski,2,8,2
+14,4,Chinese Law Prof,2,8,0
+14,4,Christian,1,8,1
+14,4,Hungarian,1,8,1
+14,4,Syrian,1,8,4
+14,4,Angry Chinese,4,7,0
+14,4,Eduardo,1,7,0
+14,4,Mzansi Afrika,2,7,0
+14,4,Pestiside,2,5,1
+14,4,York,3,5,3
+14,12,Haiti,1,21,16
+14,12,World Cup,1,21,1
+14,12,Bermuda,1,19,6
+14,12,Caribbean,1,18,11
+14,12,Egypt,1,13,11
+14,12,Somalia,2,12,2
+14,12,Germany,1,11,2
+14,12,Spanish,1,10,3
+14,12,Serbian,1,9,3
+14,12,Uganda,1,9,9
+14,12,Uzbekistan,2,9,0
+14,12,Yuri Mamchur of Russia,1,9,0
+14,12,LEvko of Foreign Notes,1,8,0
+14,12,Burkina Faso,2,7,1
+14,12,Guatemala,1,7,5
+14,12,Nigerian,3,7,8
+14,12,North Korea,2,7,0
+14,12,Arabic,3,6,3
+14,12,Ceci Connolly,2,6,0
+14,12,Ecuador,2,6,8
+14,12,Yebo Gogo,5,6,0
+14,12,Zeinobia,2,6,0
+14,12,Australia,2,5,2
+14,12,Kangni Alem,2,5,4
+14,12,Mumbai,1,5,1
+14,12,Somali,4,5,0
+14,12,Viktor of Belgrade,1,5,0
+14,20,France,1,20,8
+14,20,Ethiopia,1,18,9
+14,20,Venezuelan,1,15,1
+14,20,Fiji,1,13,3
+14,20,Sudan,1,13,7
+14,20,Jeremy Taylor,1,12,0
+14,20,Palestine,3,11,17
+14,20,Poland,1,11,13
+14,20,Beijing,1,10,1
+14,20,Ecuador,1,10,2
+14,20,Bolivian Blogs,3,9,0
+14,20,Costa Rica,1,9,3
+14,20,Oaxaca,3,9,1
+14,20,British,1,8,5
+14,20,Honduras,1,8,2
+14,20,Metroblogging Islamabad,2,8,4
+14,20,Buenos Aires,2,7,6
+14,20,Congolese,3,7,0
+14,20,Dominica,1,7,1
+14,20,Iraqi Blogodrome,2,7,3
+14,20,Ana Maria Salazar,1,6,0
+14,20,Copydude,2,6,3
+14,20,Kazakh,1,6,1
+14,20,Manicou,3,6,0
+14,20,Panama,5,6,10
+14,20,Peruvian,1,6,2
+14,20,Pierrot Dupuy,3,6,1
+14,20,Mexico City,3,5,1
+14,20,Sanaga Peregrinations,4,5,2
+14,28,Poland,1,19,8
+14,28,Senegal,2,18,6
+14,28,Ghana,1,15,2
+14,28,Indian,1,14,2
+14,28,Tunisian,1,13,5
+14,28,Philippines,1,12,7
+14,28,Guadeloupe,1,11,0
+14,28,Kareem Nabeel Sulaiman,1,10,0
+14,28,Armenian,2,9,3
+14,28,Haitian,2,9,4
+14,28,Indonesia,2,9,5
+14,28,Polish,1,9,3
+14,28,Guinea,4,8,1
+14,28,Americans,3,7,3
+14,28,Ethan Zuckerman,1,7,1
+14,28,Latin American,2,7,0
+14,28,Martinique,1,7,1
+14,28,Moldova,1,7,2
+14,28,Evo Morales,1,6,2
+14,28,Indonesian,2,6,1
+14,28,Nepali,3,6,0
+14,28,Petersburg,2,6,1
+14,28,Irish Magyar,2,5,0
+14,28,Sean Roberts,3,5,0
+14,28,Yunus,4,5,0
+14,36,Malaysia,1,18,1
+14,36,Sudan,2,18,3
+14,36,Sri Lanka,1,17,2
+14,36,Serbia,2,14,6
+14,36,Singapore,1,14,2
+14,36,Tehran,1,13,1
+14,36,DANWEI,1,12,2
+14,36,Malaysian,1,10,1
+14,36,Peruvian,1,10,5
+14,36,Senegal,1,10,1
+14,36,United States,1,10,2
+14,36,Moscow,1,9,5
+14,36,Turkish,1,9,3
+14,36,Arabic,1,8,4
+14,36,Bulgaria,2,8,0
+14,36,Estonia,2,8,0
+14,36,Myanmar,2,8,21
+14,36,Venezuela,2,8,1
+14,36,Gaza,3,7,0
+14,36,Germany,4,7,0
+14,36,Haiti,1,7,4
+14,36,Jordanian,1,7,5
+14,36,Libya,1,7,4
+14,36,Malawi,1,7,2
+14,36,Pakistani Spectator,2,6,0
+14,36,Palestinians,1,6,1
+14,36,Touring Libyan Blogs,3,6,3
+14,36,Congolese,3,5,2
+14,36,Hamas,4,5,1
+14,36,Hungary,5,5,0
+14,36,Libyan,3,5,4
+14,36,Metroblogging Islamabad,5,5,0
+14,36,Nairobi,4,5,1
+14,36,Vietnam,1,5,0
+14,36,Washington,2,5,0
+14,36,Xiamen,4,5,0
+14,44,Argentina,1,26,8
+14,44,Ramadan,5,24,0
+14,44,India,1,19,4
+14,44,Japanese,1,16,8
+14,44,Kuwait,1,16,6
+14,44,Serbia,1,15,21
+14,44,English,1,12,11
+14,44,Eurasia,1,12,5
+14,44,Palestine,1,12,7
+14,44,Colombia,1,11,11
+14,44,Mahmoud Ahmadinejad,1,10,0
+14,44,Ecuador,1,9,6
+14,44,El Salvador,1,8,6
+14,44,Peruvian,1,7,5
+14,44,Grenadines,3,6,2
+14,44,Philippine,4,6,1
+14,44,Ahmadinejad,2,5,0
+14,52,Serbia,1,29,7
+14,52,Russian,1,21,10
+14,52,Taiwan,1,19,6
+14,52,Israeli,1,15,6
+14,52,Nazarian,1,12,1
+14,52,Bipasha Ray,5,11,0
+14,52,Serbian,1,10,2
+14,52,Eurasia,1,9,8
+14,52,Gaza,3,8,3
+14,52,Joshua Foust,1,8,0
+14,52,Peruvian,2,8,0
+14,52,Armenia Election Monitor,2,7,0
+14,52,Azerbaijani,1,7,2
+14,52,Iraqi,4,7,1
+14,52,Kazakh,2,7,1
+14,52,Nigerian,1,7,4
+14,52,Portugal,1,7,1
+14,52,Syrian,2,7,3
+14,52,Vincent,1,7,3
+14,52,Africa Cup of Nations,4,6,0
+14,52,Islamic,1,5,2
+14,52,White African,3,5,2
+14,60,Myanmar,1,25,1
+14,60,Colombia,1,18,7
+14,60,Nigeria,1,16,5
+14,60,Argentina,1,14,3
+14,60,Gay Armenia,1,12,4
+14,60,Malaysia,1,11,2
+14,60,Saudi,1,11,11
+14,60,Eurovision Song Contest,5,10,0
+14,60,Indonesia,1,9,3
+14,60,South African,5,9,4
+14,60,Tehran,1,9,1
+14,60,Portuguese,1,8,4
+14,60,Uzbekistan,3,8,0
+14,60,Chile,1,7,4
+14,60,Korean,3,7,1
+14,60,Patrick Frost,3,7,0
+14,60,Vexed Bermoothes,2,7,6
+14,60,Doha,4,6,0
+14,60,Libya,2,6,4
+14,60,Qatar,3,6,0
+14,60,Ethiopian,5,5,4
+14,60,Fernando Lugo,4,5,4
+14,60,Zeinobia,4,5,1
+14,68,South Ossetia,5,34,2
+14,68,Lebanon,2,28,4
+14,68,Olympics,5,24,0
+14,68,Morocco,1,20,11
+14,68,Olympic,4,16,0
+14,68,Ramadan,4,16,0
+14,68,Bahamas,1,15,7
+14,68,Beijing Olympics,5,14,0
+14,68,Cuban,1,14,9
+14,68,Georgian,1,14,2
+14,68,Poland,1,14,5
+14,68,Beijing,1,12,0
+14,68,Iraq,1,12,7
+14,68,Turkey,1,12,12
+14,68,Moroccan,1,11,4
+14,68,Tbilisi,1,11,2
+14,68,Living Guyana,2,10,2
+14,68,John McCain,2,9,0
+14,68,Haitian,1,8,5
+14,68,Cape Verde,2,7,0
+14,68,Carifesta,5,7,1
+14,68,Fiji,1,7,10
+14,68,Mexico City,1,7,1
+14,68,Serbian,1,7,7
+14,68,Michael,2,6,0
+14,68,British,3,5,3
+14,68,Uganda,3,5,2
+14,68,Yemen,2,5,0
+14,68,Zimbabwe,2,5,11
+14,76,Christmas,4,25,1
+14,76,Mexico,1,21,17
+14,76,Guadeloupe,1,18,3
+14,76,AIDS,1,17,2
+14,76,Syria,1,16,6
+14,76,Paraguay,1,15,5
+14,76,Turkey,3,15,3
+14,76,Brunei,1,14,2
+14,76,Guyana,1,13,10
+14,76,Mumbai,3,13,2
+14,76,Afghanistan,1,12,5
+14,76,Costa Rica,1,12,2
+14,76,Estonia,1,12,2
+14,76,French,1,12,9
+14,76,Baku,2,11,8
+14,76,DR Congo,4,11,1
+14,76,Hamas,1,10,1
+14,76,Myanmar,1,10,2
+14,76,Nigeria,1,10,3
+14,76,Ghana,2,9,2
+14,76,Zeinobia,2,9,2
+14,76,Armenians,2,8,3
+14,76,France,1,8,2
+14,76,Gaza Strip,3,8,1
+14,76,Grenadines,1,8,2
+14,76,Vietnam,2,8,0
+14,76,Bangladeshi,2,7,2
+14,76,Eastern Europe,1,7,4
+14,76,Zealand,1,6,1
+14,76,Congo,1,5,1
+14,76,Filipino,4,5,1
+14,76,Greece,4,5,0
+14,76,Muslims,4,5,1
+14,76,North Kivu,4,5,1
+14,84,Indian,1,24,9
+14,84,Indian Elections,4,16,0
+14,84,Thailand,1,16,3
+14,84,Americas,2,15,1
+14,84,French,1,12,7
+14,84,Kuwait,1,12,1
+14,84,Taliban,1,12,4
+14,84,Mahmoud Ahmadinejad,1,11,1
+14,84,Korea,3,10,4
+14,84,Lebanon,1,9,3
+14,84,Qatar,1,9,2
+14,84,South Korea,1,9,3
+14,84,Tunisia,1,9,2
+14,84,Hong Kong,2,8,6
+14,84,Liberia,2,8,0
+14,84,Macedonia,1,8,4
+14,84,Tunisian,1,8,1
+14,84,Yerevan,1,8,3
+14,84,London,1,7,1
+14,84,Pakistani,1,7,8
+14,84,Australia,2,5,1
+14,84,Mexico City,4,5,1
+14,84,Rwanda,2,5,0
+14,92,Iranian,1,22,11
+14,92,American,1,16,4
+14,92,Indian,1,15,11
+14,92,United States,1,15,4
+14,92,Bahrain,3,12,2
+14,92,Cuban,1,11,5
+14,92,H1N1,1,11,3
+14,92,AIDS,1,10,7
+14,92,East Timor,1,10,0
+14,92,Gaza,3,10,4
+14,92,Bolivia,1,9,2
+14,92,Moscow,1,9,13
+14,92,African,2,8,9
+14,92,Pakistani,4,8,4
+14,92,Iranians,2,7,0
+14,92,Taliban,3,7,3
+14,92,Armenian,5,6,2
+14,92,Brazilian,3,6,2
+14,92,Baku,4,5,1
+14,92,Caucasus Conflict,1,5,0
+14,92,Fiji,4,5,0
+14,92,Mauritania,3,5,1
+14,92,Tehran,3,5,3
+14,92,West Indies,1,5,3
+14,100,Poland,1,15,16
+14,100,Copenhagen,3,14,0
+14,100,Japanese,2,14,4
+14,100,Afghanistan,1,12,0
+14,100,Bermuda,1,12,6
+14,100,Bhutan,1,12,4
+14,100,Christmas,3,10,0
+14,100,AIDS,2,9,5
+14,100,Madagascar,2,8,3
+14,100,Cuban,1,7,6
+14,100,Malawi,3,7,3
+14,100,Pakistani,1,7,0
+14,100,Cameroon,5,6,0
+14,100,Thailand,2,6,7
+14,100,Europe,5,5,1
+14,100,Guyana,1,5,0
+14,100,Namibia,4,5,0
+14,100,Serbia,1,5,3
+14,108,Ukraine,1,19,5
+14,108,Poland,1,18,4
+14,108,Ghana,1,17,13
+14,108,Chilean,2,11,3
+14,108,Kazakhstan,1,11,5
+14,108,Saudi Arabia,1,11,3
+14,108,Uganda,1,10,5
+14,108,Barbados,4,9,6
+14,108,Guadeloupe,2,8,1
+14,108,Arabic,2,7,1
+14,108,Armenian,1,7,3
+14,108,Cuban,1,7,3
+14,108,Emin Milli,3,6,1
+14,108,AIDS,5,5,1
+14,108,Dominican Republic,4,5,2
+14,108,Qatar,2,5,2
+14,108,Sebastián Piñera,5,5,0
+14,116,Taiwan,1,27,10
+14,116,FIFA World Cup,4,20,0
+14,116,Philippines,1,16,9
+14,116,France,2,14,9
+14,116,Spanish,1,13,2
+14,116,Malaysia,1,12,8
+14,116,Nigerian,1,11,6
+14,116,Kyrgyzstan,1,10,4
+14,116,American,1,9,2
+14,116,South Korean,3,9,5
+14,116,Rwanda,3,8,4
+14,116,Algeria,2,7,1
+14,116,Caucasus,1,7,5
+14,116,FIFA,5,7,0
+14,116,British,2,6,1
+14,116,Brunei,1,6,3
+14,116,Colombian,1,6,0
+14,116,Nick Fielding,4,6,4
+14,116,Portuguese,1,6,2
+14,116,Belarus,2,5,0
+14,116,Paul,4,5,0
+14,124,Tanzania,2,29,4
+14,124,Peru,2,19,11
+14,124,Philippines,1,14,9
+14,124,Serbia,2,13,5
+14,124,Caucasus,1,12,5
+14,124,Moscow,2,12,6
+14,124,Madagascar,1,10,1
+14,124,Georgia,1,9,3
+14,124,Myanmar,1,9,6
+14,124,Nigerian,1,9,2
+14,124,Bermuda,2,8,3
+14,124,Nobel Prize,1,7,0
+14,124,Kyrgyzstan,3,5,5
+14,132,Bahrain,2,65,3
+14,132,Mubarak,2,23,0
+14,132,Yemen,1,22,2
+14,132,Brazilian,1,20,5
+14,132,Egyptians,2,20,2
+14,132,El Salvador,2,15,12
+14,132,Tahrir Square,2,15,2
+14,132,Hosni Mubarak,2,14,2
+14,132,Libyan,3,14,1
+14,132,Malaysia,1,13,9
+14,132,Venezuela,1,13,4
+14,132,Caribbean,1,12,7
+14,132,LiveJournal,1,11,2
+14,132,Moscow,1,11,3
+14,132,Saudi Arabia,4,11,4
+14,132,Portuguese,1,10,2
+14,132,South Korean,2,10,3
+14,132,Sudan,3,10,1
+14,132,Bahraini,2,9,0
+14,132,Cameroon,3,9,3
+14,132,Gaddafi,3,9,0
+14,132,Israel,2,9,2
+14,132,Korean,4,9,1
+14,132,Uzbekistan,2,9,8
+14,132,Macedonian,3,8,4
+14,132,Qatar,2,8,0
+14,132,Rwanda,1,8,3
+14,132,Al Jazeera,4,7,2
+14,132,Cambodia,2,7,4
+14,132,China Digital Times,2,7,1
+14,132,Malawi,1,7,5
+14,132,Manama,4,7,0
+14,132,Poland,1,7,3
+14,132,Wikileaks,4,7,2
+14,132,Algeria Protests,5,6,0
+14,132,Jordanians,3,6,0
+14,132,North Africa,3,6,1
+14,132,Tajikistan,3,6,0
+14,132,University of Puerto Rico,3,6,0
+14,132,Kenyans,1,5,1
+14,132,Polish,5,5,0
+14,132,Tahrir,2,5,0
+14,132,York Times,3,5,1
+14,140,El Salvador,1,18,5
+14,140,English,1,15,0
+14,140,Guatemala,1,15,7
+14,140,Tunisia,1,15,15
+14,140,Bermuda,1,13,3
+14,140,Uganda,1,12,6
+14,140,Hungary,1,11,6
+14,140,Syrian,2,11,3
+14,140,French,2,10,9
+14,140,Morocco,2,10,5
+14,140,Eurovision,1,8,1
+14,140,Kuwait,1,8,1
+14,140,Ivoire,1,7,1
+14,140,Palestine,1,7,2
+14,140,SlutWalks,1,7,1
+14,140,East Africa,2,5,0
+14,140,Europe,1,5,6
+14,140,FIFA,5,5,1
+14,140,Paris,1,5,6
+14,148,Ukraine,1,28,10
+14,148,Cameroon,2,21,2
+14,148,Chinese,1,18,5
+14,148,Ukrainian,1,13,3
+14,148,Madagascar,1,12,7
+14,148,Amazon,2,11,0
+14,148,Cameroon Elections,4,10,1
+14,148,Sri Lanka,2,10,4
+14,148,Bahamas,1,9,6
+14,148,Paris,1,9,4
+14,148,Uruguay,1,8,1
+14,148,Bulgaria,1,7,4
+14,148,Kenyan,2,7,1
+14,148,Uganda,3,7,5
+14,148,Cape Verde,2,5,1
+14,148,Lebanon,3,5,8
+14,148,Palestinian,2,5,2
+14,148,Tomyris,5,5,0
+14,148,Wikileaks,4,5,0
+14,156,Macedonia,1,25,4
+14,156,Puerto Rico,1,22,5
+14,156,Russia Elections,1,19,0
+14,156,Syria Protests,1,18,3
+14,156,Hong Kong,1,17,6
+14,156,Mexico,1,17,16
+14,156,Venezuela,2,14,2
+14,156,Slovakia,1,13,5
+14,156,Yemen,1,13,6
+14,156,Zambia,1,13,11
+14,156,Ethiopia,1,12,12
+14,156,Cambodia,1,11,2
+14,156,Hungary,1,11,2
+14,156,Madagascar,1,9,3
+14,156,Tehran,1,9,2
+14,156,Guatemala,1,8,4
+14,156,Nicaragua,1,8,2
+14,156,Turkey,1,8,3
+14,156,Africa Cup of Nations,3,7,0
+14,156,Bermuda,3,7,0
+14,156,Costa Rica,1,7,4
+14,156,SOPA,4,7,0
+14,156,Arab Spring,3,6,2
+14,156,Bahamas,4,6,4
+14,156,Grenadines,3,6,1
+14,156,Côte,3,5,4
+14,156,Greek,4,5,8
+14,156,Libya,4,5,0
+14,156,Morocco Protests,4,5,0
+14,164,Bulgaria,1,19,7
+14,164,Iranian,1,18,12
+14,164,Yemen,1,14,5
+14,164,Arab,1,12,7
+14,164,Egypt Elections,1,12,0
+14,164,France,1,11,10
+14,164,Palestine,1,10,5
+14,164,Germany,2,9,6
+14,164,Greek,3,9,3
+14,164,Panama,1,9,2
+14,164,Unzipped,2,9,3
+14,164,Yerevan,2,9,2
+14,164,Malawi,1,7,1
+14,164,Slovakia,1,7,0
+14,164,Tunisia Revolution,3,7,1
+14,164,NGOs,1,6,1
+14,164,Serbia,2,6,1
+14,164,Armenians,5,5,0
+14,164,Italy,5,5,3
+14,164,Lebanese,1,5,1
+14,172,London,1,38,2
+14,172,Colombia,2,28,3
+14,172,Venezuela,3,23,3
+14,172,Pussy Riot,3,21,0
+14,172,Syria,2,20,14
+14,172,Japanese,1,16,3
+14,172,Mexico,1,16,6
+14,172,Kyrgyzstan,1,15,4
+14,172,Bahrain,1,14,9
+14,172,Syria Protests,1,14,8
+14,172,Syrian,1,14,7
+14,172,Cuba,1,12,5
+14,172,Macedonia,1,12,4
+14,172,Armenia,4,10,1
+14,172,Colombian,1,10,2
+14,172,Tunisia,1,10,1
+14,172,Yemen,1,10,5
+14,172,Ecuador,2,9,5
+14,172,Germany,1,9,0
+14,172,Angola,2,8,5
+14,172,Bulgaria,3,8,0
+14,172,Indian,2,8,3
+14,172,Kenya,1,8,7
+14,172,Muslim,3,8,1
+14,172,Azerbaijan,4,7,1
+14,172,East Timor,2,7,3
+14,172,Guyana,1,7,0
+14,172,Ukrainian,2,7,0
+14,172,Tunisian,4,6,1
+14,172,Bahrain Protests,1,5,4
+14,172,Guinea,4,5,1
+14,180,Spanish,1,25,9
+14,180,Egypt,1,18,5
+14,180,Syria Deeply,3,17,0
+14,180,English,2,12,1
+14,180,Egyptian,1,11,2
+14,180,Singapore,1,11,2
+14,180,Bahrain,2,10,3
+14,180,Syria Protests,3,10,0
+14,180,Mauritania,3,9,0
+14,180,American,1,7,4
+14,180,Argentina,2,7,2
+14,180,Egyptians,1,7,0
+14,180,Christmas,3,6,0
+14,180,Mauritanian,1,6,0
+14,180,Yemen,3,6,7
+14,180,Afghanistan,3,5,1
+14,180,Chinese Communist Party,5,5,1
+14,180,Developing Latin America,3,5,1
+14,188,Brazilian,1,17,5
+14,188,Iran,1,14,5
+14,188,Pakistan,1,11,2
+14,188,Japan,1,9,5
+14,188,Tajikistan,1,9,2
+14,188,Alexey Navalny,3,8,9
+14,188,Australia,1,7,0
+14,188,Saudi Arabia,3,7,4
+14,188,Vietnamese,1,7,2
+14,188,Europe,5,6,2
+14,188,Venezuela,4,6,2
+14,188,Greek,5,5,1
+14,196,Peruvian,2,10,3
+14,196,Indonesia,1,9,6
+14,196,Japanese,1,8,3
+14,196,Peru,2,8,2
+14,196,Cairo,5,6,5
+14,196,Puerto Rico,1,6,2
+14,196,Taiwan,1,6,3
+14,196,Turkey,1,5,1
+14,204,Nelson Mandela,3,12,0
+14,204,Haiyan,1,11,0
+14,204,Indonesia,2,8,2
+14,204,Saudi Arabia,2,7,4
+14,204,South Africa,3,7,2
+14,204,Cairo,1,6,1
+14,204,Benin,5,5,0
+14,212,South Korea,2,15,2
+14,212,GV Face,1,13,1
+14,212,Taiwan,2,13,0
+14,212,Syria,1,12,5
+14,212,Madagascar,1,10,3
+14,212,Vybz Kartel,4,10,0
+14,212,Japan,2,9,1
+14,212,Macedonia,1,8,1
+14,212,Indian,2,7,2
+14,212,Iran,1,7,2
+14,212,Iranian,1,7,0
+14,212,Kiev,3,6,0
+14,220,Gaza,2,39,1
+14,220,World Cup,3,34,0
+14,220,Brazil,1,28,2
+14,220,Israeli,1,14,2
+14,220,Spanish,2,13,4
+14,220,Argentina,4,12,4
+14,220,Tajikistan,1,12,1
+14,220,Iraq,1,10,1
+14,220,Cuba,2,9,1
+14,220,Cameroon,2,8,0
+14,220,United States,1,8,3
+14,220,Colombian,4,7,3
+14,220,FIFA World Cup Brazil,4,7,0
+14,220,São Paulo,3,7,1
+14,220,Vladimir Putin,3,6,4
+14,220,Chilean,1,5,0
+14,220,France,5,5,5
+14,220,French-language,5,5,1
+14,220,Muslims,3,5,1
+14,228,Hong Kong,1,22,4
+14,228,Mexico,1,17,2
+14,228,Japan,2,15,5
+14,228,Mexican,1,13,5
+14,228,China,1,10,4
+14,228,GV Face,2,8,1
+14,228,Thailand,1,8,4
+14,228,English,2,5,3
+14,236,ISIS,1,18,5
+14,236,Japan,1,12,8
+14,236,Egypt,1,9,2
+14,236,Africa,3,8,6
+14,236,Iranian,3,8,7
+14,236,Vladimir Putin,1,7,1
+14,236,Boko Haram,3,6,0
+14,236,Charlie Hebdo,3,6,1
+14,236,Tajik,2,6,0
+14,236,Egyptian,3,5,4
+14,244,Ethiopia,1,11,0
+14,244,Myanmar,1,11,2
+14,244,Chinese,2,10,5
+14,244,FIFA,3,10,0
+14,244,Nepal,1,8,3
+14,244,Saudi Arabia,1,8,2
+14,244,Ukraine,1,8,6
+14,244,Israel,1,6,1
+14,244,Pakistan,2,6,1
+14,244,South Africa,3,6,1
+14,244,Turkey,2,6,1
+14,244,Pakistani,5,5,1
+14,252,Chinese,1,8,9
+14,252,Syrian,2,6,3
+14,260,Russia,1,15,8
+14,260,Mexico,1,13,10
+14,260,Brazilian,3,8,1
+14,268,Macedonia,2,8,1
+14,268,Pakistan,1,8,1
+14,268,Africa,2,7,0
+14,276,Hong Kong,1,15,5
+14,276,Japanese,1,11,5
+14,276,Brazil,2,9,1
+14,284,Russia,1,18,12
+14,284,Japan,1,11,5
+14,284,Iran,1,8,2
+14,284,Bangladesh,1,7,1
+14,284,Macedonian,1,6,1
+14,284,Macedonia,4,5,0
+14,292,Russian,1,15,3
+14,292,Venezuela,3,9,4
+14,292,Iranian,1,7,0
+14,300,China,1,18,5
+14,300,Syrian,2,7,0
+14,300,Venezuela,3,5,1
+14,308,India,2,6,1
+14,308,Indian,1,5,2
+14,316,Japan,1,8,2
+14,316,Spain,2,6,1
+14,332,Trinidad,2,6,4
+14,340,China,1,10,4
+14,340,Nigeria,2,10,3
+14,340,Caribbean,5,8,1
+14,340,Russia,3,7,2
+14,348,Hong Kong Free Press,1,9,2
+14,348,Russian,1,9,4
+14,348,Tiananmen Massacre,3,8,0
+14,348,Taiwan,1,7,0
+14,356,Advox Netizen Report,2,9,0
+14,356,Cameroon,3,6,1
+14,364,Chinese,1,17,3
+14,364,Caribbean,1,11,9
+14,364,Pakistan,1,11,2
+14,364,Taiwan,2,10,3
+14,364,Bangladesh,1,6,1
+14,372,Ai Xiaoming,3,14,0
+14,372,Caribbean,1,14,4
+14,372,Trinidad,1,10,8
+14,372,Metamorphosis Foundation,2,9,3
+14,372,Latin America,3,8,0
+14,372,Nepal,3,8,1
+14,372,Russia,3,8,1
+14,380,Belarus,1,16,5
+14,380,Chinese,1,12,4
+14,380,Trinidad,3,11,7
+14,380,United States,2,9,2
+14,380,Sudan,3,8,1
+14,388,Caribbean,3,12,3
+14,388,Australian,1,6,0
+14,388,Belarus,4,5,3
+14,396,Grenadines,1,8,1
+14,404,Hong Kong,1,16,6
+14,404,Hong Kong Free Press,1,7,1
+14,404,Caribbean,2,6,8
+14,404,Indian,1,6,1
+14,404,English,3,5,0
+14,404,Kyrgyzstan,2,5,0
+14,412,COP26,4,9,0
+14,412,Chinese,2,7,6
+14,412,El Salvador,1,5,0
+14,412,Philippines,1,5,0
+14,428,Turkey,1,13,3
+14,428,Ukraine,2,11,9
+14,428,China,1,9,4
+14,428,Turkish,1,8,2
+14,428,Hong Kong,4,6,4
+14,436,Brazil,2,10,4
+14,436,Iran,1,10,1
+14,436,Brazilian,3,8,0
+14,444,Ukraine,1,22,13
+14,444,China,1,16,9
+14,444,Trinidad,1,14,3
+14,444,COVID-19,2,7,1
+14,444,India,3,6,2
+14,444,Brazil,2,5,1
+14,444,Tobago Carnival,5,5,0
+14,452,Ukrainian,1,15,4
+14,452,Turkey,1,14,4
+14,452,Unfreedom Monitor,1,14,0
+14,452,Nathan Matias,3,12,0
+14,452,Caribbean,1,10,2
+14,460,China,1,12,0
+14,460,Ukraine,1,12,3
+14,476,Caribbean,1,9,3
+14,476,Gaza,2,6,0
+14,484,Venezuela,3,10,0
+14,484,Azerbaijan,1,7,6
+14,484,China,2,7,3
+14,484,Bangladesh,1,6,1
+14,484,Civic Media Observatory,3,6,2
+14,484,Paris,2,6,0
+14,484,Paris Olympic Games,5,6,0
+14,500,China,1,15,9
+14,500,Trinidad,1,9,2
+14,500,Turkey,2,9,4
+14,500,Nepal,1,6,2

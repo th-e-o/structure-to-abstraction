@@ -1,0 +1,15 @@
+writer,reader,contrast,n,diff,lo,hi,p
+gemma4-26b-moe,mistral-5-nano,"snapshots, weak - strong",28,-0.1375,-0.1714,-0.1018,0.0
+gemma4-26b-moe,mistral-5-nano,"snapshots, episode - reverses",28,-0.1214,-0.1643,-0.0786,0.0
+gemma4-26b-moe,mistral-5-nano,"snapshots, vanishes - appears",28,-0.2107,-0.2714,-0.15,0.0
+gemma4-26b-moe,mistral-5-nano,"log, weak - strong",42,-0.244,-0.2821,-0.2048,0.0
+gemma4-26b-moe,mistral-5-nano,"log, episode - reverses",42,-0.069,-0.1214,-0.019,0.0158
+gemma4-26b-moe,mistral-5-nano,"log, vanishes - appears",42,0.1048,0.0262,0.181,0.0168
+gemma4-26b-moe,mistral-5-nano,"all changes, log - snapshots",27,0.0954,0.0648,0.1259,0.0001
+gemma4-26b-moe,qwen4-35b-moe,"snapshots, weak - strong",48,-0.1031,-0.1292,-0.0781,0.0
+gemma4-26b-moe,qwen4-35b-moe,"snapshots, episode - reverses",48,-0.1188,-0.1521,-0.0875,0.0
+gemma4-26b-moe,qwen4-35b-moe,"snapshots, vanishes - appears",48,-0.1917,-0.2376,-0.1458,0.0
+gemma4-26b-moe,qwen4-35b-moe,"log, weak - strong",48,-0.2281,-0.2656,-0.1906,0.0
+gemma4-26b-moe,qwen4-35b-moe,"log, episode - reverses",48,-0.0833,-0.1375,-0.0312,0.0054
+gemma4-26b-moe,qwen4-35b-moe,"log, vanishes - appears",48,0.1062,0.0354,0.1792,0.008
+gemma4-26b-moe,qwen4-35b-moe,"all changes, log - snapshots",48,0.1031,0.0771,0.1292,0.0

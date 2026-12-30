@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Keeping track of the news over time | Graphs and LLM summaries</title>
+<meta name="description" content="Can a program choose the topics to follow, and what does a model forget when it keeps its own running note?">
+<link rel="alternate" hreflang="en" href="following.html"><link rel="alternate" hreflang="fr" href="fr/following.html">
+<link rel="stylesheet" href="assets/site.css"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="side" aria-label="Pages"><a class="brand" href="index.html">Graphs and LLM summaries</a><ul><li><a href="index.html">Overview</a></li><li><a href="guide.html">Explained simply</a></li></ul><p>Results</p><ul><li><a href="new-model.html">Summarize or list?</a></li><li><a href="order.html">Order in the prompt</a></li><li><a href="omissions.html">What gets left out</a></li><li><a href="abstraction.html">Abstraction or loss?</a></li><li><a href="logic.html">Checked by logic</a></li><li><a href="regular.html">Anything to condense?</a></li><li><a href="evolving.html">When the graph evolves</a></li><li><a href="following.html" aria-current="page">Following the news</a></li><li><a href="reproduction.html">Reproducing the paper</a></li><li><a href="studies.html">Exploratory studies</a></li></ul><p>Reference</p><ul><li><a href="method.html">Limits and method</a></li><li><a href="dashboard/graph_linkage_explorer.html">Graph explorer</a></li></ul></nav>
+<div class="bar"><details class="top"><summary>Menu: Following the news</summary><nav aria-label="Pages"><ul><li><a href="index.html">Overview</a></li><li><a href="guide.html">Explained simply</a></li></ul><p>Results</p><ul><li><a href="new-model.html">Summarize or list?</a></li><li><a href="order.html">Order in the prompt</a></li><li><a href="omissions.html">What gets left out</a></li><li><a href="abstraction.html">Abstraction or loss?</a></li><li><a href="logic.html">Checked by logic</a></li><li><a href="regular.html">Anything to condense?</a></li><li><a href="evolving.html">When the graph evolves</a></li><li><a href="following.html" aria-current="page">Following the news</a></li><li><a href="reproduction.html">Reproducing the paper</a></li><li><a href="studies.html">Exploratory studies</a></li></ul><p>Reference</p><ul><li><a href="method.html">Limits and method</a></li><li><a href="dashboard/graph_linkage_explorer.html">Graph explorer</a></li></ul></nav></details>
+<div class="lang" role="group" aria-label="Language"><a href="fr/following.html" lang="fr" hreflang="fr" title="Français">FR</a><a href="following.html" lang="en" hreflang="en" title="English" aria-current="true">EN</a></div></div>
+<main id="main"><h1>Keeping track of the news over time</h1>
+<p class="lead">Can a program choose the topics to follow, and what does a model forget when it keeps its own running note?</p>
+<p>To tell how the news evolved, a program can count the topics first, and an LLM can write from that count. Our <a href="evolving.html#articles">earlier test</a> gave the program the names of the topics to follow. Here we ask what happens when nobody gives them, and when the model can no longer reread everything. All the briefs on this page were written and read by free, open models from several providers.</p>
+
+<h2>A program finds some of the right topics by itself</h2>
+<p>Editors of Wikinews file each article under categories. This gives an independent record of the topics that entered or left the news. A program that sees only the articles must pick 10 topics and say which way they move. We tuned it on articles before 2008 and tested it once on later ones.</p>
+<div class="scroll"><table><thead><tr><th>How the 10 topics are chosen</th><th>Editors' changes found</th></tr></thead><tbody>
+<tr><td>Clear entries and exits first, then strongest bursts</td><td>40%</td></tr>
+<tr><td>Most frequent names</td><td>17%</td></tr>
+<tr><td>Names drawn at random</td><td>14%</td></tr>
+</tbody></table></div>
+<p>The program does better than the most frequent names by 22 points (95% interval 9 to 38, p = 0.014) and better than chance by 25 (p = 0.010). There are only 11 test windows of 16 weeks, so the size of the gain is uncertain.</p>
+
+<h2>But the brief gains little from it</h2>
+<p>We gave the list to a model with all the articles of the window, and asked for a brief of about 300 words. Two other models then read the brief and said which changes it states. Ranges show the two readers.</p>
+<div class="scroll"><table><thead><tr><th>Editors' changes stated in the brief</th><th>Written by <code>gemma4-26b-moe</code></th><th>Written by <code>deepseek-4-1-flash</code></th></tr></thead><tbody>
+<tr><td>Articles only</td><td>7 to 8%</td><td>10 to 14%</td></tr>
+<tr><td>With 10 topics chosen by program</td><td>13 to 17%</td><td>20 to 22%</td></tr>
+<tr><td>With 20 topics, after a small model filed each article by subject</td><td>22 to 23%</td><td>26 to 29%</td></tr>
+<tr><td>With the editors' own topics</td><td>52 to 57%</td><td>81 to 82%</td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>With 10 topics, a gain is not established.</strong> With 20 topics the gain is always about 10 to 14 points, but it does not pass our threshold every time. It did for the first writer (p &lt; 0.01 with both readers). It did not when we had the same briefs read again with the topics in another order (p = 0.07 with one reader), nor for the second writer (p = 0.03 and 0.07).</li>
+<li><strong>Choosing the topics is the weak link.</strong> When the list has the right topics, the model uses it. Half of the editors' changes match no proper name that a program could follow in the articles, for example "Software".</li>
+<li><strong>Letting a small model file the articles by subject did not find more changes.</strong> It looked better on the early years. On the later ones the difference is &minus;6 points (p = 0.69).</li>
+</ul>
+
+<h2>A short silence is not an ending</h2>
+<p>When a topic followed by Global Voices goes silent for one week, it comes back within four weeks in 77% of cases. After three silent weeks it still does in 55%, and after five in 36%. A program should therefore say "silent for three weeks", not "over".</p>
+
+<h2 id="memory">A note updated week after week loses changes</h2>
+<p>In practice, nobody rereads the whole archive each week. We took the 77 press reviews of the earlier test, with their 95 known events, and showed the articles one period at a time. The model keeps a note of at most 250 words and rewrites it at each of the 8 periods. The final brief is written from that note alone.</p>
+<div class="scroll"><table><thead><tr><th>Entries and exits stated in the brief, <code>gemma4-26b-moe</code></th><th>Reader 1</th><th>Reader 2</th></tr></thead><tbody>
+<tr><td>All the articles at once</td><td>52%</td><td>53%</td></tr>
+<tr><td>One separate note per period</td><td>41%</td><td>41%</td></tr>
+<tr><td>One note, updated each period</td><td>35%</td><td>41%</td></tr>
+<tr><td>One table kept by the model: topic, first and last period</td><td>48%</td><td>44%</td></tr>
+<tr><td>The same table, its topics then counted by a program</td><td>64%</td><td>58%</td></tr>
+<tr><td>The updated note, plus counts for topics that we name</td><td>95%</td><td>96%</td></tr>
+</tbody></table></div>
+<p>The updated note loses 12 to 18 points against reading everything (p &lt; 0.01 with both readers). Adding a list of counted topics removes the loss. That list names the topics to follow, so the model mostly has to copy it: the result shows that the count is a safe place to keep the changes, not that the model understands them better.</p>
+
+<h2 id="names">The model names the topics, a program dates them</h2>
+<p>We then asked the model to keep a table instead of a text, with each topic and the first and last period it was seen. The gain is clear with one reader only, so it is not established. The tables show why: they contain about two thirds of the topics that enter or leave, but often give the wrong dates. For a topic that enters the news, the first period is right to within one in only 44% of cases.</p>
+<p>So we split the work. The model writes the table, then a program looks up the topics of that table in the articles and counts them. <strong>Nobody gives any topic name.</strong> The brief states 58 to 64% of the entries and exits, 15 points more than with the table alone (p &lt; 0.001 with both readers), and at least as many as when the model reads everything. It also says less often that a lasting topic enters or leaves (5 to 6%, against 8 to 11% with the table alone).</p>
+<h3>A second model repeats most of this</h3>
+<p>We ran <code>qwen4-35b-moe</code> on the first 40 reviews, with 53 events. Fewer than planned, because the free service was slow; we decided this before seeing any result. Ranges show the two readers.</p>
+<div class="scroll"><table><thead><tr><th>Entries and exits stated in the brief</th><th>Written by <code>qwen4-35b-moe</code></th></tr></thead><tbody>
+<tr><td>All the articles at once</td><td>56 to 57%</td></tr>
+<tr><td>One note, updated each period</td><td>25 to 26%</td></tr>
+<tr><td>One table kept by the model</td><td>61 to 63%</td></tr>
+<tr><td>The same table, its topics then counted by a program</td><td>70 to 74%</td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>The updated note loses even more,</strong> 30 points (p &lt; 0.001 with both readers).</li>
+<li><strong>The table alone helps this model a lot,</strong> 35 to 36 points more than the note (p &lt; 0.001). But it wrongly says that 13 to 19% of the lasting topics enter or leave. The count brings this down to about 9%.</li>
+<li><strong>The step from the table to the counted table is smaller here,</strong> 8 to 13 points, and passes our threshold with one reader only (p = 0.008 and 0.09).</li>
+<li><strong>Counted table against updated note: the gain is large for both models and all readers,</strong> 17 to 48 points (p &lt; 0.001). We had not planned this comparison as a main test.</li>
+</ul>
+<p>One caution: the events of this test were themselves found by counting names, which favours a program that counts names.</p>
+<p>So we also ran it against the editors' categories, which come from no count. The model reads the articles and names 30 topics, and the program dates them. The brief then states 19 to 22% of the editors' changes, against 9% with the articles alone. This passes our threshold with one reader (p = 0.007) and just misses it with the other (p = 0.051), so this first test does not establish it. It does no better than the 20 topics chosen by program in the table above.</p>
+<p>We then repeated the test on 26 shorter windows, of 8 weeks each, with 101 changes. The gain holds with both readers: 11 to 18% of the changes stated, against 1 to 2% (p = 0.006 and 0.002). With <code>deepseek-4-1-flash</code> as the writer, the gain is smaller, 4 and 9 points, and is not established (p = 0.22 and 0.07). So the result depends on the model. For the first model it remains small, and it has a cost: the brief also says more often that a lasting topic enters or leaves (13 to 15%, against 7 to 9%).</p>
+<p>Why so little? In the first test, 63% of the editors' changes match no topic on the list that the model and the program made. When a change is on the list, with the right direction, the brief states it about half the time. Otherwise it almost never does. The loss happens mostly when topics are chosen, before the brief is written.</p>
+
+<h2 id="order">What comes first survives better, for one model of two</h2>
+<p>We repeated the <a href="order.html">order test</a> on real articles: 24 press reviews of 4 topics with 6 articles each, every topic taking each place in turn, and a brief of about 150 words. With <code>gemma4-26b-moe</code>, 69 to 71% of the articles listed first are reported, against 59 to 67% elsewhere: a gain of 6 to 8 points (p &lt; 0.01 with both readers). With <code>deepseek-4-1-flash</code> there is no difference, but it reports about 96% of the articles, so there was almost nothing to lose.</p>
+
+<h2>Limits</h2>
+<ul>
+<li>The editors' categories are a reference, not the truth. Two editors could file the same article differently.</li>
+<li>The models may have seen Wikinews during training.</li>
+<li>"Leaves the news" means that these two outlets hardly mention the topic any more.</li>
+</ul>
+<p>Protocols, briefs and tables: <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/evolution/topics"><code>evolution/topics/</code></a>, <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/evolution/memory"><code>evolution/memory/</code></a> and <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/evolution/free"><code>evolution/free/</code></a>. Each protocol was committed before the calls it describes.</p>
+
+<p class="pager"><a href="reproduction.html">Next: Reproducing the paper</a></p>
+<footer>An independent check of <a href="https://neurips.cc/virtual/2026/164818"><em>From Structure Explicitation to Abstraction in LLM Processing of Knowledge Graphs</em></a> by Max Marian and Subati Abulikemu (<a href="https://github.com/dr-macro/structure-to-abstraction">original code</a>). This site is not by the authors.</footer></main></div></body></html>

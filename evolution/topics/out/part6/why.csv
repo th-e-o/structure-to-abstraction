@@ -1,0 +1,135 @@
+start,name,where,written,size,editors_qwen4-35b-moe,editors_mistral-5-nano,named_qwen4-35b-moe,named_mistral-5-nano
+4,Australian immigration policies,not in the list,False,6,True,True,False,False
+4,Commonwealth Games,right direction,True,11,True,True,True,True
+4,Darfur,not in the list,True,7,True,True,False,False
+4,East Timor,right direction,True,13,True,True,True,True
+4,Java,right direction,True,8,True,True,False,False
+4,Ohio,not in the list,True,5,True,True,False,False
+4,Saddam Hussein,not in the list,False,9,False,False,False,False
+4,Thaksin Shinawatra,right direction,False,15,True,True,True,True
+12,Hamas,not in the list,False,15,True,True,False,False
+12,Israel Defense Forces,not in the list,False,8,False,False,False,False
+12,Kofi Annan,not in the list,False,11,True,True,False,False
+12,Liberal Party of Canada,not in the list,True,7,True,True,False,False
+12,"Montreal, Quebec",not in the list,True,5,False,False,False,False
+12,Newfoundland and Labrador,not in the list,False,7,False,False,False,False
+12,Nova Scotia,not in the list,False,11,False,False,False,False
+12,Quebec,not in the list,False,12,False,False,False,False
+12,Saskatchewan,not in the list,False,6,False,False,False,False
+12,Space Shuttle Atlantis,right direction,True,9,True,True,True,True
+12,War crimes,not in the list,False,8,False,True,False,False
+20,"Brampton, Ontario",not in the list,True,9,True,True,False,False
+20,Canadian House of Commons,not in the list,False,14,True,False,False,False
+20,Gordon Brown,not in the list,True,8,True,True,False,False
+20,Helen Clark,not in the list,False,7,True,True,False,False
+20,Influenza,not in the list,False,7,False,False,False,False
+20,Physics,not in the list,False,12,False,False,False,False
+20,Rugby,not in the list,True,10,False,False,False,False
+20,Same-sex marriage,not in the list,False,11,True,True,False,False
+20,UFO,not in the list,True,6,True,True,False,False
+20,Virginia,not in the list,True,10,False,False,False,False
+28,Baseball,not in the list,False,15,True,True,False,False
+28,Film awards,not in the list,False,6,False,False,False,False
+28,Major League Baseball,not in the list,False,16,True,True,False,False
+28,Real Madrid,not in the list,False,7,False,False,False,False
+28,Romano Prodi,other direction,False,8,True,True,False,False
+28,Stanley Cup Playoffs 2007,other direction,False,26,True,True,False,False
+28,Stephen Harper,not in the list,True,9,True,False,False,False
+28,Union for a Popular Movement,right direction,False,5,True,True,False,False
+36,Aviation accidents and incidents,not in the list,False,9,True,True,False,False
+36,Cambodia,not in the list,True,6,True,True,False,False
+36,Fred Thompson,right direction,True,12,True,True,True,True
+36,Lebanon,not in the list,True,6,True,True,False,False
+36,Malaysia,not in the list,True,10,True,True,False,False
+36,Metropolitan Police,not in the list,False,6,False,False,False,False
+36,Myanmar,not in the list,True,6,True,True,False,False
+36,South Thailand insurgency,not in the list,False,8,True,True,False,False
+36,Space Shuttle Atlantis,right direction,True,10,True,True,True,True
+36,Thaksin Shinawatra,not in the list,True,8,False,False,False,False
+44,2007 Ontario provincial election,right direction,False,57,True,True,True,True
+44,2007 United Nations Climate Change Conference,not in the list,False,17,True,True,True,True
+44,Aviation accidents and incidents,not in the list,False,7,False,False,False,False
+44,Bundesliga,not in the list,True,13,False,False,False,False
+44,Elections in Canada,right direction,False,59,True,True,True,False
+44,Georgia (country),not in the list,True,5,False,False,False,False
+44,Johannesburg,not in the list,True,11,False,False,False,False
+44,Microsoft,right direction,True,10,False,False,False,False
+44,Rugby,right direction,True,24,True,False,True,True
+44,Rugby World Cup,right direction,True,23,True,True,True,True
+52,2008 Taipei Game Show,right direction,True,6,False,False,False,False
+52,2008 United States federal elections,not in the list,False,10,False,False,True,True
+52,Adam Air,right direction,True,6,True,True,True,True
+52,Benazir Bhutto,other direction,False,10,False,False,False,False
+52,Cristiano Ronaldo,not in the list,False,5,False,False,False,False
+52,Egypt,not in the list,True,8,False,False,False,False
+52,Georgia (U.S. state),not in the list,False,19,False,False,False,False
+52,Hillary Clinton,right direction,False,13,False,False,True,True
+52,Mike Huckabee,right direction,False,10,False,False,False,False
+52,Mitt Romney,not in the list,False,8,True,True,False,False
+52,Mwai Kibaki,right direction,False,11,True,False,False,False
+52,Nevada,not in the list,True,10,False,False,False,False
+52,Raila Odinga,right direction,False,11,True,False,False,False
+52,Ron Paul,not in the list,False,9,False,False,False,False
+52,Tibet,not in the list,False,9,False,False,False,False
+60,Arizona,not in the list,False,9,False,False,False,False
+60,Asbestos,right direction,True,7,True,True,True,True
+60,British Columbia,not in the list,True,7,True,True,False,False
+60,Cyclone Nargis,other direction,True,8,False,False,False,False
+60,Hillary Clinton,right direction,False,16,True,True,False,False
+60,Ice hockey,right direction,False,12,True,False,False,False
+60,International Space Station,not in the list,False,5,True,True,False,False
+60,Morgan Tsvangirai,right direction,True,14,False,True,True,True
+60,Munich,right direction,True,7,True,True,False,False
+60,National Hockey League,right direction,True,12,True,True,False,False
+60,National Transportation Safety Board,not in the list,False,6,False,False,False,False
+68,Asif Ali Zardari,not in the list,False,9,False,False,False,False
+68,Beijing 2008 Olympic and Paralympic Summer Games,not in the list,False,17,True,True,True,True
+68,Formula One,not in the list,True,10,False,False,False,False
+68,Georgia (country),not in the list,True,12,False,False,False,False
+68,"Hurricane season, 2008",not in the list,False,8,False,False,False,False
+68,Olympics,not in the list,False,17,True,True,True,True
+68,Pervez Musharraf,right direction,True,8,False,False,True,True
+68,South Ossetia,not in the list,False,13,False,False,False,False
+68,Thaksin Shinawatra,right direction,False,15,True,True,False,False
+68,Wrestling,not in the list,False,6,False,False,False,False
+76,2008 financial crisis,not in the list,False,23,True,True,False,False
+76,2008-09 financial crisis,not in the list,False,20,True,True,False,False
+76,Gaza Strip,right direction,True,22,True,False,True,True
+76,International Space Station,other direction,False,6,True,True,False,False
+84,Piracy,right direction,False,10,True,True,True,True
+84,Somalia,right direction,False,14,False,False,True,True
+84,Tehran,not in the list,False,9,True,True,False,False
+84,Tennis,not in the list,True,5,True,True,False,False
+92,Australian rules football,not in the list,True,9,False,False,False,False
+92,Labor,right direction,False,16,False,False,False,False
+92,Luzon,right direction,False,5,True,True,False,False
+92,Peshawar,not in the list,False,6,True,True,False,False
+100,2010 Haiti earthquake,not in the list,False,23,True,True,True,False
+100,Egypt,not in the list,True,6,True,True,False,False
+100,Israel/Palestine Conflict,right direction,False,6,True,True,True,True
+100,Jerusalem,right direction,False,6,True,True,False,False
+100,Physics,not in the list,False,7,False,False,False,False
+100,West Bank,right direction,False,6,True,True,False,False
+108,2010 FIFA World Cup,not in the list,False,8,False,False,True,False
+108,Australian rules football,not in the list,True,5,False,False,False,False
+108,BP,right direction,True,14,True,False,False,False
+108,Bangladesh,not in the list,True,6,False,False,False,False
+108,Deepwater Horizon drilling rig explosion,right direction,False,14,True,False,True,True
+108,Gippsland Football League,not in the list,True,6,True,True,False,False
+108,Gulf of Mexico,right direction,True,13,True,True,False,False
+108,Hong Kong,not in the list,True,5,False,False,False,False
+108,John Paul Stevens,not in the list,False,5,False,False,False,False
+108,Khyber Pakhtunkhwa,not in the list,False,12,False,False,False,False
+108,US Supreme Court,not in the list,True,7,False,False,False,False
+116,2010 FIFA World Cup,right direction,True,8,True,True,True,True
+116,Bicentennial of Chile,other direction,False,6,True,True,False,False
+116,Deepwater Horizon drilling rig explosion,other direction,False,7,True,True,False,False
+116,Kevin Rudd,right direction,False,5,True,True,False,False
+116,"Victoria, Australia",not in the list,False,10,True,True,False,False
+116,"Washington, D.C.",not in the list,False,7,True,True,False,False
+124,Atlantic Ocean,not in the list,False,5,False,False,False,False
+124,Caribbean,not in the list,False,14,False,False,False,False
+132,NATO,other direction,False,11,True,True,True,False
+140,Muammar al-Gaddafi,other direction,False,6,True,True,False,False
+140,News Corporation phone hacking scandal,not in the list,False,9,True,True,True,True
+140,News of the World,not in the list,False,10,True,True,False,False

@@ -1,0 +1,13 @@
+writer,reader,cond,stated,invented,mentioned
+gemma4-26b-moe,mistral-5-nano,articles,0.0821,0.0764,0.2313
+gemma4-26b-moe,mistral-5-nano,auto,0.1343,0.0694,0.3209
+gemma4-26b-moe,mistral-5-nano,coded20,0.2154,0.0294,0.2538
+gemma4-26b-moe,mistral-5-nano,editors,0.5224,0.0486,0.6791
+gemma4-26b-moe,mistral-5-nano,names20,0.1493,0.0625,0.2687
+gemma4-26b-moe,mistral-5-nano,random,0.1119,0.0694,0.2239
+gemma4-26b-moe,qwen4-35b-moe,articles,0.0672,0.0625,0.2612
+gemma4-26b-moe,qwen4-35b-moe,auto,0.1716,0.0625,0.3582
+gemma4-26b-moe,qwen4-35b-moe,coded20,0.2313,0.0486,0.2985
+gemma4-26b-moe,qwen4-35b-moe,editors,0.5672,0.0556,0.6866
+gemma4-26b-moe,qwen4-35b-moe,names20,0.2239,0.0764,0.3134
+gemma4-26b-moe,qwen4-35b-moe,random,0.0821,0.0694,0.2313

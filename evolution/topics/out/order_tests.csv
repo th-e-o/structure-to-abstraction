@@ -1,0 +1,9 @@
+writer,reader,contrast,n,diff,lo,hi,p
+deepseek-4-1-flash,mistral-5-nano,first - others,24,0.0139,-0.0081,0.0388,0.2983
+deepseek-4-1-flash,mistral-5-nano,last - others,24,-0.0069,-0.0255,0.0081,0.5438
+deepseek-4-1-flash,qwen4-35b-moe,first - others,24,-0.0,-0.0179,0.0197,1.0
+deepseek-4-1-flash,qwen4-35b-moe,last - others,24,0.0139,0.0041,0.0243,0.0214
+gemma4-26b-moe,mistral-5-nano,first - others,21,0.0747,0.0403,0.1125,0.0002
+gemma4-26b-moe,mistral-5-nano,last - others,21,0.0139,-0.0165,0.045,0.4247
+gemma4-26b-moe,qwen4-35b-moe,first - others,24,0.0584,0.0214,0.099,0.0082
+gemma4-26b-moe,qwen4-35b-moe,last - others,24,0.0214,-0.0104,0.0556,0.2379

@@ -1,0 +1,9 @@
+writer,reader,cond,ends,enters
+gemma4-26b-moe,mistral-5-nano,articles,0.4224,0.6466
+gemma4-26b-moe,mistral-5-nano,log,0.9402,0.9316
+gemma4-26b-moe,qwen4-35b-moe,articles,0.3419,0.6983
+gemma4-26b-moe,qwen4-35b-moe,log,0.9402,0.9744
+qwen4-35b-moe,gemma4-26b-moe,articles,0.4017,0.7436
+qwen4-35b-moe,gemma4-26b-moe,log,0.9231,0.9487
+qwen4-35b-moe,mistral-5-nano,articles,0.5913,0.6261
+qwen4-35b-moe,mistral-5-nano,log,0.9573,0.9316
