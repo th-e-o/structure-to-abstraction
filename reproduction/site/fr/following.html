@@ -60,6 +60,33 @@
 <p>Nous avons ensuite répété le test sur 26 fenêtres plus courtes, de 8 semaines chacune, avec 101 changements. Le gain tient avec les deux lecteurs : 11 à 18 % des changements énoncés, contre 1 à 2 % (p = 0,006 et 0,002). Avec <code>deepseek-4-1-flash</code> comme rédacteur, le gain est plus faible, 4 et 9 points, et n'est pas établi (p = 0,22 et 0,07). Le résultat dépend donc du modèle. Pour le premier, le gain reste petit, et il a un coût : la note dit aussi plus souvent à tort qu'un sujet durable entre ou sort (13 à 15 %, contre 7 à 9 %).</p>
 <p>Pourquoi si peu ? Dans le premier test, 63 % des changements des rédacteurs ne correspondent à aucun sujet de la liste établie par le modèle et le programme. Quand un changement y figure, avec le bon sens, la note l'énonce environ une fois sur deux. Sinon, presque jamais. La perte a donc lieu surtout au moment de choisir les sujets, avant la rédaction.</p>
 
+<h2 id="choosing">Comment choisir les sujets avant d'écrire</h2>
+<p>Dans les tests précédents, la plupart des changements se perdent au moment de choisir les sujets. Nous avons comparé plusieurs façons de les choisir, d'abord sur Wikinews, puis sur Global Voices, dont les rédacteurs classent aussi chaque article : 65 fenêtres de 8 semaines que nous n'avions jamais évaluées.</p>
+<div class="scroll"><table><thead><tr><th>Changements des rédacteurs retrouvés parmi 20 sujets</th><th>Wikinews</th><th>Global Voices</th></tr></thead><tbody>
+<tr><td>Noms propres des articles</td><td>43 %</td><td>36 %</td></tr>
+<tr><td>Noms, plus des groupes d'articles semblables</td><td>69 %</td><td>32 %</td></tr>
+<tr><td>Recherche des mots d'une grille donnée à l'avance</td><td></td><td>40 %</td></tr>
+<tr><td>Un petit modèle classe chaque article dans cette grille</td><td></td><td>55 %</td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>Regrouper les articles semblables n'est pas une réponse générale.</strong> La méthode marchait sur Wikinews, où nous l'avions mise au point. Le gain ne se retrouve pas sur Global Voices.</li>
+<li><strong>Les bons sujets dépendent du lecteur.</strong> Wikinews classe par événement et par lieu, Global Voices par pays et par thème. Quand les 299 sujets de la grille sont donnés, un petit modèle classe les articles un par un, et un programme compte. On retrouve 19 points de plus qu'avec les noms et 15 de plus qu'en cherchant les mots (p &lt; 0,001).</li>
+</ul>
+
+<h3>Il faut ensuite demander à la note de les énoncer</h3>
+<p>Nous avons fait rédiger des notes sur 40 de ces fenêtres, avec 103 changements. Les deux lecteurs sont d'accord à 3 points près.</p>
+<div class="scroll"><table><thead><tr><th>Changements des rédacteurs énoncés dans la note, <code>gemma4-26b-moe</code></th><th>Énoncés</th></tr></thead><tbody>
+<tr><td>Articles seuls</td><td>3 %</td></tr>
+<tr><td>20 noms comptés par programme</td><td>23 %</td></tr>
+<tr><td>20 sujets de la grille</td><td>18 à 19 %</td></tr>
+<tr><td>10 sujets de la grille</td><td>25 %</td></tr>
+<tr><td>10 noms, avec la consigne d'énoncer chaque ligne</td><td>39 %</td></tr>
+<tr><td>10 sujets de la grille, avec la même consigne</td><td>49 %</td></tr>
+<tr><td>Les changements des rédacteurs eux-mêmes, sans la consigne</td><td>52 à 54 %</td></tr>
+</tbody></table></div>
+<p>Avec 20 lignes et sans consigne, le modèle en laisse environ un tiers de côté, et la meilleure liste n'apporte rien. Avec 10 lignes et une phrase qui demande d'énoncer chacune, il gagne 27 à 28 points (p &lt; 0,001 avec les deux lecteurs). Cela marche en partie parce que le modèle recopie la liste : c'est le comptage qui porte l'information, et le modèle dit de quoi il s'agissait. À cette dernière étape, l'avantage de la grille sur les noms n'est pas démontré (9 points, p = 0,18). La note transmet aussi les erreurs de la liste : elle dit à tort que 9 à 13 % des sujets stables entrent ou sortent, contre 6 à 8 % avec les articles seuls.</p>
+@WNFR
+
 <h2 id="order">Ce qui vient en premier survit mieux, pour un modèle sur deux</h2>
 <p>Nous avons répété le <a href="order.html">test d'ordre</a> sur de vrais articles : 24 revues de presse de 4 sujets et 6 articles par sujet, chaque sujet prenant chaque place à son tour, et une note de 150 mots environ. Avec <code>gemma4-26b-moe</code>, 69 à 71 % des articles placés en premier sont rapportés, contre 59 à 67 % ailleurs : un gain de 6 à 8 points (p &lt; 0,01 avec les deux lecteurs). Avec <code>deepseek-4-1-flash</code>, aucune différence, mais il rapporte environ 96 % des articles : il n'y avait presque rien à perdre.</p>
 

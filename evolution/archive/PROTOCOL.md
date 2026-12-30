@@ -85,3 +85,6 @@ Written before its calls, for the same 40 windows. The planned second writer had
 
 Written before its calls. The 26 weekly windows of Wikinews of part 2, where a list of 20 lines gave 19 to 28 %. New conditions `names10_told` and `groups10_told`, writer `gemma4-26b-moe`, same readers. **Primary test:** `names10_told` minus
 `names`, threshold 0.05, both readers. Also reported: `groups10_told` minus `names10_told`.
+
+Result: **the primary test of part 5 fails** (`names10_told` minus `names` +7 points, p = 0.14, and +5, p = 0.41). `groups10_told` states 36 and 40 % of the changes, against 1 to 2 % with the articles alone; minus `names10_told` +12 (p = 0.055)
+and +14 (p = 0.04), not established.
