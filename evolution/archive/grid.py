@@ -25,6 +25,10 @@ def base(folder):
     ws = [w for w in F.windows(folder, SOURCE, DAYS) if any(r["kind"] for r in w["R"])]; return ws, sorted({c for z in ws[0]["cats"] for c in z})
 
 
+def spaced(ws, n=24):
+    return [ws[i] for i in np.linspace(0, len(ws) - 1, n).round().astype(int)]
+
+
 def texts(folder, ids):
     """First words of the body of each article, read again from the corpus."""
     out = {}
@@ -37,7 +41,7 @@ def texts(folder, ids):
 def code(folder, long=False):
     FILE, PART = (LONG, FEW) if long else (globals()["FILE"], globals()["PART"])
     ws, names = base(folder); A = {}; ok = set(names); done = json.loads(FILE.read_text(encoding="utf-8")) if FILE.exists() else {}
-    for w in ws:
+    for w in spaced(ws) if long else ws:
         A.update({i: f"{t} | {l}" for i, t, l in zip(w["y"].id, w["y"].title, w["y"].lead)})
     A = texts(folder, set(A)) if long else A
     api = Free("gemma4-26b-moe", F.HERE / "cache/gemma4_26b_moe", 6000); print(len(A), "articles,", len(names), "topics", flush=True)
@@ -67,7 +71,7 @@ def by_word(y, names):
 def score_long(folder):
     from run import test as T
     ws, names = base(folder); S, L = (json.loads(f.read_text(encoding="utf-8")) for f in (FILE, LONG)); rows = []; n = {k: np.zeros(3) for k in ("short", "long")}
-    for w in ws:
+    for w in spaced(ws):
         ids = list(w["y"].id)
         if np.mean([i in L for i in ids]) < .98:
             continue

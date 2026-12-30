@@ -96,3 +96,5 @@ and +14 (p = 0.04), not established.
 Written before its calls. In part 3 the model saw the headline and about 25 words, and found 35 % of the editors' topics. Here it sees the headline and the first **150 words**, 12 articles per call instead of 40, with the same 299 topics, model and instruction. Every article of the 65 windows of Global Voices is filed again
 (`grid.py code_long`). **Primary test:** recall of the editors' changes among 20 topics, long minus short filing, paired by window, threshold 0.05. Also reported: 10 topics, precision, share of the editors' topics found, share of the topics given that are theirs. An unfinished filing is scored only on windows
 whose articles are at least 98 % filed, and the number of windows is given. The change of batch size and of text come together, so a gain cannot be given to one of them.
+
+Amended after about 200 calls and before any scoring, only because the whole filing would take over two hours of a shared service: 24 windows, evenly spaced among the 65, instead of all.
