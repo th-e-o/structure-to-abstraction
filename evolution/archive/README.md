@@ -15,6 +15,7 @@ Copying the past filing from the nearest articles did worse than names on Wikine
 
 **1b. Is the editors' grid needed?** (`grid.py own`, 23 windows) `gemma4-26b-moe` wrote its own grid from 400 old headlines, without the editors' list: 209 topics, mostly countries, 177 with the exact name of an editors' topic. Recall **.63**, against .41 for names (+22 points, p = 0.003, **holds**) and .67 for the editors' grid (−3, interval −16 to +8, p = 0.63).
 On all 62 later windows: .54, against .37 (+16, p < 0.001) and .56 (−3, interval −9 to +3, p = 0.40).
+On Wikinews, 25 windows, own grid filed by `qwen4-35b-moe`: .49 against .45 for names, p = 0.65, **not shown**. Both together .62, +17 points, p = 0.013, secondary, with a lower precision (.38 against .45).
 Filing from 150 words instead of 25 (`grid.py code_long`, 24 windows): .65 against .64, p = 0.88, **not shown**.
 
 **2. Stating them in the brief** (`brief_groups.py`; share of the editors' changes stated, `qwen4-35b-moe` and `mistral-5-nano` reading `gemma4-26b-moe`)
