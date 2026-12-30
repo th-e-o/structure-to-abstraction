@@ -40,44 +40,6 @@
 
 <p>Hiding the names is not enough. When the model writes with codes that are turned back into names afterwards, the false groups disappear, but it does not find the true ones. On news, the two most faithful writers even keep fewer links than with names. Names help when they agree with the graph, and mislead when they contradict it.</p>
 
-<h2>On real structured graphs, only one model beats the list</h2>
-<p>We took two public graphs that the program condenses well, with invented names: a sample of Freebase (general facts) and family relations. The questions are about the whole: which nodes are central, which have the same neighbours, which small sets are strongly linked? Each model wrote twenty texts per graph and per prompt.</p>
-<div class="scroll"><table><thead><tr><th>Reader's score</th><th>Freebase</th><th>Family relations</th></tr></thead><tbody>
-<tr><td>The paper's summary (four models)</td><td>67 to 73%</td><td>62 to 70%</td></tr>
-<tr><td>Program, then model (four models)</td><td>74 to 91%</td><td>69 to 82%</td></tr>
-<tr><td>List by hub, same length</td><td>74 to 81%</td><td>90 to 93%</td></tr>
-<tr><td>Program alone</td><td>92%</td><td>92%</td></tr>
-</tbody></table></div>
-<ul>
-<li><strong>A real advantage, but an isolated one.</strong> On Freebase, <code>qwen4-35b-moe</code>, helped by the program, beats the list. This holds against a fairer list, added along the way (87% against 79%, p = 0.0085, leaving out the questions on central nodes, which the questionnaire gave away). This model is also the reader, so we changed readers, below.</li>
-<li><strong>The program alone does as well or better,</strong> at least for this reader, which reasons before it answers.</li>
-<li><strong>On family relations, the list wins</strong> against all four models.</li>
-</ul>
-<h3>For a hurried reader, a good summary beats the raw rules</h3>
-<p>We had the same texts read by two models that answer without reasoning. The table compares the text by <code>qwen4-35b-moe</code>, written from the program's groups, with three other texts, leaving out the questions on central nodes.</p>
-<div class="scroll"><table><thead><tr><th>Reader and graph</th><th>Text by qwen4</th><th>Grouped list</th><th>List by hub</th><th>Program alone</th></tr></thead><tbody>
-<tr><td>deepseek-4-1-flash, Freebase</td><td>74%</td><td>66%</td><td>69%</td><td>64%</td></tr>
-<tr><td>deepseek-4-1-flash, family relations</td><td>83%</td><td>61%</td><td>77%</td><td>71%</td></tr>
-<tr><td>gemma4-26b-moe, Freebase</td><td>63%</td><td>62%</td><td>66%</td><td>61%</td></tr>
-<tr><td>gemma4-26b-moe, family relations</td><td>71%</td><td>55%</td><td>71%</td><td>59%</td></tr>
-</tbody></table></div>
-<p>So the advantage of <code>qwen4-35b-moe</code> does not come from reading its own text. With <code>deepseek-4-1-flash</code>, its text beats the grouped list and the program's text on both graphs (p &lt; 0.003). Against the list by hub, the gap is shown only on family relations. With <code>gemma4-26b-moe</code>, it is shown against no list by hub. The three other writers never beat both lists.</p>
-<p><strong>On eight other graphs, this advantage is not confirmed.</strong> The text by <code>qwen4-35b-moe</code> is above the grouped list on six graphs of eight, but short of our threshold (p = 0.078), and level with the list by hub. So it is a lead, not a rule.</p>
-<h3>Sorting the links helps more than summarizing them</h3>
-<p>Should we summarize, or give the whole graph? On these eight graphs, we gave all the links to the same fast reader, first in random order, then sorted by hub.</p>
-<div class="scroll"><table><thead><tr><th>Text given to the reader</th><th>Shared neighbours and linked sets</th><th>Central nodes</th></tr></thead><tbody>
-<tr><td>Summary, 42% of the length</td><td>74%</td><td>76%</td></tr>
-<tr><td>All links, in random order</td><td>67%</td><td>95%</td></tr>
-<tr><td>All links, sorted by hub</td><td>86%</td><td>78%</td></tr>
-</tbody></table></div>
-<p>With exactly the same links, sorting them gains 19 points across the eight graphs (p = 0.008), but hides the central nodes. This comparison had been added after the results. So we ran it again, with a protocol fixed in advance, on ten other graphs, including the paper's.</p>
-<div class="scroll"><table><thead><tr><th>All links, ten graphs</th><th>Fast reader</th><th>Reader that reasons</th></tr></thead><tbody>
-<tr><td>In random order</td><td>66%</td><td>93%</td></tr>
-<tr><td>Sorted by hub, each link once</td><td>78%</td><td>95%</td></tr>
-<tr><td>Each node with all its neighbours</td><td>82%</td><td>99%</td></tr>
-</tbody></table></div>
-<p><strong>The effect is confirmed for the fast reader</strong> (p = 0.004 and 0.002). Listing each node with all its neighbours is the best layout: it also keeps the central nodes visible. For the reader that reasons, the gap is much smaller and is not shown. The effect of order was already known on small graphs (<a href="https://arxiv.org/abs/2310.04560">Fatemi et al.</a>, <a href="https://arxiv.org/abs/2402.07140">Ge et al.</a>).</p>
-
 <h2>Communities are easier to spot than other rules</h2>
 <p>With invented names, <code>qwen4-35b-moe</code> spots communities fairly well, that is, groups whose members are linked to each other: the reader reaches 74%, and 88% with the guided prompt. It nearly always misses groups that are linked to other groups, and summarizes hubs well only when there is a single one. We had predicted the opposite for hubs.</p>
 
@@ -85,9 +47,10 @@
 <ul>
 <li><strong>Measure first.</strong> A quick calculation tells whether a graph contains anything to abstract. It is not enough to predict when condensing will help: over 24 graphs, we did not find the link we expected. For the news graph, a list sorted by hub conveys the links better.</li>
 <li><strong>Keep the program's sentences.</strong> A reader that reasons uses them very well. For a fast reader, a good model can rewrite them, but this is not confirmed on other graphs.</li>
-<li><strong>Sort before you summarize.</strong> If the whole graph fits in the prompt, listing each node with all its neighbours may be enough.</li>
 <li><strong>Test abstraction on regular graphs.</strong> A graph without regularities cannot show whether a model is able to abstract.</li>
 </ul>
+
+<p>On real regular graphs, the way the links are laid out matters as much as the summary: see <a href="layout.html">how to give a graph to a model</a>.</p>
 
 <h2>Limits</h2>
 <p>These programs look for groups of nodes. They miss other regularities, such as sequences over time. The graphs with rules are artificial, with ten graphs per case. The models, <code>gemma4-26b-moe</code> and <code>qwen4-35b-moe</code>, both write and read the texts. The two other models in the table only write. The bars of the second chart come from <code>qwen4-35b-moe</code>, the better reader. The <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/graph_tests">method and full tables</a> are in the repository.</p>

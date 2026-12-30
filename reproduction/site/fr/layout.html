@@ -1,0 +1,59 @@
+<p>Un graphe est une suite de liens. On peut les donner à un modèle un par un, les ranger, ou les résumer. Nous avons comparé ces choix sur une vingtaine de graphes, avec des noms inventés pour que le modèle ne puisse pas deviner. Les questions portent sur l'ensemble : quels nœuds sont centraux, lesquels ont les mêmes voisins, quels petits ensembles sont très liés ? Répondre au hasard donne 50 %.</p>
+<p><strong>En pratique :</strong> donnez chaque nœud avec tous ses voisins, plutôt qu'un lien par ligne, surtout si le modèle répond sans raisonner. Ne résumez que si le graphe entier ne tient pas.</p>
+
+<h2>Trier les liens aide plus que les résumer</h2>
+<p>Faut-il résumer, ou donner le graphe entier ? Sur huit graphes, nous avons donné tous les liens au même lecteur rapide, dans le désordre puis rangés par carrefour.</p>
+<div class="scroll"><table><thead><tr><th>Texte donné au lecteur</th><th>Voisins communs et ensembles liés</th><th>Nœuds centraux</th></tr></thead><tbody>
+<tr><td>Résumé, 42 % de la longueur</td><td>74 %</td><td>76 %</td></tr>
+<tr><td>Tous les liens, dans le désordre</td><td>67 %</td><td>95 %</td></tr>
+<tr><td>Tous les liens, rangés par carrefour</td><td>86 %</td><td>78 %</td></tr>
+</tbody></table></div>
+<p>Avec exactement les mêmes liens, les ranger fait gagner 19 points sur les huit graphes (p = 0,008), mais masque les nœuds centraux. Cette comparaison avait été ajoutée après les résultats. Nous l'avons donc refaite, avec un protocole fixé à l'avance, sur dix autres graphes, dont celui de l'article.</p>
+<div class="scroll"><table><thead><tr><th>Tous les liens, dix graphes</th><th>Lecteur rapide</th><th>Lecteur qui raisonne</th></tr></thead><tbody>
+<tr><td>Dans le désordre</td><td>66 %</td><td>93 %</td></tr>
+<tr><td>Rangés par carrefour, chaque lien une fois</td><td>78 %</td><td>95 %</td></tr>
+<tr><td>Chaque nœud avec tous ses voisins</td><td>82 %</td><td>99 %</td></tr>
+</tbody></table></div>
+<p><strong>L'effet est confirmé pour le lecteur rapide</strong> (p = 0,004 et 0,002). Donner à chaque nœud la liste de tous ses voisins est la meilleure présentation : elle laisse aussi voir les nœuds centraux. Pour le lecteur qui raisonne, l'écart est bien plus petit et n'est pas démontré. L'effet de l'ordre était déjà connu sur de petits graphes (<a href="https://arxiv.org/abs/2310.04560">Fatemi et al.</a>, <a href="https://arxiv.org/abs/2402.07140">Ge et al.</a>).</p>
+
+<h2>Avec des liens mieux présentés, le résumé s'améliore aussi</h2>
+<p>L'article donne au modèle un lien par ligne. Nous avons gardé sa consigne et les mêmes liens, mais donné chaque nœud avec tous ses voisins. Le score est la moyenne des trois questions d'ensemble, sur huit graphes, avec le lecteur rapide.</p>
+<div class="scroll"><table><thead><tr><th>Texte de même longueur</th><th>Score du lecteur</th></tr></thead><tbody>
+<tr><td>Résumé, un lien par ligne (comme l'article)</td><td>73 %</td></tr>
+<tr><td>Résumé, chaque nœud avec ses voisins</td><td>83 %</td></tr>
+<tr><td>Liste par carrefour</td><td>74 %</td></tr>
+<tr><td>Liste groupée</td><td>74 %</td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>Le gain est confirmé pour <code>qwen4-35b-moe</code></strong> : huit graphes sur huit (p = 0,008), après un premier essai sur dix autres graphes, juste sous le seuil. Aucun gain n'est démontré pour deux modèles qui écrivent sans raisonner.</li>
+<li><strong>Le résumé dépasse alors la liste par carrefour</strong> sur les huit graphes (p = 0,008). Face à la liste groupée, l'écart est semblable mais sous le seuil (p = 0,031).</li>
+<li><strong>Cet avantage vient des nœuds centraux,</strong> qu'un résumé nomme et qu'une liste courte cache. Sur les voisins et les ensembles liés, il fait jeu égal avec la liste par carrefour.</li>
+<li><strong>Rien n'indique que le résultat de l'article en dépende.</strong> Sur son graphe, avec les vrais noms, la part des relations conservées ne change pas de façon démontrée, de 32 à 256 nœuds, pour deux modèles.</li>
+</ul>
+
+<h2>Sur de vrais graphes structurés, un seul modèle bat la liste</h2>
+<p>Nous avons pris deux graphes publics que le programme condense bien, avec des noms inventés : un extrait de Freebase (faits généraux) et des liens de parenté. Les questions portent sur l'ensemble : quels nœuds sont centraux, lesquels ont les mêmes voisins, quels petits ensembles sont très liés ? Chaque modèle a écrit vingt textes par graphe et par consigne.</p>
+<div class="scroll"><table><thead><tr><th>Score du lecteur</th><th>Freebase</th><th>Parenté</th></tr></thead><tbody>
+<tr><td>Résumé de l'article (quatre modèles)</td><td>67 à 73 %</td><td>62 à 70 %</td></tr>
+<tr><td>Programme puis modèle (quatre modèles)</td><td>74 à 91 %</td><td>69 à 82 %</td></tr>
+<tr><td>Liste par carrefour, même longueur</td><td>74 à 81 %</td><td>90 à 93 %</td></tr>
+<tr><td>Programme seul</td><td>92 %</td><td>92 %</td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>Un avantage réel, mais isolé.</strong> Sur Freebase, <code>qwen4-35b-moe</code>, aidé par le programme, bat la liste. Cela tient face à une liste plus juste, ajoutée en cours de route (87 % contre 79 %, p = 0,0085, sans les questions sur les nœuds centraux, que le questionnaire laissait deviner). Ce modèle est aussi le lecteur : nous avons donc changé de lecteur, ci-dessous.</li>
+<li><strong>Le programme seul fait aussi bien ou mieux,</strong> du moins pour ce lecteur, qui raisonne avant de répondre.</li>
+<li><strong>Sur la parenté, la liste gagne</strong> face aux quatre modèles.</li>
+</ul>
+<h3>Pour un lecteur pressé, un bon résumé vaut mieux que les règles brutes</h3>
+<p>Nous avons fait relire les mêmes textes par deux modèles qui répondent sans raisonner. Le tableau compare le texte de <code>qwen4-35b-moe</code>, écrit à partir des groupes du programme, à trois autres textes, sans les questions sur les nœuds centraux.</p>
+<div class="scroll"><table><thead><tr><th>Lecteur et graphe</th><th>Texte de qwen4</th><th>Liste groupée</th><th>Liste par carrefour</th><th>Programme seul</th></tr></thead><tbody>
+<tr><td>deepseek-4-1-flash, Freebase</td><td>74 %</td><td>66 %</td><td>69 %</td><td>64 %</td></tr>
+<tr><td>deepseek-4-1-flash, parenté</td><td>83 %</td><td>61 %</td><td>77 %</td><td>71 %</td></tr>
+<tr><td>gemma4-26b-moe, Freebase</td><td>63 %</td><td>62 %</td><td>66 %</td><td>61 %</td></tr>
+<tr><td>gemma4-26b-moe, parenté</td><td>71 %</td><td>55 %</td><td>71 %</td><td>59 %</td></tr>
+</tbody></table></div>
+<p>L'avantage de <code>qwen4-35b-moe</code> ne vient donc pas du fait de se relire lui-même. Avec <code>deepseek-4-1-flash</code>, son texte bat la liste groupée et le texte du programme sur les deux graphes (p &lt; 0,003). Face à la liste par carrefour, l'écart n'est démontré que sur la parenté. Avec <code>gemma4-26b-moe</code>, il ne l'est face à aucune liste par carrefour. Les trois autres rédacteurs ne battent jamais les deux listes à la fois.</p>
+<p><strong>Sur huit autres graphes, cet avantage n'est pas confirmé.</strong> Le texte de <code>qwen4-35b-moe</code> dépasse la liste groupée sur six graphes sur huit, mais sous notre seuil (p = 0,078), et fait jeu égal avec la liste par carrefour. C'est donc une piste, pas une règle.</p>
+
+<h2>Limites</h2>
+<p>Trois modèles gratuits ont lu les textes, et le gain sur les résumés ne tient qu'à un seul rédacteur, <code>qwen4-35b-moe</code>. Les graphes ont 44 à 256 nœuds. Le questionnaire laisse en partie deviner les nœuds centraux, car leurs noms y reviennent plus souvent. La <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/graph_tests">méthode et les tableaux complets</a> sont dans le dépôt, en anglais (sections 27 à 33).</p>
