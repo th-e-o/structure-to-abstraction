@@ -19,3 +19,9 @@ The prediction failed: no gain shown for the two writers that do not reason, and
 
 - **Main test:** reader's overall score, neighbours minus one per line, n = 8 graphs, threshold 0.01. Second test, same threshold: links stated.
 - **Prediction:** both positive.
+
+## Comparison with lists, fixed after the replication and before its calls
+
+The replication confirmed the gain (+0.09, 8 graphs of 8, p = 0.008). Do these better summaries, still written with the paper's prompt, beat a list? For each summary of the replication written from the neighbours layout: a grouped list and a list by hub of the same length, same reader and questions. Unit: the graph (n = 8), overall score, threshold 0.01.
+
+- **Prediction:** above the list by hub, which hides central nodes; not shown against the grouped list.

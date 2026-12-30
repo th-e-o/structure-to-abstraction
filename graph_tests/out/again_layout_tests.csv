@@ -1,0 +1,9 @@
+writer,kind,diff,above,graphs,p
+qwen35,overall,0.09335,8,8,0.00781
+qwen35,two,0.1205,8,8,0.00781
+qwen35,central,0.03906,6,8,0.07812
+qwen35,alike,0.11241,8,8,0.00781
+qwen35,between,0.12858,6,8,0.04688
+qwen35,stated,0.10413,6,8,0.08594
+qwen35,precision,0.03763,7,8,0.03125
+qwen35,words,12.9375,5,8,0.38281
