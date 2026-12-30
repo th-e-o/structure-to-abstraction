@@ -1,4 +1,5 @@
 """Test E of PROTOCOL_3.md: a program condenses, then the model writes. Usage: python graph_tests/rules.py show | trial MODEL | run MODEL | analyse"""
+import re
 import sys
 from concurrent.futures import ThreadPoolExecutor
 
@@ -72,11 +73,16 @@ def reading(text, q, L, what="objects with invented names"):
             + "\n".join(f"{i+1}. {L[a]} / {L[b]}" for i, (a, b, _) in enumerate(q)) + f'\n\nReturn JSON: {{"p": [{len(q)} numbers, in order]}}')
 
 
-def one(R, api, x, s, texts=TEXTS, A=None, L=None, what="objects with invented names", reader=None, mark=""):
+def unmask(text, codes, names):
+    d = dict(zip(codes, names)); return re.sub(r"\b(" + "|".join(sorted(codes, key=len, reverse=True)) + r")\b", lambda m: d[m[1].lower()], text, flags=re.I)
+
+
+def one(R, api, x, s, texts=TEXTS, A=None, L=None, what="objects with invented names", reader=None, mark="", mask=None):
     if A is None:
         A = planted(x, s)[0]
     n = len(A); names = NAMES if n == 64 else list(invented(list(range(n))).values())
     rng = np.random.default_rng([s, 31]); L0 = [names[i] for i in rng.permutation(n)]; L = L or L0; q = ask(A, s); E = [tuple(map(int, e)) for e in rng.permutation(np.argwhere(np.triu(A)))]; V = rng.permutation(n)
+    shown = L; L = mask or L                               # mask: codes seen by the writer, replaced by the names afterwards
     prog = program(A, L); rows, B = [], []
     for t in texts:
         if t in ("paper", "guided", "condensed first", "told", "tolerant first"):
@@ -87,13 +93,13 @@ def one(R, api, x, s, texts=TEXTS, A=None, L=None, what="objects with invented n
                 if len(brief.split()) >= 80:
                     break
             assert len(brief.split()) >= 80, f"brief of {len(brief.split())} words"
-            full = len(brief.split()); text = " ".join(brief.split()[:WORDS])
+            brief = unmask(brief, mask, shown) if mask else brief; full = len(brief.split()); text = " ".join(brief.split()[:WORDS])
         else:
             text = {"no text": lambda: "", "random list": lambda: cut([f"{L[a]} is linked to {L[b]}." for a, b in E]), "hub list": lambda: cut(hub(A, L)), "program": lambda: cut(prog), "tolerant": lambda: cut(program2(A, L))}[t](); full = len(text.split())
         p = []
         for h in (0, 40):
             for k in range(6):
-                z = R.parse((reader or api).chat(READER, reading(text, q[h:h + 40], L, what) + AGAIN * k, f"rules_{x}_{s}_{t}{mark}_{h}_{k}")).get("p", [])
+                z = R.parse((reader or api).chat(READER, reading(text, q[h:h + 40], shown, what) + AGAIN * k, f"rules_{x}_{s}_{t}{mark}_{h}_{k}")).get("p", [])
                 if len(z) == 40:
                     break
             else:
