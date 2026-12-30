@@ -204,7 +204,7 @@ prompt, so its +0.04 above was a labelling effect. The guided prompt kept +0.07 
 
 # Third round: is there anything to abstract?
 
-Night of 2026-12-29 to 30, free models only, no paid call. Protocols committed before the results of each test: `PROTOCOL_3.md` to `PROTOCOL_23.md`. Models: `gemma4-26b-moe` (no reasoning), `qwen4-35b-moe` (low effort),
+Night of 2026-12-29 to 30, free models only, no paid call. Protocols committed before the results of each test: `PROTOCOL_3.md` to `PROTOCOL_24.md`. Models: `gemma4-26b-moe` (no reasoning), `qwen4-35b-moe` (low effort),
 and for test F `mistral-5-nano` and `deepseek-4-1-flash`. Public graphs come from `huggingface.co/datasets/VLyb` and `linxy/ICEWS14`; they are not copied here.
 
 ```bash
@@ -634,6 +634,28 @@ The paper's news graph, real names, 1,000 words, 10 texts per case. Share of the
 - **The layout does not reduce the fall with size:** gain at 256 minus gain at 64, -3 points (p = 0.50); -5 with extracted relations (p = 0.27).
 - One secondary comparison of many is below 0.01 (`deepseek-4-1-flash`, 64 nodes, extracted, +8 points), not matched by the first measure.
 - So the gain of section 32 is about overall questions, on graphs denser than this one and with invented names. It does not carry over to the number of relations kept. We see no sign that the paper's result depends on this choice of layout, for these two writers. With 10 texts, effects under about 8 points at 256 nodes would be missed.
+
+## 34. From what size is a summary better than the whole graph? (test AC)
+
+Protocol: `PROTOCOL_24.md`, committed before any call. Script: `growing.py`. Ten graphs that grow from about 200 to 3,200 links (40 to 2,377 nodes), invented names, two repetitions. The reader is `deepseek-4-1-flash` without reasoning. The summary has at most 600 words, by `qwen4-35b`, with the paper's prompt and every node listed with its neighbours. No text is missing.
+
+Score on overall questions (mean of three kinds, chance 50%):
+
+| Links | Whole graph, neighbours | Whole graph, random order | Summary | Neighbours cut at the summary's length |
+|---|---|---|---|---|
+| 200 | 86 | 80 | 84 | 83 |
+| 400 | 88 | 79 | 82 | 82 |
+| 800 | 89 | 77 | 76 | 77 |
+| 1,600 | 86 | 76 | 71 | 72 |
+| 3,200 | 84 | 75 | 64 | 70 |
+
+- **Main test 1, as predicted:** at 3,200 links the summary is 20 points below the whole graph with neighbours (ten graphs of ten, p = 0.002). The gap is also shown at 400 (p = 0.006), 800 and 1,600 links; it is not shown at 200 (-2 points, p = 0.32).
+- **Main test 2, as predicted:** the gap widens by 18 points from 200 to 3,200 links (ten of ten, p = 0.002). We find no size from which the summary wins.
+- **Main test 3, prediction not confirmed:** listing neighbours gains 6 to 12 points at every size (ten graphs of ten each time, p = 0.002), but the gain is not shown to grow with size (+3 points, p = 0.22).
+- At 3,200 links the summary still tells the central nodes (98%), but nothing on nodes with the same neighbours (48%) or linked sets (47%). Even the whole graph in random order is then better (+11 points, p = 0.004).
+- The summary is never shown to beat a list cut at its length, at any size.
+
+**Limits.** The summary's length is fixed; a longer one would keep more. One writer and one reader. The questions are built again at each size, so the columns compare within a row better than down a column. The questionnaire partly gives away the central nodes. The largest text has about 16,000 words (35,000 tokens for the reader, about 3 seconds); we do not know what happens near the limit of the reader's window. A person cannot read 16,000 words, so none of this says that summaries are useless to people.
 
 ## Limits of the third round
 

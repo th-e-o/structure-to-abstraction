@@ -11,7 +11,7 @@
 <div class="lang" role="group" aria-label="Langue"><a href="layout.html" lang="fr" hreflang="fr" title="Français" aria-current="true">FR</a><a href="../layout.html" lang="en" hreflang="en" title="English">EN</a></div></div>
 <main id="main"><h1>Comment donner un graphe à un modèle</h1>
 <p class="lead">À liens égaux, la présentation change ce qu'un modèle rapide comprend, et parfois la qualité de son résumé.</p>
-<p>Un graphe est une suite de liens. On peut les donner à un modèle un par un, les ranger, ou les résumer. Nous avons comparé ces choix sur une vingtaine de graphes, avec des noms inventés pour que le modèle ne puisse pas deviner. Les questions portent sur l'ensemble : quels nœuds sont centraux, lesquels ont les mêmes voisins, quels petits ensembles sont très liés ? Répondre au hasard donne 50 %.</p>
+<p>Un graphe est une suite de liens. On peut les donner à un modèle un par un, les ranger, ou les résumer. Nous avons comparé ces choix sur une trentaine de graphes, avec des noms inventés pour que le modèle ne puisse pas deviner. Les questions portent sur l'ensemble : quels nœuds sont centraux, lesquels ont les mêmes voisins, quels petits ensembles sont très liés ? Répondre au hasard donne 50 %.</p>
 <p><strong>En pratique :</strong> donnez chaque nœud avec tous ses voisins, plutôt qu'un lien par ligne, surtout si le modèle répond sans raisonner. Ne résumez que si le graphe entier ne tient pas.</p>
 
 <h2>Trier les liens aide plus que les résumer</h2>
@@ -28,6 +28,22 @@
 <tr><td>Chaque nœud avec tous ses voisins</td><td>82 %</td><td>99 %</td></tr>
 </tbody></table></div>
 <p><strong>L'effet est confirmé pour le lecteur rapide</strong> (p = 0,004 et 0,002). Donner à chaque nœud la liste de tous ses voisins est la meilleure présentation : elle laisse aussi voir les nœuds centraux. Pour le lecteur qui raisonne, l'écart est bien plus petit et n'est pas démontré. L'effet de l'ordre était déjà connu sur de petits graphes (<a href="https://arxiv.org/abs/2310.04560">Fatemi et al.</a>, <a href="https://arxiv.org/abs/2402.07140">Ge et al.</a>).</p>
+
+<h2>Même un grand graphe vaut mieux entier que résumé</h2>
+<p>Un modèle se perd-il dans une très longue liste ? Nous avons fait grandir dix graphes de 200 à 3 200 liens. Le lecteur rapide reçoit soit tous les liens, soit un résumé de 600 mots écrit par <code>qwen4-35b-moe</code>.</p>
+<div class="scroll"><table><thead><tr><th>Nombre de liens</th><th>Entier, avec voisins</th><th>Entier, dans le désordre</th><th>Résumé</th></tr></thead><tbody>
+<tr><td>200</td><td>86 %</td><td>80 %</td><td>84 %</td></tr>
+<tr><td>400</td><td>88 %</td><td>79 %</td><td>82 %</td></tr>
+<tr><td>800</td><td>89 %</td><td>77 %</td><td>76 %</td></tr>
+<tr><td>1&nbsp;600</td><td>86 %</td><td>76 %</td><td>71 %</td></tr>
+<tr><td>3&nbsp;200</td><td>84 %</td><td>75 %</td><td>64 %</td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>Le résumé ne passe jamais devant le graphe rangé.</strong> À 200 liens, l'écart n'est pas démontré. À 3 200, il atteint 20 points, sur les dix graphes (p = 0,002).</li>
+<li><strong>Il ne garde alors que les nœuds centraux.</strong> Sur les voisins communs et les ensembles liés, le lecteur répond au hasard.</li>
+<li><strong>Ranger les liens aide à toutes les tailles,</strong> de 6 à 12 points.</li>
+</ul>
+<p>Un résumé plus long garderait davantage. Et ce test porte sur un modèle : une personne, elle, ne lira pas 16 000 mots.</p>
 
 <h2>Avec des liens mieux présentés, le résumé s'améliore aussi</h2>
 <p>L'article donne au modèle un lien par ligne. Nous avons gardé sa consigne et les mêmes liens, mais donné chaque nœud avec tous ses voisins. Le score est la moyenne des trois questions d'ensemble, sur huit graphes, avec le lecteur rapide.</p>
@@ -69,7 +85,7 @@
 <p><strong>Sur huit autres graphes, cet avantage n'est pas confirmé.</strong> Le texte de <code>qwen4-35b-moe</code> dépasse la liste groupée sur six graphes sur huit, mais sous notre seuil (p = 0,078), et fait jeu égal avec la liste par carrefour. C'est donc une piste, pas une règle.</p>
 
 <h2>Limites</h2>
-<p>Trois modèles gratuits ont lu les textes, et le gain sur les résumés ne tient qu'à un seul rédacteur, <code>qwen4-35b-moe</code>. Les graphes ont 44 à 256 nœuds. Le questionnaire laisse en partie deviner les nœuds centraux, car leurs noms y reviennent plus souvent. La <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/graph_tests">méthode et les tableaux complets</a> sont dans le dépôt, en anglais (sections 27 à 33).</p>
+<p>Trois modèles gratuits ont lu les textes, et le gain sur les résumés ne tient qu'à un seul rédacteur, <code>qwen4-35b-moe</code>. Les graphes ont de 40 à 2 400 nœuds environ. Le questionnaire laisse en partie deviner les nœuds centraux, car leurs noms y reviennent plus souvent. La <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/graph_tests">méthode et les tableaux complets</a> sont dans le dépôt, en anglais (sections 27 à 34).</p>
 
 <p class="pager"><a href="best-size.html">Suite : Une taille idéale ?</a></p>
 <footer>Une vérification indépendante de <a href="https://neurips.cc/virtual/2026/164818"><em>From Structure Explicitation to Abstraction in LLM Processing of Knowledge Graphs</em></a>, de Max Marian et Subati Abulikemu (<a href="https://github.com/dr-macro/structure-to-abstraction">code d'origine</a>). Ce site n'est pas réalisé par les auteurs.</footer></main></div></body></html>
