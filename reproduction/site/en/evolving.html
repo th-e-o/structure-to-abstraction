@@ -26,6 +26,7 @@
 <ul>
 <li><strong>A second small model gives partial support.</strong> From the monthly graphs, <code>gpt-5.4-nano</code> reports only 2% of changes, too few to compare types. The four gaps go the same way, which was our rule for a result to hold, but only the gain from the computed list is really confirmed (26% against 2%). With that list it also drops weak signals (15% against 36%), but we do not show a disadvantage for endings.</li>
 <li><strong>The reading was checked.</strong> Another call to the small model reads each brief without knowing the truth. On fixed sentences it finds 98 to 100% of each type of change. A larger model agrees with it on 95% of the relations it read again, and finds the same gap between beginnings and endings (28 points on 12 graphs).</li>
+<li><strong>A free model from another provider shows the same four gaps.</strong> From the monthly graphs, <code>gemma4-26b-moe</code> reports 22 to 27% of the narratives that appear and 3 to 6% of those that leave, depending on which of two models reads the briefs. The computed list adds about 10 points overall. One of the readers gave an incomplete answer for 26 of its 96 briefs, which are left out.</li>
 <li><strong>The graphs are invented.</strong> Relations are explicit and no article is read. The next section uses real articles.</li>
 <li><strong>Dropping a weak signal can be a sensible choice.</strong> The test shows that it is dropped, not that it should have been kept.</li>
 </ul>
@@ -39,6 +40,7 @@
 </tbody></table></div>
 <ul>
 <li><strong>We cannot say that endings are lost more than beginnings here.</strong> With the planned reader the gap is large (33 points, p &lt; 0.001). With a larger one it disappears (4 points, p = 0.59). They differ on sentences such as &ldquo;in period 6, this becomes the central story&rdquo;: is that a beginning? We ran the second reading in full because a first check had shown the disagreement.</li>
+<li><strong>Two more readers and a new writer make this clearer.</strong> Of four models that read the same briefs, two find the gap beyond our threshold and two do not. They agree on endings (32 to 42% stated) and disagree on beginnings (35 to 72%). With briefs by <code>gemma4-26b-moe</code>, a free model, both readers find the gap (22 and 35 points, p &lt; 0.001). With briefs by <code>qwen4-35b-moe</code>, one finds it (37 points) and the other does not (2 points). The gain from the counted list holds for every writer and every reader.</li>
 <li><strong>With the stricter reader, two changes out of three are not stated,</strong> whether they are beginnings or endings.</li>
 <li><strong>A counted list helps, whoever reads.</strong> It adds 47 to 54 points for endings (p &lt; 0.001 with both readers). The list names the topics to follow, which makes the task easier.</li>
 <li><strong>Asking for every change is not a substitute.</strong> The small model then states 83% of endings, but it also says that 54% of the topics that never left the news enter or leave it.</li>

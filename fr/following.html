@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Suivre l'actualité dans la durée | Graphes et résumés par LLM</title>
+<meta name="description" content="Un programme peut-il choisir les sujets à suivre, et qu'oublie un modèle qui tient sa propre note au fil du temps ?">
+<link rel="alternate" hreflang="en" href="../following.html"><link rel="alternate" hreflang="fr" href="following.html">
+<link rel="stylesheet" href="../assets/site.css"></head><body>
+<a class="skip" href="#main">Aller au contenu</a>
+<div class="shell">
+<nav class="side" aria-label="Pages"><a class="brand" href="index.html">Graphes et résumés par LLM</a><ul><li><a href="index.html">Vue d'ensemble</a></li><li><a href="guide.html">Expliqué simplement</a></li></ul><p>Résultats</p><ul><li><a href="new-model.html">Résumer ou lister ?</a></li><li><a href="order.html">Ordre dans la consigne</a></li><li><a href="omissions.html">Ce qui est omis</a></li><li><a href="abstraction.html">Abstraction ou perte ?</a></li><li><a href="evolving.html">Quand le graphe évolue</a></li><li><a href="following.html" aria-current="page">Suivre l'actualité</a></li><li><a href="reproduction.html">Reproduire l'article</a></li><li><a href="studies.html">Études exploratoires</a></li></ul><p>Référence</p><ul><li><a href="method.html">Limites et méthode</a></li><li><a href="../dashboard/graph_linkage_explorer.html">Explorateur de graphes (en anglais)</a></li></ul></nav>
+<div class="bar"><details class="top"><summary>Menu : Suivre l'actualité</summary><nav aria-label="Pages"><ul><li><a href="index.html">Vue d'ensemble</a></li><li><a href="guide.html">Expliqué simplement</a></li></ul><p>Résultats</p><ul><li><a href="new-model.html">Résumer ou lister ?</a></li><li><a href="order.html">Ordre dans la consigne</a></li><li><a href="omissions.html">Ce qui est omis</a></li><li><a href="abstraction.html">Abstraction ou perte ?</a></li><li><a href="evolving.html">Quand le graphe évolue</a></li><li><a href="following.html" aria-current="page">Suivre l'actualité</a></li><li><a href="reproduction.html">Reproduire l'article</a></li><li><a href="studies.html">Études exploratoires</a></li></ul><p>Référence</p><ul><li><a href="method.html">Limites et méthode</a></li><li><a href="../dashboard/graph_linkage_explorer.html">Explorateur de graphes (en anglais)</a></li></ul></nav></details>
+<div class="lang" role="group" aria-label="Langue"><a href="following.html" lang="fr" hreflang="fr" title="Français" aria-current="true">FR</a><a href="../following.html" lang="en" hreflang="en" title="English">EN</a></div></div>
+<main id="main"><h1>Suivre l'actualité dans la durée</h1>
+<p class="lead">Un programme peut-il choisir les sujets à suivre, et qu'oublie un modèle qui tient sa propre note au fil du temps ?</p>
+<p>Pour raconter comment l'actualité a évolué, un programme peut d'abord compter les sujets, puis un LLM rédiger à partir de ce comptage. Notre <a href="evolving.html#articles">test précédent</a> donnait au programme le nom des sujets à suivre. Que se passe-t-il quand personne ne les donne, et quand le modèle ne peut plus tout relire ? Toutes les notes de cette page ont été écrites et lues par des modèles ouverts et gratuits, de plusieurs fournisseurs.</p>
+
+<h2>Un programme trouve seul une partie des bons sujets</h2>
+<p>Les rédacteurs de Wikinews classent chaque article dans des catégories. On dispose ainsi d'une trace indépendante des sujets entrés dans l'actualité ou sortis. Un programme qui ne voit que les articles doit choisir 10 sujets et dire dans quel sens ils évoluent. Nous l'avons réglé sur les articles d'avant 2008 et testé une seule fois sur les suivants.</p>
+<div class="scroll"><table><thead><tr><th>Façon de choisir les 10 sujets</th><th>Changements des rédacteurs retrouvés</th></tr></thead><tbody>
+<tr><td>Entrées et sorties nettes d'abord, puis les plus fortes poussées</td><td>40 %</td></tr>
+<tr><td>Noms les plus fréquents</td><td>17 %</td></tr>
+<tr><td>Noms tirés au hasard</td><td>14 %</td></tr>
+</tbody></table></div>
+<p>Le programme fait mieux que les noms les plus fréquents de 22 points (intervalle à 95 % : 9 à 38, p = 0,014) et mieux que le hasard de 25 points (p = 0,010). Il n'y a que 11 fenêtres de test de 16 semaines : l'ampleur du gain est donc incertaine.</p>
+
+<h2>Mais la note en profite peu</h2>
+<p>Nous avons donné la liste à un modèle, avec tous les articles de la fenêtre, en demandant une note de 300 mots environ. Deux autres modèles ont ensuite lu la note et dit quels changements elle énonce. Les fourchettes donnent les deux lecteurs.</p>
+<div class="scroll"><table><thead><tr><th>Changements des rédacteurs énoncés dans la note</th><th>Écrite par <code>gemma4-26b-moe</code></th><th>Écrite par <code>deepseek-4-1-flash</code></th></tr></thead><tbody>
+<tr><td>Articles seuls</td><td>7 à 8 %</td><td>10 à 14 %</td></tr>
+<tr><td>Avec 10 sujets choisis par programme</td><td>13 à 17 %</td><td>20 à 22 %</td></tr>
+<tr><td>Avec 20 sujets, après classement de chaque article par un petit modèle</td><td>22 à 23 %</td><td>26 à 29 %</td></tr>
+<tr><td>Avec les sujets des rédacteurs</td><td>52 à 57 %</td><td>81 à 82 %</td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>Avec 10 sujets, le gain n'est pas établi.</strong> Avec 20, le gain est toujours de 10 à 14 points environ, mais il ne passe pas notre seuil à chaque fois. Il l'a passé pour le premier rédacteur (p &lt; 0,01 avec les deux lecteurs). Il ne l'a pas passé quand nous avons fait relire les mêmes notes avec les sujets dans un autre ordre (p = 0,07 avec un lecteur), ni pour le second rédacteur (p = 0,03 et 0,07).</li>
+<li><strong>Le maillon faible est le choix des sujets.</strong> Quand la liste contient les bons sujets, le modèle s'en sert. La moitié des changements des rédacteurs ne correspond à aucun nom propre qu'un programme pourrait suivre dans les articles, par exemple « Software » (logiciels).</li>
+<li><strong>Faire classer les articles par un petit modèle n'a pas permis de retrouver plus de changements.</strong> Cela semblait mieux sur les premières années. Sur les suivantes, l'écart est de &minus;6 points (p = 0,69).</li>
+</ul>
+
+<h2>Un silence court n'est pas une fin</h2>
+<p>Quand un sujet suivi par Global Voices disparaît pendant une semaine, il revient dans les quatre semaines dans 77 % des cas. Après trois semaines de silence, il revient encore dans 55 % des cas, et après cinq dans 36 %. Un programme devrait donc dire « silencieux depuis trois semaines », et non « terminé ».</p>
+
+<h2 id="memory">Une note mise à jour semaine après semaine perd des changements</h2>
+<p>En pratique, personne ne relit toutes les archives chaque semaine. Nous avons repris les 77 revues de presse du test précédent, avec leurs 95 événements connus, en montrant les articles une période à la fois. Le modèle tient une note de 250 mots au plus et la réécrit à chacune des 8 périodes. La note finale est rédigée à partir de ce seul texte.</p>
+<div class="scroll"><table><thead><tr><th>Entrées et sorties énoncées dans la note finale, <code>gemma4-26b-moe</code></th><th>Lecteur 1</th><th>Lecteur 2</th></tr></thead><tbody>
+<tr><td>Tous les articles d'un coup</td><td>52 %</td><td>53 %</td></tr>
+<tr><td>Une note séparée par période</td><td>41 %</td><td>41 %</td></tr>
+<tr><td>Une seule note, mise à jour à chaque période</td><td>35 %</td><td>41 %</td></tr>
+<tr><td>Un tableau tenu par le modèle : sujet, première et dernière période</td><td>48 %</td><td>44 %</td></tr>
+<tr><td>Le même tableau, dont un programme compte ensuite les sujets</td><td>64 %</td><td>58 %</td></tr>
+<tr><td>La note mise à jour, plus le comptage de sujets que nous nommons</td><td>95 %</td><td>96 %</td></tr>
+</tbody></table></div>
+<p>La note mise à jour perd 12 à 18 points par rapport à la lecture de tous les articles (p &lt; 0,01 avec les deux lecteurs). Ajouter une liste de sujets comptés efface cette perte. Cette liste nomme les sujets à suivre, et le modèle n'a guère qu'à la recopier : le résultat montre que le comptage conserve bien les changements, pas que le modèle les comprend mieux.</p>
+
+<h2 id="names">Le modèle nomme les sujets, un programme les date</h2>
+<p>Nous avons ensuite demandé au modèle de tenir un tableau plutôt qu'un texte, avec pour chaque sujet la première et la dernière période où il l'a vu. Le gain n'est net qu'avec un lecteur sur deux : il n'est donc pas établi. Les tableaux montrent pourquoi. Ils contiennent environ deux tiers des sujets qui entrent ou sortent, mais donnent souvent de mauvaises dates. Pour un sujet qui entre dans l'actualité, la première période est juste à une près dans 44 % des cas seulement.</p>
+<p>Nous avons donc partagé le travail. Le modèle écrit le tableau, puis un programme cherche les sujets de ce tableau dans les articles et les compte. <strong>Personne ne donne de nom de sujet.</strong> La note finale énonce 58 à 64 % des entrées et sorties, soit 15 points de plus qu'avec le tableau seul (p &lt; 0,001 avec les deux lecteurs), et au moins autant que quand le modèle lit tout. Elle dit aussi moins souvent qu'un sujet durable entre ou sort (5 à 6 %, contre 8 à 11 % avec le tableau seul).</p>
+<p>Une réserve : les événements de ce test ont eux-mêmes été trouvés en comptant des noms, ce qui avantage un programme qui compte des noms.</p>
+<p>Nous l'avons donc aussi confronté aux catégories des rédacteurs, qui ne viennent d'aucun comptage. Le modèle lit les articles et nomme 30 sujets, et le programme les date. La note énonce alors 19 à 22 % des changements des rédacteurs, contre 9 % avec les articles seuls. Le résultat passe notre seuil avec un lecteur (p = 0,007) et le manque de peu avec l'autre (p = 0,051) : nous ne le disons donc pas établi. Il ne fait pas mieux que les 20 sujets choisis par programme du tableau ci-dessus.</p>
+
+<h2 id="order">Ce qui vient en premier survit mieux, pour un modèle sur deux</h2>
+<p>Nous avons répété le <a href="order.html">test d'ordre</a> sur de vrais articles : 24 revues de presse de 4 sujets et 6 articles par sujet, chaque sujet prenant chaque place à son tour, et une note de 150 mots environ. Avec <code>gemma4-26b-moe</code>, 69 à 71 % des articles placés en premier sont rapportés, contre 59 à 67 % ailleurs : un gain de 6 à 8 points (p &lt; 0,01 avec les deux lecteurs). Avec <code>deepseek-4-1-flash</code>, aucune différence, mais il rapporte environ 96 % des articles : il n'y avait presque rien à perdre.</p>
+
+<h2>Limites</h2>
+<ul>
+<li>Les catégories des rédacteurs sont une référence, pas la vérité. Deux rédacteurs pourraient classer le même article autrement.</li>
+<li>Les modèles ont pu voir Wikinews pendant leur entraînement.</li>
+<li>« Sortir de l'actualité » veut dire que ces deux médias ne parlent presque plus du sujet.</li>
+</ul>
+<p>Protocoles, notes et tableaux (en anglais) : <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/evolution/topics"><code>evolution/topics/</code></a>, <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/evolution/memory"><code>evolution/memory/</code></a> et <a href="https://github.com/th-e-o/structure-to-abstraction/tree/main/evolution/free"><code>evolution/free/</code></a>. Chaque protocole a été enregistré avant les appels qu'il décrit.</p>
+
+<p class="pager"><a href="reproduction.html">Suite : Reproduire l'article</a></p>
+<footer>Une vérification indépendante de <a href="https://neurips.cc/virtual/2026/164818"><em>From Structure Explicitation to Abstraction in LLM Processing of Knowledge Graphs</em></a>, de Max Marian et Subati Abulikemu (<a href="https://github.com/dr-macro/structure-to-abstraction">code d'origine</a>). Ce site n'est pas réalisé par les auteurs.</footer></main></div></body></html>

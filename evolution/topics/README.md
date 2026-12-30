@@ -30,8 +30,8 @@ Weekly windows repeat both primary results.
 | + the editors' changes | 52-57 % | 81-82 % |
 
 - 10 chosen names minus no list: **not established** with either writer. The `gemma` briefs were read twice, with the same verdict.
-- 20 coded topics minus no list: holds for `gemma` (+11 and +14 points, p = 0.007 and 0.004); same size for `deepseek` but above the 0.025 threshold (+10 and +10, p = 0.03 and 0.07). Coded topics minus names: not
-  shown.
+- 20 coded topics minus no list: about the same gain each time, but not past the 0.025 threshold each time. `gemma`, first reading: +11 and +14 points, p = 0.007 and 0.004. Same briefs read again with the topics in another
+  order (`out/part6/`): +10 and +14, p = 0.07 and 0.002. `deepseek`: +10 and +10, p = 0.03 and 0.07. Coded topics minus names: not shown.
 - After the fact: half of the 134 changes match no proper name that could be followed. When a change is in the list of 10, `gemma` states it in 39 to 48 % of cases, against 7 to 13 % without the list.
 
 **3. Topics coded by a small model** (`tags.py`). Better on the early windows, **not on the later ones**: -5.5 points two-weekly (p = 0.69), +24 weekly (p = 0.13).
@@ -40,6 +40,11 @@ Weekly windows repeat both primary results.
 
 **5. Order of real articles** (`order_articles.py`, `out/order_tests.csv`). First place minus the others: +7.5 and +5.8 points for `gemma` (p < 0.001 and 0.008), holds; none for `deepseek`, which reports 96 % of the articles
 and so has no room to show it.
+
+**6. The model names 30 topics, a program dates them** (`named` in `brief.py`, `out/part6/`). 19 and 22 % of the editors' changes stated, against 9 %: +9 points (p = 0.051) and +18 (p = 0.007). **Just misses** the rule of 0.05
+with both readers. Not better than the 20 coded topics.
+
+One naming answer ran on until the server gave up; naming answers were then cut at 3,000 tokens and the names before the cut were kept (one window).
 
 ## Limits
 

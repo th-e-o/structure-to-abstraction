@@ -1,0 +1,19 @@
+writer,reader,contrast,n,diff,lo,hi,p
+gemma4-26b-moe,mistral-5-nano,auto - articles,18,0.0485,-0.0228,0.1138,0.1964
+gemma4-26b-moe,mistral-5-nano,auto - random,18,0.0457,-0.015,0.1078,0.1807
+gemma4-26b-moe,mistral-5-nano,auto - editors,18,-0.4556,-0.6086,-0.2936,0.0002
+gemma4-26b-moe,mistral-5-nano,coded20 - articles,18,0.1003,0.0032,0.2078,0.0678
+gemma4-26b-moe,mistral-5-nano,coded20 - names20,18,0.0432,-0.0364,0.1288,0.3315
+gemma4-26b-moe,mistral-5-nano,names20 - articles,18,0.0571,-0.0139,0.1253,0.1386
+gemma4-26b-moe,mistral-5-nano,named - articles,18,0.0883,0.0061,0.1689,0.0508
+gemma4-26b-moe,mistral-5-nano,named - coded20,18,-0.012,-0.089,0.0703,0.7767
+gemma4-26b-moe,mistral-5-nano,named - auto,18,0.0398,-0.0342,0.112,0.3542
+gemma4-26b-moe,qwen4-35b-moe,auto - articles,18,0.0679,0.0049,0.1351,0.0595
+gemma4-26b-moe,qwen4-35b-moe,auto - random,18,0.0651,-0.0108,0.1448,0.1227
+gemma4-26b-moe,qwen4-35b-moe,auto - editors,18,-0.4936,-0.6577,-0.3287,0.0001
+gemma4-26b-moe,qwen4-35b-moe,coded20 - articles,18,0.1443,0.0696,0.2201,0.0017
+gemma4-26b-moe,qwen4-35b-moe,coded20 - names20,18,0.0335,-0.0215,0.0908,0.2798
+gemma4-26b-moe,qwen4-35b-moe,names20 - articles,18,0.1108,0.0287,0.1996,0.0273
+gemma4-26b-moe,qwen4-35b-moe,named - articles,18,0.1767,0.0633,0.3092,0.0068
+gemma4-26b-moe,qwen4-35b-moe,named - coded20,18,0.0324,-0.0783,0.1724,0.7408
+gemma4-26b-moe,qwen4-35b-moe,named - auto,18,0.1088,-0.0077,0.2502,0.121
