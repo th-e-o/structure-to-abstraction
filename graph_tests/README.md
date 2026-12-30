@@ -204,7 +204,7 @@ prompt, so its +0.04 above was a labelling effect. The guided prompt kept +0.07 
 
 # Third round: is there anything to abstract?
 
-Night of 2026-12-29 to 30, free models only, no paid call. Protocols committed before the results of each test: `PROTOCOL_3.md` to `PROTOCOL_21.md`. Models: `gemma4-26b-moe` (no reasoning), `qwen4-35b-moe` (low effort),
+Night of 2026-12-29 to 30, free models only, no paid call. Protocols committed before the results of each test: `PROTOCOL_3.md` to `PROTOCOL_24.md`. Models: `gemma4-26b-moe` (no reasoning), `qwen4-35b-moe` (low effort),
 and for test F `mistral-5-nano` and `deepseek-4-1-flash`. Public graphs come from `huggingface.co/datasets/VLyb` and `linxy/ICEWS14`; they are not copied here.
 
 ```bash
@@ -590,6 +590,72 @@ Planned after test Y, on ten graphs not used there: the paper's news graph, poli
 - **With a reader that reasons** (`qwen4-35b`, 2 repetitions), the gain of the full neighbour list is small and short of the threshold (+0.05, 7 of 8, p = 0.031). It is already near the maximum, whatever the order. 5 of its 80 readings are missing, all on UMLS and Kinship, so two graphs drop out of this comparison.
 - **Not new in itself.** On graphs of 5 to 20 nodes, [Fatemi et al.](https://arxiv.org/abs/2310.04560) already found that listing each node with its neighbours usually works best, and [Ge et al.](https://arxiv.org/abs/2402.07140) that ordered edges beat random ones. What we add: graphs of 44 to 256 nodes, real knowledge graphs with invented names, overall questions, and the comparison with a summary.
 - For the paper: its prompt gives the edges as a plain list. The order of that list is a choice that can change what a fast model draws from the graph.
+
+## 32. The layout of the links changes the summary (`layout_summary.py`, `layout_lists.py`, test AA)
+
+Same links, same prompt (the paper's), 600 words; only the layout given to the writer changes: one link per line in random order, as in the paper, or each node with all its neighbours. Reader: `deepseek-4-1-flash` without reasoning. Overall score = mean of the three kinds. Unit: the graph.
+
+| Writer | Graphs | One link per line | Each node with its neighbours | Difference |
+|---|---|---|---|---|
+| `deepseek-4-1-flash`, no reasoning | 10 of test Z | 0.66 | 0.67 | +0.01 (p = 0.44) |
+| `gemma4-26b`, no reasoning | 10 of test Z | 0.62 | 0.63 | +0.02 (p = 0.38) |
+| `qwen4-35b`, reasons | 10 of test Z | 0.71 | 0.76 | +0.05 (8 of 10, p = 0.014) |
+| **`qwen4-35b`, replication** | **8 of test X** | 0.73 | **0.83** | **+0.09 (8 of 8, p = 0.008)** |
+
+- **First prediction wrong:** no gain is shown for the two writers that do not reason. For `qwen4-35b`, where we expected none, the gain was just short of the threshold. We fixed a replication on eight other graphs, and it is met.
+- These summaries state 42 % of the links against 32 %, but that second test is not met (6 of 8, p = 0.086).
+
+**Against lists of the same length,** on the eight graphs (fixed after the replication):
+
+| | Overall | Neighbours and sets only | Central nodes only |
+|---|---|---|---|
+| Summary, from each node with its neighbours | **0.83** | 0.77 | 0.95 |
+| Summary, from one link per line | 0.73 | 0.65 | 0.92 |
+| List by hub | 0.74 | 0.77 | 0.68 |
+| Grouped list | 0.74 | 0.71 | 0.80 |
+
+- With the better layout, **the paper's own prompt beats the list by hub overall** (+0.09, 8 of 8, p = 0.008). Against the grouped list the gain is the same size but short of the threshold (7 of 8, p = 0.031).
+- **The advantage comes from central nodes**, which a summary names and a short list hides, and which the questionnaire partly gives away (section 27). On neighbours and sets the summary is level with the list by hub (0.00, p = 0.95).
+- With one link per line, as in the paper, the summary is level with both lists overall. So part of what earlier sections call a weakness of the summary comes from the layout of its input.
+- One writer, one reader, invented names. On the paper's own graph and measure, the layout shows no effect (section 33).
+
+## 33. The layout on the paper's graph and measure (`layout_paper.py`, `layout_extract.py`, test AB)
+
+The paper's news graph, real names, 1,000 words, 10 texts per case. Share of the relations kept, one relation per line / each node with its neighbours:
+
+| Nodes | `qwen4-35b`, named in one sentence | `qwen4-35b`, extracted, names one to one | `deepseek-4-1-flash`, named in one sentence | `deepseek-4-1-flash`, extracted, names one to one |
+|---|---|---|---|---|
+| 32 | 96 / 97 % | 94 / 91 % | 100 / 100 % | 90 / 86 % |
+| 64 | 97 / 95 % | 82 / 85 % | 95 / 99 % | 77 / 85 % (p = 0.006) |
+| 128 | 84 / 87 % | 68 / 73 % | 81 / 82 % | 63 / 67 % |
+| 256 | 63 / 59 % | 45 / 43 % | 56 / 57 % | 36 / 41 % |
+
+- **No main test met.** `qwen4-35b`: +3 points at 128 nodes (p = 0.19), -4 at 256 (p = 0.25). The predicted gain at 256 nodes is not there.
+- **The layout does not reduce the fall with size:** gain at 256 minus gain at 64, -3 points (p = 0.50); -5 with extracted relations (p = 0.27).
+- One secondary comparison of many is below 0.01 (`deepseek-4-1-flash`, 64 nodes, extracted, +8 points), not matched by the first measure.
+- So the gain of section 32 is about overall questions, on graphs denser than this one and with invented names. It does not carry over to the number of relations kept. We see no sign that the paper's result depends on this choice of layout, for these two writers. With 10 texts, effects under about 8 points at 256 nodes would be missed.
+
+## 34. From what size is a summary better than the whole graph? (test AC)
+
+Protocol: `PROTOCOL_24.md`, committed before any call. Script: `growing.py`. Ten graphs that grow from about 200 to 3,200 links (40 to 2,377 nodes), invented names, two repetitions. The reader is `deepseek-4-1-flash` without reasoning. The summary has at most 600 words, by `qwen4-35b`, with the paper's prompt and every node listed with its neighbours. No text is missing.
+
+Score on overall questions (mean of three kinds, chance 50%):
+
+| Links | Whole graph, neighbours | Whole graph, random order | Summary | Neighbours cut at the summary's length |
+|---|---|---|---|---|
+| 200 | 86 | 80 | 84 | 83 |
+| 400 | 88 | 79 | 82 | 82 |
+| 800 | 89 | 77 | 76 | 77 |
+| 1,600 | 86 | 76 | 71 | 72 |
+| 3,200 | 84 | 75 | 64 | 70 |
+
+- **Main test 1, as predicted:** at 3,200 links the summary is 20 points below the whole graph with neighbours (ten graphs of ten, p = 0.002). The gap is also shown at 400 (p = 0.006), 800 and 1,600 links; it is not shown at 200 (-2 points, p = 0.32).
+- **Main test 2, as predicted:** the gap widens by 18 points from 200 to 3,200 links (ten of ten, p = 0.002). We find no size from which the summary wins.
+- **Main test 3, prediction not confirmed:** listing neighbours gains 6 to 12 points at every size (ten graphs of ten each time, p = 0.002), but the gain is not shown to grow with size (+3 points, p = 0.22).
+- At 3,200 links the summary still tells the central nodes (98%), but nothing on nodes with the same neighbours (48%) or linked sets (47%). Even the whole graph in random order is then better (+11 points, p = 0.004).
+- The summary is never shown to beat a list cut at its length, at any size.
+
+**Limits.** The summary's length is fixed; a longer one would keep more. One writer and one reader. The questions are built again at each size, so the columns compare within a row better than down a column. The questionnaire partly gives away the central nodes. The largest text has about 16,000 words (35,000 tokens for the reader, about 3 seconds); we do not know what happens near the limit of the reader's window. A person cannot read 16,000 words, so none of this says that summaries are useless to people.
 
 ## Limits of the third round
 

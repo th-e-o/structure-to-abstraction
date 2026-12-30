@@ -1,0 +1,21 @@
+comparison,kind,diff,above,graphs,p
+summary from neighbours - grouped list,overall,0.08876,7,8,0.03125
+summary from neighbours - list by hub,overall,0.08927,8,8,0.00781
+summary from one per line - grouped list,overall,-0.00459,3,8,0.78125
+summary from one per line - list by hub,overall,-0.00409,3,8,0.92969
+summary from neighbours - grouped list,two,0.05561,6,8,0.14062
+summary from neighbours - list by hub,two,-0.00331,4,8,0.94531
+summary from one per line - grouped list,two,-0.06489,2,8,0.07812
+summary from one per line - list by hub,two,-0.12381,1,8,0.01562
+summary from neighbours - grouped list,central,0.15506,8,8,0.00781
+summary from neighbours - list by hub,central,0.27441,8,8,0.00781
+summary from one per line - grouped list,central,0.11599,8,8,0.00781
+summary from one per line - list by hub,central,0.23535,8,8,0.00781
+summary from neighbours - grouped list,alike,0.06369,7,8,0.04688
+summary from neighbours - list by hub,alike,-0.01031,4,8,0.71094
+summary from one per line - grouped list,alike,-0.04872,4,8,0.27344
+summary from one per line - list by hub,alike,-0.12272,1,8,0.03125
+summary from neighbours - grouped list,between,0.04753,4,8,0.40625
+summary from neighbours - list by hub,between,0.00369,3,8,0.90625
+summary from one per line - grouped list,between,-0.08105,1,8,0.07812
+summary from one per line - list by hub,between,-0.12489,0,8,0.01562
