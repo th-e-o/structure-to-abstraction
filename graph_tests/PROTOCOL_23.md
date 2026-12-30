@@ -11,3 +11,8 @@ Written before any call. Test AA: with the paper's prompt, `qwen4-35b` writes a 
 - **Main tests, `qwen4-35b`, threshold 0.01, sign-flip over 10 repetitions:** neighbours minus one per line, at 128 and at 256 nodes.
 - Secondary: 32 and 64 nodes; `deepseek-4-1-flash`; number of relations stated; share of the pairs named together that are true relations, because naming many nodes in one sentence would raise the measure without stating anything.
 - **Prediction:** a gain at 256 nodes for `qwen4-35b`, none at 32 nodes, where nearly everything fits, none for `deepseek-4-1-flash`.
+
+## Added while the texts were being written, before any result was looked at
+
+- **Interaction, third main test (`qwen4-35b`, threshold 0.01):** gain at 256 nodes minus gain at 64 nodes. It asks whether the layout reduces the fall in the share kept as the graph grows, or raises every size alike. We predict a larger gain at 256.
+- **Second measure, closer to the paper:** relations extracted from each text by `qwen4-35b`, then matched to the source, names matched one to one. Same comparisons, reported beside the first; the first remains the main one.
