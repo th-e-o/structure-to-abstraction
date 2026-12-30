@@ -35,6 +35,8 @@ The rise from 4 to 16 nodes per theme is present in the ten cases (p <= 0.001).
 
 Coverage of G0 by the source graph grows 1.3 times from 16 to 64 nodes per theme on the paper's corpus, 2.8 times on the second. Multiplied by the change in survival, this orders the ten cases exactly as the change in recovery does. Part of this link is by construction, since recovery cannot exceed coverage.
 
+**Stricter name matching** (`strict.py`): when a text entity may stand for one source name only, the fall is shown for three writers of six on the paper's corpus (`mistral-5-nano` is added, p = 0.005) and still none of four on the second, where `gemma4-26b-moe` loses 50 % (p = 0.016) and the growth of `mistral-5-nano` no longer passes the threshold (p = 0.013).
+
 ## Limits
 
 - On the second corpus the source graph is a part of G0, and the reference holds 1,609 links: coverage has more room to grow than on the paper's corpus. A fall could appear at larger sizes.
