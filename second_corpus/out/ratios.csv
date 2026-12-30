@@ -1,0 +1,11 @@
+corpus,writer,coverage x,survival x,recovery x,product x
+icews,deepseek,2.7656,0.7132,2.0958,1.9725
+icews,gemma,2.7656,0.2476,0.9172,0.6847
+icews,mistral,2.7656,0.5659,1.6254,1.5652
+icews,qwen35,2.7656,0.6861,1.9656,1.8976
+paper,deepseek,1.2783,0.7859,1.064,1.0046
+paper,gemma,1.2783,0.2803,0.4841,0.3583
+paper,gpt-5-mini,1.2783,0.3506,0.5411,0.4482
+paper,gpt-6.1-terra,1.2783,0.5925,0.9554,0.7573
+paper,mistral,1.2783,0.4791,0.6925,0.6124
+paper,qwen35,1.2783,0.6838,1.0007,0.8741
